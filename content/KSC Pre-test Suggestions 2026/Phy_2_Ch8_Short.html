@@ -1,0 +1,367 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter8_modern_physics_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৮: আধুনিক পদার্থবিজ্ঞানের সূচনা (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৮: আধুনিক পদার্থবিজ্ঞানের সূচনা — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: আধুনিক পদার্থবিজ্ঞানের সূচনা থেকে উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. প্রসঙ্গ কাঠামো (Reference Frame) ও জড় প্রসঙ্গ কাঠামো (Inertial Frame of Reference) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>প্রসঙ্গ কাঠামো:</strong> যে সুনির্দিষ্ট বস্তু বা স্থানাঙ্ক ব্যবস্থার সাপেক্ষে কোনো বস্তুর অবস্থান, স্থিতি বা গতি নির্ণয় ও পরিমাপ করা হয়, তাকে প্রসঙ্গ কাঠামো বলে।</div>
+        <div class="pt-step-explain"><strong>জড় প্রসঙ্গ কাঠামো:</strong> পরস্পরের সাপেক্ষে সমবেগে গতিশীল যেসব প্রসঙ্গ কাঠামোতে নিউটনের গতিসূত্রসমূহ ও পদার্থবিজ্ঞানের মৌলিক সূত্রগুলো একই রূপে প্রযোজ্য হয়, তাদেরকে জড় প্রসঙ্গ কাঠামো বলে।</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. আইনস্টাইনের বিশেষ আপেক্ষিকতা তত্ত্বের স্বীকার্য দুটি (Postulates of Special Relativity) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>প্রথম স্বীকার্য (আপেক্ষিকতার নীতি):</strong> সকল জড় প্রসঙ্গ কাঠামোতে পদার্থবিজ্ঞানের মৌলিক সূত্রসমূহ অভিন্ন বা একই রূপে প্রযোজ্য হয়।</div>
+        <div class="pt-step-explain"><strong>দ্বিতীয় স্বীকার্য (আলোর বেগের ধ্রুবতার নীতি):</strong> শূন্য মাধ্যমে আলোর বেগ ($c \approx 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$) সকল জড় প্রসঙ্গ কাঠামোতে সর্বদা ধ্রুব ও সমান থাকে; তা আলোক উৎস বা পর্যবেক্ষকের আপেক্ষিক গতির ওপর মোটেও নির্ভর করে না।</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. দৈর্ঘ্য সংকোচন (Length Contraction) ও কাল দীর্ঘায়ন (Time Dilation) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>দৈর্ঘ্য সংকোচন:</strong> কোনো পর্যবেক্ষকের সাপেক্ষে গতিশীল কোনো বস্তুর দৈর্ঘ্য ওই বস্তুর নিশ্চল দৈর্ঘ্যের ($L_0$) চেয়ে ছোট বা সংকুচিত মনে হওয়ার ঘটনাকে দৈর্ঘ্য সংকোচন বলে ($L = L_0 \sqrt{1 - \frac{v^2}{c^2}}$)।</div>
+        <div class="pt-step-explain"><strong>কাল দীর্ঘায়ন:</strong> কোনো পর্যবেক্ষকের সাপেক্ষে গতিশীল অবস্থায় থাকা কোনো ঘড়ি, ওই পর্যবেক্ষকের সাপেক্ষে স্থির অবস্থায় থাকা অভিন্ন ঘড়ির তুলনায় ধীরে চলার ঘটনাকে কাল দীর্ঘায়ন বলে ($t = \frac{t_0}{\sqrt{1 - \frac{v^2}{c^2}}}$)।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. ভরের আপেক্ষিকতা (Relativity of Mass) ও ভর-শক্তি সমতুল্যতা (Mass-Energy Equivalence) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ভরের আপেক্ষিকতা:</strong> আপেক্ষিকতা তত্ত্ব অনুসারে কোনো বস্তু গতিশীল হলে এর গতিশীল ভর ($m$) স্থির ভরের ($m_0$) তুলনায় বৃদ্ধি পায়। বেগের সাথে ভরের এই পরিবর্তনের ধর্মকে ভরের আপেক্ষিকতা বলে ($m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}}$)।</div>
+        <div class="pt-step-explain"><strong>ভর-শক্তি সমতুল্যতা:</strong> আইনস্টাইনের আপেক্ষিকতা তত্ত্ব অনুসারে ভর ও শক্তি অভিন্ন সত্তা; নির্দিষ্ট পরিমাণ ভর ($m$) সম্পূর্ণরূপে শক্তিতে ($E$) বা শক্তি ভরে রূপান্তরিত হতে পারে ($E = mc^2$)। এই সম্পর্ককে ভর-শক্তি সমতুল্যতা বলে।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. কৃষ্ণবস্তু (Blackbody) ও কৃষ্ণবস্তু বিকিরণ (Blackbody Radiation) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>কৃষ্ণবস্তু:</strong> যে বস্তু এর ওপর আপতিত সকল তরঙ্গদৈর্ঘ্যের বিকিরণকে সম্পূর্ণরূপে শোষণ করে নেয় (কোনো অংশই প্রতিফলিত বা সঞ্চালিত করে না) এবং উত্তপ্ত করলে সকল তরঙ্গদৈর্ঘ্যের বিকিরণ নিঃসরণ করে, তাকে আদর্শ কৃষ্ণবস্তু বলে।</div>
+        <div class="pt-step-explain"><strong>কৃষ্ণবস্তু বিকিরণ:</strong> কোনো আদর্শ কৃষ্ণবস্তুকে উত্তপ্ত করলে এর অভ্যন্তরীণ তাপীয় সাম্যাবস্থায় যে সকল তরঙ্গদৈর্ঘ্যের তড়িৎ চৌম্বকীয় বিকিরণ নির্গত হয়, তাকে কৃষ্ণবস্তু বিকিরণ বলে।</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. প্লাঙ্কের কোয়ান্টাম তত্ত্ব (Planck's Quantum Theory) ও ফোটন (Photon) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>প্লাঙ্কের কোয়ান্টাম তত্ত্ব:</strong> ম্যাক্স প্লাঙ্কের মতে, কোনো কৃষ্ণবস্তু হতে শক্তির বিকিরণ বা শোষণ নিরবচ্ছিন্নভাবে ঘটে না, বরং ক্ষুদ্র ক্ষুদ্র শক্তির প্যাকেট বা গুচ্ছ আকারে ঘটে। প্রতিটি প্যাকেটের শক্তি বিকিরণের কম্পাঙ্কের ($f$) সমানুপাতিক ($E = hf$, যেখানে $h = 6.626 \times 10^{-34}\ \text{J}\cdot\text{s}$ হলো প্লাঙ্কের ধ্রুবক)।</div>
+        <div class="pt-step-explain"><strong>ফোটন:</strong> আলোক শক্তি তথা যেকোনো তড়িৎ চৌম্বকীয় বিকিরণ যে ক্ষুদ্রাতিক্ষুদ্র অবিভাজ্য শক্তির প্যাকেট বা কণা আকারে প্রবাহিত হয়, সেই প্রতিটি শক্তিকণাকে ফোটন বা কোয়ান্টাম বলে। ফোটনের স্থির ভর শূন্য।</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. আলোক তড়িৎ ক্রিয়া বা ফটোতড়িৎ ক্রিয়া (Photoelectric Effect) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">উপযুক্ত উচ্চ কম্পাঙ্কের (অর্থাৎ ক্ষুদ্র তরঙ্গদৈর্ঘ্যের) আলোক রশ্মি কোনো ধাতব পৃষ্ঠে আপতিত হলে ওই ধাতব পৃষ্ঠ থেকে ইলেকট্রন নির্গত হওয়ার ঘটনাকে আলোক তড়িৎ ক্রিয়া বা ফটোতড়িৎ ক্রিয়া বলে। নির্গত ইলেকট্রনগুলোকে ফটোইলেকট্রন বলে।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. কার্য অপেক্ষক (Work Function), সূচন কম্পাঙ্ক (Threshold Frequency) ও নিবৃত্তি বিভব (Stopping Potential) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>কার্য অপেক্ষক ($\Phi_0$ বা $W_0$):</strong> কোনো ধাতব পৃষ্ঠ হতে শূন্য বেগে একটি মুক্ত ইলেকট্রনকে ঠিক বাইরে বের করে আনতে যে ন্যূনতম শক্তির প্রয়োজন হয়, তাকে ওই ধাতুর কার্য অপেক্ষক বলে ($\Phi_0 = h f_0$)।</div>
+        <div class="pt-step-explain"><strong>সূচন কম্পাঙ্ক ($f_0$):</strong> আপতিত আলোর কম্পাঙ্কের যে ন্যূনতম মানের নিচে কোনো ধাতব পৃষ্ঠ হতে ফটোইলেকট্রন নির্গত হতে পারে না, সেই ন্যূনতম কম্পাঙ্ককে ওই ধাতুর সূচন কম্পাঙ্ক বলে।</div>
+        <div class="pt-step-explain"><strong>নিবৃত্তি বিভব ($V_0$):</strong> ফটোতড়িৎ ক্রিয়ার ক্ষেত্রে অ্যানোড প্লেটে যে ন্যূনতম ঋণাত্মক বিভব প্রয়োগ করলে ক্যাথোড হতে নির্গত সর্বোচ্চ গতিশক্তিসম্পন্ন ফটোইলেকট্রনটিও অ্যানোডে পৌঁছাতে পারে না এবং ফটোতড়িৎ প্রবাহ শূন্য হয়ে যায়, তাকে নিবৃত্তি বিভব বলে ($e V_0 = K_{\max}$)।</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. কম্পটন ক্রিয়া (Compton Effect) ও কম্পটন তরঙ্গদৈর্ঘ্য কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>কম্পটন ক্রিয়া:</strong> উচ্চ শক্তির একবর্ণী এক্স-রে বা গামা-রে ফোটন কোনো হালকা মৌলের (যেমন—গ্রাফাইট) মুক্ত বা শিথিলভাবে আবদ্ধ ইলেকট্রনের সাথে স্থিতিস্থাপক সংঘর্ষে লিপ্ত হলে বিক্ষিপ্ত ফোটনের তরঙ্গদৈর্ঘ্য আপতিত ফোটনের তরঙ্গদৈর্ঘ্যের চেয়ে বৃদ্ধি পায় (অর্থাৎ কম্পাঙ্ক ও শক্তি হ্রাস পায়)। এই ঘটনাকে কম্পটন ক্রিয়া বলে ($\Delta\lambda = \lambda' - \lambda = \frac{h}{m_0 c}(1 - \cos\theta)$)।</div>
+        <div class="pt-step-explain"><strong>কম্পটন তরঙ্গদৈর্ঘ্য ($\lambda_c$):</strong> $90^\circ$ বিক্ষেপণ কোণে ফোটনের তরঙ্গদৈর্ঘ্যের যে পরিবর্তন ঘটে, তাকে ইলেকট্রনের কম্পটন তরঙ্গদৈর্ঘ্য বলে ($\lambda_c = \frac{h}{m_0 c} \approx 2.426 \times 10^{-12}\ \text{m}$)।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. ডি-ব্রগলি তরঙ্গদৈর্ঘ্য (de Broglie Wavelength) ও হাইজেনবার্গের অনিশ্চয়তা নীতি (Heisenberg's Uncertainty Principle) কী?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ডি-ব্রগলি তরঙ্গদৈর্ঘ্য ($\lambda$):</strong> বিজ্ঞানী লুই ডি-ব্রগলির মতে, প্রতিটি গতিশীল বস্তুকণার সাথে একটি তরঙ্গ জড়িত থাকে যাকে বস্তুতরঙ্গ (Matter Wave) বলে এবং এর তরঙ্গদৈর্ঘ্য কণার ভরবেগের ($p$) ব্যস্তানুপাতিক ($\lambda = \frac{h}{p} = \frac{h}{mv}$)।</div>
+        <div class="pt-step-explain"><strong>হাইজেনবার্গের অনিশ্চয়তা নীতি:</strong> কোনো গতিশীল ক্ষুদ্র কণার (যেমন—ইলেকট্রন) অবস্থান ($\Delta x$) এবং ভরবেগ ($\Delta p$) একই সাথে সম্পূর্ণ নির্ভুলভাবে পরিমাপ করা অসম্ভব; এদের পরিমাপের অনিশ্চয়তাদ্বয়ের গুণফল সর্বদা $\frac{h}{4\pi}$ বা $\frac{\hbar}{2}$-এর সমান বা তার চেয়ে বড় হয় ($\Delta x \cdot \Delta p \ge \frac{h}{4\pi}$)।</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. কোনো বস্তুর বেগ আলোর বেগের সমান বা বেশি হতে পারে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">আইনস্টাইনের ভরের আপেক্ষিকতা সূত্রানুসারে, $v$ বেগে গতিশীল কোনো বস্তুর আপেক্ষিক ভর হলো:</div>
+        <div class="pt-step">$m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}} \quad [\text{যেখানে } m_0 \text{ হলো স্থির ভর এবং } c \text{ হলো আলোর বেগ}]$</div>
+        <div class="pt-step-explain">যদি কোনো বস্তুর বেগ আলোর বেগের সমান হয় ($v = c$), তবে হর $\sqrt{1 - \frac{c^2}{c^2}} = 0$ হয়, ফলে বস্তুটির গতিশীল ভর $m = \frac{m_0}{0} = \infty$ (অসীম) হয়ে যায়। অসীম ভরের কোনো বস্তুকে ত্বরান্বিত করতে অসীম পরিমাণ শক্তির প্রয়োজন, যা মহাবিশ্বে অসম্ভব। আবার $v > c$ হলে ভর কাল্পনিক (Imaginary) হয়ে যায়, যার কোনো ভৌত অস্তিত্ব নেই। তাই কোনো বস্তুর বেগ কখনোই আলোর বেগের সমান বা বেশি হতে পারে না।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. আলোক তড়িৎ ক্রিয়া (Photoelectric Effect) আলোর তরঙ্গ তত্ত্বের সাহায্যে ব্যাখ্যা করা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">আলোর চিরায়ত তরঙ্গ তত্ত্ব অনুসারে আলোর তীব্রতা (Intensity) বৃদ্ধি করলে তরঙ্গের বিস্তার ও শক্তি বৃদ্ধি পায়; ফলে যেকোনো কম্পাঙ্কের আলোর তীব্রতা যথেষ্ট বাড়ালে ধাতব পৃষ্ঠ থেকে ইলেকট্রন নির্গত হওয়া উচিত এবং ইলেকট্রন নির্গমনে কিছুটা সময় লাগা উচিত।</div>
+        <div class="pt-step-explain">কিন্তু পরীক্ষায় দেখা যায় যে: (১) আপতিত আলোর কম্পাঙ্ক সূচন কম্পাঙ্কের ($f_0$) চেয়ে কম হলে আলোর তীব্রতা যতই বাড়ানো হোক না কেন কোনো ইলেকট্রন নির্গত হয় না, (২) নির্গত ইলেকট্রনের সর্বোচ্চ গতিশক্তি আলোর তীব্রতার ওপর নয় বরং কম্পাঙ্কের ওপর নির্ভর করে এবং (৩) আলো আপতিত হওয়ার সাথে সাথে তাৎক্ষণিকভাবে ($< 10^{-9}\ \text{s}$) ইলেকট্রন নির্গত হয়। কেবল আইনস্টাইনের ফোটন বা কোয়ান্টাম তত্ত্বই এই বৈশিষ্ট্যগুলো সঠিকভাবে ব্যাখ্যা করতে পারে।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. “সোডিয়ামের কার্য অপেক্ষক $2.3\ \text{eV}$”—বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">“সোডিয়ামের কার্য অপেক্ষক $2.3\ \text{eV}$” বলতে বোঝায় যে, সোডিয়াম ধাতব পৃষ্ঠ হতে একটি মুক্ত ইলেকট্রনকে কোনো গতিশক্তি ছাড়াই (অর্থাৎ শূন্য বেগে) ঠিক বাইরে বের করে আনতে ন্যূনতম $2.3\ \text{eV}$ ($2.3 \times 1.6 \times 10^{-19}\ \text{J} = 3.68 \times 10^{-19}\ \text{J}$) শক্তির প্রয়োজন হয়। এর চেয়ে কম শক্তির ফোটন সোডিয়াম পৃষ্ঠে আপতিত হলে কোনো ফটোইলেকট্রন নির্গত হবে না।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. ফটোতড়িৎ ক্রিয়ার ক্ষেত্রে নিবৃত্তি বিভব ($V_0$) এবং আপতিত আলোর কম্পাঙ্কের ($f$) লেখচিত্রটি ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="165" viewBox="0 0 280 165" xmlns="http://www.w3.org/2000/svg">
+                <!-- অক্ষদ্বয় -->
+                <line x1="45" y1="120" x2="255" y2="120" stroke="#475569" stroke-width="1.6"/>
+                <line x1="45" y1="15" x2="45" y2="155" stroke="#475569" stroke-width="1.6"/>
+                <text x="22" y="25" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">V₀</text>
+                <text x="248" y="135" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">f</text>
+
+                <!-- মূল সরলরেখা -->
+                <line x1="95" y1="120" x2="225" y2="30" stroke="#1e3a8a" stroke-width="2.4"/>
+                <!-- পেছনের বর্ধিত ডটেড অংশ -->
+                <line x1="45" y1="154.6" x2="95" y2="120" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3"/>
+                
+                <!-- সূচন কম্পাঙ্ক f0 -->
+                <circle cx="95" cy="120" r="3.5" fill="#0f766e"/>
+                <text x="90" y="135" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f766e">f₀</text>
+
+                <!-- Y-অক্ষের ছেদক -W0/e -->
+                <circle cx="45" cy="154.6" r="3" fill="#dc2626"/>
+                <text x="52" y="154" font-family="sans-serif" font-size="10" font-weight="bold" fill="#dc2626">-W₀/e</text>
+
+                <!-- ঢাল নির্দেশনা -->
+                <text x="155" y="65" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e3a8a">ঢাল = h/e</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: নিবৃত্তি বিভব ($V_0$) বনাম আপতিত আলোর কম্পাঙ্ক ($f$) লেখচিত্র</div>
+        </div>
+        <div class="pt-step-explain">আইনস্টাইনের ফটোতড়িৎ সমীকরণ অনুসারে, $h f = W_0 + K_{\max} = W_0 + e V_0$। একে সাজিয়ে পাই:</div>
+        <div class="pt-step">$V_0 = \left( \frac{h}{e} \right) f - \frac{W_0}{e}$</div>
+        <div class="pt-step-explain">এটি $y = mx + c$ আকৃতির একটি সরলরেখার সমীকরণ। লেখচিত্র থেকে দেখা যায়: (১) রেখাটি $f$-অক্ষকে সূচন কম্পাঙ্ক ($f_0$) বিন্দুতে ছেদ করে, (২) রেখাটির ঢাল $\tan\theta = \frac{h}{e}$ যা সকল ধাতুর জন্য ধ্রুব এবং (৩) রেখাটিকে পেছনের দিকে বর্ধিত করলে $V_0$-অক্ষকে $-\frac{W_0}{e}$ বিন্দুতে ছেদ করে, যা থেকে ধাতুর কার্য অপেক্ষক ($W_0$) নির্ণয় করা যায়।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. দৃশ্যমান আলো ব্যবহার করে কম্পটন ক্রিয়া পর্যবেক্ষণ করা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কম্পটন ক্রিয়ায় বিক্ষিপ্ত ফোটনের তরঙ্গদৈর্ঘ্যের পরিবর্তন $\Delta\lambda = \frac{h}{m_0 c}(1 - \cos\theta)$। এই পরিবর্তনের সর্বোচ্চ মান হতে পারে $2\lambda_c \approx 4.85 \times 10^{-12}\ \text{m}$ বা $0.0485\ \text{\AA}$ (যখন $\theta = 180^\circ$)।</div>
+        <div class="pt-step-explain">এক্স-রে ফোটনের তরঙ্গদৈর্ঘ্য প্রায় $1\ \text{\AA}$ হওয়ায় এই $0.0485\ \text{\AA}$ পরিবর্তন প্রায় $5\%$ এবং তা সহজেই পরিমাপযোগ্য। কিন্তু দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য প্রায় $5000\ \text{\AA}$ হওয়ায় এই পরিবর্তন মাত্র $0.001\%$, যা শনাক্ত করা প্রায় অসম্ভব। তাছাড়া দৃশ্যমান আলোর ফোটনের শক্তি এত কম যে তা পরমাণুর আবদ্ধ ইলেকট্রনকে মুক্ত করে সংঘর্ষ ঘটাতে পারে না। তাই দৃশ্যমান আলোতে কম্পটন ক্রিয়া পর্যবেক্ষণ করা যায় না।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. দৈনন্দিন জীবনে গতিশীল বড় বস্তুর (যেমন—ক্রিকেট বল বা গাড়ি) ক্ষেত্রে ডি-ব্রগলি তরঙ্গদৈর্ঘ্য অনুভব করা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">ডি-ব্রগলির সমীকরণ অনুসারে, বস্তুতরঙ্গের তরঙ্গদৈর্ঘ্য $\lambda = \frac{h}{mv}$। এখানে প্লাঙ্কের ধ্রুবক $h = 6.626 \times 10^{-34}\ \text{J}\cdot\text{s}$ অত্যন্ত ক্ষুদ্র।</div>
+        <div class="pt-step-explain">দৈনন্দিন জীবনের বড় বস্তুর ভর ($m$) ইলেকট্রনের তুলনায় অনেক বেশি হওয়ায় এদের তরঙ্গদৈর্ঘ্য $\lambda$-এর মান প্রায় $10^{-34}\ \text{m}$ থেকে $10^{-36}\ \text{m}$ ক্রমের হয়, যা পরমাণুর নিউক্লিয়াসের ব্যাসের চেয়েও অনেক ছোট। এত ক্ষুদ্র তরঙ্গদৈর্ঘ্য পরিমাপ করার মতো কোনো যন্ত্র বা প্রতিবন্ধক নেই বলে বড় বস্তুর তরঙ্গ ধর্ম অনুভব করা যায় না।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

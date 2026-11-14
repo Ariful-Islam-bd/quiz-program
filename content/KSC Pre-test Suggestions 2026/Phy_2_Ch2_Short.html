@@ -1,0 +1,391 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter2_electrostatics_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ২: স্থির তড়িৎ (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ২: স্থির তড়িৎ — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: স্থির তড়িতের উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. আধানের কোয়ান্টায়ন (Quantization of Charge) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">প্রকৃতিতে মুক্ত অবস্থায় যেকোনো আহিত বস্তুতে মোট আধানের পরিমাণ ($q$) সর্বদা একটি মৌলিক ও ন্যূনতম আধানের অর্থাৎ একটি ইলেকট্রনের আধানের ($e = 1.6 \times 10^{-19}\ \text{C}$) অখণ্ড বা পূর্ণ সংখ্যার গুণিতক হয়, কখনোই ভগ্নাংশ হতে পারে না। আধানের এই ধর্মকে আধানের কোয়ান্টায়ন বলে। অর্থাৎ:</div>
+        <div class="pt-step">$q = \pm n \cdot e \quad [\text{যেখানে } n = 1, 2, 3, \dots \text{ একটি পূর্ণ সংখ্যা}]$</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. কুলম্বের সূত্রটি (Coulomb's Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">নির্দিষ্ট মাধ্যমে দুটি বিন্দু আধানের মধ্যে ক্রিয়াশীল আকর্ষণ বা বিকর্ষণ বলের মান আধানদ্বয়ের গুণফলের সমানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল আধানদ্বয়ের সংযোজক সরলরেখা বরাবর ক্রিয়া করে। গাণিতিকভাবে:</div>
+        <div class="pt-step">$F = \frac{1}{4\pi \epsilon_0 K} \cdot \left( \frac{q_1 \cdot q_2}{r^2} \right)$</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. তড়িৎ প্রাবল্য বা তড়িৎ ক্ষেত্রের তীব্রতা (Electric Field Intensity) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের কোনো বিন্দুতে একটি একক ধনাত্মক বিন্দু আধান ($+1\ \text{C}$) স্থাপন করলে সেটি যে পরিমাণ স্থির তড়িৎ বল অনুভব করে, তাকে ওই বিন্দুর তড়িৎ প্রাবল্য ($\vec{E}$) বলে। এর একক $\text{N}\cdot\text{C}^{-1}$ বা $\text{V}\cdot\text{m}^{-1}$ এবং গাণিতিকভাবে $\vec{E} = \frac{\vec{F}}{q_0}$।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. তড়িৎ বলরেখা (Electric Lines of Force) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের মধ্যে একটি মুক্ত ধনাত্মক বিন্দু আধান স্থাপন করলে সেটি যে কাল্পনিক রেখা বরাবর গমন করে (অথবা যে বক্ররেখার কোনো বিন্দুতে অঙ্কিত স্পর্শক ওই বিন্দুতে তড়িৎ প্রাবল্যের দিক নির্দেশ করে), তাকে তড়িৎ বলরেখা বলে।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. তড়িৎ বিভব (Electric Potential) ও বিভব পার্থক্য কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>তড়িৎ বিভব ($V$):</strong> অসীম দূরত্ব হতে একক ধনাত্মক আধানকে তড়িৎ ক্ষেত্রের কোনো বিন্দুতে আনতে যে পরিমাণ কাজ সম্পাদিত হয়, তাকে ওই বিন্দুর তড়িৎ বিভব বলে। এর একক ভোল্ট ($\text{V}$) এবং $V = \frac{W}{q}$।</div>
+        <div class="pt-step-explain"><strong>বিভব পার্থক্য ($\Delta V$):</strong> তড়িৎ ক্ষেত্রের এক বিন্দু হতে অপর বিন্দুতে একক ধনাত্মক আধানকে স্থানান্তর করতে যে পরিমাণ কাজ সম্পাদিত হয়, তাকে ওই দুই বিন্দুর বিভব পার্থক্য বলে।</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. সমবিভব তল (Equipotential Surface) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের যে তলের প্রতিটি বিন্দুতে তড়িৎ বিভবের মান সমান থাকে, তাকে সমবিভব তল বলে। সমবিভব তলের ওপর এক বিন্দু হতে অন্য বিন্দুতে কোনো আধানকে সরাতে কৃতকাজ শূন্য হয় ($W = q \cdot \Delta V = 0$) এবং তড়িৎ বলরেখাসমূহ সর্বদা সমবিভব তলের সাথে লম্বভাবে থাকে।</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. তড়িৎ দ্বিমেরু (Electric Dipole) ও তড়িৎ দ্বিমেরু ভ্রামক কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>তড়িৎ দ্বিমেরু:</strong> দুটি সমপরিমাণ কিন্তু বিপরীতধর্মী বিন্দু আধান ($+q$ এবং $-q$) পরস্পর থেকে অত্যন্ত ক্ষুদ্র ও নির্দিষ্ট দূরত্বে ($2l$) অবস্থান করলে যে তড়িৎ সংস্থা গঠিত হয়, তাকে তড়িৎ দ্বিমেরু বলে।</div>
+        <div class="pt-step-explain"><strong>তড়িৎ দ্বিমেরু ভ্রামক ($\vec{p}$):</strong> তড়িৎ দ্বিমেরুর যেকোনো একটি আধানের মান ($q$) এবং আধানদ্বয়ের মধ্যবর্তী দূরত্বের ($2l$) গুণফলকে তড়িৎ দ্বিমেরু ভ্রামক বলে ($p = q \cdot 2l$)। এর দিক ঋণাত্মক আধান হতে ধনাত্মক আধানের দিকে।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. তড়িৎ ফ্লাক্স (Electric Flux) ও গাউসের সূত্রটি (Gauss's Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>তড়িৎ ফ্লাক্স ($\Phi_E$):</strong> তড়িৎ ক্ষেত্রের মধ্যে অবস্থিত কোনো তলের মধ্য দিয়ে লম্বভাবে অতিক্রান্ত মোট তড়িৎ বলরেখার সংখ্যাকে তড়িৎ ফ্লাক্স বলে ($\Phi_E = \vec{E} \cdot \vec{A} = EA\cos\theta$)।</div>
+        <div class="pt-step-explain"><strong>গাউসের সূত্র:</strong> কোনো বদ্ধ তলের মধ্য দিয়ে অতিক্রান্ত মোট তড়িৎ ফ্লাক্স ($\Phi_E$) ওই বদ্ধ তল দ্বারা বেষ্টিত মোট আধানের ($q_{\text{in}}$) $\frac{1}{\epsilon_0}$ গুণের সমান। অর্থাৎ:</div>
+        <div class="pt-step">$\Phi_E = \oint \vec{E} \cdot d\vec{A} = \frac{q_{\text{in}}}{\epsilon_0}$</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. ধারক (Capacitor) ও ধারকত্ব (Capacitance) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ধারক:</strong> কাছাকাছি স্থাপিত দুটি পরিবাহীর মধ্যবর্তী স্থানে অন্তরক বা পরাবৈদ্যুতিক মাধ্যম রেখে তড়িৎ শক্তি সঞ্চয় করে রাখার যান্ত্রিক ব্যবস্থাকে ধারক বা ক্যাপাসিটর বলে।</div>
+        <div class="pt-step-explain"><strong>ধারকত্ব ($C$):</strong> কোনো পরিবাহীর বিভব একক পরিমাণ ($1\ \text{V}$) বৃদ্ধি করতে যে পরিমাণ আধানের প্রয়োজন হয়, তাকে ওই পরিবাহীর ধারকত্ব বলে ($C = \frac{Q}{V}$)। এর এসআই একক ফ্যারাড ($\text{F}$)।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. পরাবৈদ্যুতিক ধ্রুবক বা ডাইইলেকট্রিক ধ্রুবক (Dielectric Constant) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো ধারকের পাতদ্বয়ের মধ্যবর্তী স্থানে শূন্য মাধ্যমের পরিবর্তে কোনো অন্তরক বা পরাবৈদ্যুতিক মাধ্যম রাখলে ধারকত্ব যতগুণ বৃদ্ধি পায় (অথবা নির্দিষ্ট দুটি বিন্দু আধান শূন্য মাধ্যমে যে বল অনুভব করে এবং ওই মাধ্যমে যে বল অনুভব করে তার অনুপাতকে), তাকে ওই মাধ্যমের পরাবৈদ্যুতিক ধ্রুবক ($K$ বা $\epsilon_r$) বলে। অর্থাৎ $K = \frac{C_m}{C_0} = \frac{\epsilon}{\epsilon_0}$।</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. দুটি তড়িৎ বলরেখা কখনোই পরস্পরকে ছেদ করে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="145" viewBox="0 0 280 145" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrE1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+                    </marker>
+                    <marker id="arrE2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- দুটি বক্ররেখা -->
+                <path d="M 35 110 Q 130 95 235 30" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+                <path d="M 40 35 Q 130 55 235 115" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+                
+                <!-- ছেদবিন্দু P -->
+                <circle cx="132" cy="74" r="4" fill="#0f766e"/>
+                <text x="128" y="62" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">P</text>
+
+                <!-- দুটি স্পর্শক E1 ও E2 -->
+                <line x1="132" y1="74" x2="215" y2="35" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE1)"/>
+                <text x="218" y="38" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">E₁</text>
+
+                <line x1="132" y1="74" x2="215" y2="112" stroke="#dc2626" stroke-width="2" marker-end="url(#arrE2)"/>
+                <text x="218" y="116" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">E₂</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: ছেদবিন্দু $P$-তে প্রাবল্যের দুটি অসম্ভব দিক ($E_1$ ও $E_2$)</div>
+        </div>
+        <div class="pt-step-explain">তড়িৎ বলরেখার কোনো বিন্দুতে অঙ্কিত স্পর্শক ওই বিন্দুতে তড়িৎ প্রাবল্যের দিক নির্দেশ করে। যদি দুটি তড়িৎ বলরেখা পরস্পরকে কোনো বিন্দুতে ($P$) ছেদ করত, তবে ওই ছেদবিন্দুতে উভয় বলরেখার ওপর দুটি ভিন্ন স্পর্শক অঙ্কন করা যেত।</div>
+        <div class="pt-step-explain">এর অর্থ দাঁড়াত যে, একই বিন্দুতে তড়িৎ প্রাবল্যের দুটি ভিন্ন দিক ($\vec{E}_1$ ও $\vec{E}_2$) রয়েছে, যা বাস্তবে সম্পূর্ণ অসম্ভব। কারণ তড়িৎ ক্ষেত্রের যেকোনো একটি বিন্দুতে লব্ধি প্রাবল্যের কেবল একটি নির্দিষ্ট দিকই থাকতে পারে। তাই দুটি তড়িৎ বলরেখা কখনোই পরস্পরকে ছেদ করে না।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. কোনো আহিত ফাঁপা গোলকের অভ্যন্তরে তড়িৎ প্রাবল্য শূন্য হলেও বিভব শূন্য হয় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো আহিত ফাঁপা পরিবাহী গোলকের সমস্ত আধান এর বাইরের পৃষ্ঠে অবস্থান করে এবং গোলকের অভ্যন্তরে কোনো আধান থাকে না ($q_{\text{in}} = 0$)। গাউসের সূত্রানুসারে, গোলকের ভেতরে $\oint \vec{E} \cdot d\vec{A} = \frac{q_{\text{in}}}{\epsilon_0} = 0$, তাই গোলকের অভ্যন্তরে সর্বত্র তড়িৎ প্রাবল্য শূন্য ($E = 0$)।</div>
+        <div class="pt-step-explain">আবার আমরা জানি, তড়িৎ প্রাবল্য ও বিভবের সম্পর্ক হলো $E = -\frac{dV}{dr}$। যেহেতু গোলকের অভ্যন্তরে $E = 0$, তাই $\frac{dV}{dr} = 0$ বা $V = \text{ধ্রুবক}$। অর্থাৎ অসীম হতে একটি একক ধনাত্মক আধানকে গোলকের পৃষ্ঠ পর্যন্ত আনতে যে কাজ করতে হয়, গোলকের ভেতরে প্রাবল্য শূন্য হওয়ায় ভেতরে সরাতে আর কোনো বাড়তি কাজ করতে হয় না। ফলে গোলকের অভ্যন্তরের প্রতিটি বিন্দুতে বিভবের মান গোলকের পৃষ্ঠের বিভবের সমান ও ধ্রুব থাকে ($V = \frac{1}{4\pi\epsilon_0}\frac{q}{R} \neq 0$)।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. পৃথিবীর বিভব শূন্য ধরা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">পৃথিবী একটি বিশালাকার তড়িৎ পরিবাহী গোলক যার ব্যাসার্ধ অত্যন্ত বড় ($R \approx 6.4 \times 10^6\ \text{m}$), ফলে পৃথিবীর ধারকত্বও ($C = 4\pi\epsilon_0 R \approx 711\ \mu\text{F}$) অনেক বেশি।</div>
+        <div class="pt-step-explain">আমরা জানি, বিভব $V = \frac{Q}{C}$। পৃথিবীর ধারকত্ব $C$ বিশাল হওয়ায় পৃথিবীতে কিছু পরিমাণ আধান যোগ করলে কিংবা পৃথিবী থেকে কিছু আধান সরিয়ে নিলে পৃথিবীর বিভবের ($V$) কোনো উল্লেখযোগ্য পরিবর্তন ঘটে না। যেমন—সমুদ্র থেকে এক কলস পানি তুলে নিলে বা ঢেলে দিলে সমুদ্রপৃষ্ঠের উচ্চতার কোনো পরিবর্তন হয় না, তেমনি অন্যান্য বস্তুর বিভব পরিমাপের সুবিধার্থে পৃথিবীর বিভবকে শূন্য ($0\ \text{V}$) ধরে নেওয়া হয়।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. সমান্তরাল পাত ধারকের পাতদ্বয়ের মধ্যবর্তী স্থানে পরাবৈদ্যুতিক (Dielectric) পদার্থ প্রবেশ করালে ধারকত্ব বৃদ্ধি পায় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">সমান্তরাল পাত ধারকের পাতদ্বয়ের মধ্যবর্তী শূন্য স্থানে কোনো পরাবৈদ্যুতিক পদার্থ প্রবেশ করালে ধারকের পাতদ্বয়ের তড়িৎ ক্ষেত্রের প্রভাবে পরাবৈদ্যুতিক পদার্থের অণুগুলোতে <strong>তড়িৎ মেরুকরণ (Polarization)</strong> ঘটে। এর ফলে পরাবৈদ্যুতিক পদার্থের ভেতরে মূল তড়িৎ ক্ষেত্রের বিপরীত দিকে একটি অভ্যন্তরীণ তড়িৎ ক্ষেত্র সৃষ্টি হয়।</div>
+        <div class="pt-step-explain">ফলে পাতদ্বয়ের মধ্যবর্তী লব্ধি তড়িৎ প্রাবল্য ($E$) হ্রাস পায় এবং বিভব পার্থক্যও ($V = E \cdot d$) কমে যায়। যেহেতু ধারকত্ব $C = \frac{Q}{V}$ এবং আধান $Q$ স্থির থাকে, তাই বিভব পার্থক্য $V$ কমে যাওয়ার কারণে ধারকের ধারকত্ব $K$ গুণ বৃদ্ধি পায় ($C_m = K \cdot C_0$)।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. “পানির পরাবৈদ্যুতিক ধ্রুবক $80$”—বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">“পানির পরাবৈদ্যুতিক ধ্রুবক $80$” ($K = 80$) বলতে নিচের দুটি অর্থ বোঝায়:</div>
+        <div class="pt-step-explain">১. দুটি নির্দিষ্ট বিন্দু আধানকে শূন্য মাধ্যমে নির্দিষ্ট দূরত্বে রাখলে এদের মধ্যে যে স্থির তড়িৎ বল ক্রিয়া করে, আধান দুটিকে সমদূরত্বে পানির মধ্যে রাখলে এদের মধ্যকার ক্রিয়াশীল তড়িৎ বল শূন্য মাধ্যমের তুলনায় $80$ গুণ কমে যাবে ($F_m = \frac{F_0}{80}$)।</div>
+        <div class="pt-step-explain">২. কোনো ধারকের পাতদ্বয়ের মধ্যবর্তী শূন্য মাধ্যমের পরিবর্তে বিশুদ্ধ পানি দ্বারা পূর্ণ করলে ধারকটির ধারকত্ব পূর্বের তুলনায় $80$ গুণ বৃদ্ধি পাবে ($C_m = 80 \cdot C_0$)।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. একটি ধনাত্মক আধানের নিকট একটি অনাহিত পরিবাহী আনলে আধানটির বিভব হ্রাস পায় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">একটি ধনাত্মক আহিত বস্তুর নিকট একটি অনাহিত পরিবাহী আনলে <strong>তড়িৎ আবেশের (Electrostatic Induction)</strong> কারণে অনাহিত পরিবাহীর নিকটবর্তী প্রান্তে ঋণাত্মক আধান এবং দূরবর্তী প্রান্তে ধনাত্মক আধান আবিষ্ট হয়।</div>
+        <div class="pt-step-explain">আবিষ্ট ঋণাত্মক আধান দূরবর্তী ধনাত্মক আধানের তুলনায় মূল বস্তুটির অধিক নিকটে অবস্থিত থাকায় ঋণাত্মক বিভবের প্রভাব বেশি হয়। ফলে মূল ধনাত্মক আহিত বস্তুটির মোট বিভব কিছুটা হ্রাস পায় (এবং বিভব কমে যাওয়ায় এর ধারকত্ব বৃদ্ধি পায়)।</div>
+
+        <!-- প্রশ্ন ৭ -->
+        <div class="pt-sub-title">৭. তড়িৎ প্রাবল্য এবং তড়িৎ বিভবের মধ্যে তিনটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>তড়িৎ প্রাবল্য (Electric Field Intensity)</th>
+                    <th>তড়িৎ বিভব (Electric Potential)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. এটি একটি <strong>ভেক্টর রাশি</strong>, যার মান ও দিক উভয়ই আছে।</td>
+                    <td>১. এটি একটি <strong>স্কেলার রাশি</strong>, এর কেবল মান আছে, কোনো দিক নেই।</td>
+                </tr>
+                <tr>
+                    <td>২. একক ধনাত্মক আধানের ওপর প্রযুক্ত বলই হলো তড়িৎ প্রাবল্য ($E = \frac{F}{q}$)।</td>
+                    <td>২. অসীম হতে একক ধনাত্মক আধানকে কোনো বিন্দুতে আনতে কৃতকাজই হলো তড়িৎ বিভব ($V = \frac{W}{q}$)।</td>
+                </tr>
+                <tr>
+                    <td>৩. এর এসআই একক $\text{N}\cdot\text{C}^{-1}$ বা $\text{V}\cdot\text{m}^{-1}$।</td>
+                    <td>৩. এর এসআই একক ভোল্ট ($\text{V}$) বা $\text{J}\cdot\text{C}^{-1}$।</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1075,6 +1075,7 @@ body.dark .publisher-paper-count {
         font-size: 0.75rem;
         padding: 5px 10px;
     }
+
 }
 
 /* Dark mode */
@@ -1087,6 +1088,87 @@ body.dark .ict-html-tab {
     border-color: #404040;
 }
 body.dark .ict-html-tab:hover {
+    background: rgba(100, 181, 246, 0.15);
+    color: #64b5f6;
+}
+
+/* ============================================================
+   KSC Pre-test 2026 — Sticky Tab Bar
+   ============================================================ */
+.pt-tab-bar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px 8px;
+    background: var(--card);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px var(--shadow);
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+}
+
+.pt-tab-bar::-webkit-scrollbar {
+    height: 4px;
+}
+.pt-tab-bar::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 10px;
+}
+
+.pt-tab-btn {
+    flex: 0 0 auto;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-light);
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.pt-tab-btn:hover {
+    background: rgba(33, 150, 243, 0.1);
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.pt-tab-btn.active {
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark, #1565c0));
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.35);
+}
+
+@media (max-width: 600px) {
+    .pt-tab-bar {
+        padding: 8px 6px;
+        margin-bottom: 8px;
+        border-radius: 8px;
+    }
+    .pt-tab-btn {
+        font-size: 0.75rem;
+        padding: 5px 10px;
+    }
+}
+
+body.dark .pt-tab-bar {
+    background: #2d2d2d;
+}
+body.dark .pt-tab-btn {
+    background: #1a1a1a;
+    color: var(--text-light);
+    border-color: #404040;
+}
+body.dark .pt-tab-btn:hover {
     background: rgba(100, 181, 246, 0.15);
     color: #64b5f6;
 }

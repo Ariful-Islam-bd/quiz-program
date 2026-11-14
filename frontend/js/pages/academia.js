@@ -16,7 +16,8 @@ const CLASS_DATA = [
     { id: 'class-11-12', name: 'উচ্চমাধ্যমিক (HSC)', icon: '📙', subjects: ['উচ্চতর গণিত', 'পদার্থবিজ্ঞান', 'রসায়ন', 'জীববিজ্ঞান', 'ICT', 'যুক্তিবিদ্যা'] },
     { id: 'ssc-2027', name: 'SSC 2027', icon: '🎯', subjects: ['গণিত', 'বাংলা', 'ইংরেজি', 'সাধারণ বিজ্ঞান'] },
     { id: 'hsc-2027', name: 'HSC 2027', icon: '🏆', subjects: ['উচ্চতর গণিত', 'পদার্থবিজ্ঞান', 'রসায়ন'] },
-    { id: 'ksc-suggestions', name: 'KSC Suggestions', icon: '📚', subjects: ['রসায়ন ১ম', 'রসায়ন ২য়', 'উচ্চতর গণিত ১ম', 'উচ্চতর গণিত ২য়', 'পদার্থ ১ম', 'পদার্থ ২য়', 'তথ্য ও যোগাযোগ'] }
+    { id: 'ksc-suggestions', name: 'KSC Suggestions', icon: '📚', subjects: ['রসায়ন ১ম', 'রসায়ন ২য়', 'উচ্চতর গণিত ১ম', 'উচ্চতর গণিত ২য়', 'পদার্থ ১ম', 'পদার্থ ২য়', 'তথ্য ও যোগাযোগ'] },
+    { id: 'ksc-pretest', name: 'KSC Pre-test 2026', icon: '📚', subjects: ['পদার্থবিজ্ঞান ২য়'] }
 ];
 
 const SUBJECT_DATA = {
@@ -47,7 +48,10 @@ const SUBJECT_DATA = {
         { id: 'ksc-phy-1', name: 'পদার্থবিজ্ঞান ১ম পত্র', icon: '⚛️', chapters: 2 },
         { id: 'ksc-phy-2', name: 'পদার্থবিজ্ঞান ২য় পত্র', icon: '⚛️', chapters: 2 },
         { id: 'ksc-ict', name: 'তথ্য ও যোগাযোগ প্রযুক্তি', icon: '💻', chapters: 2 }
-    ]
+    ],
+    'ksc-pretest': [
+        { id: 'ksc-pt-phy2', name: 'পদার্থবিজ্ঞান ২য় পত্র', icon: '⚛️', chapters: 7 }
+    ],
 };
 
 // ============================================================
@@ -366,6 +370,39 @@ const CHAPTER_DATA = {
               ] },
             { id: 'ksc-ict-ch4', number: 4, name: 'ওয়েব ডিজাইন ও HTML', icon: '🌐',
               topics: [{ id: 'KSC-ICT-Ch4-Web', name: 'সকল সৃজনশীল', icon: '📝', type: 'note' }] }
+        ]
+    },
+    'ksc-pt-phy2': {
+        type: 'flat',
+        chapters: [
+            { id: 'ksc-pt-ch1', number: 1, name: 'তাপগতিবিদ্যা', icon: '🌡️', topics: [
+                { id: 'KSC-PT-Phy2-Ch1-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch1-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch2', number: 2, name: 'স্থির তড়িৎ', icon: '⚡', topics: [
+                { id: 'KSC-PT-Phy2-Ch2-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch2-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch3', number: 3, name: 'চল তড়িৎ', icon: '🔋', topics: [
+                { id: 'KSC-PT-Phy2-Ch3-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch3-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch5', number: 5, name: 'তড়িৎ চৌম্বকীয় আবেশ', icon: '🧲', topics: [
+                { id: 'KSC-PT-Phy2-Ch5-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch5-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch7', number: 7, name: 'ভৌত আলোকবিজ্ঞান', icon: '🌈', topics: [
+                { id: 'KSC-PT-Phy2-Ch7-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch7-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch8', number: 8, name: 'আধুনিক পদার্থবিজ্ঞান', icon: '⚛️', topics: [
+                { id: 'KSC-PT-Phy2-Ch8-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch8-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]},
+            { id: 'ksc-pt-ch9', number: 9, name: 'নিউক্লিয়ার পদার্থবিজ্ঞান', icon: '☢️', topics: [
+                { id: 'KSC-PT-Phy2-Ch9-Short', name: 'সংজ্ঞা ও সংক্ষিপ্ত', icon: '📝', type: 'note' },
+                { id: 'KSC-PT-Phy2-Ch9-Sug', name: 'সৃজনশীল', icon: '✅', type: 'note' }
+            ]}
         ]
     }
 };
@@ -834,6 +871,64 @@ export class AcademiaPage {
             const contentBody = container.querySelector('#contentBody');
             if (contentBody) {
                 contentBody.classList.add('ict-content-body');
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════
+        // 🆕 KSC Pre-test Suggestions 2026 — inject tab-bar
+        // ═══════════════════════════════════════════════════════
+        const PRETEST_TOPICS = [
+            { id: 'KSC-PT-Phy2-Ch1-Short', name: '১. তাপগতিবিদ্যা (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch1-Sug', name: '১. তাপগতিবিদ্যা (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch2-Short', name: '২. স্থির তড়িৎ (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch2-Sug', name: '২. স্থির তড়িৎ (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch3-Short', name: '৩. চল তড়িৎ (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch3-Sug', name: '৩. চল তড়িৎ (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch5-Short', name: '৫. তড়িৎ আবেশ (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch5-Sug', name: '৫. তড়িৎ আবেশ (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch7-Short', name: '৭. আলোকবিজ্ঞান (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch7-Sug', name: '৭. আলোকবিজ্ঞান (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch8-Short', name: '৮. আধুনিক পদার্থ (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch8-Sug', name: '৮. আধুনিক পদার্থ (সৃজনশীল)' },
+            { id: 'KSC-PT-Phy2-Ch9-Short', name: '৯. নিউক্লিয়ার (সংজ্ঞা)' },
+            { id: 'KSC-PT-Phy2-Ch9-Sug', name: '৯. নিউক্লিয়ার (সৃজনশীল)' }
+        ];
+
+        if (PRETEST_TOPICS.some(t => t.id === topicId)) {
+            const contentViewer = container.querySelector('.content-viewer');
+            if (contentViewer) {
+                const tabbar = document.createElement('div');
+                tabbar.className = 'pt-tab-bar';
+                tabbar.innerHTML = PRETEST_TOPICS.map(t => `
+                    <button class="pt-tab-btn ${t.id === topicId ? 'active' : ''}" data-target="${t.id}">
+                        ${t.name}
+                    </button>
+                `).join('');
+                contentViewer.parentNode.insertBefore(tabbar, contentViewer);
+
+                // Click handler for tab navigation
+                tabbar.querySelectorAll('.pt-tab-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const targetTopic = btn.dataset.target;
+                        if (targetTopic === topicId) return;
+
+                        // Save history for back navigation
+                        this.history.push({
+                            type: 'topics',
+                            subjectId: this.currentSubject,
+                            publisherId: this.currentPublisher,
+                            paperId: this.currentPaper
+                        });
+
+                        this.renderContent(container, targetTopic);
+                    });
+                });
+
+                // ict-content-body class was previously added — if needed, add here
+                const contentBody = container.querySelector('#contentBody');
+                if (contentBody) {
+                    contentBody.classList.add('pt-content-body');
+                }
             }
         }
 

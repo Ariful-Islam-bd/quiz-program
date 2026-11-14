@@ -1,0 +1,633 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter5_transformer_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৫: তড়িৎ চৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ (ট্রান্সফরমার)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৫: তড়িৎ চৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ (ট্রান্সফরমার) — সৃজনশীল প্রশ্ন ও সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> একটি ট্রান্সফরমারের মুখ্য কুণ্ডলীর পাকসংখ্যা $200$ এবং গৌণ কুণ্ডলীর পাকসংখ্যা $1000$। মুখ্য কুণ্ডলীতে $220\ \text{V}$ এবং $5\ \text{A}$ তড়িৎ প্রবাহ সরবরাহ করা হলে গৌণ কুণ্ডলীতে সংযুক্ত একটি লোড রোধের মধ্য দিয়ে তড়িৎ প্রবাহিত হয়। ট্রান্সফরমারটির কর্মদক্ষতা $90\%$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তড়িৎ চৌম্বকীয় আবেশ কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">একটি গতিশীল চুম্বক বা তড়িৎবাহী কুণ্ডলীর সাপেক্ষে অন্য একটি বদ্ধ কুণ্ডলীর আপেক্ষিক গতির কারণে অথবা তড়িৎ প্রবাহের পরিবর্তনের ফলে বদ্ধ কুণ্ডলীতে ক্ষণস্থায়ী তড়িচ্চালক শক্তি ও তড়িৎ প্রবাহ উৎপন্ন হওয়ার ঘটনাকে তড়িৎ চৌম্বকীয় আবেশ (Electromagnetic Induction) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ট্রান্সফরমার কেবল পরিবর্তী প্রবাহে (AC) কাজ করে, একমুখী প্রবাহে (DC) কাজ করে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">ট্রান্সফরমার পারস্পরিক আবেশ (Mutual Induction) নীতির ওপর ভিত্তি করে কাজ করে। ফ্যারাডের তড়িৎ চৌম্বকীয় আবেশের সূত্রানুসারে, কোনো কুণ্ডলীতে তড়িচ্চালক শক্তি আবিষ্ট হতে হলে কুণ্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক ফ্লাক্সের পরিবর্তন হতে হয় ($e = -N \frac{d\Phi}{dt}$)।</div>
+        <div class="pt-step-explain">পরিবর্তী প্রবাহের (AC) মান ও দিক সময়ের সাথে পর্যায়ক্রমে পরিবর্তিত হয় বলে মুখ্য কুণ্ডলীতে পরিবর্তী প্রবাহ দিলে কোরে সর্বদা পরিবর্তনশীল চৌম্বক ফ্লাক্স তৈরি হয়। ফলে গৌণ কুণ্ডলীতে তড়িচ্চালক শক্তি আবিষ্ট হয়। অপরদিকে, একমুখী প্রবাহের (DC) মান ও দিক সর্বদা ধ্রুব থাকায় মুখ্য কুণ্ডলীতে DC সরবরাহ করলে কোরে একটি স্থির চৌম্বক ক্ষেত্র তৈরি হয়, অর্থাৎ চৌম্বক ফ্লাক্সের কোনো পরিবর্তন ঘটে না ($\frac{d\Phi}{dt} = 0$)। তাই গৌণ কুণ্ডলীতে কোনো তড়িচ্চালক শক্তি আবিষ্ট হয় না এবং ট্রান্সফরমার DC-তে কাজ করে না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. ট্রান্সফরমারটির গৌণ কুণ্ডলীর ভোল্টেজ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">উদ্দীপকের ট্রান্সফরমারটির গঠন নিচের চিত্রে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <!-- আয়তাকার কাঁচা লোহার কোর -->
+                <rect x="85" y="25" width="110" height="125" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/>
+                <rect x="108" y="48" width="64" height="79" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+                
+                <!-- মুখ্য কুণ্ডলী (বাম পাশে - কম পাকসংখ্যা Np=200) -->
+                <line x1="35" y1="55" x2="85" y2="55" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="35" y1="120" x2="85" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 85 55 Q 112 63 85 71 Q 112 79 85 87 Q 112 95 85 103 Q 112 111 85 120" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+                <circle cx="28" cy="87.5" r="13" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 22 87.5 Q 25 81 28 87.5 T 34 87.5" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+                <line x1="28" y1="55" x2="28" y2="74.5" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="28" y1="100.5" x2="28" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="8" y="44" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Ep = 220 V</text>
+                <text x="10" y="138" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Np = 200</text>
+                <text x="10" y="152" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">Ip = 5 A</text>
+
+                <!-- গৌণ কুণ্ডলী (ডান পাশে - বেশি পাকসংখ্যা Ns=1000) -->
+                <line x1="195" y1="50" x2="245" y2="50" stroke="#0f766e" stroke-width="2"/>
+                <line x1="195" y1="125" x2="245" y2="125" stroke="#0f766e" stroke-width="2"/>
+                <path d="M 195 50 Q 168 55 195 60 Q 168 65 195 70 Q 168 75 195 80 Q 168 85 195 90 Q 168 95 195 100 Q 168 105 195 110 Q 168 115 195 125" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+                <!-- লোড রোধ -->
+                <line x1="245" y1="50" x2="245" y2="70" stroke="#0f766e" stroke-width="2"/>
+                <rect x="238" y="70" width="14" height="35" rx="2" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <line x1="245" y1="105" x2="245" y2="125" stroke="#0f766e" stroke-width="2"/>
+                <text x="205" y="42" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Es = ?</text>
+                <text x="200" y="140" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Ns = 1000</text>
+                <text x="255" y="92" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">R</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: আরোহী (Step-up) ট্রান্সফরমারের গঠন</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর পাকসংখ্যা, } N_p = 200$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর পাকসংখ্যা, } N_s = 1000$</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর ভোল্টেজ, } E_p = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর ভোল্টেজ, } E_s = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ট্রান্সফরমারের মুখ্য ও গৌণ কুণ্ডলীর ভোল্টেজ এবং পাকসংখ্যার মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$\frac{E_s}{E_p} = \frac{N_s}{N_p}$</div>
+        <div class="pt-step">$\Rightarrow E_s = \left( \frac{N_s}{N_p} \right) \cdot E_p \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow E_s = \left( \frac{1000}{200} \right) \cdot 220 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_s = 5 \cdot 220 \quad [1000 \text{ কে } 200 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_s = 1100\ \text{V} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ট্রান্সফরমারটির গৌণ কুণ্ডলীর ভোল্টেজ $1100\ \text{V}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. ট্রান্সফরমারটির গৌণ কুণ্ডলীর তড়িৎ প্রবাহ নির্ণয় কর এবং এটি আরোহী না অবরোহী ট্রান্সফরমার তা যুক্তিসহ ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: গৌণ কুণ্ডলীর তড়িৎ প্রবাহ ($I_s$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে ও ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর ভোল্টেজ, } E_p = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর তড়িৎ প্রবাহ, } I_p = 5\ \text{A}$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর ভোল্টেজ, } E_s = 1100\ \text{V}$</div>
+        <div class="pt-step">$\text{ট্রান্সফরমারের কর্মদক্ষতা, } \eta = 90\% = \frac{90}{100} = 0.9$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ট্রান্সফরমারের কর্মদক্ষতা ($\eta$) হলো গৌণ কুণ্ডলীতে প্রাপ্ত ক্ষমতা ($P_s$) এবং মুখ্য কুণ্ডলীতে প্রদত্ত ক্ষমতার ($P_p$) অনুপাত। অর্থাৎ:</div>
+        <div class="pt-step">$\eta = \frac{P_s}{P_p} = \frac{E_s \cdot I_s}{E_p \cdot I_p}$</div>
+        <div class="pt-step">$\Rightarrow E_s \cdot I_s = \eta \cdot E_p \cdot I_p \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step">$\Rightarrow I_s = \frac{\eta \cdot E_p \cdot I_p}{E_s} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow I_s = \frac{0.9 \cdot 220 \cdot 5}{1100} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_s = \frac{0.9 \cdot 1100}{1100} \quad [220 \cdot 5 = 1100 \text{ গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow I_s = 0.9\ \text{A} \quad [1100 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step-explain">অতএব, গৌণ কুণ্ডলীর তড়িৎ প্রবাহ $0.9\ \text{A}$।</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: ট্রান্সফরমারের প্রকৃতি (আরোহী না অবরোহী) বিশ্লেষণ:</strong></div>
+        <div class="pt-step-explain">উদ্দীপকের ট্রান্সফরমারটির তথ্যগুলো তুলনা করে দেখা যায়:</div>
+        <div class="pt-step">$\text{১. পাকসংখ্যা: } N_s (1000) > N_p (200)$</div>
+        <div class="pt-step">$\text{২. ভোল্টেজ: } E_s (1100\ \text{V}) > E_p (220\ \text{V})$</div>
+        <div class="pt-step">$\text{৩. তড়িৎ প্রবাহ: } I_s (0.9\ \text{A}) < I_p (5\ \text{A})$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যে ট্রান্সফরমার নিম্ন বিভবের অধিক তড়িৎ প্রবাহকে উচ্চ বিভবের অল্প তড়িৎ প্রবাহে রূপান্তরিত করে (অর্থাৎ $N_s > N_p$ এবং $E_s > E_p$), তাকে আরোহী (Step-up) ট্রান্সফরমার বলে। যেহেতু এই ট্রান্সফরমারটি $220\ \text{V}$-কে বৃদ্ধি করে $1100\ \text{V}$-এ রূপান্তরিত করেছে, তাই এটি একটি <strong>আরোহী বা স্টেপ-আপ (Step-up) ট্রান্সফরমার</strong>।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> একটি বিদ্যুৎ উৎপাদন কেন্দ্র থেকে $11\ \text{kV}$ বিভবে $55\ \text{kW}$ ক্ষমতা দূরবর্তী স্থানে প্রেরণ করা হয়। একটি সাব-স্টেশনে অবস্থিত ট্রান্সফরমারের সাহায্যে উক্ত ভোল্টেজকে $220\ \text{V}$-এ নামিয়ে আনা হয়। ট্রান্সফরমারটির মুখ্য কুণ্ডলীর পাকসংখ্যা $5000$ এবং কর্মদক্ষতা $92\%$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. স্বকীয় আবেশ গুণাঙ্ক কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো কুণ্ডলীতে একক তড়িৎ প্রবাহের ফলে ওই কুণ্ডলীর সাথে সংশ্লিষ্ট মোট চৌম্বক ফ্লাক্সের পরিমাণকে ওই কুণ্ডলীর স্বকীয় আবেশ গুণাঙ্ক বা স্বকীয় আবেশাঙ্ক (Self-Inductance) বলে। একে $L$ দ্বারা প্রকাশ করা হয় এবং এর এসআই একক হেনরি ($\text{H}$)।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. বৈদ্যুতিক শক্তি দূরবর্তী স্থানে প্রেরণের সময় উচ্চ ভোল্টেজ ব্যবহার করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আমরা জানি, বৈদ্যুতিক ক্ষমতা $P = V \cdot I$, অর্থাৎ নির্দিষ্ট পরিমাণ বৈদ্যুতিক ক্ষমতা ($P$) প্রেরণের জন্য তড়িৎ প্রবাহ $I = \frac{P}{V}$। আবার, পরিবাহী তারের রোধ $R$ হলে $t$ সময়ে পরিবহন তারে তাপ আকারে ক্ষমতার অপচয় (Power Loss) হয় $P_{\text{loss}} = I^2 R = \left( \frac{P}{V} \right)^2 R$।</div>
+        <div class="pt-step-explain">এই সমীকরণ থেকে দেখা যায়, সঞ্চালন লাইনের ভোল্টেজ ($V$) যত বেশি হয়, লাইনের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের ($I$) মান তত কমে যায়। আর তড়িৎ প্রবাহ কমলে প্রবাহের বর্গের সমানুপাতিক হারে ($I^2 R$) তারে তাপজনিত শক্তির অপচয় অনেক হ্রাস পায় এবং অপেক্ষাকৃত চিকন তার ব্যবহার করে কম খরচে দূরবর্তী স্থানে বিদ্যুৎ প্রেরণ করা সম্ভব হয়। এ কারণেই বৈদ্যুতিক শক্তি দূরবর্তী স্থানে প্রেরণের সময় উচ্চ ভোল্টেজ ব্যবহার করা হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. ট্রান্সফরমারটির গৌণ কুণ্ডলীর পাকসংখ্যা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">সাব-স্টেশনের অবরোহী (Step-down) ট্রান্সফরমারটির চিত্র নিচে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <!-- আয়তাকার কাঁচা লোহার কোর -->
+                <rect x="90" y="25" width="100" height="125" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/>
+                <rect x="112" y="48" width="56" height="79" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+                
+                <!-- মুখ্য কুণ্ডলী (বাম পাশে - বেশি পাকসংখ্যা Np=5000) -->
+                <line x1="35" y1="50" x2="90" y2="50" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="35" y1="125" x2="90" y2="125" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 90 50 Q 115 55 90 60 Q 115 65 90 70 Q 115 75 90 80 Q 115 85 90 90 Q 115 95 90 100 Q 115 105 90 110 Q 115 115 90 125" fill="none" stroke="#1e3a8a" stroke-width="2.2"/>
+                <circle cx="28" cy="87.5" r="13" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 22 87.5 Q 25 81 28 87.5 T 34 87.5" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+                <line x1="28" y1="50" x2="28" y2="74.5" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="28" y1="100.5" x2="28" y2="125" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="6" y="40" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Ep = 11 kV</text>
+                <text x="6" y="142" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Np = 5000</text>
+                <text x="6" y="156" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">Pp = 55 kW</text>
+
+                <!-- গৌণ কুণ্ডলী (ডান পাশে - কম পাকসংখ্যা Ns=?) -->
+                <line x1="190" y1="60" x2="245" y2="60" stroke="#0f766e" stroke-width="2"/>
+                <line x1="190" y1="115" x2="245" y2="115" stroke="#0f766e" stroke-width="2"/>
+                <path d="M 190 60 Q 165 69 190 78 Q 165 87 190 96 Q 165 105 190 115" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+                <!-- আউটপুট টার্মিনাল -->
+                <circle cx="245" cy="60" r="3.5" fill="#0f766e"/>
+                <circle cx="245" cy="115" r="3.5" fill="#0f766e"/>
+                <text x="198" y="48" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Es = 220 V</text>
+                <text x="202" y="135" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Ns = ?</text>
+                <text x="202" y="150" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">η = 92%</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: সাব-স্টেশনের অবরোহী (Step-down) ট্রান্সফরমার</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর ভোল্টেজ, } E_p = 11\ \text{kV} = 11 \times 10^3\ \text{V} = 11000\ \text{V} \quad [\text{কিলোভোল্টকে ভোল্টে নিয়ে}]$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর ভোল্টেজ, } E_s = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর পাকসংখ্যা, } N_p = 5000$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর পাকসংখ্যা, } N_s = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ট্রান্সফরমারের পাকসংখ্যা ও ভোল্টেজের অনুপাত পরস্পর সমান। অর্থাৎ:</div>
+        <div class="pt-step">$\frac{N_s}{N_p} = \frac{E_s}{E_p}$</div>
+        <div class="pt-step">$\Rightarrow N_s = \left( \frac{E_s}{E_p} \right) \cdot N_p \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow N_s = \left( \frac{220}{11000} \right) \cdot 5000 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow N_s = \left( \frac{1}{50} \right) \cdot 5000 \quad [\text{লব ও হরকে } 220 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow N_s = 100 \quad [5000 \text{ কে } 50 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ট্রান্সফরমারটির গৌণ কুণ্ডলীর পাকসংখ্যা $100$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. ট্রান্সফরমারটির গৌণ কুণ্ডলীতে প্রাপ্ত তড়িৎ প্রবাহ নির্ণয় কর এবং ক্ষমতার অপচয় কত হবে তা গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীতে প্রদত্ত ক্ষমতা, } P_p = 55\ \text{kW} = 55 \times 10^3\ \text{W} = 55000\ \text{W} \quad [\text{ওয়াটে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর ভোল্টেজ, } E_s = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{কর্মদক্ষতা, } \eta = 92\% = \frac{92}{100} = 0.92$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: গৌণ কুণ্ডলীতে প্রাপ্ত ক্ষমতা ($P_s$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, কর্মদক্ষতা $\eta = \frac{P_s}{P_p}$। সুতরাং:</div>
+        <div class="pt-step">$P_s = \eta \cdot P_p$</div>
+        <div class="pt-step">$\Rightarrow P_s = 0.92 \cdot 55000 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow P_s = 50600\ \text{W} = 50.6\ \text{kW} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: গৌণ কুণ্ডলীতে প্রাপ্ত তড়িৎ প্রবাহ ($I_s$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আবার, গৌণ কুণ্ডলীর ক্ষমতা $P_s = E_s \cdot I_s$। সুতরাং:</div>
+        <div class="pt-step">$I_s = \frac{P_s}{E_s}$</div>
+        <div class="pt-step">$\Rightarrow I_s = \frac{50600}{220} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_s = 230\ \text{A} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: ক্ষমতার অপচয় ($\Delta P$) নির্ণয় ও বিশ্লেষণ:</strong></div>
+        <div class="pt-step-explain">ট্রান্সফরমারে প্রদত্ত ক্ষমতা এবং প্রাপ্ত ক্ষমতার পার্থক্যই হলো ক্ষমতার অপচয়। অর্থাৎ:</div>
+        <div class="pt-step">$\Delta P = P_p - P_s$</div>
+        <div class="pt-step">$\Rightarrow \Delta P = 55000 - 50600 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta P = 4400\ \text{W} = 4.4\ \text{kW} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> ট্রান্সফরমারটির গৌণ কুণ্ডলীতে প্রাপ্ত তড়িৎ প্রবাহ $230\ \text{A}$ এবং ট্রান্সফরমারটির কর্মদক্ষতা $92\%$ হওয়ায় প্রতি সেকেন্ডে $4400\ \text{J}$ বা $4.4\ \text{kW}$ ক্ষমতা অপচয় হবে (যা মূল ক্ষমতার $8\%$)।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> একটি ট্রান্সফরমারের মুখ্য ও গৌণ কুণ্ডলীর পাকসংখ্যার অনুপাত $1 : 10$। মুখ্য কুণ্ডলীতে $220\ \text{V}$ সরবরাহ করা হলে গৌণ কুণ্ডলীতে সংযুক্ত $440\ \Omega$ রোধের একটি যন্ত্রের মধ্য দিয়ে তড়িৎ প্রবাহিত হয়। ট্রান্সফরমারটি আদর্শ (কর্মদক্ষতা $100\%$)।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. পারস্পরিক আবেশ কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">পাশাপাশি স্থাপিত দুটি কুণ্ডলীর একটিতে তড়িৎ প্রবাহের পরিবর্তনের ফলে অপর কুণ্ডলীতে তড়িচ্চালক শক্তি ও তড়িৎ প্রবাহ আবিষ্ট হওয়ার ঘটনাকে পারস্পরিক আবেশ (Mutual Induction) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ট্রান্সফরমারের কোর স্তরীকৃত (Laminated) বা পাতলা পাতের তৈরি হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">ট্রান্সফরমারের মুখ্য কুণ্ডলীতে পরিবর্তী প্রবাহ (AC) চালনা করলে লোহার কোরে পরিবর্তনশীল চৌম্বক ফ্লাক্স সৃষ্টি হয়। এই পরিবর্তনশীল চৌম্বক ফ্লাক্সের কারণে লোহার কোরের ভেতরেই বদ্ধ পথে ঘূর্ণি প্রবাহ বা এডি কারেন্ট (Eddy Current) উৎপন্ন হয়। কোরটি একটি নিরেট লোহার খণ্ড হলে এর রোধ খুব কম হতো এবং প্রবল ঘূর্ণি প্রবাহের কারণে জুলের সূত্রানুসারে ($H = I^2 R t$) প্রচুর তাপ উৎপন্ন হয়ে তড়িৎ শক্তির অপচয় ঘটত।</div>
+        <div class="pt-step-explain">কোরটিকে একটি নিরেট খণ্ড না বানিয়ে অনেকগুলো পাতলা লোহার পাতকে (Laminated Sheets) পরস্পরের সাথে অন্তরক পদার্থ বা বার্নিশ দ্বারা পৃথক করে জোড়া দিলে কোরের রোধ অনেক বৃদ্ধি পায়। ফলে ঘূর্ণি প্রবাহের মান অত্যন্ত কমে যায় এবং তাপজনিত শক্তির অপচয় (Eddy Current Loss) সর্বনিম্ন রাখা সম্ভব হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. গৌণ কুণ্ডলীর বিভব পার্থক্য ও তড়িৎ প্রবাহ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">আদর্শ ট্রান্সফরমার ও লোড রোধের বর্তনী চিত্র নিচে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <!-- আয়তাকার কাঁচা লোহার কোর -->
+                <rect x="85" y="25" width="105" height="125" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/>
+                <rect x="107" y="48" width="61" height="79" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+                
+                <!-- মুখ্য কুণ্ডলী -->
+                <line x1="35" y1="58" x2="85" y2="58" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="35" y1="118" x2="85" y2="118" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 85 58 Q 110 68 85 78 Q 110 88 85 98 Q 110 108 85 118" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+                <circle cx="28" cy="88" r="13" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <path d="M 22 88 Q 25 81.5 28 88 T 34 88" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+                <line x1="28" y1="58" x2="28" y2="75" stroke="#1e3a8a" stroke-width="2"/>
+                <line x1="28" y1="101" x2="28" y2="118" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="6" y="46" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Ep = 220 V</text>
+                <text x="8" y="138" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">Np : Ns = 1 : 10</text>
+
+                <!-- গৌণ কুণ্ডলী ও লোড রোধ -->
+                <line x1="190" y1="50" x2="242" y2="50" stroke="#0f766e" stroke-width="2"/>
+                <line x1="190" y1="125" x2="242" y2="125" stroke="#0f766e" stroke-width="2"/>
+                <path d="M 190 50 Q 165 56 190 62 Q 165 68 190 74 Q 165 80 190 86 Q 165 92 190 98 Q 165 104 190 110 Q 165 116 190 125" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+                <line x1="242" y1="50" x2="242" y2="68" stroke="#0f766e" stroke-width="2"/>
+                <rect x="234" y="68" width="16" height="38" rx="2" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <line x1="242" y1="106" x2="242" y2="125" stroke="#0f766e" stroke-width="2"/>
+                <text x="198" y="40" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Es = ?</text>
+                <text x="200" y="142" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">RL = 440 Ω</text>
+                <text x="254" y="92" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">Is</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: আদর্শ ট্রান্সফরমার ও লোড রোধ সংযোগ</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মুখ্য ও গৌণ কুণ্ডলীর পাকসংখ্যার অনুপাত, } \frac{N_p}{N_s} = \frac{1}{10}$</div>
+        <div class="pt-step">$\text{মুখ্য কুণ্ডলীর বিভব পার্থক্য, } E_p = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{গৌণ কুণ্ডলীর লোড রোধ, } R_L = 440\ \Omega$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: গৌণ কুণ্ডলীর বিভব পার্থক্য ($E_s$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\frac{E_s}{E_p} = \frac{N_s}{N_p}$</div>
+        <div class="pt-step">$\Rightarrow \frac{E_s}{220} = \frac{10}{1} \quad [\text{মান বসিয়ে, যেহেতু } \frac{N_s}{N_p} = \frac{10}{1}]$</div>
+        <div class="pt-step">$\Rightarrow E_s = 10 \cdot 220 = 2200\ \text{V} \quad [\text{আড়গুণন করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: গৌণ কুণ্ডলীর তড়িৎ প্রবাহ ($I_s$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">ওহমের সূত্রানুসারে গৌণ কুণ্ডলীর তড়িৎ প্রবাহ:</div>
+        <div class="pt-step">$I_s = \frac{E_s}{R_L}$</div>
+        <div class="pt-step">$\Rightarrow I_s = \frac{2200}{440} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_s = 5\ \text{A} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গৌণ কুণ্ডলীর বিভব পার্থক্য $2200\ \text{V}$ এবং তড়িৎ প্রবাহ $5\ \text{A}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. মুখ্য কুণ্ডলীর তড়িৎ প্রবাহ নির্ণয় কর এবং গৌণ কুণ্ডলীর লোড রোধ অর্ধেক করলে মুখ্য কুণ্ডলীর প্রবাহের কীরূপ পরিবর্তন ঘটবে তা গাণিতিকভাবে দেখাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: প্রাথমিক অবস্থায় মুখ্য কুণ্ডলীর তড়িৎ প্রবাহ ($I_p$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু ট্রান্সফরমারটি আদর্শ (কর্মদক্ষতা $100\%$), তাই মুখ্য কুণ্ডলীর ক্ষমতা ও গৌণ কুণ্ডলীর ক্ষমতা পরস্পর সমান হবে। অর্থাৎ:</div>
+        <div class="pt-step">$E_p \cdot I_p = E_s \cdot I_s$</div>
+        <div class="pt-step">$\Rightarrow I_p = \frac{E_s \cdot I_s}{E_p} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow I_p = \frac{2200 \cdot 5}{220} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_p = 10 \cdot 5 = 50\ \text{A} \quad [2200 \text{ কে } 220 \text{ দ্বারা ভাগ ও গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: গৌণ কুণ্ডলীর লোড রোধ অর্ধেক করলে মুখ্য কুণ্ডলীর নতুন প্রবাহ ($I_p'$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">নতুন লোড রোধ পূর্বের অর্ধেক হলে:</div>
+        <div class="pt-step">$R_L' = \frac{R_L}{2} = \frac{440}{2} = 220\ \Omega \quad [\text{অর্ধেক করে}]$</div>
+        <div class="pt-step-explain">পাকসংখ্যা ও মুখ্য ভোল্টেজ অপরিবর্তিত থাকায় গৌণ কুণ্ডলীর ভোল্টেজ ($E_s = 2200\ \text{V}$) অপরিবর্তিত থাকবে। সুতরাং গৌণ কুণ্ডলীর নতুন তড়িৎ প্রবাহ ($I_s'$):</div>
+        <div class="pt-step">$I_s' = \frac{E_s}{R_L'}$</div>
+        <div class="pt-step">$\Rightarrow I_s' = \frac{2200}{220} = 10\ \text{A} \quad [\text{মান বসিয়ে ভাগ করে}]$</div>
+        <div class="pt-step-explain">এখন আদর্শ ট্রান্সফরমারের শর্তানুসারে মুখ্য কুণ্ডলীর নতুন তড়িৎ প্রবাহ ($I_p'$):</div>
+        <div class="pt-step">$I_p' = \frac{E_s \cdot I_s'}{E_p}$</div>
+        <div class="pt-step">$\Rightarrow I_p' = \frac{2200 \cdot 10}{220} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_p' = 10 \cdot 10 = 100\ \text{A} \quad [\text{ভাগ ও গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$\Delta I_p = I_p' - I_p = 100\ \text{A} - 50\ \text{A} = 50\ \text{A}$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> প্রাথমিক অবস্থায় মুখ্য কুণ্ডলীর তড়িৎ প্রবাহ $50\ \text{A}$। গৌণ কুণ্ডলীর লোড রোধ অর্ধেক করলে গৌণ প্রবাহ দ্বিগুণ ($10\ \text{A}$) হয়ে যায় এবং এর ফলে মুখ্য কুণ্ডলীর তড়িৎ প্রবাহও দ্বিগুণ হয়ে $100\ \text{A}$ হবে, অর্থাৎ মুখ্য কুণ্ডলীর প্রবাহ $50\ \text{A}$ বৃদ্ধি পাবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> কোনো একটি পরিবর্তী ভোল্টেজ উৎসের সমীকরণ হলো $V = 200 \sin(100\pi t)$। উৎসটিকে $50\ \Omega$ মানের একটি বিশুদ্ধ রোধের সাথে সংযুক্ত করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. পরিবর্তী প্রবাহের গড় মান কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">পরিবর্তী প্রবাহের এক পূর্ণ চক্রের অর্ধাংশে (ধনাত্মক বা ঋণাত্মক অর্ধচক্রে) যে পরিমাণ আধান প্রবাহিত হয়, সমপরিমাণ আধান একই সময়ে সমমানের একমুখী প্রবাহ দ্বারা প্রবাহিত হতে গেলে যে গড় মানের প্রয়োজন হয়, তাকে পরিবর্তী প্রবাহের গড় মান বা মধ্যক মান (Mean or Average Value) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. পরিবর্তী প্রবাহের RMS মান বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">পরিবর্তী প্রবাহের RMS মান বলতে পরিবর্তী প্রবাহের বর্গের গড় মানের বর্গমূলকে বোঝায় (Root Mean Square Value)। </div>
+        <div class="pt-step-explain">কোনো পরিবর্তী প্রবাহ এক নির্দিষ্ট রোধের মধ্য দিয়ে নির্দিষ্ট সময় ধরে প্রবাহিত হলে যে পরিমাণ তাপ উৎপন্ন করে, সমমানের একমুখী প্রবাহ (DC) একই রোধের মধ্য দিয়ে সমসময়ে ঠিক একই পরিমাণ তাপ উৎপন্ন করলে ওই একমুখী প্রবাহের মানকে পরিবর্তী প্রবাহের কার্যকারী বা RMS মান বলা হয়। যেমন—গৃহস্থালির সরবরাহের $220\ \text{V}$ হলো পরিবর্তী ভোল্টেজের RMS মান।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উৎসটির কম্পাঙ্ক এবং ভোল্টেজের শীর্ষ মান নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">পরিবর্তী ভোল্টেজের আদর্শ সমীকরণ এবং উদ্দীপকের সমীকরণের তুলনা করার জন্য sinusoidal তরঙ্গের চিত্র নিচে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="150" viewBox="0 0 280 150" xmlns="http://www.w3.org/2000/svg">
+                <!-- অক্ষদ্বয় -->
+                <line x1="20" y1="75" x2="265" y2="75" stroke="#475569" stroke-width="1.5"/>
+                <line x1="30" y1="15" x2="30" y2="135" stroke="#475569" stroke-width="1.5"/>
+                <!-- সাইন তরঙ্গ -->
+                <path d="M 30 75 Q 67.5 15 105 75 T 180 75 T 255 75" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+                <!-- শীর্ষ মান নির্দেশক -->
+                <line x1="67.5" y1="20" x2="67.5" y2="75" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 3"/>
+                <text x="72" y="45" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">V₀ = 200 V</text>
+                <text x="250" y="65" font-family="sans-serif" font-size="11" fill="#475569">t</text>
+                <text x="12" y="22" font-family="sans-serif" font-size="11" fill="#475569">V</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: পরিবর্তী ভোল্টেজের সাইন তরঙ্গ ও শীর্ষ মান ($V_0$)</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, পরিবর্তী ভোল্টেজের সমীকরণটি হলো:</div>
+        <div class="pt-step">$V = 200 \sin\left( 100\pi t \right)$</div>
+        <div class="pt-step-explain">আমরা জানি, পরিবর্তী ভোল্টেজের আদর্শ সমীকরণ হলো:</div>
+        <div class="pt-step">$V = V_0 \sin(\omega t) = V_0 \sin(2\pi f t)$</div>
+        <div class="pt-step-explain">উভয় সমীকরণ তুলনা করে পাই:</div>
+        <div class="pt-step">$\text{১. ভোল্টেজের শীর্ষ মান, } V_0 = 200\ \text{V}$</div>
+        <div class="pt-step">$\text{২. কৌণিক কম্পাঙ্ক, } \omega = 100\pi\ \text{rad}\cdot\text{s}^{-1}$</div>
+        <div class="pt-step-explain">আমরা জানি, কৌণিক কম্পাঙ্ক $\omega = 2\pi f$। সুতরাং কম্পাঙ্ক ($f$):</div>
+        <div class="pt-step">$f = \frac{\omega}{2\pi}$</div>
+        <div class="pt-step">$\Rightarrow f = \frac{100\pi}{2\pi} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow f = 50\ \text{Hz} \quad [\pi \text{ কাটাকাটি ও ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, উৎসটির কম্পাঙ্ক $50\ \text{Hz}$ এবং ভোল্টেজের শীর্ষ মান $200\ \text{V}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $t = \frac{1}{300}\ \text{s}$ সময়ে তাৎক্ষণিক ভোল্টেজ এবং বর্তনীর রোধ $50\ \Omega$ হলে ওই সময়ে তাৎক্ষণিক তড়িৎ প্রবাহ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: $t = \frac{1}{300}\ \text{s}$ সময়ে তাৎক্ষণিক ভোল্টেজ ($V$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$V = 200 \sin\left( 100\pi t \right)$</div>
+        <div class="pt-step">$\text{সময়, } t = \frac{1}{300}\ \text{s}$</div>
+        <div class="pt-step-explain">সমীকরণে $t$-এর মান বসিয়ে পাই:</div>
+        <div class="pt-step">$V = 200 \sin\left( 100\pi \cdot \frac{1}{300} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V = 200 \sin\left( \frac{\pi}{3} \right) \quad [\text{কাটাকাটি করে}]$</div>
+        <div class="pt-step-explain">যেহেতু রেডিয়ান মাপে $\frac{\pi}{3} = \frac{180^\circ}{3} = 60^\circ$ এবং $\sin\left( 60^\circ \right) = \frac{\sqrt{3}}{2}$ ভ্যালু বসাই:</div>
+        <div class="pt-step">$\Rightarrow V = 200 \cdot \frac{\sqrt{3}}{2} \quad [\sin(60^\circ) \text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V = 100 \cdot \sqrt{3} \quad [\text{কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow V \approx 173.2051\ \text{V} \quad [\sqrt{3} \approx 1.73205 \text{ গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: তাৎক্ষণিক তড়িৎ প্রবাহ ($I$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে বর্তনীর রোধ $R = 50\ \Omega$। ওহমের সূত্রানুসারে তাৎক্ষণিক তড়িৎ প্রবাহ:</div>
+        <div class="pt-step">$I = \frac{V}{R}$</div>
+        <div class="pt-step">$\Rightarrow I = \frac{173.2051}{50} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I \approx 3.4641\ \text{A} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, নির্দিষ্ট সময়ে তাৎক্ষণিক ভোল্টেজ $173.2051\ \text{V}$ এবং তাৎক্ষণিক তড়িৎ প্রবাহ $3.4641\ \text{A}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> একটি পরিবর্তী উৎসের RMS ভোল্টেজ $220\ \text{V}$ এবং কম্পাঙ্ক $50\ \text{Hz}$। উৎসটিকে একটি $110\ \Omega$ বিশুদ্ধ রোধের সাথে যুক্ত করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. আরএমএস (RMS) মান কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো পরিবর্তী প্রবাহ বা ভোল্টেজের তাৎক্ষণিক মানের বর্গের গড় মানের বর্গমূলকে ওই পরিবর্তী রাশির আরএমএস (RMS - Root Mean Square) বা কার্যকারী মান বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ঘরের সরবরাহের পরিবর্তী ভোল্টেজ $220\ \text{V}$ বলার অর্থ কী? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">ঘরের সরবরাহের পরিবর্তী ভোল্টেজ $220\ \text{V}$ বলার অর্থ হলো ওই পরিবর্তী ভোল্টেজের RMS বা কার্যকারী মান $220\ \text{V}$। </div>
+        <div class="pt-step-explain">এর মানে হলো এই পরিবর্তী ভোল্টেজটি কোনো সমমানের একমুখী ভোল্টেজের (DC) সাথে তুলনীয়, যা কোনো নির্দিষ্ট রোধের মধ্য দিয়ে প্রবাহিত হয়ে সমপরিমাণ তাপ বা শক্তি উৎপন্ন করে। উল্লেখ্য, এই পরিবর্তী ভোল্টেজের শীর্ষ মান $V_0 = \sqrt{2} \times 220\ \text{V} \approx 311\ \text{V}$, অর্থাৎ এটি শূন্য থেকে সর্বোচ্চ $311\ \text{V}$ পর্যন্ত পরিবর্তিত হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উৎসটির ভোল্টেজের শীর্ষ মান এবং কৌণিক কম্পাঙ্ক নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{RMS ভোল্টেজ, } V_{\text{rms}} = 220\ \text{V}$</div>
+        <div class="pt-step">$\text{কম্পাঙ্ক, } f = 50\ \text{Hz}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: ভোল্টেজের শীর্ষ মান ($V_0$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, RMS ভোল্টেজ ও শীর্ষ মানের মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$V_{\text{rms}} = \frac{V_0}{\sqrt{2}}$</div>
+        <div class="pt-step">$\Rightarrow V_0 = \sqrt{2} \cdot V_{\text{rms}} \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step-explain">মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow V_0 = \sqrt{2} \cdot 220 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_0 \approx 1.41421 \cdot 220 \quad [\sqrt{2} \approx 1.41421 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_0 \approx 311.1262\ \text{V} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: কৌণিক কম্পাঙ্ক ($\omega$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, কৌণিক কম্পাঙ্ক $\omega = 2\pi f$। মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\omega = 2 \cdot \pi \cdot 50$</div>
+        <div class="pt-step">$\Rightarrow \omega = 100\pi \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \omega \approx 100 \cdot 3.14159 = 314.159\ \text{rad}\cdot\text{s}^{-1} \quad [\pi \approx 3.14159 \text{ ধরে}]$</div>
+        <div class="pt-step-explain">অতএব, ভোল্টেজের শীর্ষ মান $311.1262\ \text{V}$ এবং কৌণিক কম্পাঙ্ক $314.159\ \text{rad}\cdot\text{s}^{-1}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. উৎসটিকে একটি $110\ \Omega$ বিশুদ্ধ রোধের সাথে যুক্ত করলে বর্তনীর শীর্ষ প্রবাহ এবং প্রতি সেকেন্ডে কতবার প্রবাহের দিক পরিবর্তিত হয় তা গাণিতিক যুক্তিসহ বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: বর্তনীর শীর্ষ প্রবাহ ($I_0$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{রোধ, } R = 110\ \Omega$</div>
+        <div class="pt-step">$\text{ভোল্টেজের শীর্ষ মান, } V_0 = 311.1262\ \text{V} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step-explain">ওহমের সূত্রানুসারে বর্তনীর শীর্ষ প্রবাহ ($I_0$):</div>
+        <div class="pt-step">$I_0 = \frac{V_0}{R}$</div>
+        <div class="pt-step">$\Rightarrow I_0 = \frac{311.1262}{110} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_0 \approx 2.8284\ \text{A} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: প্রতি সেকেন্ডে প্রবাহের দিক পরিবর্তনের সংখ্যা নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, পরিবর্তী প্রবাহের কম্পাঙ্ক $f = 50\ \text{Hz}$। এর অর্থ হলো প্রতি সেকেন্ডে প্রবাহটি $50$ বার পূর্ণ চক্র সম্পন্ন করে। </div>
+        <div class="pt-step-explain">একটি পূর্ণ চক্রে পরিবর্তী প্রবাহ দুবার তার দিক পরিবর্তন করে (একবার ধনাত্মক অর্ধচক্রে এবং একবার ঋণাত্মক অর্ধচক্রে শূন্য অতিক্রম করার সময় দিক বদলায়)। সুতরাং প্রতি সেকেন্ডে দিক পরিবর্তনের মোট সংখ্যা:</div>
+        <div class="pt-step">$\text{দিক পরিবর্তনের সংখ্যা} = 2 \cdot f$</div>
+        <div class="pt-step">$\Rightarrow \text{দিক পরিবর্তনের সংখ্যা} = 2 \cdot 50 = 100\ \text{বার} \quad [\text{মান বসিয়ে গুণ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> বর্তনীর শীর্ষ প্রবাহ $2.8284\ \text{A}$ এবং পরিবর্তী প্রবাহটির কম্পাঙ্ক $50\ \text{Hz}$ হওয়ায় এটি প্রতি সেকেন্ডে মোট $100$ বার তার দিক পরিবর্তন করবে।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

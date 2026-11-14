@@ -1,0 +1,749 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter7_physical_optics_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৭: ভৌত আলোকবিজ্ঞান (সৃজনশীল প্রশ্ন ও সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল (খ নং প্রশ্নের পার্থক্যের জন্য) */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৭: ভৌত আলোকবিজ্ঞান — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> একটি অপবর্তন গ্রেটিং-এর প্রতি সেন্টিমিটারে $5000$ টি রেখা আছে। এর ওপর $5890\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের একবর্ণী আলো লম্বভাবে আপতিত হলো। অপর একটি ব্যতিচার পরীক্ষায় দুটি সুসংগত উৎস থেকে নির্গত আলোক তরঙ্গদ্বয়ের পথ পার্থক্য $\frac{\lambda}{4}$ পাওয়া গেল।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. পয়েন্টিং ভেক্টর কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো তড়িৎ চৌম্বকীয় তরঙ্গের গতিপথের সাথে লম্বভাবে স্থাপিত একক ক্ষেত্রফলের মধ্য দিয়ে একক সময়ে যে পরিমাণ শক্তি প্রবাহিত হয়, তাকে পয়েন্টিং ভেক্টর (Poynting Vector) বলে। একে $\vec{S}$ দ্বারা প্রকাশ করা হয় এবং গাণিতিকভাবে $\vec{S} = \frac{1}{\mu_0} \left( \vec{E} \times \vec{B} \right)$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ফ্রনহফার এবং ফ্রেনেল শ্রেণির অপবর্তনের মধ্যে দুটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">ফ্রনহফার এবং ফ্রেনেল শ্রেণির অপবর্তনের মধ্যে দুটি প্রধান পার্থক্য নিচে দেওয়া হলো:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>ফ্রনহফার শ্রেণির অপবর্তন</th>
+                    <th>ফ্রেনেল শ্রেণির অপবর্তন</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. আলোক উৎস ও পর্দা উভয়ই অপবর্তন সৃষ্টিকারী প্রতিবন্ধক বা চিড় হতে <strong>অসীম দূরত্বে</strong> অবস্থিত থাকে।</td>
+                    <td>১. আলোক উৎস অথবা পর্দা কিংবা উভয়ই প্রতিবন্ধক বা চিড় হতে <strong>সসীম দূরত্বে</strong> অবস্থিত থাকে।</td>
+                </tr>
+                <tr>
+                    <td>২. এক্ষেত্রে আপতিত তরঙ্গমুখ সর্বদা <strong>সমতল (Plane Wavefront)</strong> হয় এবং লেন্স ব্যবহারের প্রয়োজন হয়।</td>
+                    <td>২. এক্ষেত্রে আপতিত তরঙ্গমুখ <strong>গোলকাকার বা চোঙাকৃতির</strong> হয় এবং লেন্স ব্যবহারের প্রয়োজন হয় না।</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. দ্বিতীয় চরমের জন্য অপবর্তন কোণ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">অপবর্তন গ্রেটিং-এর সমান্তরাল আলোক রশ্মির অপবর্তন ও অপবর্তন কোণ ($\theta_n$) নিচের চিত্রে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arr1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+                    </marker>
+                    <marker id="arr2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- আপতিত সমান্তরাল রশ্মি -->
+                <line x1="15" y1="55" x2="72" y2="55" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr1)"/>
+                <line x1="15" y1="88" x2="72" y2="88" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr1)"/>
+                <line x1="15" y1="120" x2="72" y2="120" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr1)"/>
+                <text x="15" y="42" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">λ = 5890 Å</text>
+
+                <!-- গ্রেটিং পাত (রেখা ও চিড়) -->
+                <line x1="78" y1="25" x2="78" y2="48" stroke="#334155" stroke-width="4"/>
+                <line x1="78" y1="62" x2="78" y2="81" stroke="#334155" stroke-width="4"/>
+                <line x1="78" y1="95" x2="78" y2="113" stroke="#334155" stroke-width="4"/>
+                <line x1="78" y1="127" x2="78" y2="150" stroke="#334155" stroke-width="4"/>
+                <text x="58" y="166" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">গ্রেটিং (d)</text>
+
+                <!-- কেন্দ্রীয় রেখা -->
+                <line x1="78" y1="88" x2="255" y2="88" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+                <!-- অপবর্তিত রশ্মি (θ₂ কোণে) -->
+                <line x1="78" y1="55" x2="245" y2="18" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr2)"/>
+                <line x1="78" y1="88" x2="245" y2="51" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+                <!-- কোণ θ₂ নির্দেশক -->
+                <path d="M 135 88 A 57 57 0 0 0 132 76" fill="none" stroke="#0f766e" stroke-width="2"/>
+                <text x="142" y="82" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">θ₂ = ?</text>
+                <text x="205" y="20" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">n = 2 চরম</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: অপবর্তন গ্রেটিং দ্বারা ২য় ক্রমের চরম গঠন</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রতি সেন্টিমিটারে রেখার সংখ্যা, } N = 5000\ \text{cm}^{-1}$</div>
+        <div class="pt-step">$\text{সুতরাং, প্রতি মিটারে রেখার সংখ্যা, } N = 5000 \times 100\ \text{m}^{-1} = 5 \times 10^5\ \text{m}^{-1} \quad [\text{মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{গ্রেটিং ধ্রুবক, } d = \frac{1}{N} = \frac{1}{5 \times 10^5}\ \text{m} = 2 \times 10^{-6}\ \text{m} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step">$\text{আলোর তরঙ্গদৈর্ঘ্য, } \lambda = 5890\ \text{\AA} = 5890 \times 10^{-10}\ \text{m} = 5.89 \times 10^{-7}\ \text{m} \quad [1\ \text{\AA} = 10^{-10}\ \text{m}]$</div>
+        <div class="pt-step">$\text{চরমের ক্রম সংখ্যা, } n = 2$</div>
+        <div class="pt-step">$\text{দ্বিতীয় চরমের অপবর্তন কোণ, } \theta_2 = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, অপবর্তন গ্রেটিং-এর ক্ষেত্রে চরমের শর্ত হলো:</div>
+        <div class="pt-step">$d \sin(\theta_n) = n \cdot \lambda$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = \frac{n \cdot \lambda}{d} \quad [\text{পক্ষান্তর করে ও } n = 2 \text{ বসিয়ে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = \frac{2 \cdot \left( 5.89 \times 10^{-7} \right)}{2 \times 10^{-6}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = 5.89 \times 10^{-1} = 0.589 \quad [2 \text{ কাটাকাটি ও সূচকের নিয়মে ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_2 = \sin^{-1}(0.589) \quad [\text{বিপরীত সাইন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_2 \approx 36.0861^\circ \quad [\text{ক্যালকুলেটরের সাহায্যে মান নির্ণয় করে}]$</div>
+        <div class="pt-step-explain">অতএব, দ্বিতীয় চরমের জন্য অপবর্তন কোণ $36.0861^\circ$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. উক্ত গ্রেটিং-এর সাহায্যে সর্বোচ্চ কত ক্রমের চরম দেখা যাবে এবং ব্যতিচার পরীক্ষায় তরঙ্গদ্বয়ের দশা পার্থক্য কত হবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: সর্বোচ্চ কত ক্রমের চরম ($n_{\max}$) দেখা যাবে তা নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, সর্বোচ্চ ক্রমের চরমের জন্য অপবর্তন কোণ $\theta$ সর্বোচ্চ হবে, অর্থাৎ $\theta = 90^\circ$ বা $\sin(\theta) = 1$ হবে। গ্রেটিং সমীকরণ হতে পাই:</div>
+        <div class="pt-step">$d \sin(90^\circ) = n_{\max} \cdot \lambda$</div>
+        <div class="pt-step">$\Rightarrow d \cdot 1 = n_{\max} \cdot \lambda \quad [\sin(90^\circ) = 1 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow n_{\max} = \frac{d}{\lambda} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow n_{\max} = \frac{2 \times 10^{-6}}{5.89 \times 10^{-7}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow n_{\max} = \frac{20}{5.89} \quad [\text{সূচক সরল করে}]$</div>
+        <div class="pt-step">$\Rightarrow n_{\max} \approx 3.3956 \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">যেহেতু চরমের ক্রম সংখ্যা ($n$) সর্বদা একটি পূর্ণ সংখ্যা হয়, তাই $3.3956$-এর পূর্ববর্তী পূর্ণ সংখ্যাটি গ্রহণযোগ্য হবে। অর্থাৎ $n_{\max} = 3$। সুতরাং উক্ত গ্রেটিং-এর সাহায্যে সর্বোচ্চ <strong>৩য় ক্রমের</strong> চরম দেখা যাবে।</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: ব্যতিচার পরীক্ষায় তরঙ্গদ্বয়ের দশা পার্থক্য ($\delta$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে, পথ পার্থক্য $\Delta x = \frac{\lambda}{4}$।</div>
+        <div class="pt-step-explain">আমরা জানি, দশা পার্থক্য ও পথ পার্থক্যের মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$\delta = \left( \frac{2\pi}{\lambda} \right) \cdot \Delta x$</div>
+        <div class="pt-step">$\Rightarrow \delta = \left( \frac{2\pi}{\lambda} \right) \cdot \left( \frac{\lambda}{4} \right) \quad [\text{পথ পার্থক্যের মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \delta = \frac{\pi}{2}\ \text{rad} \quad [\lambda \text{ কাটাকাটি এবং } 2 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step-explain">দশমিকে প্রকাশ করলে ($\pi \approx 3.14159$):</div>
+        <div class="pt-step">$\Rightarrow \delta \approx \frac{3.14159}{2} = 1.5708\ \text{rad} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ব্যতিচার পরীক্ষায় তরঙ্গদ্বয়ের দশা পার্থক্য $\frac{\pi}{2}\ \text{rad}$ বা $1.5708\ \text{rad}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> একটি সমতল অপবর্তন গ্রেটিং-এর প্রতি মিলিমিটারে $600$ টি দাগ কাটা আছে। এর ওপর $6000\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের একবর্ণী আলো লম্বভাবে আপতিত হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. আলোর অপবর্তন কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো প্রতিবন্ধকের ধার ঘেঁষে বা সরু চিড়ের মধ্য দিয়ে যাওয়ার সময় আলোক তরঙ্গের জ্যামিতিক ছায়া অঞ্চলের মধ্যে বেঁকে যাওয়ার ঘটনাকে আলোর অপবর্তন (Diffraction of Light) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. দৈনন্দিন জীবনে শব্দের অপবর্তন সহজে বোঝা গেলেও আলোর অপবর্তন সহজে বোঝা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">অপবর্তন স্পষ্টভাবে ঘটার প্রধান শর্ত হলো—প্রতিবন্ধক বা চিড়ের আকার আপতিত তরঙ্গের তরঙ্গদৈর্ঘ্যের ক্রমের (Order) সমান হতে হয়।</div>
+        <div class="pt-step-explain">দৈনন্দিন জীবনে শ্রাব্য শব্দের তরঙ্গদৈর্ঘ্য প্রায় কয়েক সেন্টিমিটার থেকে কয়েক মিটার পর্যন্ত হয়, যা আমাদের চারপাশের দরজা, জানালা বা দেয়ালের প্রস্থের সাথে সামঞ্জস্যপূর্ণ। তাই শব্দ সহজেই বেঁকে যায় এবং শব্দের অপবর্তন স্পষ্টভাবে বোঝা যায়। অপরদিকে, দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য অত্যন্ত ক্ষুদ্র ($4 \times 10^{-7}\ \text{m}$ থেকে $7 \times 10^{-7}\ \text{m}$ ক্রমের)। আমাদের দৈনন্দিন জীবনের সাধারণ প্রতিবন্ধকগুলো আলোর তরঙ্গদৈর্ঘ্যের তুলনায় লক্ষ লক্ষ গুণ বড় হওয়ায় আলোর অপবর্তন সাধারণত চোখে পড়ে না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. গ্রেটিংটির গ্রেটিং ধ্রুবক নির্ণয় কর এবং প্রথম ক্রমের চরমের জন্য অপবর্তন কোণ বের কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রতি মিলিমিটারে দাগসংখ্যা, } N = 600\ \text{mm}^{-1}$</div>
+        <div class="pt-step">$\text{সুতরাং, প্রতি মিটারে দাগসংখ্যা, } N = 600 \times 1000\ \text{m}^{-1} = 6 \times 10^5\ \text{m}^{-1} \quad [1\ \text{m} = 1000\ \text{mm}]$</div>
+        <div class="pt-step">$\text{আলোর তরঙ্গদৈর্ঘ্য, } \lambda = 6000\ \text{\AA} = 6000 \times 10^{-10}\ \text{m} = 6 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{চরমের ক্রম, } n = 1$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: গ্রেটিং ধ্রুবক ($d$) নির্ণয়:</strong></div>
+        <div class="pt-step">$d = \frac{1}{N}$</div>
+        <div class="pt-step">$\Rightarrow d = \frac{1}{6 \times 10^5} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow d \approx 1.6667 \times 10^{-6}\ \text{m} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: প্রথম ক্রমের চরমের অপবর্তন কোণ ($\theta_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">অপবর্তন গ্রেটিং-এর সমীকরণ হতে পাই:</div>
+        <div class="pt-step">$d \sin(\theta_1) = n \cdot \lambda$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_1) = \frac{1 \cdot \lambda}{d} = \lambda \cdot N \quad [\text{যেহেতু } \frac{1}{d} = N]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_1) = \left( 6 \times 10^{-7} \right) \cdot \left( 6 \times 10^5 \right) \quad [\text{নিখুঁত মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_1) = 36 \times 10^{-2} = 0.36 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_1 = \sin^{-1}(0.36) \quad [\text{বিপরীত সাইন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_1 \approx 21.1002^\circ \quad [\text{ক্যালকুলেটরের সাহায্যে মান বের করে}]$</div>
+        <div class="pt-step-explain">অতএব, গ্রেটিংটির গ্রেটিং ধ্রুবক $1.6667 \times 10^{-6}\ \text{m}$ এবং প্রথম ক্রমের চরমের অপবর্তন কোণ $21.1002^\circ$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. উক্ত গ্রেটিং-এর সাহায্যে দ্বিতীয় ও তৃতীয় ক্রমের চরম দেখা যাবে কি না? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">আমরা জানি, কোনো নির্দিষ্ট ক্রমের ($n$) চরম দেখা যাওয়ার গাণিতিক শর্ত হলো $\sin(\theta_n) \leq 1$ হতে হবে। কারণ ত্রিকোণমিতিক সাইন ফাংশনের মান কখনোই $1$-এর চেয়ে বড় হতে পারে না।</div>
+
+        <div class="pt-step-explain"><strong>১ম ক্ষেত্র: দ্বিতীয় ক্রমের ($n = 2$) চরমের ক্ষেত্রে যাচাই:</strong></div>
+        <div class="pt-step">$\sin(\theta_2) = \frac{2 \cdot \lambda}{d} = 2 \cdot \lambda \cdot N$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = 2 \cdot \left( 6 \times 10^{-7} \right) \cdot \left( 6 \times 10^5 \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = 2 \cdot 0.36 = 0.72 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">যেহেতু $\sin(\theta_2) = 0.72 < 1$, তাই দ্বিতীয় ক্রমের চরম গঠিত হবে ($\theta_2 = \sin^{-1}(0.72) \approx 46.0545^\circ$ কোণে)।</div>
+
+        <div class="pt-step-explain"><strong>২য় ক্ষেত্র: তৃতীয় ক্রমের ($n = 3$) চরমের ক্ষেত্রে যাচাই:</strong></div>
+        <div class="pt-step">$\sin(\theta_3) = \frac{3 \cdot \lambda}{d} = 3 \cdot \lambda \cdot N$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_3) = 3 \cdot \left( 6 \times 10^{-7} \right) \cdot \left( 6 \times 10^5 \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_3) = 3 \cdot 0.36 = 1.08 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">যেহেতু $\sin(\theta_3) = 1.08 > 1$, যা গাণিতিকভাবে অসম্ভব (কোনো কোণের সাইনের মান $1$ অপেক্ষা বেশি হতে পারে না), তাই তৃতীয় ক্রমের চরম গঠিত হবে না।</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> উক্ত গ্রেটিং-এর সাহায্যে <strong>দ্বিতীয় ক্রমের চরম দেখা যাবে</strong>, কিন্তু <strong>তৃতীয় ক্রমের চরম দেখা যাবে না</strong>।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> পরীক্ষাগারে একটি অপবর্তন গ্রেটিং ব্যবহার করে দেখা গেল যে, $5000\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের আলোর জন্য দ্বিতীয় ক্রমের চরম $30^\circ$ কোণে গঠিত হয়। পরবর্তীতে একই গ্রেটিং-এ $6500\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের লাল আলো ব্যবহার করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. গ্রেটিং ধ্রুবক কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">একটি অপবর্তন গ্রেটিং-এর পাশাপাশি দুটি চিড়ের মধ্যবিন্দুর মধ্যবর্তী দূরত্বকে (অর্থাৎ একটি চিড়ের প্রস্থ $a$ এবং একটি অস্বচ্ছ রেখার প্রস্থ $b$-এর সমষ্টিকে, $d = a + b$) গ্রেটিং ধ্রুবক (Grating Constant) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. হাইগেনসের তরঙ্গ তত্ত্বের মূল নীতিটি ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain"><strong>হাইগেনসের তরঙ্গ তত্ত্বের নীতি:</strong> কোনো তরঙ্গমুখের ওপর অবস্থিত প্রতিটি বিন্দু এক একটি নতুন গৌণ তরঙ্গের (Secondary Wavelets) উৎস হিসেবে কাজ করে এবং ওই গৌণ তরঙ্গগুলো মূল তরঙ্গের সমান বেগে চারদিকে ছড়িয়ে পড়ে। যেকোনো মুহূর্তে ওই গৌণ তরঙ্গগুলোকে স্পর্শ করে যে নতুন তল (Common Tangent Surface) অঙ্কন করা যায়, তা-ই ওই মুহূর্তে তরঙ্গমুখের নতুন অবস্থান নির্দেশ করে।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. গ্রেটিংটির প্রতি সেন্টিমিটারে দাগসংখ্যা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রথম আলোর তরঙ্গদৈর্ঘ্য, } \lambda_1 = 5000\ \text{\AA} = 5000 \times 10^{-10}\ \text{m} = 5 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{চরমের ক্রম, } n = 2$</div>
+        <div class="pt-step">$\text{অপবর্তন কোণ, } \theta_1 = 30^\circ$</div>
+        <div class="pt-step">$\text{প্রতি সেন্টিমিটারে দাগসংখ্যা, } N = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, অপবর্তন গ্রেটিং-এর সমীকরণ হলো:</div>
+        <div class="pt-step">$d \sin(\theta_1) = n \cdot \lambda_1$</div>
+        <div class="pt-step">$\Rightarrow d = \frac{n \cdot \lambda_1}{\sin(\theta_1)} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে প্রথমে গ্রেটিং ধ্রুবক ($d$) নির্ণয় করি:</div>
+        <div class="pt-step">$\Rightarrow d = \frac{2 \cdot \left( 5 \times 10^{-7} \right)}{\sin(30^\circ)} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow d = \frac{10 \times 10^{-7}}{0.5} \quad [\text{গুণ করে এবং } \sin(30^\circ) = 0.5 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow d = 20 \times 10^{-7}\ \text{m} = 2 \times 10^{-6}\ \text{m} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain">এখন প্রতি মিটারে দাগসংখ্যা ($N_{\text{m}}$):</div>
+        <div class="pt-step">$N_{\text{m}} = \frac{1}{d} = \frac{1}{2 \times 10^{-6}} = 5 \times 10^5\ \text{m}^{-1} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">যেহেতু $1\ \text{m} = 100\ \text{cm}$, তাই প্রতি সেন্টিমিটারে দাগসংখ্যা ($N_{\text{cm}}$) পেতে $100$ দ্বারা ভাগ করে পাই:</div>
+        <div class="pt-step">$N_{\text{cm}} = \frac{5 \times 10^5}{100} = 5000\ \text{cm}^{-1} \quad [100 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গ্রেটিংটির প্রতি সেন্টিমিটারে দাগসংখ্যা $5000$ টি।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. লাল আলো ব্যবহারের ক্ষেত্রে দ্বিতীয় ক্রমের চরমের অপবর্তন কোণ পূর্বের চেয়ে বাড়বে না কমবে? গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">পরবর্তীতে লাল আলো ব্যবহারের ক্ষেত্রে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{লাল আলোর তরঙ্গদৈর্ঘ্য, } \lambda_2 = 6500\ \text{\AA} = 6500 \times 10^{-10}\ \text{m} = 6.5 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{গ্রেটিং ধ্রুবক, } d = 2 \times 10^{-6}\ \text{m} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step">$\text{চরমের ক্রম, } n = 2$</div>
+        <div class="pt-step">$\text{লাল আলোর জন্য অপবর্তন কোণ, } \theta_2 = ?$</div>
+
+        <div class="pt-step-explain">গ্রেটিং সমীকরণ প্রয়োগ করে পাই:</div>
+        <div class="pt-step">$d \sin(\theta_2) = n \cdot \lambda_2$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = \frac{n \cdot \lambda_2}{d} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = \frac{2 \cdot \left( 6.5 \times 10^{-7} \right)}{2 \times 10^{-6}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \sin(\theta_2) = 6.5 \times 10^{-1} = 0.65 \quad [2 \text{ কাটাকাটি ও সূচকের নিয়মে ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_2 = \sin^{-1}(0.65) \quad [\text{বিপরীত সাইন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta_2 \approx 40.5416^\circ \quad [\text{ক্যালকুলেটরের সাহায্যে মান বের করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$\Delta \theta = \theta_2 - \theta_1 = 40.5416^\circ - 30^\circ = 10.5416^\circ$</div>
+        <div class="pt-step-explain">যেহেতু লাল আলোর তরঙ্গদৈর্ঘ্য ($\lambda_2 = 6500\ \text{\AA}$) পূর্বের আলোর তরঙ্গদৈর্ঘ্য ($\lambda_1 = 5000\ \text{\AA}$) অপেক্ষা বেশি এবং $\sin(\theta) \propto \lambda$, তাই লাল আলো ব্যবহারের ক্ষেত্রে দ্বিতীয় ক্রমের চরমের অপবর্তন কোণ পূর্বের চেয়ে $10.5416^\circ$ <strong>বাড়বে</strong>।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড়দ্বয়ের মধ্যবর্তী দূরত্ব $0.4\ \text{mm}$ এবং চিড় হতে পর্দার দূরত্ব $1.5\ \text{m}$। পরীক্ষায় $6000\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের আলো ব্যবহার করা হলো। পর্দার ওপর কেন্দ্রীয় উজ্জ্বল ডোরা হতে একটি নির্দিষ্ট বিন্দুতে আলো পৌঁছানোর পথ পার্থক্য $1.5 \times 10^{-6}\ \text{m}$ পাওয়া গেল।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. আলোর ব্যতিচার কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">দুটি সুসংগত উৎস থেকে নিঃসৃত সমান কম্পাঙ্ক ও প্রায় সমান বিস্তারের দুটি আলোক তরঙ্গের উপরিপাতনের ফলে কোনো বিন্দুতে আলোর তীব্রতা বৃদ্ধি পায় এবং কোনো বিন্দুতে তীব্রতা হ্রাস পায়—আলোক তরঙ্গের এই উপরিপাতনজনিত ঘটনাকে আলোর ব্যতিচার (Interference of Light) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. দুটি স্বাধীন ও পৃথক আলোক উৎস থেকে নির্গত আলোর দ্বারা স্থায়ী ব্যতিচার সৃষ্টি করা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">স্থায়ী ব্যতিচার সৃষ্টির প্রধান শর্ত হলো আলোক উৎস দুটিকে <strong>সুসংগত (Coherent)</strong> হতে হবে, অর্থাৎ উৎস দুটি থেকে নির্গত তরঙ্গদ্বয়ের দশা পার্থক্য সময়ের সাথে সর্বদা স্থির থাকতে হবে।</div>
+        <div class="pt-step-explain">কিন্তু দুটি স্বাধীন ও পৃথক সাধারণ আলোক উৎসে কোটি কোটি পরমাণু স্বাধীনভাবে ও অনিয়মিতভাবে আলোক তরঙ্গ নিঃসরণ করে। ফলে প্রতি $10^{-8}\ \text{s}$ পরপর তরঙ্গগুলোর দশা আকস্মিকভাবে পরিবর্তিত হতে থাকে। দশা পার্থক্য স্থির না থাকায় পর্দার কোনো নির্দিষ্ট বিন্দুতে উজ্জ্বল ও অন্ধকার ডোরার অবস্থান এত দ্রুত পরিবর্তিত হয় যে মানুষের চোখ তা আলাদাভাবে দেখতে পায় না, বরং সর্বত্র সুষম আলোকিত দেখায়। তাই স্থায়ী ব্যতিচার সৃষ্টি হয় না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উক্ত বিন্দুতে তরঙ্গদ্বয়ের দশা পার্থক্য নির্ণয় কর এবং বিন্দুটি উজ্জ্বল না অন্ধকার হবে তা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{আলোর তরঙ্গদৈর্ঘ্য, } \lambda = 6000\ \text{\AA} = 6000 \times 10^{-10}\ \text{m} = 6 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{নির্দিষ্ট বিন্দুতে পথ পার্থক্য, } \Delta x = 1.5 \times 10^{-6}\ \text{m}$</div>
+        <div class="pt-step">$\text{দশা পার্থক্য, } \delta = ?$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: দশা পার্থক্য ($\delta$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\delta = \left( \frac{2\pi}{\lambda} \right) \cdot \Delta x$</div>
+        <div class="pt-step">$\Rightarrow \delta = \left( \frac{2\pi}{6 \times 10^{-7}} \right) \cdot \left( 1.5 \times 10^{-6} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \delta = \frac{3\pi \times 10^{-6}}{6 \times 10^{-7}} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \delta = 0.5\pi \cdot 10^1 = 5\pi\ \text{rad} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">দশমিকে প্রকাশ করলে ($\pi \approx 3.14159$):</div>
+        <div class="pt-step">$\Rightarrow \delta \approx 5 \cdot 3.14159 = 15.7080\ \text{rad} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: বিন্দুটি উজ্জ্বল না অন্ধকার হবে তা নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, ধ্বংসাত্মক ব্যতিচার বা অন্ধকার বিন্দুর শর্ত হলো দশা পার্থক্য $\pi$-এর বিজোড় গুণিতক হবে, অর্থাৎ $\delta = (2n + 1)\pi$ (যেখানে $n = 0, 1, 2, \dots$) অথবা পথ পার্থক্য $\frac{\lambda}{2}$-এর বিজোড় গুণিতক হবে।</div>
+        <div class="pt-step-explain">এখানে প্রাপ্ত দশা পার্থক্য $\delta = 5\pi$, যা $\pi$-এর একটি <strong>বিজোড় গুণিতক</strong> ($2n + 1 = 5 \Rightarrow n = 2$, অর্থাৎ ৩য় অন্ধকার ডোরা)।</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> উক্ত বিন্দুতে তরঙ্গদ্বয়ের দশা পার্থক্য $5\pi\ \text{rad}$ (বা $15.7080\ \text{rad}$) এবং বিন্দুটি <strong>অন্ধকার</strong> হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. পর্দার ওপর পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী দূরত্ব (ডোরা প্রস্থ) নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">ইয়ং-এর দ্বি-চিড় পরীক্ষায় পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী দূরত্ব বা ডোরা ব্যবধান ($\Delta y$) নিচের চিত্রে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <!-- চিড়ের পাত (S1 ও S2) -->
+                <line x1="45" y1="20" x2="45" y2="62" stroke="#334155" stroke-width="4"/>
+                <line x1="45" y1="72" x2="45" y2="103" stroke="#334155" stroke-width="4"/>
+                <line x1="45" y1="113" x2="45" y2="155" stroke="#334155" stroke-width="4"/>
+                <text x="16" y="70" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">S₁</text>
+                <text x="16" y="112" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">S₂</text>
+                
+                <!-- চিড়দ্বয়ের দূরত্ব a -->
+                <line x1="35" y1="67" x2="35" y2="108" stroke="#dc2626" stroke-width="1.5"/>
+                <text x="8" y="92" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#dc2626">a=0.4mm</text>
+
+                <!-- পর্দা -->
+                <line x1="230" y1="15" x2="230" y2="160" stroke="#0f766e" stroke-width="3.5"/>
+                <text x="218" y="172" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">পর্দা</text>
+
+                <!-- দূরত্ব D নির্দেশক -->
+                <line x1="45" y1="145" x2="230" y2="145" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/>
+                <text x="115" y="140" font-family="sans-serif" font-size="11" font-weight="bold" fill="#475569">D = 1.5 m</text>
+
+                <!-- কেন্দ্রীয় রেখা ও ডোরা প্রস্থ Δy -->
+                <line x1="45" y1="87.5" x2="230" y2="87.5" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <line x1="45" y1="67" x2="230" y2="55" stroke="#3b82f6" stroke-width="1.4"/>
+                <line x1="45" y1="108" x2="230" y2="55" stroke="#3b82f6" stroke-width="1.4"/>
+                
+                <!-- পরপর দুটি উজ্জ্বল ডোরা -->
+                <circle cx="230" cy="87.5" r="3.5" fill="#dc2626"/>
+                <circle cx="230" cy="55" r="3.5" fill="#dc2626"/>
+                <line x1="238" y1="55" x2="238" y2="87.5" stroke="#dc2626" stroke-width="1.8"/>
+                <text x="243" y="75" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">Δy</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: ইয়ং-এর দ্বি-চিড় পরীক্ষায় ডোরা ব্যবধান ($\Delta y$)</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{চিড়দ্বয়ের মধ্যবর্তী দূরত্ব, } a = 0.4\ \text{mm} = 0.4 \times 10^{-3}\ \text{m} = 4 \times 10^{-4}\ \text{m} \quad [\text{মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{চিড় হতে পর্দার দূরত্ব, } D = 1.5\ \text{m}$</div>
+        <div class="pt-step">$\text{আলোর তরঙ্গদৈর্ঘ্য, } \lambda = 6000\ \text{\AA} = 6 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী দূরত্ব (ডোরা ব্যবধান বা ডোরা প্রস্থ), } \Delta y = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী দূরত্বের সূত্র হলো:</div>
+        <div class="pt-step">$\Delta y = \frac{\lambda \cdot D}{a}$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \Delta y = \frac{\left( 6 \times 10^{-7} \right) \cdot 1.5}{4 \times 10^{-4}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta y = \frac{9 \times 10^{-7}}{4 \times 10^{-4}} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta y = 2.25 \times 10^{-3}\ \text{m} = 2.25\ \text{mm} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, পর্দার ওপর পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী দূরত্ব $2.25 \times 10^{-3}\ \text{m}$ বা $2.25\ \text{mm}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> একটি ব্যতিচার পরীক্ষায় দুটি সুসংগত উৎস হতে নির্গত $5500\ \text{\AA}$ তরঙ্গদৈর্ঘ্যের দুটি আলোক তরঙ্গ পর্দার কোনো বিন্দুতে মিলিত হলো। বিন্দুটিতে তরঙ্গদ্বয়ের দশা পার্থক্য $\frac{5\pi}{2}$ পাওয়া গেল।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. সুসংগত উৎস কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">দুটি আলোক উৎস হতে নিঃসৃত আলোক তরঙ্গদ্বয়ের কম্পাঙ্ক সমান হলে এবং তাদের মধ্যকার দশা পার্থক্য সময়ের সাথে সর্বদা ধ্রুব থাকলে ওই উৎস দুটিকে সুসংগত উৎস (Coherent Sources) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. গঠনমূলক ও ধ্বংসাত্মক ব্যতিচারের শর্তগুলো পথ পার্থক্যের মাধ্যমে লেখ।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">তরঙ্গদ্বয়ের তরঙ্গদৈর্ঘ্য $\lambda$ এবং যেকোনো পূর্ণ সংখ্যা $n = 0, 1, 2, 3, \dots$ হলে পথ পার্থক্য ($\Delta x$)-এর মাধ্যমে ব্যতিচারের শর্ত দুটি হলো:</div>
+        <div class="pt-step">$\text{১. গঠনমূলক ব্যতিচারের শর্ত: } \Delta x = n\lambda = (2n) \cdot \frac{\lambda}{2} \quad [\text{পথ পার্থক্য } \frac{\lambda}{2} \text{-এর জোড় গুণিতক}]$</div>
+        <div class="pt-step">$\text{২. ধ্বংসাত্মক ব্যতিচারের শর্ত: } \Delta x = (2n + 1) \cdot \frac{\lambda}{2} \quad [\text{পথ পার্থক্য } \frac{\lambda}{2} \text{-এর বিজোড় গুণিতক}]$</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উক্ত বিন্দুতে তরঙ্গদ্বয়ের পথ পার্থক্য নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{আলোর তরঙ্গদৈর্ঘ্য, } \lambda = 5500\ \text{\AA} = 5500 \times 10^{-10}\ \text{m} = 5.5 \times 10^{-7}\ \text{m}$</div>
+        <div class="pt-step">$\text{দশা পার্থক্য, } \delta = \frac{5\pi}{2}\ \text{rad}$</div>
+        <div class="pt-step">$\text{পথ পার্থক্য, } \Delta x = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, দশা পার্থক্য ($\delta$) ও পথ পার্থক্য ($\Delta x$)-এর মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$\delta = \left( \frac{2\pi}{\lambda} \right) \cdot \Delta x$</div>
+        <div class="pt-step">$\Rightarrow \Delta x = \left( \frac{\lambda}{2\pi} \right) \cdot \delta \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \Delta x = \left( \frac{5.5 \times 10^{-7}}{2\pi} \right) \cdot \left( \frac{5\pi}{2} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta x = \frac{5.5 \times 10^{-7} \cdot 5}{4} \quad [\pi \text{ কাটাকাটি ও গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta x = \frac{27.5 \times 10^{-7}}{4} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta x = 6.875 \times 10^{-7}\ \text{m} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, উক্ত বিন্দুতে তরঙ্গদ্বয়ের পথ পার্থক্য $6.875 \times 10^{-7}\ \text{m}$ (বা $6875\ \text{\AA}$)।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. যদি দশা পার্থক্য পরিবর্তিত হয়ে $3\pi$ হয়, তবে বিন্দুটিতে গঠনমূলক না ধ্বংসাত্মক ব্যতিচার সৃষ্টি হবে? গাণিতিক যুক্তিসহ ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">এখানে নতুন দশা পার্থক্য দেওয়া আছে, $\delta' = 3\pi$।</div>
+        <div class="pt-step-explain"><strong>ধাপ ১: দশা পার্থক্যের শর্তানুসারে যাচাই:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, কোনো বিন্দুতে <strong>ধ্বংসাত্মক ব্যতিচার</strong> সৃষ্টি হওয়ার শর্ত হলো তরঙ্গদ্বয়ের দশা পার্থক্য $\pi$-এর বিজোড় গুণিতক হতে হবে, অর্থাৎ:</div>
+        <div class="pt-step">$\delta' = (2n + 1)\pi \quad [\text{যেখানে } n = 0, 1, 2, 3, \dots]$</div>
+        <div class="pt-step-explain">প্রদত্ত মান $\delta' = 3\pi$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow (2n + 1)\pi = 3\pi$</div>
+        <div class="pt-step">$\Rightarrow 2n + 1 = 3 \quad [\text{উভয় পক্ষ হতে } \pi \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow 2n = 3 - 1 = 2 \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow n = \frac{2}{2} = 1 \quad [\text{যা একটি পূর্ণ সংখ্যা}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: পথ পার্থক্যের মাধ্যমে যাচাই:</strong></div>
+        <div class="pt-step">$\Delta x' = \left( \frac{\lambda}{2\pi} \right) \cdot \delta' = \left( \frac{\lambda}{2\pi} \right) \cdot 3\pi = \frac{3\lambda}{2} = 3 \cdot \left( \frac{\lambda}{2} \right)$</div>
+        <div class="pt-step-explain">এখানে পথ পার্থক্য $\Delta x'$, অর্ধ-তরঙ্গদৈর্ঘ্য ($\frac{\lambda}{2}$)-এর বিজোড় গুণিতক ($3$ গুণ)।</div>
+
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যেহেতু দশা পার্থক্য $3\pi$ যা $\pi$-এর একটি বিজোড় গুণিতক (এবং পথ পার্থক্য $\frac{\lambda}{2}$-এর বিজোড় গুণিতক), তাই বিন্দুটিতে <strong>ধ্বংসাত্মক ব্যতিচার</strong> সৃষ্টি হবে (অর্থাৎ বিন্দুটি অন্ধকার দেখাবে)।</div>
+    </div>
+
+<!-- ==================== সৃজনশীল প্রশ্ন ৬ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৬:</strong> কাঁচের প্রতিসরাঙ্ক $1.5$। বায়ুর সাপেক্ষে কাঁচের ওপর এমন একটি নির্দিষ্ট কোণে আলো আপতিত হলো যেন প্রতিফলিত ও প্রতিসৃত রশ্মি পরস্পর লম্বভাবে দূরে সরে যায়। পরবর্তীতে অপর একটি সমবর্তন পরীক্ষায় আনpolarized আলোক গুচ্ছকে দুটি পোলারয়েড (পোলারাইজার ও অ্যানালাইজার) এর মধ্য দিয়ে চালনা করা হলো।
+        </div>
+
+        <div class="pt-sub-title">ক. আলোর সমবর্তন কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">অসমবর্তিত বা সাধারণ আলোর তরঙ্গ সঞ্চালনের দিকের সাথে লম্ব তলে আলোর তড়িৎ ভেক্টরের কম্পন সব দিকে সুষমভাবে বিস্তৃত থাকে। কোনো বিশেষ প্রাকৃতিক স্ফটিক বা পোলারয়েডের সাহায্যে এই কম্পনকে নির্দিষ্ট একটি দিকে সীমাবদ্ধ করার ঘটনাকে আলোর সমবর্তন (Polarization of Light) বলে।</div>
+
+        <div class="pt-sub-title">খ. শব্দ তরঙ্গকে সমাবর্তিত করা যায় না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">সমবর্তন কেবল <strong>অনুদৈর্ঘ্য তরঙ্গের ক্ষেত্রে সম্ভব নয়, এটি কেবল অনুপ্রস্থ (Transverse) তরঙ্গের</strong> ক্ষেত্রে সম্ভব। </div>
+        <div class="pt-step-explain">শব্দ তরঙ্গ হলো একটি অনুদৈর্ঘ্য তরঙ্গ, যেখানে কণাগুলোর কম্পন তরঙ্গের গতির দিকের সমান্তরালে ঘটে। তাই শব্দ তরঙ্গে গতির দিকের সাথে লম্ব তলে কম্পনকে সীমাবদ্ধ করার কোনো সুযোগ থাকে না। একমাত্র অনুপ্রস্থ তরঙ্গের ক্ষেত্রে কম্পন গতির দিকের সাথে লম্ব তলে বিভিন্ন দিকে হতে পারে বলেই কেবল আলোকে (অনুপ্রস্থ তরঙ্গ হিসেবে) সমাবর্তিত করা যায়, শব্দকে যায় না।</div>
+
+        <div class="pt-sub-title">গ. উদ্দীপকের কাঁচের ক্ষেত্রে সমবর্তন কোণ (ব্রুস্টার কোণ) নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="175" viewBox="0 0 280 175" xmlns="http://www.w3.org/2000/svg">
+                <!-- বিভেদ তল -->
+                <line x1="20" y1="110" x2="260" y2="110" stroke="#334155" stroke-width="3"/>
+                <line x1="40" y1="110" x2="30" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="60" y1="110" x2="50" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="80" y1="110" x2="70" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="100" y1="110" x2="90" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="120" y1="110" x2="110" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="140" y1="110" x2="130" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="160" y1="110" x2="150" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="180" y1="110" x2="170" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="200" y1="110" x2="190" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="220" y1="110" x2="210" y2="122" stroke="#64748b" stroke-width="1.5"/>
+                <text x="210" y="140" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">কাঁচ (μ = 1.5)</text>
+
+                <!-- অভিলম্ব -->
+                <line x1="140" y1="15" x2="140" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+                <!-- আপতিত রশ্মি -->
+                <line x1="65" y1="35" x2="140" y2="110" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="75" y="60" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">ip</text>
+
+                <!-- প্রতিফলিত রশ্মি (সমাবর্তিত) -->
+                <line x1="140" y1="110" x2="215" y2="35" stroke="#dc2626" stroke-width="2"/>
+                <text x="185" y="60" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">ip</text>
+
+                <!-- প্রতিসৃত রশ্মি -->
+                <line x1="140" y1="110" x2="185" y2="160" stroke="#0f766e" stroke-width="2"/>
+                <text x="152" y="132" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">r</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: ব্রুস্টারের সূত্র ও সমবর্তন কোণ ($i_p$)</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{কাঁচের প্রতিসরাঙ্ক, } \mu = 1.5$</div>
+        <div class="pt-step">$\text{সমবর্তন কোণ বা ব্রুস্টার কোণ, } i_p = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ব্রুস্টারের সূত্রানুসারে প্রতিসরাঙ্ক ($\mu$) ও সমবর্তন কোণের ($\theta_p$ বা $i_p$) মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$\mu = \tan(i_p)$</div>
+        <div class="pt-step">$\Rightarrow i_p = \tan^{-1}(\mu) \quad [\text{বিপরীত ট্যাঞ্জেন্ট নিয়ে}]$</div>
+        <div class="pt-step-explain">এখন মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow i_p = \tan^{-1}(1.5) \quad [\mu = 1.5 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow i_p \approx 56.3099^\circ \quad [\text{ক্যালকুলেটরের সাহায্যে মান বের করে}]$</div>
+        <div class="pt-step-explain">অতএব, উদ্দীপকের কাঁচের ক্ষেত্রে সমবর্তন কোণের মান $56.3099^\circ$।</div>
+
+        <div class="pt-sub-title">ঘ. পোলারয়েড দুটির মধ্যবর্তী কোণ কত হলে নির্গত আলোর তীব্রতা প্রাথমিক তীব্রতার $\frac{1}{4}$ অংশ হবে? গাণিতিক বিশ্লেষণের মাধ্যমে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">ধরি, পোলারাইজার ও অ্যানালাইজারের স্বচ্ছ অক্ষদ্বয়ের মধ্যবর্তী কোণ $\theta$ এবং পোলারাইডারে আপতিত অসমবর্তিত আলোর তীব্রতা $I_0$।</div>
+        <div class="pt-step-explain">পোলারাইজার ভেদ করার পর আলোকের তীব্রতা অর্ধেক হয়ে যায়। অর্থাৎ প্রথম পোলারাইজার থেকে নির্গত সমাবর্তিত আলোর তীব্রতা:</div>
+        <div class="pt-step">$I_1 = \frac{I_0}{2}$</div>
+
+        <div class="pt-step-explain">ম্যালাসের সূত্রানুসারে, দ্বিতীয় পোলারয়েড বা অ্যানালাইজার থেকে নির্গত আলোর চূড়ান্ত তীব্রতা ($I$):</div>
+        <div class="pt-step">$I = I_1 \cos^2(\theta) = \left( \frac{I_0}{2} \right) \cos^2(\theta) \quad [I_1 \text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step-explain">প্রশ্নানুসারে, নির্গত আলোর তীব্রতা প্রাথমিক তীব্রতার $\frac{1}{4}$ অংশ হবে, অর্থাৎ $I = \frac{I_0}{4}$। সমীকরণে মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\frac{I_0}{4} = \left( \frac{I_0}{2} \right) \cos^2(\theta)$</div>
+        <div class="pt-step-explain">উভয় পক্ষ হতে $\frac{I_0}{2}$ দ্বারা ভাগ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \cos^2(\theta) = \frac{1}{2} \quad [\text{উভয় পক্ষকে } \frac{I_0}{2} \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \cos(\theta) = \frac{1}{\sqrt{2}} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta = \cos^{-1}\left( \frac{1}{\sqrt{2}} \right) \quad [\text{বিপরীত কোসাইন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta = 45^\circ \quad [\text{কোণের মান বসিয়ে}]$</div>
+        <div class="pt-step-explain">অতএব, পোলারয়েড দুটির মধ্যবর্তী কোণ $45^\circ$ হলে নির্গত আলোর তীব্রতা প্রাথমিক তীব্রতার $\frac{1}{4}$ অংশ হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৭ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৭:</strong> একটি সুনির্দিষ্ট স্বচ্ছ মাধ্যমের প্রতিসরাঙ্ক $\sqrt{3}$। মাধ্যমটির ওপর আলো আপতিত হলে প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমাবর্তিত পাওয়া গেল। পরবর্তীতে দুটি পোলারয়েডের সাহায্যে সমাবর্তিত আলো নিয়ে একটি পরীক্ষা করা হলো যেখানে পোলারয়েড দুটির অক্ষদ্বয়ের কোণ পরিবর্তনের ফলে তীব্রতার পরিবর্তন ঘটে।
+        </div>
+
+        <div class="pt-sub-title">ক. ব্রুস্টারের সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>ব্রুস্টারের সূত্র:</strong> উপযুক্ত সমবর্তন কোণে (বা ব্রুস্টার কোণে) কোনো স্বচ্ছ মাধ্যমে আলো আপতিত হলে প্রতিফলিত সমাবর্তিত আলো এবং প্রতিসৃত আলোর মধ্যবর্তী কোণ সর্বদা সমকোণ ($90^\circ$) হয়। গাণিতিকভাবে, মাধ্যমের প্রতিসরাঙ্ক ($\mu$) সমবর্তন কোণের ($\theta_p$) ট্যাঞ্জেন্টের সমান, অর্থাৎ $\mu = \tan(\theta_p)$।</div>
+
+        <div class="pt-sub-title">খ. পোলারয়েড ব্যবহারের দুটি প্রধান ব্যবহার বা সুবিধা লেখ।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">পোলারয়েডের দুটি গুরুত্বপূর্ণ ব্যবহার নিচে উল্লেখ করা হলো:</div>
+        <div class="pt-step-explain">১. <strong>গাড়ির হেডলাইটে ও সানগ্লাসে:</strong> রাতের বেলা বিপরীত দিক থেকে আসা গাড়ির হেডলাইটের তীব্র প্রখর আলো থেকে ড্রাইভারের চোখকে রক্ষা করতে এবং চোখের পলক ও দৃষ্টি বিভ্রম এড়াতে পোলারয়েড চশমা বা সানগ্লাস ব্যবহার করা হয়।</div>
+        <div class="pt-step-explain">২. <strong>আলোকচিত্র গ্রহণে (Photography):</strong> জলীয় বাষ্প, কাঁচ বা পানির উপরিভাগের প্রতিফলিত অপ্রয়োজনীয় ঝিলমিল বা গ্লেয়ার (Glare) দূর করে ছবিকে স্পষ্ট ও নিখুঁত করতে ক্যামেরার লেন্সের সামনে পোলারয়েড ফিল্টার ব্যবহার করা হয়।</div>
+
+        <div class="pt-sub-title">গ. মাধ্যমটির সমবর্তন কোণ এবং প্রতিসৃত কোণের মান নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মাধ্যমের প্রতিসরাঙ্ক, } \mu = \sqrt{3}$</div>
+        <div class="pt-step">$\text{সমবর্তন কোণ, } i_p = ?$</div>
+        <div class="pt-step">$\text{প্রতিসৃত কোণ, } r = ?$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: সমবর্তন কোণ ($i_p$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\mu = \tan(i_p)$</div>
+        <div class="pt-step">$\Rightarrow \tan(i_p) = \sqrt{3} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow i_p = \tan^{-1}(\sqrt{3}) \quad [\text{বিপরীত ট্যাঞ্জেন্ট নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow i_p = 60^\circ \quad [\text{মান বসিয়ে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: প্রতিসৃত কোণ ($r$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, ব্রুস্টারের সূত্রানুসারে সমবর্তন কোণে আপতনের ক্ষেত্রে প্রতিফলিত ও প্রতিসৃত রশ্মি পরস্পর লম্ব হয়। অর্থাৎ $i_p + r + 90^\circ = 180^\circ \Rightarrow r = 90^\circ - i_p$।</div>
+        <div class="pt-step">$r = 90^\circ - 60^\circ = 30^\circ \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, মাধ্যমটির সমবর্তন কোণ $60^\circ$ এবং প্রতিসৃত কোণ $30^\circ$।</div>
+
+        <div class="pt-sub-title">ঘ. ম্যালাসের সূত্রটি গাণিতিক যুক্তিসহ ব্যাখ্যা কর এবং পোলারয়েড দুটির অক্ষদ্বয়ের কোণ $30^\circ$ থেকে বাড়িয়ে $60^\circ$ করা হলে নির্গত আলোর তীব্রতার কীরূপ পরিবর্তন ঘটবে তা গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>ম্যালাসের সূত্র:</strong> কোনো সমাবর্তিত আলোর ওপর একটি অ্যানালাইজার বা পোলারয়েড স্থাপন করলে অ্যানালাইজার থেকে নির্গত আলোর তীব্রতা ($I$) অ্যানালাইজার ও পোলারাইজারের স্বচ্ছ অক্ষদ্বয়ের মধ্যবর্তী কোণের ($\theta$) কোসাইনের বর্গের সমানুপাতিক। অর্থাৎ, $I = I_0 \cos^2(\theta)$ (যেখানে $I_0$ হলো অ্যানালাইজারে আপতিত সমাবর্তিত আলোর তীব্রতা)।</div>
+
+        <div class="pt-step-explain"><strong>গাণিতিক বিশ্লেষণ:</strong></div>
+        <div class="pt-step-explain">১. যখন মধ্যবর্তী কোণ $\theta_1 = 30^\circ$, তখন নির্গত আলোর তীব্রতা ($I_1$):</div>
+        <div class="pt-step">$I_1 = I_0 \cos^2(30^\circ) = I_0 \cdot \left( \frac{\sqrt{3}}{2} \right)^2 = I_0 \cdot \frac{3}{4} = 0.75\ I_0 \quad [\cos(30^\circ) = \frac{\sqrt{3}}{2} \text{ বসিয়ে}]$</div>
+
+        <div class="pt-step-explain">২. যখন মধ্যবর্তী কোণ বৃদ্ধি করে $\theta_2 = 60^\circ$ করা হয়, তখন নির্গত আলোর তীব্রতা ($I_2$):</div>
+        <div class="pt-step">$I_2 = I_0 \cos^2(60^\circ) = I_0 \cdot \left( \frac{1}{2} \right)^2 = I_0 \cdot \frac{1}{4} = 0.25\ I_0 \quad [\cos(60^\circ) = \frac{1}{2} \text{ বসিয়ে}]$</div>
+
+        <div class="pt-step-explain">তীব্রতার হ্রাসের অনুপাত বা শতকরা পরিবর্তন:</div>
+        <div class="pt-step">$\text{হ্রাসপ্রাপ্ত তীব্রতা} = I_1 - I_2 = 0.75\ I_0 - 0.25\ I_0 = 0.50\ I_0 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> পোলারয়েড দুটির অক্ষদ্বয়ের কোণ $30^\circ$ থেকে বাড়িয়ে $60^\circ$ করলে নির্গত আলোর তীব্রতা পূর্বের $75\%$ থেকে হ্রাস পেয়ে $25\%$ এ নেমে আসবে, অর্থাৎ তীব্রতা অর্ধেক ($\frac{1}{2}$ অংশ) হয়ে যাবে।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

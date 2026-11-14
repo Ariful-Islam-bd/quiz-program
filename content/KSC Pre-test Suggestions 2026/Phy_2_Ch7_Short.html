@@ -1,0 +1,385 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter7_physical_optics_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৭: ভৌত আলোকবিজ্ঞান (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৭: ভৌত আলোকবিজ্ঞান — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: ভৌত আলোকবিজ্ঞানের উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. তরঙ্গমুখ (Wavefront) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো তরঙ্গের ওপর অবস্থিত সমদশা সম্পন্ন কণাগুলোর সঞ্চারপথকে বা কাল্পনিক তলকে তরঙ্গমুখ বলে। আলোক রশ্মি সর্বদা তরঙ্গমুখের সাথে লম্বভাবে অগ্রসর হয়। উৎসের দূরত্ব ও প্রকৃতি ভেদে তরঙ্গমুখ তিন প্রকার—গোলীয় তরঙ্গমুখ, বেলনাকার তরঙ্গমুখ এবং সমতল তরঙ্গমুখ।</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. হাইগেনসের নীতি (Huygens' Principle) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো একটি তরঙ্গমুখের ওপর অবস্থিত প্রতিটি বিন্দু এক-একটি অণুতরঙ্গের বা গৌণ তরঙ্গের (Secondary Wavelets) উৎস হিসেবে কাজ করে এবং ওই অণুতরঙ্গগুলো মূল তরঙ্গের সমান বেগে সামনের দিকে অগ্রসর হয়। যেকোনো মুহূর্তে ওই অণুতরঙ্গগুলোকে স্পর্শ করে যে সাধারণ স্পর্শক তল (Envelope) অঙ্কন করা যায়, তা-ই ওই মুহূর্তে তরঙ্গমুখের নতুন অবস্থান নির্দেশ করে।</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. সুসংগত উৎস (Coherent Sources) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">দুটি আলোক উৎস হতে নিঃসৃত আলোক তরঙ্গদ্বয়ের তরঙ্গদৈর্ঘ্য ও কম্পাঙ্ক সমান হলে এবং তাদের মধ্যে সর্বদা শূন্য বা একটি নির্দিষ্ট ও স্থির দশা পার্থক্য বজায় থাকলে ওই উৎস দুটিকে সুসংগত উৎস বলে। স্থায়ী ব্যতিচার সৃষ্টির জন্য সুসংগত উৎস অপরিহার্য।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. আলোর ব্যতিচার (Interference of Light) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">দুটি সুসংগত উৎস হতে নিঃসৃত সমান কম্পাঙ্ক ও প্রায় সমান বিস্তারের দুটি আলোক তরঙ্গের উপরিপাতনের ফলে কোনো বিন্দুতে আলোর তীব্রতা বৃদ্ধি পায় (গঠনমূলক ব্যতিচার) এবং কোনো বিন্দুতে আলোর তীব্রতা হ্রাস পায় বা অন্ধকার হয় (ধ্বংসাত্মক ব্যতিচার)। আলোক তরঙ্গের উপরিপাতনজনিত এই ঘটনাকে আলোর ব্যতিচার বলে।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. গঠনমূলক ব্যতিচার (Constructive Interference) ও ধ্বংসাত্মক ব্যতিচার (Destructive Interference) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>গঠনমূলক ব্যতিচার:</strong> দুটি সুসংগত তরঙ্গ সমদশায় মিলিত হলে যে ব্যতিচারের সৃষ্টি হয় এবং লব্ধি বিস্তার ও তীব্রতা সর্বাধিক (উজ্জ্বল ডোরা) হয়, তাকে গঠনমূলক ব্যতিচার বলে। এক্ষেত্রে পথ পার্থক্য $\Delta x = n\lambda$ (যেখানে $n = 0, 1, 2, \dots$)।</div>
+        <div class="pt-step-explain"><strong>ধ্বংসাত্মক ব্যতিচার:</strong> দুটি সুসংগত তরঙ্গ বিপরীত দশায় মিলিত হলে যে ব্যতিচারের সৃষ্টি হয় এবং লব্ধি বিস্তার ও তীব্রতা সর্বনিম্ন বা শূন্য (অন্ধকার ডোরা) হয়, তাকে ধ্বংসাত্মক ব্যতিচার বলে। এক্ষেত্রে পথ পার্থক্য $\Delta x = (2n + 1)\frac{\lambda}{2}$ বা $(2n - 1)\frac{\lambda}{2}$।</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. ডোরা ব্যবধান (Fringe Separation) ও ডোরা প্রস্থ (Fringe Width) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ডোরা ব্যবধান ($\Delta y$):</strong> ব্যতিচার সজ্জায় পরপর দুটি উজ্জ্বল ডোরার কেন্দ্রের মধ্যবর্তী দূরত্ব অথবা পরপর দুটি অন্ধকার ডোরার কেন্দ্রের মধ্যবর্তী দূরত্বকে ডোরা ব্যবধান বলে। গাণিতিকভাবে $\Delta y = \frac{\lambda D}{a}$।</div>
+        <div class="pt-step-explain"><strong>ডোরা প্রস্থ ($\beta$):</strong> ব্যতিচার সজ্জায় পরপর দুটি উজ্জ্বল ডোরার মধ্যবর্তী একটি অন্ধকার ডোরার বেধ অথবা পরপর দুটি অন্ধকার ডোরার মধ্যবর্তী একটি উজ্জ্বল ডোরার বেধকে ডোরা প্রস্থ বলে। গাণিতিকভাবে $\beta = \frac{\lambda D}{2a}$।</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. আলোর অপবর্তন (Diffraction of Light) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো প্রতিবন্ধকের তীক্ষ্ণ ধার ঘেঁষে বা সরু চিড়ের মধ্য দিয়ে আলো যাওয়ার সময় আলোক রশ্মির জ্যামিতিক ছায়া অঞ্চলের মধ্যে বেঁকে যাওয়ার ঘটনাকে আলোর অপবর্তন বলে। অপবর্তন দুই প্রকার—ফ্রেনেল শ্রেণির অপবর্তন এবং ফ্রনহফার শ্রেণির অপবর্তন।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. অপবর্তন গ্রেটিং (Diffraction Grating) ও গ্রেটিং ধ্রুবক কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>অপবর্তন গ্রেটিং:</strong> একটি সমতল স্বচ্ছ কাচপাতের ওপর হীরকের সূক্ষ্ম অগ্রভাগ দিয়ে অত্যন্ত কাছাকাছি সমান প্রস্থের ও সমদূরবর্তী অসংখ্য সমান্তরাল দাগ টেনে যে আলোকীয় যন্ত্র তৈরি করা হয়, তাকে অপবর্তন গ্রেটিং বলে।</div>
+        <div class="pt-step-explain"><strong>গ্রেটিং ধ্রুবক ($d$):</strong> অপবর্তন গ্রেটিংয়ের একটি চিড়ের প্রস্থ ($a$) এবং একটি রেখার বা অস্বচ্ছ অংশের প্রস্থের ($b$) সমষ্টিকে গ্রেটিং ধ্রুবক বলে ($d = a + b = \frac{1}{N}$, যেখানে $N$ হলো একক দৈর্ঘ্যে রেখার সংখ্যা)।</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. আলোর সমবর্তন বা পোলারায়ন (Polarization of Light) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">যে প্রক্রিয়ায় বিভিন্ন তলে কম্পমান সাধারণ আলোক তরঙ্গের কম্পনকে কেবল একটি নির্দিষ্ট তলে সীমাবদ্ধ করা হয়, তাকে আলোর সমবর্তন বা পোলারায়ন বলে। এই ঘটনা প্রমাণ করে যে আলো একটি আড় বা অনুপ্রস্থ তরঙ্গ (Transverse Wave)।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. ব্রুস্টারের সূত্র (Brewster's Law) ও ম্যালাসের সূত্র (Malus's Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ব্রুস্টারের সূত্র:</strong> কোনো স্বচ্ছ মাধ্যমের প্রতিসরাঙ্ক ($\mu$) ওই মাধ্যমের সমবর্তন কোণের ($i_p$) ট্যানজেন্টের সমান। অর্থাৎ:</div>
+        <div class="pt-step">$\mu = \tan(i_p)$</div>
+        <div class="pt-step-explain"><strong>ম্যালাসের সূত্র:</strong> কোনো বিশ্লেষকের (Analyzer) মধ্য দিয়ে নির্গত সমবর্তিত আলোর তীব্রতা ($I$), বিশ্লেষকের নিঃসরণ অক্ষ এবং সমবর্তকের (Polarizer) নিঃসরণ অক্ষের মধ্যবর্তী কোণের ($\theta$) কোসাইনের বর্গের সমানুপাতিক। অর্থাৎ:</div>
+        <div class="pt-step">$I = I_0 \cos^2\theta \quad [\text{যেখানে } I_0 \text{ হলো আপতিত সমবর্তিত আলোর সর্বাধিক তীব্রতা}]$</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. দুটি পৃথক সাধারণ আলোক উৎস (যেমন—দুটি বৈদ্যুতিক বাল্ব বা মোমবাতি) কখনোই সুসংগত হতে পারে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">সাধারণ আলোক উৎসগুলোতে পরমাণুর উত্তেজিত ইলেকট্রনগুলো উচ্চ শক্তিস্তর থেকে নিম্ন শক্তিস্তরে ঝাঁপ দেওয়ার ফলে অত্যন্ত ক্ষুদ্র সময়ের ব্যবধানে (প্রায় $10^{-8}\ \text{s}$) স্বতঃস্ফূর্তভাবে আলোক তরঙ্গ নিঃসৃত হয়।</div>
+        <div class="pt-step-explain">যেহেতু দুটি পৃথক উৎসের কোটি কোটি পরমাণু সম্পূর্ণ এলোমেলো ও স্বাধীনভাবে আলোক তরঙ্গ নির্গত করে, তাই প্রতি $10^{-8}\ \text{s}$ পরপর তরঙ্গদ্বয়ের মধ্যকার দশা পার্থক্য অনবরত পরিবর্তিত হতে থাকে। দশা পার্থক্য স্থির না থাকায় দুটি পৃথক সাধারণ উৎস কখনোই সুসংগত হতে পারে না এবং এদের দ্বারা পর্দায় স্থায়ী ব্যতিচার সজ্জা সৃষ্টি হয় না।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড় দুটির মধ্যবর্তী দূরত্ব খুব কম রাখা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="145" viewBox="0 0 280 145" xmlns="http://www.w3.org/2000/svg">
+                <!-- চিড়ের পর্দা -->
+                <line x1="60" y1="20" x2="60" y2="55" stroke="#1e3a8a" stroke-width="3"/>
+                <line x1="60" y1="62" x2="60" y2="83" stroke="#1e3a8a" stroke-width="3"/>
+                <line x1="60" y1="90" x2="60" y2="125" stroke="#1e3a8a" stroke-width="3"/>
+                <text x="38" y="61" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e3a8a">S₁</text>
+                <text x="38" y="90" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e3a8a">S₂</text>
+                <text x="48" y="75" font-family="sans-serif" font-size="10" font-weight="bold" fill="#dc2626">a</text>
+
+                <!-- পর্দা -->
+                <line x1="230" y1="15" x2="230" y2="130" stroke="#0f766e" stroke-width="3"/>
+                <text x="235" y="75" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">পর্দা</text>
+
+                <!-- রশ্মিপথ -->
+                <line x1="60" y1="58.5" x2="230" y2="45" stroke="#3b82f6" stroke-width="1.3" stroke-dasharray="3 2"/>
+                <line x1="60" y1="86.5" x2="230" y2="45" stroke="#3b82f6" stroke-width="1.3" stroke-dasharray="3 2"/>
+                <circle cx="230" cy="45" r="3" fill="#dc2626"/>
+
+                <!-- দূরত্ব D -->
+                <line x1="60" y1="135" x2="230" y2="135" stroke="#64748b" stroke-width="1.2"/>
+                <text x="140" y="132" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#334155">D</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড়দ্বয়ের মধ্যবর্তী দূরত্ব ($a$) এবং পর্দার দূরত্ব ($D$)</div>
+        </div>
+        <div class="pt-step-explain">ইয়ং-এর দ্বি-চিড় পরীক্ষায় পরপর দুটি উজ্জ্বল বা অন্ধকার ডোরার মধ্যবর্তী ব্যবধান হলো:</div>
+        <div class="pt-step">$\Delta y = \frac{\lambda D}{a} \quad [\text{যেখানে } a \text{ হলো চিড়দ্বয়ের মধ্যবর্তী দূরত্ব}]$</div>
+        <div class="pt-step-explain">সমীকরণ থেকে দেখা যায়, ডোরা ব্যবধান ($\Delta y$) চিড় দুটির মধ্যবর্তী দূরত্বের ($a$) ব্যস্তানুপাতিক। আলোর তরঙ্গদৈর্ঘ্য ($\lambda$) অত্যন্ত ক্ষুদ্র হওয়ায় যদি চিড় দুটির মধ্যবর্তী দূরত্ব $a$ খুব কম রাখা না হয়, তবে ডোরা ব্যবধান $\Delta y$ এতই সূক্ষ্ম হবে যে উজ্জ্বল ও অন্ধকার ডোরাগুলো একে অপরের ওপর মিলেমিশে যাবে এবং খালি চোখে বা অণুবীক্ষণ যন্ত্রেও স্পষ্ট ব্যতিচার সজ্জা পৃথকভাবে দেখা যাবে না। তাই স্পষ্ট ও প্রশস্ত ডোরা পাওয়ার জন্য $a$ খুব কম রাখা হয়।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. ব্যতিচারের ফলে অন্ধকার ডোরা সৃষ্টি হলে শক্তির নিত্যতা সূত্র লঙ্ঘিত হয় কি? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">না, ব্যতিচারের ফলে শক্তির নিত্যতা সূত্র মোটেও লঙ্ঘিত হয় না; বরং এটি শক্তির নিত্যতা সূত্রকে পূর্ণভাবে সমর্থন করে।</div>
+        <div class="pt-step-explain">ব্যতিচার প্রক্রিয়ায় মোট আলোক শক্তির কোনো সৃষ্টি বা ধ্বংস হয় না, কেবল শক্তির পুনর্বণ্টন (Redistribution of Energy) ঘটে। ধ্বংসাত্মক ব্যতিচারের স্থানে (অন্ধকার ডোরায়) যে পরিমাণ আলোক শক্তি হ্রাস পায় বা অদৃশ্য হয়, ঠিক সেই পরিমাণ শক্তি স্থানান্তরিত হয়ে গঠনমূলক ব্যতিচারের স্থানে (উজ্জ্বল ডোরায়) গিয়ে সঞ্চিত হয়। ফলে উজ্জ্বল ও অন্ধকার ডোরাগুলোর গড় তীব্রতা সর্বদা মূল তরঙ্গদ্বয়ের পৃথক তীব্রতার সমষ্টির সমান থাকে।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. সমবর্তন কোণে আপতিত হলে প্রতিফলিত ও প্রতিসরিত রশ্মির মধ্যবর্তী কোণ $90^\circ$ হয়—প্রমাণ কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">ধরি, কোনো স্বচ্ছ মাধ্যমের (প্রতিসরাঙ্ক $\mu$) বিভেদতলে আলোক রশ্মি সমবর্তন কোণে ($i_p$) আপতিত হয়ে $r$ কোণে প্রতিসরিত হয়। প্রতিফলনের সূত্রানুসারে আপতন কোণ ও প্রতিফলন কোণ সমান ($i_p$)।</div>
+        <div class="pt-step-explain">ব্রুস্টারের সূত্রানুসারে, $\mu = \tan(i_p) = \frac{\sin(i_p)}{\cos(i_p)}$। আবার স্নেলের সূত্রানুসারে, $\mu = \frac{\sin(i_p)}{\sin(r)}$। উভয় সমীকরণ তুলনা করে পাই:</div>
+        <div class="pt-step">$\frac{\sin(i_p)}{\cos(i_p)} = \frac{\sin(i_p)}{\sin(r)} \Rightarrow \cos(i_p) = \sin(r) = \cos\left( 90^\circ - r \right)$</div>
+        <div class="pt-step">$\Rightarrow i_p = 90^\circ - r \Rightarrow i_p + r = 90^\circ$</div>
+        <div class="pt-step-explain">অভিলম্বের একপাশে মোট সরল কোণ $180^\circ$ হওয়ায় প্রতিফলিত ও প্রতিসরিত রশ্মির মধ্যবর্তী কোণ $= 180^\circ - (i_p + r) = 180^\circ - 90^\circ = 90^\circ$।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. শব্দ তরঙ্গের সমবর্তন (Polarization) ঘটে না, কিন্তু আলোক তরঙ্গের সমবর্তন ঘটে কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">সমবর্তন বা পোলারায়ন কেবলমাত্র <strong>আড় বা অনুপ্রস্থ তরঙ্গের (Transverse Wave)</strong> একটি বিশেষ ধর্ম। যেসব তরঙ্গে মাধ্যমের কণাগুলো তরঙ্গ গতির অভিমুখের সাথে সমকোণে সকল তলে কম্পিত হয়, কেবল তাদের কম্পনকেই নির্দিষ্ট তলে সীমাবদ্ধ বা সমবর্তিত করা সম্ভব।</div>
+        <div class="pt-step-explain">আলো একটি তড়িৎ চৌম্বকীয় অনুপ্রস্থ তরঙ্গ হওয়ায় এর সমবর্তন ঘটে। পক্ষান্তরে, বায়ু বা গ্যাসীয় মাধ্যমে শব্দ একটি <strong>দীঘল বা অনুদৈর্ঘ্য তরঙ্গ (Longitudinal Wave)</strong>, যেখানে মাধ্যমের কণাগুলো তরঙ্গ প্রবাহের অভিমুখের সাথে সমান্তরালে সামনে-পেছনে কম্পিত হয়। তাই শব্দ তরঙ্গের সমবর্তন ঘটে না।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. ব্যতিচার (Interference) এবং অপবর্তনের (Diffraction) মধ্যে তিনটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>আলোর ব্যতিচার (Interference)</th>
+                    <th>আলোর অপবর্তন (Diffraction)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. <strong>দুটি পৃথক সুসংগত উৎস</strong> হতে নির্গত আলোক তরঙ্গের উপরিপাতনের ফলে ব্যতিচার সৃষ্টি হয়।</td>
+                    <td>১. <strong>একই তরঙ্গমুখের</strong> বিভিন্ন বিন্দু হতে নির্গত গৌণ অণুতরঙ্গগুলোর উপরিপাতনের ফলে অপবর্তন সৃষ্টি হয়।</td>
+                </tr>
+                <tr>
+                    <td>২. ব্যতিচার সজ্জায় সকল উজ্জ্বল ডোরার <strong>তীব্রতা ও প্রস্থ সমান</strong> থাকে।</td>
+                    <td>২. অপবর্তন সজ্জায় কেন্দ্রীয় চরম বিন্দুর তীব্রতা ও প্রস্থ সর্বাধিক হয় এবং ক্রমান্বয়ে গৌণ চরমগুলোর তীব্রতা ও প্রস্থ কমতে থাকে।</td>
+                </tr>
+                <tr>
+                    <td>৩. অন্ধকার ডোরাগুলোতে আলোর তীব্রতা প্রায় শূন্য বা <strong>সম্পূর্ণ অন্ধকার</strong> হয়।</td>
+                    <td>৩. অবম বিন্দুগুলোতে আলোর তীব্রতা কখনোই সম্পূর্ণ শূন্য হয় না, কিছুটা ক্ষীণ আলো থাকে।</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1081,6 +1081,188 @@
       },
       "filePath": "HSC/ICT/HTML-Lesson/13-cheatsheet.html",
       "tags": ["ict", "html", "ch4", "module-13"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch1-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ১ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "তাপগতিবিদ্যা",
+        "chapter": "অধ্যায় ১",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch1_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch1", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch1-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ১ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "তাপগতিবিদ্যা",
+        "chapter": "অধ্যায় ১",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch1_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch1", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch2-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ২ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "স্থির তড়িৎ",
+        "chapter": "অধ্যায় ২",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch2_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch2", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch2-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ২ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "স্থির তড়িৎ",
+        "chapter": "অধ্যায় ২",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch2_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch2", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch3-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ৩ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "চল তড়িৎ",
+        "chapter": "অধ্যায় ৩",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch3_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch3", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch3-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ৩ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "চল তড়িৎ",
+        "chapter": "অধ্যায় ৩",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch3_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch3", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch5-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ৫ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "তড়িৎ চৌম্বকীয় আবেশ",
+        "chapter": "অধ্যায় ৫",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch5_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch5", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch5-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ৫ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "তড়িৎ চৌম্বকীয় আবেশ",
+        "chapter": "অধ্যায় ৫",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch5_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch5", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch7-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ৭ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "ভৌত আলোকবিজ্ঞান",
+        "chapter": "অধ্যায় ৭",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch7_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch7", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch7-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ৭ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "ভৌত আলোকবিজ্ঞান",
+        "chapter": "অধ্যায় ৭",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch7_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch7", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch8-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ৮ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "আধুনিক পদার্থবিজ্ঞান",
+        "chapter": "অধ্যায় ৮",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch8_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch8", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch8-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ৮ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "আধুনিক পদার্থবিজ্ঞান",
+        "chapter": "অধ্যায় ৮",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch8_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch8", "sug"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch9-Short",
+      "name": "পদার্থ ২য় - অধ্যায় ৯ - সংজ্ঞা ও সংক্ষিপ্ত",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "নিউক্লিয়ার পদার্থবিজ্ঞান",
+        "chapter": "অধ্যায় ৯",
+        "topic": "সংজ্ঞা ও সংক্ষিপ্ত"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch9_Short.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch9", "short"]
+    },
+    {
+      "topicId": "KSC-PT-Phy2-Ch9-Sug",
+      "name": "পদার্থ ২য় - অধ্যায় ৯ - সৃজনশীল",
+      "category": {
+        "board": "KSC Pre-test Suggestions 2026",
+        "className": "পদার্থবিজ্ঞান ২য় পত্র",
+        "subject": "নিউক্লিয়ার পদার্থবিজ্ঞান",
+        "chapter": "অধ্যায় ৯",
+        "topic": "সৃজনশীল"
+      },
+      "filePath": "KSC Pre-test Suggestions 2026/Phy_2_Ch9_Sug.html",
+      "tags": ["ksc-pretest", "physics-2nd", "ch9", "sug"]
     }
   ]
 }

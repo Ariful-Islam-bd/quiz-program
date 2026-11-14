@@ -1,0 +1,726 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter3_current_electricity_solutions.html -->
+<!-- Version: 1.1.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৩: চল তড়িৎ (সৃজনশীল প্রশ্ন ও সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* বর্তনী চিত্রের বক্স */
+        .circuit-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 14px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .circuit-box svg {
+            max-width: 420px;
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .circuit-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৩: চল তড়িৎ — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> নিচের বর্তনীটি লক্ষ্য কর যেখানে $E = 12\ \text{V}$ তড়িচ্চালক শক্তি এবং $r = 0.5\ \Omega$ অভ্যন্তরীণ রোধবিশিষ্ট একটি কোষের সাথে $R_1 = 4\ \Omega$, $R_2 = 6\ \Omega$ এবং $R_3 = 12\ \Omega$ মানের তিনটি রোধ যুক্ত আছে। বর্তনীর মূল প্রবাহ পরিমাপের জন্য $100\ \Omega$ রোধের একটি গ্যালভানোমিটারের সাথে $0.5\ \Omega$ মানের একটি শান্ট সমান্তরালে যুক্ত করা হলো।
+            <div class="circuit-box">
+                <svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="60" y="40" width="240" height="120" fill="none" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="110" y="32" width="40" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="112" y="24" font-family="sans-serif" font-size="13" fill="#1e293b">R₁=4Ω</text>
+                    <line x1="200" y1="40" x2="200" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="260" y1="40" x2="260" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="200" y1="20" x2="260" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="210" y="12" width="40" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="212" y="10" font-family="sans-serif" font-size="13" fill="#1e293b">R₂=6Ω</text>
+                    <line x1="200" y1="40" x2="200" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="260" y1="40" x2="260" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="200" y1="60" x2="260" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="210" y="52" width="40" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="210" y="82" font-family="sans-serif" font-size="13" fill="#1e293b">R₃=12Ω</text>
+                    <rect x="160" y="150" width="20" height="20" fill="#fff" stroke="none"/>
+                    <line x1="165" y1="145" x2="165" y2="175" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="175" y1="152" x2="175" y2="168" stroke="#1e293b" stroke-width="3"/>
+                    <text x="135" y="192" font-family="sans-serif" font-size="13" fill="#1e293b">E=12V, r=0.5Ω</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. শান্ট কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">অধিক তড়িৎ প্রবাহের হাত থেকে গ্যালভানোমিটার বা সংবেদনশীল বৈদ্যুতিক যন্ত্রকে রক্ষা করার জন্য এর সাথে সমান্তরালে যে অতি ক্ষুদ্র মানের রোধ যুক্ত করা হয়, তাকে শান্ট (Shunt) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. একটি বৈদ্যুতিক বাতির গায়ে $60\text{W} - 220\text{V}$ লেখা আছে—এর অর্থ ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">কোনো বৈদ্যুতিক বাতির গায়ে $60\text{W} - 220\text{V}$ লেখা থাকার অর্থ হলো—বাতিটিকে $220\ \text{V}$ বিভব পার্থক্যের কোনো তড়িৎ উৎসের সাথে যুক্ত করলে এটি সবচেয়ে উজ্জ্বলভাবে জ্বলবে এবং প্রতি সেকেন্ডে $60\ \text{J}$ তড়িৎ শক্তি ব্যয় করে আলো ও তাপ শক্তিতে রূপান্তরিত করবে।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বর্তনীর তুল্য রোধ এবং মূল তড়িৎ প্রবাহ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{১ম রোধ, } R_1 = 4\ \Omega$</div>
+        <div class="pt-step">$\text{২য় রোধ, } R_2 = 6\ \Omega$</div>
+        <div class="pt-step">$\text{৩য় রোধ, } R_3 = 12\ \Omega$</div>
+        <div class="pt-step">$\text{কোষের তড়িচ্চালক শক্তি, } E = 12\ \text{V}$</div>
+        <div class="pt-step">$\text{কোষের অভ্যন্তরীণ রোধ, } r = 0.5\ \Omega$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: সমান্তরাল অংশের তুল্য রোধ ($R_p$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">বর্তনী চিত্র হতে দেখা যায়, $R_2$ ও $R_3$ রোধ দুটি পরস্পর সমান্তরালে যুক্ত। এদের তুল্য রোধ $R_p$ হলে:</div>
+        <div class="pt-step">$\frac{1}{R_p} = \frac{1}{R_2} + \frac{1}{R_3}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{R_p} = \frac{1}{6} + \frac{1}{12} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{R_p} = \frac{2 + 1}{12} = \frac{3}{12} = \frac{1}{4} \quad [\text{লসাগু ও কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow R_p = 4\ \Omega \quad [\text{ব্যস্তকরণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: বহিঃবর্তনীর তুল্য রোধ ($R_{\text{eq}}$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখন $R_1$ এবং $R_p$ পরস্পর শ্রেণিতে যুক্ত থাকায় বহিঃবর্তনীর মোট তুল্য রোধ:</div>
+        <div class="pt-step">$R_{\text{eq}} = R_1 + R_p$</div>
+        <div class="pt-step">$\Rightarrow R_{\text{eq}} = 4 + 4 = 8\ \Omega \quad [\text{মান বসিয়ে যোগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: বর্তনীর মূল তড়িৎ প্রবাহ ($I$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, পূর্ণ বর্তনীর ওহমের সূত্রানুসারে মূল তড়িৎ প্রবাহ:</div>
+        <div class="pt-step">$I = \frac{E}{R_{\text{eq}} + r}$</div>
+        <div class="pt-step">$\Rightarrow I = \frac{12}{8 + 0.5} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I = \frac{12}{8.5} \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow I \approx 1.4118\ \text{A} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্তনীর বহিঃস্থ তুল্য রোধ $8\ \Omega$ (অভ্যন্তরীণ রোধসহ মোট রোধ $8.5\ \Omega$) এবং মূল তড়িৎ প্রবাহ $1.4118\ \text{A}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. গ্যালভানোমিটারটির মধ্য দিয়ে মূল প্রবাহের কত শতাংশ প্রবাহিত হবে? গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের রোধ, } G = 100\ \Omega$</div>
+        <div class="pt-step">$\text{শান্টের রোধ, } S = 0.5\ \Omega$</div>
+        <div class="pt-step-explain">ধরি, বর্তনীর মূল প্রবাহ $I$ এবং গ্যালভানোমিটারের মধ্য দিয়ে প্রবাহিত প্রবাহ $I_g$।</div>
+        <div class="pt-step-explain">আমরা জানি, শান্ট যুক্ত অবস্থায় গ্যালভানোমিটারের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের সূত্র হলো:</div>
+        <div class="pt-step">$I_g = \left( \frac{S}{G + S} \right) \cdot I$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে $I$ দ্বারা ভাগ করে অনুপাত নির্ণয় করি:</div>
+        <div class="pt-step">$\Rightarrow \frac{I_g}{I} = \frac{S}{G + S} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন গ্যালভানোমিটারের মধ্য দিয়ে প্রবাহিত প্রবাহ মূল প্রবাহের শতকরা কত অংশ তা নির্ণয় করতে উভয় পক্ষকে $100\%$ দ্বারা গুণ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \left( \frac{I_g}{I} \right) \times 100\% = \left( \frac{S}{G + S} \right) \times 100\%$</div>
+        <div class="pt-step">$\Rightarrow \text{শতকরা প্রবাহ} = \left( \frac{0.5}{100 + 0.5} \right) \times 100\% \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শতকরা প্রবাহ} = \left( \frac{0.5}{100.5} \right) \times 100\% \quad [\text{হর যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শতকরা প্রবাহ} = \frac{50}{100.5}\% \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শতকরা প্রবাহ} \approx 0.4975\% \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গ্যালভানোমিটারটির মধ্য দিয়ে মূল তড়িৎ প্রবাহের মাত্র $0.4975\%$ প্রবাহিত হবে (এবং বাকি $99.5025\%$ শান্টের মধ্য দিয়ে প্রবাহিত হয়ে গ্যালভানোমিটারকে পুড়ে যাওয়ার হাত থেকে রক্ষা করবে)।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> $100\ \Omega$ রোধের একটি গ্যালভানোমিটার সর্বোচ্চ $10\ \text{mA}$ তড়িৎ প্রবাহ নিরাপদে পরিমাপ করতে পারে। গ্যালভানোমিটারটিকে $0 - 5\ \text{A}$ পাল্লার অ্যামিটারে রূপান্তর করার পরিকল্পনা করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. শান্ট কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">অতিরিক্ত তড়িৎ প্রবাহজনিত ক্ষতির হাত থেকে গ্যালভানোমিটারকে রক্ষা করার জন্য এর সাথে সমান্তরালে যে স্বল্প মানের রোধ সংযুক্ত করা হয়, তাকে শান্ট বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. অ্যামিটারকে বর্তনীতে শ্রেণিতে এবং ভোল্টমিটারকে সমান্তরালে যুক্ত করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain"><strong>অ্যামিটারকে শ্রেণিতে যুক্ত করার কারণ:</strong> অ্যামিটার একটি অতি নিম্ন রোধবিশিষ্ট যন্ত্র, যা বর্তনীর মূল তড়িৎ প্রবাহ পরিমাপ করে। যেহেতু শ্রেণি সমবায়ে তড়িৎ প্রবাহ অপরিবর্তিত থাকে, তাই বর্তনীর সম্পূর্ণ প্রবাহ যেন অ্যামিটারের মধ্য দিয়ে প্রবাহিত হতে পারে সেজন্য একে বর্তনীতে শ্রেণিতে যুক্ত করা হয়। একে সমান্তরালে যুক্ত করলে নিম্ন রোধের কারণে শর্ট সার্কিট হয়ে যন্ত্রটি পুড়ে যাবে।</div>
+        <div class="pt-step-explain"><strong>ভোল্টমিটারকে সমান্তরালে যুক্ত করার কারণ:</strong> ভোল্টমিটার একটি অতি উচ্চ রোধবিশিষ্ট যন্ত্র, যা বর্তনীর দুটি বিন্দুর মধ্যবর্তী বিভব পার্থক্য পরিমাপ করে। সমান্তরাল সমবায়ে বিভব পার্থক্য একই থাকে। ভোল্টমিটারকে সমান্তরালে যুক্ত করলে এর রোধ অনেক বেশি হওয়ায় এর মধ্য দিয়ে প্রায় কোনো তড়িৎ প্রবাহিত হয় না, ফলে মূল বর্তনীর প্রবাহ অপরিবর্তিত রেখে এটি সঠিক বিভব পার্থক্য পরিমাপ করতে পারে।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. গ্যালভানোমিটারটিকে উক্ত অ্যামিটারে রূপান্তর করতে এর সাথে কত মানের রোধ কীভাবে যুক্ত করতে হবে?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">গ্যালভানোমিটারকে অ্যামিটারে রূপান্তরের বর্তনী চিত্র নিচে দেখানো হলো:</div>
+        <div class="circuit-box">
+            <svg viewBox="0 0 420 175" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrow2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- মূল প্রবেশ ও নির্গমন তার -->
+                <line x1="25" y1="85" x2="115" y2="85" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrow2)"/>
+                <line x1="305" y1="85" x2="395" y2="85" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrow2)"/>
+                <text x="35" y="74" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">I = 5 A</text>
+                <text x="325" y="74" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">I = 5 A</text>
+
+                <!-- সংযোগ বিন্দু (Nodes) -->
+                <circle cx="115" cy="85" r="4" fill="#1e3a8a"/>
+                <circle cx="305" cy="85" r="4" fill="#1e3a8a"/>
+
+                <!-- উপরের শাখা: গ্যালভানোমিটার (G) -->
+                <polyline points="115,85 115,40 190,40" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <polyline points="230,40 305,40 305,85" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <circle cx="210" cy="40" r="18" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2"/>
+                <text x="204" y="45" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">G</text>
+                <text x="172" y="16" font-family="sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">G = 100 Ω</text>
+                <line x1="130" y1="40" x2="175" y2="40" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow2)"/>
+                <text x="122" y="30" font-family="sans-serif" font-size="12" font-weight="600" fill="#0f766e">Ig = 0.01 A</text>
+
+                <!-- নিচের শাখা: শান্ট রোধ (S) -->
+                <polyline points="115,85 115,130 180,130" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <polyline points="240,130 305,130 305,85" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <rect x="180" y="121" width="60" height="18" rx="3" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <text x="193" y="134" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0f766e">S = ?</text>
+                <text x="165" y="156" font-family="sans-serif" font-size="12.5" font-weight="600" fill="#0f766e">শান্ট রোধ (সমান্তরালে)</text>
+                <line x1="130" y1="130" x2="168" y2="130" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow2)"/>
+                <text x="120" y="118" font-family="sans-serif" font-size="12" font-weight="600" fill="#dc2626">Is = I - Ig</text>
+            </svg>
+            <div class="circuit-caption">চিত্র: গ্যালভানোমিটারকে অ্যামিটারে রূপান্তরের সমান্তরাল শান্ট বর্তনী</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের রোধ, } G = 100\ \Omega$</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের সর্বোচ্চ নিরাপদ প্রবাহ, } I_g = 10\ \text{mA} = 10 \times 10^{-3}\ \text{A} = 0.01\ \text{A} \quad [\text{মিলিঅ্যাম্পিয়ারকে অ্যাম্পিয়ারে নিয়ে}]$</div>
+        <div class="pt-step">$\text{অ্যামিটারের সর্বোচ্চ পরিমাপযোগ্য প্রবাহ (পাল্লা), } I = 5\ \text{A}$</div>
+        <div class="pt-step">$\text{প্রয়োজনীয় শান্ট রোধ, } S = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, গ্যালভানোমিটারকে অ্যামিটারে রূপান্তর করতে হলে এর সাথে সমান্তরালে একটি স্বল্প মানের শান্ট রোধ ($S$) যুক্ত করতে হয়। শান্ট নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$S = \left( \frac{I_g}{I - I_g} \right) \cdot G$</div>
+        <div class="pt-step-explain">এখন সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow S = \left( \frac{0.01}{5 - 0.01} \right) \cdot 100 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow S = \left( \frac{0.01}{4.99} \right) \cdot 100 \quad [\text{হর বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow S = \frac{1}{4.99} \quad [0.01 \cdot 100 = 1 \text{ গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow S \approx 0.2004\ \Omega \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গ্যালভানোমিটারটিকে $0 - 5\ \text{A}$ পাল্লার অ্যামিটারে রূপান্তর করতে এর সাথে $0.2004\ \Omega$ মানের একটি রোধ <strong>সমান্তরালে</strong> যুক্ত করতে হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. যদি গ্যালভানোমিটারটির সাথে $1\ \Omega$ মানের একটি শান্ট সমান্তরালে যুক্ত করা হয়, তবে মূল প্রবাহের কত শতাংশ শান্টের মধ্য দিয়ে প্রবাহিত হবে? গাণিতিকভাবে দেখাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের রোধ, } G = 100\ \Omega$</div>
+        <div class="pt-step">$\text{নতুন শান্ট রোধ, } S' = 1\ \Omega$</div>
+        <div class="pt-step-explain">ধরি, মূল তড়িৎ প্রবাহ $I$ এবং শান্টের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহ $I_s$।</div>
+        <div class="pt-step-explain">আমরা জানি, শান্টের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের সূত্র হলো:</div>
+        <div class="pt-step">$I_s = \left( \frac{G}{G + S'} \right) \cdot I$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে $I$ দ্বারা ভাগ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{I_s}{I} = \frac{G}{G + S'} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">শতকরা হার নির্ণয় করার জন্য উভয় পক্ষকে $100\%$ দ্বারা গুণ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \left( \frac{I_s}{I} \right) \times 100\% = \left( \frac{G}{G + S'} \right) \times 100\%$</div>
+        <div class="pt-step">$\Rightarrow \text{শান্টের মধ্য দিয়ে শতকরা প্রবাহ} = \left( \frac{100}{100 + 1} \right) \times 100\% \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শান্টের মধ্য দিয়ে শতকরা প্রবাহ} = \left( \frac{100}{101} \right) \times 100\% \quad [\text{হর যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শান্টের মধ্য দিয়ে শতকরা প্রবাহ} = \frac{10000}{101}\% \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{শান্টের মধ্য দিয়ে শতকরা প্রবাহ} \approx 99.0099\% \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গ্যালভানোমিটারটির সাথে $1\ \Omega$ মানের শান্ট সমান্তরালে যুক্ত করলে মূল তড়িৎ প্রবাহের $99.0099\%$ শান্টের মধ্য দিয়ে প্রবাহিত হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> একটি বর্তনীতে $5\ \text{A}$ তড়িৎ প্রবাহিত হচ্ছে। প্রবাহ পরিমাপের জন্য $50\ \Omega$ রোধের একটি গ্যালভানোমিটারের সাথে $0.5\ \Omega$ মানের একটি শান্ট সমান্তরালে সংযুক্ত করা হলো। গ্যালভানোমিটারটির প্রতি ঘরের বিক্ষেপের জন্য $0.2\ \text{mA}$ প্রবাহের প্রয়োজন হয়।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. শান্টের গুণক কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">শান্ট যুক্ত অবস্থায় বর্তনীর মূল তড়িৎ প্রবাহ ($I$) গ্যালভানোমিটারের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের ($I_g$) যত গুণ হয়, সেই অনুপাতকে শান্টের গুণক (Shunt Multiplier) বলে। গাণিতিকভাবে, শান্টের গুণক $= \frac{I}{I_g} = \frac{G + S}{S}$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. গ্যালভানোমিটারের সাথে শান্ট ব্যবহারের গুরুত্ব ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">গ্যালভানোমিটার একটি অত্যন্ত সংবেদনশীল যন্ত্র, যার কুণ্ডলী খুব সরু তামার তার দিয়ে তৈরি। এর মধ্য দিয়ে সামান্য পরিমাণ অতিরিক্ত তড়িৎ প্রবাহিত হলে জুলের তাপীয় ক্রিয়া অনুযায়ী অতিরিক্ত তাপ উৎপন্ন হয়ে কুণ্ডলী পুড়ে যেতে পারে কিংবা প্রবল বিক্ষেপের কারণে এর কাঁটা বেঁকে বা ভেঙে যেতে পারে।</div>
+        <div class="pt-step-explain">গ্যালভানোমিটারের সাথে সমান্তরালে অতি ক্ষুদ্র মানের একটি শান্ট রোধ যুক্ত করলে মূল তড়িৎ প্রবাহের সিংহভাগ শান্টের মধ্য দিয়ে প্রবাহিত হয় এবং অতি সামান্য অংশ গ্যালভানোমিটারের মধ্য দিয়ে যায়। ফলে যন্ত্রটি নষ্ট হওয়ার হাত থেকে রক্ষা পায় এবং শান্টের গুণক ব্যবহার করে সহজেই বর্তনীর মূল প্রবাহ পরিমাপ করা যায়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. শান্ট ও গ্যালভানোমিটার সমবায়ের তুল্য রোধ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">শান্ট ও গ্যালভানোমিটারের সমান্তরাল সমবায়ের বর্তনী চিত্র নিচে দেওয়া হলো:</div>
+        <div class="circuit-box">
+            <svg viewBox="0 0 420 175" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrow3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- মূল প্রবাহ প্রবেশ ও নির্গমন -->
+                <line x1="25" y1="85" x2="115" y2="85" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrow3)"/>
+                <line x1="305" y1="85" x2="395" y2="85" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrow3)"/>
+                <text x="35" y="74" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">I = 5 A</text>
+                <text x="325" y="74" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626">I = 5 A</text>
+
+                <!-- সংযোগ বিন্দু -->
+                <circle cx="115" cy="85" r="4" fill="#1e3a8a"/>
+                <circle cx="305" cy="85" r="4" fill="#1e3a8a"/>
+
+                <!-- উপরের শাখা: গ্যালভানোমিটার (G = 50 Ω) -->
+                <polyline points="115,85 115,40 190,40" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <polyline points="230,40 305,40 305,85" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <circle cx="210" cy="40" r="18" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2"/>
+                <text x="204" y="45" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">G</text>
+                <text x="175" y="16" font-family="sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">G = 50 Ω</text>
+                <line x1="132" y1="40" x2="172" y2="40" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow3)"/>
+                <text x="135" y="30" font-family="sans-serif" font-size="12" font-weight="600" fill="#0f766e">Ig</text>
+
+                <!-- নিচের শাখা: শান্ট রোধ (S = 0.5 Ω) -->
+                <polyline points="115,85 115,130 175,130" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <polyline points="245,130 305,130 305,85" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <rect x="175" y="121" width="70" height="18" rx="3" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <text x="182" y="134" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f766e">S = 0.5 Ω</text>
+                <text x="162" y="156" font-family="sans-serif" font-size="12.5" font-weight="600" fill="#0f766e">শান্ট (সমান্তরাল শাখা)</text>
+                <line x1="132" y1="130" x2="165" y2="130" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow3)"/>
+                <text x="135" y="118" font-family="sans-serif" font-size="12" font-weight="600" fill="#dc2626">Is</text>
+            </svg>
+            <div class="circuit-caption">চিত্র: গ্যালভানোমিটার (G = 50 Ω) ও শান্টের (S = 0.5 Ω) সমান্তরাল সমবায়</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের রোধ, } G = 50\ \Omega$</div>
+        <div class="pt-step">$\text{শান্টের রোধ, } S = 0.5\ \Omega$</div>
+        <div class="pt-step">$\text{সমবায়ের তুল্য রোধ, } R_p = ?$</div>
+        <div class="pt-step-explain">যেহেতু শান্ট ও গ্যালভানোমিটার পরস্পর সমান্তরালে যুক্ত, তাই তুল্য রোধ নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$\frac{1}{R_p} = \frac{1}{G} + \frac{1}{S}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{R_p} = \frac{G + S}{G \cdot S} \quad [\text{লসাগু করে}]$</div>
+        <div class="pt-step">$\Rightarrow R_p = \frac{G \cdot S}{G + S} \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">এখন সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow R_p = \frac{50 \cdot 0.5}{50 + 0.5} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow R_p = \frac{25}{50.5} \quad [\text{গুণ ও যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow R_p \approx 0.4950\ \Omega \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, শান্ট ও গ্যালভানোমিটার সমবায়ের তুল্য রোধ $0.4950\ \Omega$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. বর্তনীর প্রবাহ পরিমাপের সময় গ্যালভানোমিটারের কাঁটা কত ঘর বিক্ষেপ দেবে? গাণিতিক বিশ্লেষণের মাধ্যমে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{বর্তনীর মূল প্রবাহ, } I = 5\ \text{A}$</div>
+        <div class="pt-step">$\text{গ্যালভানোমিটারের রোধ, } G = 50\ \Omega$</div>
+        <div class="pt-step">$\text{শান্টের রোধ, } S = 0.5\ \Omega$</div>
+        <div class="pt-step">$\text{প্রতি ঘরের বিক্ষেপের জন্য প্রয়োজনীয় প্রবাহ (গ্যালভানোমিটার ধ্রুবক), } k = 0.2\ \text{mA} = 0.2 \times 10^{-3}\ \text{A}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: গ্যালভানোমিটারের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহ ($I_g$) নির্ণয়:</strong></div>
+        <div class="pt-step">$I_g = \left( \frac{S}{G + S} \right) \cdot I$</div>
+        <div class="pt-step">$\Rightarrow I_g = \left( \frac{0.5}{50 + 0.5} \right) \cdot 5 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow I_g = \left( \frac{0.5}{50.5} \right) \cdot 5 \quad [\text{হর যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow I_g = \frac{2.5}{50.5} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow I_g \approx 0.049505\ \text{A} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: গ্যালভানোমিটারের কাঁটার বিক্ষেপ সংখ্যা ($\theta$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, গ্যালভানোমিটারের প্রবাহ $I_g = k \cdot \theta$, যেখানে $\theta$ হলো বিক্ষিপ্ত ঘরের সংখ্যা। সুতরাং:</div>
+        <div class="pt-step">$\theta = \frac{I_g}{k}$</div>
+        <div class="pt-step">$\Rightarrow \theta = \frac{0.049505}{0.2 \times 10^{-3}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta = \frac{0.049505}{0.0002} \quad [\text{দশমিকে প্রকাশ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \theta = 247.5248 \approx 247.52\ \text{ঘর} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্তনীর প্রবাহ পরিমাপের সময় গ্যালভানোমিটারের কাঁটা প্রায় $247.52$ ঘর বিক্ষেপ দেবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> নিচের বর্তনীটি লক্ষ্য কর যেখানে $E = 15\ \text{V}$ তড়িচ্চালক শক্তি এবং $r = 1\ \Omega$ অভ্যন্তরীণ রোধবিশিষ্ট একটি কোষের সাথে $R_1 = 3\ \Omega$, $R_2 = 6\ \Omega$, $R_3 = 6\ \Omega$ এবং $R_4 = 2\ \Omega$ মানের চারটি রোধ যুক্ত আছে।
+            <div class="circuit-box">
+                <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="40" width="280" height="120" fill="none" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="85" y="32" width="36" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="82" y="24" font-family="sans-serif" font-size="13" fill="#1e293b">R₁=3Ω</text>
+                    <line x1="150" y1="40" x2="150" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="210" y1="40" x2="210" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="150" y1="20" x2="210" y2="20" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="162" y="12" width="36" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="160" y="10" font-family="sans-serif" font-size="13" fill="#1e293b">R₂=6Ω</text>
+                    <line x1="150" y1="40" x2="150" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="210" y1="40" x2="210" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="150" y1="60" x2="210" y2="60" stroke="#1e293b" stroke-width="2"/>
+                    <rect x="162" y="52" width="36" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="160" y="82" font-family="sans-serif" font-size="13" fill="#1e293b">R₃=6Ω</text>
+                    <rect x="245" y="32" width="36" height="16" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+                    <text x="242" y="24" font-family="sans-serif" font-size="13" fill="#1e293b">R₄=2Ω</text>
+                    <rect x="180" y="150" width="20" height="20" fill="#fff" stroke="none"/>
+                    <line x1="185" y1="145" x2="185" y2="175" stroke="#1e293b" stroke-width="2"/>
+                    <line x1="195" y1="152" x2="195" y2="168" stroke="#1e293b" stroke-width="3"/>
+                    <text x="155" y="192" font-family="sans-serif" font-size="13" fill="#1e293b">E=15V, r=1Ω</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. ওহমের সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>ওহমের সূত্র:</strong> তাপমাত্রা ও অন্যান্য ভৌত অবস্থা অপরিবর্তিত থাকলে কোনো পরিবাহীর মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের মান ওই পরিবাহীর দুই প্রান্তের বিভব পার্থক্যের সমানুপাতিক। অর্থাৎ, $I \propto V$ বা $V = IR$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. পরিবাহীর তাপমাত্রা বৃদ্ধি পেলে রোধ বৃদ্ধি পায় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">ধাতব পরিবাহীর ভেতরে অসংখ্য মুক্ত ইলেকট্রন থাকে এবং ধাতব আয়নগুলো নিজ নিজ অবস্থানে থেকে কম্পিত হতে থাকে। পরিবাহীর তাপমাত্রা বৃদ্ধি পেলে এর পরমাণু বা আয়নগুলোর তাপীয় কম্পনের বিস্তার ও বেগ বেড়ে যায়। ফলে মুক্ত ইলেকট্রনগুলো পরিবাহীর মধ্য দিয়ে প্রবাহিত হওয়ার সময় পরমাণুগুলোর সাথে ঘন ঘন সংঘর্ষে লিপ্ত হয়। এতে ইলেকট্রনগুলোর বাধাপ্রাপ্ত হওয়ার হার বেড়ে যায়, অর্থাৎ পরিবাহীর রোধ বৃদ্ধি পায়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বর্তনীর মূল তড়িৎ প্রবাহ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$R_1 = 3\ \Omega, \quad R_2 = 6\ \Omega, \quad R_3 = 6\ \Omega, \quad R_4 = 2\ \Omega$</div>
+        <div class="pt-step">$\text{কোষের তড়িচ্চালক শক্তি, } E = 15\ \text{V}$</div>
+        <div class="pt-step">$\text{কোষের অভ্যন্তরীণ রোধ, } r = 1\ \Omega$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: সমান্তরাল অংশের তুল্য রোধ ($R_p$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">বর্তনীতে $R_2$ ও $R_3$ সমান্তরালে যুক্ত থাকায় এদের তুল্য রোধ $R_p$ হলে:</div>
+        <div class="pt-step">$\frac{1}{R_p} = \frac{1}{R_2} + \frac{1}{R_3}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{R_p} = \frac{1}{6} + \frac{1}{6} = \frac{2}{6} = \frac{1}{3} \quad [\text{মান বসিয়ে যোগ ও কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow R_p = 3\ \Omega \quad [\text{ব্যস্তকরণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: বহিঃবর্তনীর তুল্য রোধ ($R_{\text{eq}}$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখন $R_1$, $R_p$ এবং $R_4$ পরস্পর শ্রেণি সমবায়ে যুক্ত। সুতরাং বহিঃবর্তনীর মোট তুল্য রোধ:</div>
+        <div class="pt-step">$R_{\text{eq}} = R_1 + R_p + R_4$</div>
+        <div class="pt-step">$\Rightarrow R_{\text{eq}} = 3 + 3 + 2 = 8\ \Omega \quad [\text{মান বসিয়ে যোগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: বর্তনীর মূল তড়িৎ প্রবাহ ($I$) নির্ণয়:</strong></div>
+        <div class="pt-step">$I = \frac{E}{R_{\text{eq}} + r}$</div>
+        <div class="pt-step">$\Rightarrow I = \frac{15}{8 + 1} = \frac{15}{9} = \frac{5}{3} \quad [\text{মান বসিয়ে যোগ ও কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow I \approx 1.6667\ \text{A} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্তনীর মূল তড়িৎ প্রবাহ $1.6667\ \text{A}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $R_1$ এবং $R_2$ রোধ দুটির মধ্যে কোনটিতে প্রতি সেকেন্ডে বেশি তাপ উৎপন্ন হবে? গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রতি সেকেন্ডে উৎপন্ন তাপের পরিমাণ হলো ওই রোধের ব্যয়িত বৈদ্যুতিক ক্ষমতা ($P = I^2 R$)। জুলের সূত্রানুসারে সময় $t = 1\ \text{s}$ হলে উৎপন্ন তাপ $H = I^2 R t = I^2 R$।</div>
+
+        <div class="pt-step-explain"><strong>১ম ক্ষেত্র: $R_1$ রোধে প্রতি সেকেন্ডে উৎপন্ন তাপ ($H_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু $R_1$ মূল বর্তনীর সাথে শ্রেণিতে যুক্ত, তাই এর মধ্য দিয়ে মূল প্রবাহ $I = \frac{5}{3}\ \text{A}$ প্রবাহিত হবে। সুতরাং:</div>
+        <div class="pt-step">$H_1 = I^2 \cdot R_1 \cdot t$</div>
+        <div class="pt-step">$\Rightarrow H_1 = \left( \frac{5}{3} \right)^2 \cdot 3 \cdot 1 \quad [\text{মান বসিয়ে, যেখানে } t = 1\ \text{s}]$</div>
+        <div class="pt-step">$\Rightarrow H_1 = \frac{25}{9} \cdot 3 \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow H_1 = \frac{25}{3} \approx 8.3333\ \text{J} \quad [\text{কাটাকাটি ও ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২য় ক্ষেত্র: $R_2$ রোধে প্রতি সেকেন্ডে উৎপন্ন তাপ ($H_2$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">সমান্তরাল অংশের দুই প্রান্তের বিভব পার্থক্য ($V_p$) নির্ণয় করে পাই:</div>
+        <div class="pt-step">$V_p = I \cdot R_p = \left( \frac{5}{3} \right) \cdot 3 = 5\ \text{V} \quad [\text{মান বসিয়ে গুণ করে}]$</div>
+        <div class="pt-step-explain">যেহেতু $R_2$ সমান্তরালে যুক্ত, তাই এর দুই প্রান্তের বিভব পার্থক্য $V_p = 5\ \text{V}$ (অথবা সমান রোধ হওয়ায় এর মধ্য দিয়ে প্রবাহ $I_2 = \frac{I}{2} = \frac{5}{6}\ \text{A}$)। সুতরাং প্রতি সেকেন্ডে উৎপন্ন তাপ:</div>
+        <div class="pt-step">$H_2 = \left( \frac{V_p^2}{R_2} \right) \cdot t$</div>
+        <div class="pt-step">$\Rightarrow H_2 = \left( \frac{5^2}{6} \right) \cdot 1 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow H_2 = \frac{25}{6} \approx 4.1667\ \text{J} \quad [\text{বর্গ ও ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$H_1 = 8.3333\ \text{J} \text{ এবং } H_2 = 4.1667\ \text{J}$</div>
+        <div class="pt-step">$\therefore H_1 > H_2$</div>
+        <div class="pt-step-explain">গাণিতিক বিশ্লেষণ থেকে দেখা যাচ্ছে যে, $R_1$ রোধে প্রতি সেকেন্ডে উৎপন্ন তাপ ($8.3333\ \text{J}$) $R_2$ রোধে উৎপন্ন তাপের ($4.1667\ \text{J}$) দ্বিগুণ। তাই $R_1$ রোধে প্রতি সেকেন্ডে বেশি তাপ উৎপন্ন হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> একটি হুইটস্টোন ব্রিজের চারটি বাহুতে যথাক্রমে $P = 10\ \Omega$, $Q = 15\ \Omega$, $R = 20\ \Omega$ এবং $S = 35\ \Omega$ মানের চারটি রোধ যুক্ত করে একটি $6\ \text{V}$ ব্যাটারির সাথে সংযুক্ত করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. কার্শফের প্রথম সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>কার্শফের প্রথম সূত্র (বিন্দু সূত্র):</strong> তড়িৎ বর্তনীর কোনো সংযোগ বিন্দুতে মিলিত তড়িৎ প্রবাহগুলোর বীজগাণিতিক সমষ্টি শূন্য হয়। অর্থাৎ, $\sum I = 0$। (অন্যভাবে, কোনো সংযোগ বিন্দুতে আগত মোট তড়িৎ প্রবাহ এবং ওই বিন্দু হতে নির্গত মোট তড়িৎ প্রবাহ পরস্পর সমান হয়।)</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. হুইটস্টোন ব্রিজের ভারসাম্য নীতি ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">চারটি রোধ $P, Q, R$ এবং $S$-কে শ্রেণিবদ্ধভাবে সাজিয়ে একটি বদ্ধ লুপ বা চতুর্ভুজ তৈরি করলে এর দুটি বিপরীত কৌণিক বিন্দুর মাঝে একটি তড়িৎ কোষ এবং অপর দুটি বিপরীত কৌণিক বিন্দুর মাঝে একটি গ্যালভানোমিটার যুক্ত করলে যে বর্তনী গঠিত হয়, তাকে হুইটস্টোন ব্রিজ বলে।</div>
+        <div class="pt-step-explain">ব্রিজের রোধগুলোর মান এমনভাবে নিয়ন্ত্রণ করা হয় যেন গ্যালভানোমিটারের মধ্য দিয়ে কোনো তড়িৎ প্রবাহিত না হয় ($I_g = 0$), তবে ব্রিজের এই অবস্থাকে ভারসাম্য বা নিস্পন্দ অবস্থা বলে। ভারসাম্য অবস্থায় চারটি বাহুর রোধের অনুপাত পরস্পর সমান হয়:</div>
+        <div class="pt-step">$\frac{P}{Q} = \frac{R}{S}$</div>
+        <div class="pt-step-explain">এই নীতির সাহায্যে তিনটি জানা রোধের মাধ্যমে একটি অজানা রোধের মান অত্যন্ত নিখুঁতভাবে নির্ণয় করা যায়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উদ্দীপকের ব্রিজটি ভারসাম্য অবস্থায় আছে কি না? গাণিতিকভাবে যাচাই কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">উদ্দীপকে বর্ণিত হুইটস্টোন ব্রিজের বর্তনী চিত্র নিচে দেখানো হলো:</div>
+        <div class="circuit-box">
+            <svg viewBox="0 0 420 245" xmlns="http://www.w3.org/2000/svg">
+                <!-- হীরক আকৃতির ব্রিজের চার বাহু -->
+                <!-- A(210,25), B(115,105), D(305,105), C(210,185) -->
+                <line x1="210" y1="25" x2="115" y2="105" stroke="#1e293b" stroke-width="2"/>
+                <line x1="210" y1="25" x2="305" y2="105" stroke="#1e293b" stroke-width="2"/>
+                <line x1="115" y1="105" x2="210" y2="185" stroke="#1e293b" stroke-width="2"/>
+                <line x1="305" y1="105" x2="210" y2="185" stroke="#1e293b" stroke-width="2"/>
+
+                <!-- ১ম বাহু রোধ P (AB-এর মধ্যবিন্দু: 162.5, 65) -->
+                <g transform="translate(162.5, 65) rotate(-40)">
+                    <rect x="-24" y="-8" width="48" height="16" rx="2" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                </g>
+                <text x="102" y="55" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e3a8a">P = 10 Ω</text>
+
+                <!-- ২য় বাহু রোধ Q (AD-এর মধ্যবিন্দু: 257.5, 65) -->
+                <g transform="translate(257.5, 65) rotate(40)">
+                    <rect x="-24" y="-8" width="48" height="16" rx="2" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                </g>
+                <text x="272" y="55" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e3a8a">Q = 15 Ω</text>
+
+                <!-- ৩য় বাহু রোধ R (BC-এর মধ্যবিন্দু: 162.5, 145) -->
+                <g transform="translate(162.5, 145) rotate(40)">
+                    <rect x="-24" y="-8" width="48" height="16" rx="2" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                </g>
+                <text x="102" y="160" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e3a8a">R = 20 Ω</text>
+
+                <!-- ৪র্থ বাহু রোধ S (DC-এর মধ্যবিন্দু: 257.5, 145) -->
+                <g transform="translate(257.5, 145) rotate(-40)">
+                    <rect x="-24" y="-8" width="48" height="16" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+                </g>
+                <text x="272" y="160" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#dc2626">S = 35 Ω</text>
+
+                <!-- মাঝখানে গ্যালভানোমিটার শাখা (B থেকে D) -->
+                <line x1="115" y1="105" x2="192" y2="105" stroke="#1e293b" stroke-width="2"/>
+                <line x1="228" y1="105" x2="305" y2="105" stroke="#1e293b" stroke-width="2"/>
+                <circle cx="210" cy="105" r="16" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <text x="204" y="110" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">G</text>
+
+                <!-- কৌণিক বিন্দু (Nodes A, B, C, D) -->
+                <circle cx="210" cy="25" r="3.5" fill="#1e293b"/>
+                <text x="206" y="16" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">A</text>
+                <circle cx="115" cy="105" r="3.5" fill="#1e293b"/>
+                <text x="98" y="109" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">B</text>
+                <circle cx="305" cy="105" r="3.5" fill="#1e293b"/>
+                <text x="313" y="109" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">D</text>
+                <circle cx="210" cy="185" r="3.5" fill="#1e293b"/>
+                <text x="206" y="201" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">C</text>
+
+                <!-- ব্যাটারি সংযোগ (A ও C বিন্দুর সাথে) -->
+                <polyline points="210,25 55,25 55,220 202,220" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+                <polyline points="210,185 210,206 365,206 365,220 214,220" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+                <!-- ব্যাটারির প্রতীক -->
+                <line x1="202" y1="208" x2="202" y2="232" stroke="#1e293b" stroke-width="2.2"/>
+                <line x1="214" y1="213" x2="214" y2="227" stroke="#1e293b" stroke-width="3.5"/>
+                <text x="186" y="242" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e293b">E = 6 V</text>
+            </svg>
+            <div class="circuit-caption">চিত্র: উদ্দীপকের হুইটস্টোন ব্রিজ বর্তনী</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{১ম বাহুর রোধ, } P = 10\ \Omega$</div>
+        <div class="pt-step">$\text{২য় বাহুর রোধ, } Q = 15\ \Omega$</div>
+        <div class="pt-step">$\text{৩য় বাহুর রোধ, } R = 20\ \Omega$</div>
+        <div class="pt-step">$\text{৪র্থ বাহুর রোধ, } S = 35\ \Omega$</div>
+
+        <div class="pt-step-explain">আমরা জানি, হুইটস্টোন ব্রিজের ভারসাম্য শর্ত হলো $\frac{P}{Q} = \frac{R}{S}$। এখন উভয় অনুপাতের মান নির্ণয় করি:</div>
+        <div class="pt-step">$\text{বামপক্ষ } = \frac{P}{Q} = \frac{10}{15} = \frac{2}{3} \approx 0.6667 \quad [\text{মান বসিয়ে ও } 5 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\text{ডানপক্ষ } = \frac{R}{S} = \frac{20}{35} = \frac{4}{7} \approx 0.5714 \quad [\text{মান বসিয়ে ও } 5 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step-explain">তুলনা করে দেখা যায় যে:</div>
+        <div class="pt-step">$\frac{P}{Q} \neq \frac{R}{S} \quad \left( \text{যেহেতু } \frac{2}{3} \neq \frac{4}{7} \right)$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যেহেতু রোধগুলোর অনুপাত সমান নয়, তাই উদ্দীপকের হুইটস্টোন ব্রিজটি ভারসাম্য অবস্থায় নেই।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. চতুর্থ বাহুতে ($S$ রোধের সাথে) কত মানের রোধ কীভাবে যুক্ত করলে ব্রিজটি সাম্যাবস্থায় আসবে? গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>ধাপ ১: সাম্যাবস্থার জন্য চতুর্থ বাহুর প্রয়োজনীয় মোট রোধ ($S'$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">ধরি, ব্রিজটিকে সাম্যাবস্থায় আনতে হলে চতুর্থ বাহুর মোট রোধ হতে হবে $S'$। ভারসাম্য নীতি অনুযায়ী:</div>
+        <div class="pt-step">$\frac{P}{Q} = \frac{R}{S'}$</div>
+        <div class="pt-step">$\Rightarrow S' = \frac{Q \cdot R}{P} \quad [\text{আড়গুণন ও পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow S' = \frac{15 \cdot 20}{10} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow S' = \frac{300}{10} = 30\ \Omega \quad [\text{গুণ ও ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: সংযোগের ধরন ও অতিরিক্ত রোধের মান ($x$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">বর্তমানে চতুর্থ বাহুতে $S = 35\ \Omega$ রোধ যুক্ত আছে, কিন্তু সাম্যাবস্থার জন্য প্রয়োজন $S' = 30\ \Omega$। অর্থাৎ চতুর্থ বাহুর রোধ কমাতে হবে ($S' < S$)। যেহেতু সমান্তরাল সমবায়ে তুল্য রোধ হ্রাস পায়, তাই $S = 35\ \Omega$ রোধের সাথে একটি রোধ ($x$) <strong>সমান্তরালে</strong> যুক্ত করতে হবে।</div>
+        <div class="circuit-box">
+            <svg viewBox="0 0 380 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- ৪র্থ বাহুর সমান্তরাল সংযোগ চিত্র -->
+                <text x="15" y="64" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+                <line x1="30" y1="60" x2="90" y2="60" stroke="#1e293b" stroke-width="2"/>
+                <circle cx="90" cy="60" r="3.5" fill="#1e3a8a"/>
+
+                <!-- উপরের শাখা: S = 35 Ω -->
+                <polyline points="90,60 90,28 150,28" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <polyline points="230,28 290,28 290,60" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <rect x="150" y="18" width="80" height="20" rx="3" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="160" y="33" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e3a8a">S = 35 Ω</text>
+
+                <!-- নিচের শাখা: x = 210 Ω (সমান্তরালে) -->
+                <polyline points="90,60 90,92 150,92" fill="none" stroke="#0f766e" stroke-width="2"/>
+                <polyline points="230,92 290,92 290,60" fill="none" stroke="#0f766e" stroke-width="2"/>
+                <rect x="150" y="82" width="80" height="20" rx="3" fill="#f0fdf4" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 2"/>
+                <text x="156" y="97" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#0f766e">x = 210 Ω</text>
+
+                <circle cx="290" cy="60" r="3.5" fill="#1e3a8a"/>
+                <line x1="290" y1="60" x2="350" y2="60" stroke="#1e293b" stroke-width="2"/>
+                <text x="355" y="64" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+            </svg>
+            <div class="circuit-caption">চিত্র: চতুর্থ বাহুতে S = 35 Ω রোধের সাথে x = 210 Ω রোধের সমান্তরাল সংযোগ</div>
+        </div>
+
+        <div class="pt-step-explain">সমান্তরাল সমবায়ের সূত্রানুসারে:</div>
+        <div class="pt-step">$\frac{1}{S'} = \frac{1}{S} + \frac{1}{x}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{x} = \frac{1}{S'} - \frac{1}{S} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{x} = \frac{1}{30} - \frac{1}{35} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{x} = \frac{7 - 6}{210} \quad [30 \text{ ও } 35 \text{-এর লসাগু } 210 \text{ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{x} = \frac{1}{210} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow x = 210\ \Omega \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> চতুর্থ বাহুর $S = 35\ \Omega$ রোধটির সাথে $210\ \Omega$ মানের একটি রোধ <strong>সমান্তরালে</strong> যুক্ত করলে চতুর্থ বাহুর তুল্য রোধ $30\ \Omega$ হবে এবং ব্রিজটি সাম্যাবস্থায় আসবে।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

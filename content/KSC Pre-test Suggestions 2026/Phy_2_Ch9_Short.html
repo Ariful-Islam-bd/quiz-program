@@ -1,0 +1,384 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter9_atomic_model_nuclear_physics_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৯: পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৯: পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞানের উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. তেজস্ক্রিয়তা (Radioactivity) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">স্বাভাবিক বা স্বতঃস্ফূর্তভাবে কোনো ভারী ও অস্থির পরমাণুর নিউক্লিয়াস থেকে নিজের থেকেই আলফা ($\alpha$), বিটা ($\beta$) কণা এবং গামা ($\gamma$) রশ্মি বিকিরণ করে অন্য মৌলের নতুন নিউক্লিয়াসে পরিণত হওয়ার স্বতঃস্ফূর্ত ঘটনাকে তেজস্ক্রিয়তা বলে। হেনরি বেকেরেল এটি আবিষ্কার করেন।</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. আইসোটোপ, আইসোবার ও আইসোতোন কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>আইসোটোপ (Isotopes):</strong> যেসব পরমাণুর প্রোটন সংখ্যা ($Z$) বা পারমাণবিক সংখ্যা সমান কিন্তু ভরসংখ্যা ($A$) ভিন্ন, সেগুলোকে পরস্পরের আইসোটোপ বলে (যেমন—হাইড্রোজেনের প্রোটিয়াম, ডিউটেরিয়াম, ট্রিটিয়াম)।</div>
+        <div class="pt-step-explain"><strong>আইসোবার (Isobars):</strong> যেসব পরমাণুর ভরসংখ্যা ($A$) সমান কিন্তু প্রোটন সংখ্যা বা পারমাণবিক সংখ্যা ভিন্ন, সেগুলোকে পরস্পরের আইসোবার বলে।</div>
+        <div class="pt-step-explain"><strong>আইসোতোন (Isotones):</strong> যেসব পরমাণুর নিউট্রন সংখ্যা ($N = A - Z$) সমান কিন্তু প্রোটন সংখ্যা ও ভরসংখ্যা ভিন্ন, সেগুলোকে পরস্পরের আইসোতোন বলে।</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. তেজস্ক্রিয় ক্ষয় সূত্রটি (Radioactive Decay Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থের যেকেনো মুহূর্তে অবক্ষয় বা disintegration-এর হার ওই মুহূর্তে উপস্থিত সক্রিয় পরমাণুর সংখ্যার সমানুপাতিক। গাণিতিকভাবে, যদি কোনো মুহূর্তে পরমাণুর সংখ্যা $N$ হয় তবে ক্ষয়ের হার $-\frac{dN}{dt} \propto N \Rightarrow \frac{dN}{dt} = -\lambda N$ (যেখানে $\lambda$ হলো তেজস্ক্রিয় ধ্রুবক বা ক্ষয় ধ্রুবক)।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. অর্ধায়ু (Half-life) ও গড় আয়ু (Mean Life) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>অর্ধায়ু ($T_{1/2}$):</strong> যে নির্দিষ্ট সময়ে কোনো তেজস্ক্রিয় পদার্থের মোট আদি পরমাণু সংখ্যার ঠিক অর্ধেক ক্ষয় হয়ে যায় এবং বাকি অর্ধেক অপরাজিত থাকে, সেই সময়কে ওই পদার্থের অর্ধায়ু বলে। গাণিতিকভাবে $T_{1/2} = \frac{\ln 2}{\lambda} \approx \frac{0.693}{\lambda}$।</div>
+        <div class="pt-step-explain"><strong>গড় আয়ু ($\tau$):</strong> তেজস্ক্রিয় পদার্থের সকল পরমাণুর মোট আয়ু এবং আদি পরমাণু সংখ্যার অনুপাতকে ওই তেজস্ক্রিয় পদার্থের গড় আয়ু বলে ($\tau = \frac{1}{\lambda}$)।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. তেজস্ক্রিয় ধ্রুবক (Decay Constant) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থের প্রতি একক সময়ে যে ভগ্নাংশ পরমাণু ক্ষয়প্রাপ্ত হয়, তাকে ওই পদার্থের তেজস্ক্রিয় ধ্রুবক বা ক্ষয় ধ্রুবক ($\lambda$) বলে। গাণিতিকভাবে $\lambda = \frac{-dN/dt}{N}$।</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. ভর ত্রুটি (Mass Defect) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো নিউক্লিয়াসের প্রকৃত পরিমাপকৃত ভর ($\mu$) এবং ওই নিউক্লিয়াস গঠনকারী পৃথক প্রোটন ও নিউট্রনগুলোর தனித்த ভরের সমষ্টির মধ্যে যে পার্থক্য ঘটে, তাকে ভর ত্রুটি ($\Delta m$) বলে। গাণিতিকভাবে:</div>
+        <div class="pt-step">$\Delta m = \left[ Z m_p + (A - Z) m_n \right] - M_{\text{nucleus}}$</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. নিউক্লীয় বন্ধন শক্তি (Nuclear Binding Energy) ও প্রতি নিউক্লিয়ন বন্ধন শক্তি কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>নিউক্লীয় বন্ধন শক্তি ($E_b$):</strong> কতগুলো বিচ্ছিন্ন প্রোটন ও নিউট্রনকে একত্রিত করে একটি স্থায়ী নিউক্লিয়াস গঠন করতে যে পরিমাণ ভর শক্তিতে রূপান্তরিত হয় (অথবা একটি নিউক্লিয়াসকে তার উপাদান কণিকাগুলোতে সম্পূর্ণ বিচ্ছিন্ন করতে যে পরিমাণ বাহ্যিক শক্তির প্রয়োজন হয়), তাকে নিউক্লীয় বন্ধন শক্তি বলে ($E_b = \Delta m \cdot c^2$)।</div>
+        <div class="pt-step-explain"><strong>প্রতি নিউক্লিয়ন বন্ধন শক্তি:</strong> কোনো নিউক্লিয়াসের মোট বন্ধন শক্তিকে ওই নিউক্লিয়াসের মোট ভরসংখ্যা বা নিউক্লিয়ন সংখ্যা ($A$) দ্বারা ভাগ করলে যে মান পাওয়া যায়, তাকে প্রতি নিউক্লিয়ন বন্ধন শক্তি বলে। এটি নিউক্লিয়াসের স্থিতিশীলতার মাপকাঠি।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. নিউক্লীয় ফিশন (Nuclear Fission) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">যে নিউক্লীয় বিক্রিয়ায় একটি ভারী পরমাণুর নিউক্লিয়াস (যেমন—ইউরেনিয়াম-২৩৫) উপযুক্ত গতির একটি নিউট্রন শোষণ করে প্রায় সমভরের দুটি ক্ষুদ্রতর নিউক্লিয়াসে বিভক্ত হয় এবং প্রচুর পরিমাণ শক্তি ও কয়েকটি মুক্ত নিউট্রন উৎপন্ন করে, তাকে নিউক্লীয় ফিশন বলে।</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. নিউক্লীয় ফিউশন (Nuclear Fusion) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">অতি উচ্চ তাপমাত্রা ($10^7\ \text{K}$ বা তার বেশি) ও চাপে দুই বা ততোধিক হালকা পরমাণুর নিউক্লিয়াস পরস্পর মিলিত হয়ে একটি অপেক্ষাকৃত ভারী ও অধিক স্থিতিশীল নিউক্লিয়াস গঠন করে এবং বিপুল পরিমাণ শক্তি ও ভর শক্তি অপচয় করে, তাকে নিউক্লীয় ফিউশন বলে (যেমন সূর্যের শক্তির উৎস)।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. পারমাণবিক সংখ্যা ও ভরসংখ্যা কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>পারমাণবিক সংখ্যা ($Z$):</strong> কোনো মৌলের পরমাণুর নিউক্লিয়াসে অবস্থিত মোট প্রোটন সংখ্যাকে ওই মৌলের পারমাণবিক সংখ্যা বলে।</div>
+        <div class="pt-step-explain"><strong>ভরসংখ্যা ($A$):</strong> কোনো মৌলের পরমাণুর নিউক্লিয়াসে অবস্থিত প্রোটন সংখ্যা এবং নিউট্রন সংখ্যার মোট সমষ্টিকে ওই পরমাণুর ভরসংখ্যা বলে ($A = Z + N$)।</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. তেজস্ক্রিয়তা একটি নিউক্লীয় ঘটনা, এটি পরমাণুর বাইরের ইলেকট্রনের বিন্যাসের ওপর নির্ভর করে না—ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তেজস্ক্রিয়তা হলো পরমাণুর নিউক্লিয়াসের স্বতঃস্ফূর্ত ভাঙ্গন প্রক্রিয়া, যার ফলে নিউক্লিয়াস থেকে আলফা, বিটা কণা বা গামা রশ্মি নির্গত হয়। পরমাণুর রাসায়নিক পরিবর্তন ঘটালে বা বাহ্যিক চাপ, তাপমাত্রা, তড়িৎক্ষেত্র বা চৌম্বকক্ষেত্র প্রয়োগ করলেও তেজস্ক্রিয় ক্ষয়ের হার বা অর্ধায়ুর কোনো পরিবর্তন ঘটে না।</div>
+        <div class="pt-step-explain">যেহেতু রাসায়নিক বিক্রিয়া বা বাহ্যিক ভৌত অবস্থা কেবল পরমাণুর বহিস্থ ইলেকট্রন কক্ষপথকে প্রভাবিত করে কিন্তু নিউক্লিয়াসের অভ্যন্তরে কোনো প্রভাব ফেলতে পারে না, তাই তেজস্ক্রিয়তা সম্পূর্ণরূপে একটি নিউক্লীয় ঘটনা।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. তেজস্ক্রিয় পদার্থের অর্ধায়ু ($\text{Half-life}$) কেন কখনো শূন্য হতে পারে না? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তেজস্ক্রিয় ক্ষয় সূত্রের সমীকরণ অনুসারে অর্ধায়ু হলো $T_{1/2} = \frac{\ln 2}{\lambda}$। এখানে $\lambda$ হলো ওই নির্দিষ্ট তেজস্ক্রিয় পদার্থের ক্ষয় ধ্রুবক।</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থের অর্ধায়ু শূন্য ($\text{T}_{1/2} = 0$) হতে হলে এর ক্ষয় ধ্রুবক $\lambda$-এর মান অসীম ($\lambda = \infty$) হতে হবে। কিন্তু প্রকৃতির কোনো তেজস্ক্রিয় পদার্থের ক্ষয় ধ্রুবক অসীম নয়; বরং প্রতিটি তেজস্ক্রিয় পদার্থের নির্দিষ্ট ও ধ্রুব ক্ষয় হার থাকে। তাই তাত্ত্বিকভাবে বা বাস্তবিকভাবে তেজস্ক্রিয় পদার্থের অর্ধায়ু কখনোই শূন্য হতে পারে না।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. নিউক্লিয়াসের গড় ঘনত্ব সকল মৌলের জন্য প্রায় সমান—ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">আমরা জানি, গোলক আকري নিউক্লিয়াসের ব্যাসার্ধ $R = R_0 A^{1/3}$ (যেখানে $R_0 \approx 1.2 \times 10^{-15}\ \text{m}$ এবং $A$ হলো ভরসংখ্যা)। নিউক্লিয়াসের আয়তন $V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi R_0^3 A$।</div>
+        <div class="pt-step-explain">যদি প্রতিটি নিউক্লিয়নের গড় ভর $m$ হয়, তবে নিউক্লিয়াসের ভর হবে $M = m \cdot A$। সুতরাং নিউক্লিয়াসের ঘনত্ব হলো:</div>
+        <div class="pt-step">$\rho = \frac{M}{V} = \frac{m \cdot A}{\frac{4}{3}\pi R_0^3 A} = \frac{3m}{4\pi R_0^3}$</div>
+        <div class="pt-step-explain">এই সমীকরণে ভরসংখ্যা $এ$ ($A$) এর কোনো পদ নেই এবং $m$ ও $R_0$ ধ্রুবক হওয়ায় নিউক্লিয়াসের ঘনত্ব ভরসংখ্যার ওপর নির্ভর করে না। তাই সকল মৌলের নিউক্লিয়াসের ঘনত্ব প্রায় সমান ($\approx 2.3 \times 10^{17}\ \text{kg}\cdot\text{m}^{-3}$) হয়।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. নিউক্লিয়াসের ভেতরে প্রোটনগুলো তীব্র বিকর্ষণ সত্ত্বেও একসাথে আবদ্ধ থাকে কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="135" viewBox="0 0 280 135" xmlns="http://www.w3.org/2000/svg">
+                <!-- নিউক্লিয়াস বৃত্ত -->
+                <circle cx="140" cy="67.5" r="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                
+                <!-- প্রোটন ও নিউট্রন কণা -->
+                <circle cx="120" cy="55" r="9" fill="#dc2626"/>
+                <text x="116" y="59" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff">p</text>
+                
+                <circle cx="160" cy="55" r="9" fill="#dc2626"/>
+                <text x="156" y="59" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff">p</text>
+
+                <circle cx="140" cy="85" r="9" fill="#0f766e"/>
+                <text x="136" y="89" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff">n</text>
+
+                <circle cx="125" cy="80" r="8" fill="#0f766e"/>
+                <text x="122" y="83" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff">n</text>
+
+                <!-- বল নির্দেশক তীর -->
+                <path d="M 130 55 Q 140 42 150 55" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 2"/>
+                <text x="112" y="32" font-family="sans-serif" font-size="9.5" font-weight="bold" fill="#dc2626">কুলম্ব বিকর্ষণ</text>
+
+                <text x="175" y="105" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">নিউক্লীয় বল (আকর্ষণ)</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: নিউক্লিয়াসের ভেতরে তড়িৎ বিকর্ষণ ও প্রবল নিউক্লীয় আকর্ষণ বল</div>
+        </div>
+        <div class="pt-step-explain">সমধর্মী ধনাত্মক আধানযুক্ত হওয়ায় কুলম্বের সূত্রানুসারে নিউক্লিয়াসের প্রোটনগুলোর মধ্যে প্রবল electrostatic repulsive force বা তড়িৎ বিকর্ষণ বল কাজ করার কথা, যার ফলে নিউক্লিয়াস ভেঙে যাওয়ার কথা।</div>
+        <div class="pt-step-explain">কিন্তু প্রকৃতিতে এর চেয়েও লক্ষগুণ শক্তিশালী একটি স্বল্পপাল্লার আকর্ষণ বল কাজ করে যাকে <strong>সবল নিউক্লীয় বল (Strong Nuclear Force)</strong> বলে। এই বল প্রোটন-প্রোটন, নিউট্রন-নিউট্রন এবং প্রোটন-নিউট্রনের মধ্যে সমানভাবে কাজ করে এবং তড়িৎ বিকর্ষণ বলকে অকার্যকর করে নিউক্লিয়াসকে অত্যন্ত দৃঢ়ভাবে আবদ্ধ রাখে।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. পারমাণবিক বোমা বিস্ফোরণে নিউক্লীয় ফিশন বিক্রিয়া ঘটানো হয় কিন্তু নিয়ন্ত্রিত ফিউশন কঠিন কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">ফিশন বিক্রিয়ায় একটি ভারী নিউক্লিয়াসকে ভাঙতে ধীর গতির নিউট্রনের প্রয়োজন হয় এবং একবার ফিশন শুরু হলে তা থেকে উৎপন্ন মুক্ত নিউট্রনগুলো চেইন বিক্রিয়া (Chain Reaction) নিজে থেকেই বজায় রাখতে পারে।</div>
+        <div class="pt-step-explain">পক্ষান্তরে, ফিউশন বিক্রিয়ায় দুটি হালকা ধনাত্মক আধানযুক্ত নিউক্লিয়াসকে ($1\ \text{fm}$ দূরত্বের মধ্যে) একত্রিত করতে হয়। এদের মধ্যকার কুলম্ব বিকর্ষণ বলকে অতিক্রম করে কাছাকাছি আনতে প্রায় $10^7\ \text{K}$ থেকে $10^8\ \text{K}$ তাপমাত্রার প্রয়োজন হয়। এত উচ্চ তাপমাত্রা ও প্লাজমা অবস্থা ল্যাবরেটরিতে বা নিয়ন্ত্রিত উপায়ে ধরে রাখা অত্যন্ত কঠিন ও প্রযুক্তিগতভাবে জটিল, তাই পারমাণবিক বোমায় ফিশন সহজ হলেও নিয়ন্ত্রিত ফিউশন অত্যন্ত কঠিন।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. ফিশন এবং ফিউশন বিক্রিয়ার মধ্যে তিনটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>নিউক্লীয় ফিশন (Nuclear Fission)</th>
+                    <th>নিউক্লীয় ফিউশন (Nuclear Fusion)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. একটি ভারী নিউক্লিয়াস ভেঙে প্রায় সমভরের দুটি <strong>ক্ষুদ্রতর নিউক্লিয়াসে</strong> পরিণত হয়।</td>
+                    <td>১. দুটি বা ততোধিক হালকা নিউক্লিয়াস একত্রিত হয়ে একটি <strong>ভারী নিউক্লিয়াস</strong> গঠন করে।</td>
+                </tr>
+                <tr>
+                    <td>২. এটি সংঘটিত করতে অতি উচ্চ তাপমাত্রার প্রয়োজন হয় না; সাধারণ বা কক্ষ তাপমাত্রায় নিউট্রন আঘাতে ঘটে।</td>
+                    <td>২. এটি সংঘটিত হতে প্রায় $10^7\ \text{K}$ এর মতো <strong>অত্যন্ত উচ্চ তাপমাত্রা</strong> ও চাপের প্রয়োজন হয়।</td>
+                </tr>
+                <tr>
+                    <td>৩. প্রতি একক ভরে ফিউশনের তুলনায় কম শক্তি উৎপন্ন হয় এবং তেজস্ক্রিয় বর্জ্য উৎপন্ন হয়।</td>
+                    <td>৩. প্রতি একক ভরে ফিশন অপেক্ষা <strong>বহুগুণ বেশি শক্তি</strong> উৎপন্ন হয় এবং পরিবেশবান্ধব (তেজস্ক্রিয় বর্জ্য কম)।</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

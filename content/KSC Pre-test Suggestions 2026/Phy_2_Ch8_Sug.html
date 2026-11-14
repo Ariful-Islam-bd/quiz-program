@@ -1,0 +1,740 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter8_modern_physics_relativity_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৮: আধুনিক পদার্থবিজ্ঞানের সূচনা (সৃজনশীল প্রশ্ন ও সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৮: আধুনিক পদার্থবিজ্ঞানের সূচনা (আপেক্ষিকতা তত্ত্ব) — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> $25\ \text{বছর}$ বয়সী একজন নভোচারী $100\ \text{m}$ দৈর্ঘ্যের একটি মহাকাশযানে চড়ে $0.8c$ বেগে মহাশূন্যে ভ্রমণে গেলেন। পৃথিবীতে অবস্থানরত তার যমজ ভাইয়ের সাপেক্ষে তিনি মহাশূন্যে $20\ \text{বছর}$ কাটিয়ে পৃথিবীতে ফিরে এলেন। [$c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. ভরের আপেক্ষিকতার স্বীকার্য বা সূত্রটি লেখ।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">আইনস্টাইনের বিশেষ আপেক্ষিকতা তত্ত্ব অনুসারে, কোনো বস্তু গতিশীল হলে স্থির পর্যবেক্ষকের সাপেক্ষে বস্তুটির ভর বৃদ্ধি পায়। বস্তুর স্থির ভর $m_0$ এবং বেগ $v$ হলে গতিশীল ভর ($m$)-এর সূত্রটি হলো:</div>
+        <div class="pt-step">$m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}}$</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. সবল ও দুর্বল নিউক্লিয় বলের মধ্যে তুলনা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">সবল ও দুর্বল নিউক্লিয় বলের মধ্যে প্রধান তুলনামূলক পার্থক্যগুলো নিচে দেওয়া হলো:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>সবল নিউক্লিয় বল (Strong Nuclear Force)</th>
+                    <th>দুর্বল নিউক্লিয় বল (Weak Nuclear Force)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. এটি মহাবিশ্বের <strong>সবচেয়ে শক্তিশালী</strong> মৌলিক বল (আপেক্ষিক তীব্রতা $1$)।</td>
+                    <td>১. এটি সবল নিউক্লিয় বল ও তড়িৎ চৌম্বকীয় বল অপেক্ষা <strong>অনেক দুর্বল</strong> (আপেক্ষিক তীব্রতা প্রায় $10^{-11}$)।</td>
+                </tr>
+                <tr>
+                    <td>২. এটি পরমাণুর নিউক্লিয়াসের ভেতরে প্রোটন ও নিউট্রনকে একত্রে আবদ্ধ রাখে।</td>
+                    <td>২. এটি নিউক্লিয়াসের <strong>বিটা ($\beta$) ক্ষয়</strong> বা তেজস্ক্রিয় ভাঙনের জন্য দায়ী।</td>
+                </tr>
+                <tr>
+                    <td>৩. এর পাল্লা প্রায় $10^{-15}\ \text{m}$ এবং বাহক কণা হলো <strong>গ্লুয়ন (Gluon)</strong>।</td>
+                    <td>৩. এর পাল্লা প্রায় $10^{-18}\ \text{m}$ এবং বাহক কণা হলো <strong>বোসন ($W^+, W^-, Z^0$)</strong>।</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. পৃথিবীতে অবস্থানরত পর্যবেক্ষকের সাপেক্ষে গতিশীল অবস্থায় মহাকাশযানটির দৈর্ঘ্য কত মনে হবে?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">মহাকাশযানের দৈর্ঘ্য সংকোচন প্রক্রিয়াটি নিচের চিত্রে দেখানো হলো:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="155" viewBox="0 0 280 155" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrV1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- স্থির দৈর্ঘ্য L0 -->
+                <rect x="30" y="22" width="160" height="22" rx="11" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <polygon points="190,22 212,33 190,44" fill="#1e3a8a"/>
+                <text x="58" y="37" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">স্থির দৈর্ঘ্য L₀ = 100 m</text>
+                
+                <!-- গতিশীল সংকুচিত দৈর্ঘ্য L -->
+                <rect x="30" y="75" width="96" height="22" rx="11" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <polygon points="126,75 142,86 126,97" fill="#0f766e"/>
+                <text x="48" y="90" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">গতিশীল L = ?</text>
+
+                <!-- বেগ v = 0.8c -->
+                <line x1="150" y1="86" x2="235" y2="86" stroke="#dc2626" stroke-width="2" marker-end="url(#arrV1)"/>
+                <text x="162" y="78" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">v = 0.8c</text>
+
+                <!-- পৃথিবী পর্যবেক্ষক -->
+                <circle cx="55" cy="130" r="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+                <text x="72" y="134" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155">পৃথিবীর পর্যবেক্ষক (স্থির)</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: $0.8c$ বেগে গতিশীল মহাকাশযানের দৈর্ঘ্য সংকোচন</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মহাকাশযানের স্থির বা প্রকৃত দৈর্ঘ্য, } L_0 = 100\ \text{m}$</div>
+        <div class="pt-step">$\text{মহাকাশযানের বেগ, } v = 0.8c$</div>
+        <div class="pt-step">$\text{গতিশীল অবস্থায় আপাত দৈর্ঘ্য, } L = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, দৈর্ঘ্য সংকোচনের সূত্রানুসারে:</div>
+        <div class="pt-step">$L = L_0 \sqrt{1 - \frac{v^2}{c^2}}$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow L = 100 \sqrt{1 - \frac{(0.8c)^2}{c^2}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 100 \sqrt{1 - \frac{0.64c^2}{c^2}} \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 100 \sqrt{1 - 0.64} \quad [c^2 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 100 \sqrt{0.36} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 100 \cdot 0.6 \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 60\ \text{m} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, পৃথিবীতে অবস্থানরত পর্যবেক্ষকের সাপেক্ষে গতিশীল অবস্থায় মহাকাশযানটির দৈর্ঘ্য $60\ \text{m}$ মনে হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. পৃথিবীতে ফিরে আসার পর নভোচারী ও তার যমজ ভাইয়ের বয়সের পার্থক্য কত হবে? গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{যাত্রার পূর্বে উভয়ের বয়স} = 25\ \text{বছর}$</div>
+        <div class="pt-step">$\text{পৃথিবীতে থাকা ভাইয়ের সাপেক্ষে অতিক্রান্ত সময় (আপাত সময়), } t = 20\ \text{বছর}$</div>
+        <div class="pt-step">$\text{মহাকাশযানের বেগ, } v = 0.8c$</div>
+        <div class="pt-step">$\text{নভোচারীর সাপেক্ষে অতিক্রান্ত প্রকৃত সময়, } t_0 = ?$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: নভোচারীর ঘড়ি অনুযায়ী মহাশূন্যে কাটানো প্রকৃত সময় ($t_0$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, কাল দীর্ঘায়নের সূত্র হলো:</div>
+        <div class="pt-step">$t = \frac{t_0}{\sqrt{1 - \frac{v^2}{c^2}}}$</div>
+        <div class="pt-step">$\Rightarrow t_0 = t \sqrt{1 - \frac{v^2}{c^2}} \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow t_0 = 20 \sqrt{1 - \frac{(0.8c)^2}{c^2}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = 20 \sqrt{1 - 0.64} \quad [c^2 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = 20 \sqrt{0.36} = 20 \cdot 0.6 = 12\ \text{বছর} \quad [\text{বর্গমূল ও গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: ফিরে আসার পর উভয়ের বর্তমান বয়স ও পার্থক্য নির্ণয়:</strong></div>
+        <div class="pt-step">$\text{পৃথিবীতে থাকা যমজ ভাইয়ের বর্তমান বয়স} = 25 + 20 = 45\ \text{বছর}$</div>
+        <div class="pt-step">$\text{নভোচারী ভাইয়ের বর্তমান বয়স} = 25 + 12 = 37\ \text{বছর}$</div>
+        <div class="pt-step">$\text{উভয়ের বয়সের পার্থক্য} = 45 - 37 = 8\ \text{বছর} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> পৃথিবীতে ফিরে আসার পর নভোচারীর বয়স হবে $37\ \text{বছর}$ এবং তার যমজ ভাইয়ের বয়স হবে $45\ \text{বছর}$, অর্থাৎ তাদের বয়সের পার্থক্য হবে $8\ \text{বছর}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> একটি অস্থায়ী মৌলিক কণা মিউয়ন (Muon) পৃথিবীর বায়ুমণ্ডলের উপরিভাগে সৃষ্টি হয়ে $0.98c$ বেগে পৃথিবীর দিকে ধাবিত হচ্ছে। স্থির অবস্থায় কণাটির গড় আয়ু $2.2 \times 10^{-6}\ \text{s}$। [$c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. কাল দীর্ঘায়ন কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো স্থির পর্যবেক্ষকের সাপেক্ষে গতিশীল কোনো ঘড়ি স্থির ঘড়ির তুলনায় ধীরে চলে—অর্থাৎ গতিশীল অবস্থায় কোনো ঘটনার স্থায়িত্বকাল স্থির অবস্থার স্থায়িত্বকাল অপেক্ষা বেশি মনে হওয়ার ঘটনাকে কাল দীর্ঘায়ন (Time Dilation) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. কোনো বস্তুর বেগ আলোর বেগের সমান হতে পারে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আইনস্টাইনের ভরের আপেক্ষিকতার সূত্রানুসারে, $m_0$ স্থির ভরের কোনো বস্তু $v$ বেগে গতিশীল হলে এর গতিশীল ভর হয় $m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}}$।</div>
+        <div class="pt-step-explain">যদি কোনো বস্তুর বেগ আলোর বেগের সমান হয় ($v = c$), তবে সমীকরণটি দাঁড়ায়: $m = \frac{m_0}{\sqrt{1 - \frac{c^2}{c^2}}} = \frac{m_0}{\sqrt{1 - 1}} = \frac{m_0}{0} = \infty$ (অসীম)। অর্থাৎ বস্তুটির ভর অসীম হয়ে যাবে এবং একে ত্বরান্বিত করতে অসীম পরিমাণ শক্তির প্রয়োজন হবে, যা বাস্তবে সম্পূর্ণ অসম্ভব। তাই স্থির ভরযুক্ত কোনো বস্তুর বেগ আলোর বেগের সমান হতে পারে না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. পৃথিবীতে অবস্থানরত পর্যবেক্ষকের সাপেক্ষে গতিশীল মিউয়ন কণাটির গড় আয়ু কত হবে?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{স্থির অবস্থায় মিউয়নের গড় আয়ু, } t_0 = 2.2 \times 10^{-6}\ \text{s}$</div>
+        <div class="pt-step">$\text{মিউয়নের বেগ, } v = 0.98c$</div>
+        <div class="pt-step">$\text{পৃথিবীর পর্যবেক্ষকের সাপেক্ষে আপাত গড় আয়ু, } t = ?$</div>
+
+        <div class="pt-step-explain">কাল দীর্ঘায়নের সূত্রানুসারে:</div>
+        <div class="pt-step">$t = \frac{t_0}{\sqrt{1 - \frac{v^2}{c^2}}}$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow t = \frac{2.2 \times 10^{-6}}{\sqrt{1 - \frac{(0.98c)^2}{c^2}}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{2.2 \times 10^{-6}}{\sqrt{1 - 0.9604}} \quad [(0.98)^2 = 0.9604 \text{ বর্গ করে এবং } c^2 \text{ কেটে}]$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{2.2 \times 10^{-6}}{\sqrt{0.0396}} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow t \approx \frac{2.2 \times 10^{-6}}{0.198997} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow t \approx 1.1055 \times 10^{-5}\ \text{s} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, পৃথিবীতে অবস্থানরত পর্যবেক্ষকের সাপেক্ষে গতিশীল মিউয়ন কণাটির গড় আয়ু $1.1055 \times 10^{-5}\ \text{s}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. কাল দীর্ঘায়ন না ঘটলে কণাটি সৃষ্টি হওয়ার পর কত দূরত্ব অতিক্রম করতে পারত এবং কাল দীর্ঘায়ন ঘটার ফলে বাস্তবে এটি কত দূরত্ব অতিক্রম করতে পারবে? গাণিতিকভাবে তুলনা কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">এখানে মিউয়নের বেগ $v = 0.98c = 0.98 \cdot \left( 3 \times 10^8 \right)\ \text{m}\cdot\text{s}^{-1} = 2.94 \times 10^8\ \text{m}\cdot\text{s}^{-1}$।</div>
+
+        <div class="pt-step-explain"><strong>১ম ক্ষেত্র: কাল দীর্ঘায়ন না ঘটলে অতিক্রান্ত দূরত্ব ($d_1$):</strong></div>
+        <div class="pt-step-explain">কাল দীর্ঘায়ন না ঘটলে কণাটি কেবল স্থির গড় আয়ু $t_0 = 2.2 \times 10^{-6}\ \text{s}$ সময় বাঁচত। সুতরাং:</div>
+        <div class="pt-step">$d_1 = v \cdot t_0$</div>
+        <div class="pt-step">$\Rightarrow d_1 = \left( 2.94 \times 10^8 \right) \cdot \left( 2.2 \times 10^{-6} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow d_1 = 6.468 \times 10^2 = 646.8\ \text{m} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২য় ক্ষেত্র: কাল দীর্ঘায়ন ঘটার ফলে বাস্তবে অতিক্রান্ত দূরত্ব ($d_2$):</strong></div>
+        <div class="pt-step-explain">কাল দীর্ঘায়নের কারণে পৃথিবীর সাপেক্ষে কণাটি $t = 1.1055 \times 10^{-5}\ \text{s}$ সময় বেঁচে থাকে। সুতরাং:</div>
+        <div class="pt-step">$d_2 = v \cdot t$</div>
+        <div class="pt-step">$\Rightarrow d_2 = \left( 2.94 \times 10^8 \right) \cdot \left( 1.1055 \times 10^{-5} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow d_2 = 3.2502 \times 10^3 = 3250.17\ \text{m} \approx 3.2502\ \text{km} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$\frac{d_2}{d_1} = \frac{3250.17}{646.8} \approx 5.025\ \text{গুণ}$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> কাল দীর্ঘায়ন না ঘটলে মিউয়ন কণাটি মাত্র $646.8\ \text{m}$ পথ অতিক্রম করেই ধ্বংস হয়ে যেত এবং ভূপৃষ্ঠে পৌঁছাতে পারত না। কিন্তু কাল দীর্ঘায়নের ফলে বাস্তবে এটি প্রায় $5.025$ গুণ বেশি অর্থাৎ $3250.17\ \text{m}$ (প্রায় $3.25\ \text{km}$) দূরত্ব অতিক্রম করতে পারে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> দুই যমজ ভাই আলিফ ও নাবিলের বয়স যখন $22\ \text{বছর}$, তখন আলিফ $0.85c$ বেগে গতিশীল একটি মহাকাশযানে চড়ে মহাশূন্য ভ্রমণে গেলেন। নাবিলের ঘড়ির হিসাব অনুযায়ী আলিফ $30\ \text{বছর}$ পর পৃথিবীতে ফিরে এলেন।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. জড় প্রসঙ্গ কাঠামো কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">যেসব প্রসঙ্গ কাঠামো পরস্পরের সাপেক্ষে ধ্রুব বেগে গতিশীল থাকে এবং যেগুলোতে নিউটনের গতির প্রথম সূত্র (জড়তার সূত্র) প্রযোজ্য হয়, সেগুলোকে জড় প্রসঙ্গ কাঠামো (Inertial Frame of Reference) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. আপেক্ষিকতা তত্ত্ব অনুযায়ী "সময় পরম নয়, আপেক্ষিক"—ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">চিরায়ত বা নিউটনীয় বলবিদ্যায় সময়কে পরম ও সার্বজনীন ধরা হতো—অর্থাৎ মহাবিশ্বের সকল স্থানে এবং সকল পর্যবেক্ষকের নিকট সময়ের প্রবাহ একই থাকে বলে মনে করা হতো। </div>
+        <div class="pt-step-explain">কিন্তু আইনস্টাইনের বিশেষ আপেক্ষিকতা তত্ত্ব প্রমাণ করে যে, আলোর বেগ ($c$) সকল জড় প্রসঙ্গ কাঠামোতে ধ্রুব থাকার শর্ত পূরণ করতে হলে সময়ের প্রবাহ পর্যবেক্ষকের আপেক্ষিক গতির ওপর নির্ভরশীল হতে বাধ্য। কোনো পর্যবেক্ষকের সাপেক্ষে কোনো ঘড়ি গতিশীল হলে তার সময়ের ব্যবধান স্থির ঘড়ির সময়ের ব্যবধানের চেয়ে বৃদ্ধি পায় ($t = \frac{t_0}{\sqrt{1 - v^2/c^2}}$)। তাই সময় পরম বা ধ্রুব নয়, বরং পর্যবেক্ষকের গতির সাপেক্ষে আপেক্ষিক।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. মহাকাশযানের ঘড়ি অনুযায়ী আলিফ কত বছর মহাশূন্যে কাটিয়েছেন?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{পৃথিবীতে থাকা নাবিলের ঘড়ি অনুযায়ী সময় (আপাত সময়), } t = 30\ \text{বছর}$</div>
+        <div class="pt-step">$\text{মহাকাশযানের বেগ, } v = 0.85c$</div>
+        <div class="pt-step">$\text{মহাকাশযানের ঘড়ি অনুযায়ী প্রকৃত সময়, } t_0 = ?$</div>
+
+        <div class="pt-step-explain">কাল দীর্ঘায়নের সূত্র হতে পাই:</div>
+        <div class="pt-step">$t = \frac{t_0}{\sqrt{1 - \frac{v^2}{c^2}}}$</div>
+        <div class="pt-step">$\Rightarrow t_0 = t \sqrt{1 - \frac{v^2}{c^2}} \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow t_0 = 30 \sqrt{1 - \frac{(0.85c)^2}{c^2}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = 30 \sqrt{1 - 0.7225} \quad [(0.85)^2 = 0.7225 \text{ বর্গ করে এবং } c^2 \text{ কেটে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = 30 \sqrt{0.2775} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 \approx 30 \cdot 0.526783 \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 \approx 15.8035\ \text{বছর} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, মহাকাশযানের ঘড়ি অনুযায়ী আলিফ $15.8035\ \text{বছর}$ মহাশূন্যে কাটিয়েছেন।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. পৃথিবীতে ফিরে আসার পর আলিফ ও নাবিলের বর্তমান বয়স কত হবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে ও ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{ভ্রমণের শুরুতে আলিফ ও নাবিলের বয়স} = 22\ \text{বছর}$</div>
+        <div class="pt-step">$\text{আলিফের মহাশূন্যে কাটানো প্রকৃত সময়, } t_0 = 15.8035\ \text{বছর}$</div>
+        <div class="pt-step">$\text{পৃথিবীতে নাবিলের কাটানো সময়, } t = 30\ \text{বছর}$</div>
+
+        <div class="pt-step-explain"><strong>১. আলিফের বর্তমান বয়স নির্ণয়:</strong></div>
+        <div class="pt-step">$\text{আলিফের বর্তমান বয়স} = 22 + 15.8035 = 37.8035\ \text{বছর} \quad [\text{যোগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২. নাবিলের বর্তমান বয়স নির্ণয়:</strong></div>
+        <div class="pt-step">$\text{নাবিলের বর্তমান বয়স} = 22 + 30 = 52\ \text{বছর} \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> পৃথিবীতে ফিরে আসার পর মহাকাশচারী আলিফের বর্তমান বয়স হবে $37.8035\ \text{বছর}$ এবং পৃথিবীতে থাকা যমজ ভাই নাবিলের বর্তমান বয়স হবে $52\ \text{বছর}$ (অর্থাৎ নাবিল আলিফের চেয়ে $14.1965\ \text{বছর}$ বড় হয়ে যাবে)।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> একটি রকেটের স্থির দৈর্ঘ্য $120\ \text{m}$। রকেটটি পৃথিবীর সাপেক্ষে $0.6c$ বেগে গতিশীল হলে পৃথিবী থেকে এর দৈর্ঘ্য পরিমাপ করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. দৈর্ঘ্য সংকোচন কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো পর্যবেক্ষকের সাপেক্ষে গতিশীল কোনো বস্তুর দৈর্ঘ্য ওই বস্তুর স্থির অবস্থার প্রকৃত দৈর্ঘ্যের চেয়ে কম বা সংকুচিত মনে হওয়ার আপেক্ষিক ঘটনাকে দৈর্ঘ্য সংকোচন (Length Contraction) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. দৈর্ঘ্য সংকোচন কেবল গতির অভিমুখে ঘটে, লম্ব অভিমুখে ঘটে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">লরেঞ্জ রূপান্তরের সমীকরণ অনুসারে, যদি কোনো কাঠামো কেবল $x$-অক্ষ বরাবর $v$ বেগে গতিশীল হয়, তবে গতির অভিমুখের স্থানাঙ্ক পরিবর্তিত হয় ($x' = \frac{x - vt}{\sqrt{1 - v^2/c^2}}$), কিন্তু গতির সাথে লম্ব দিকের স্থানাঙ্কগুলোর কোনো পরিবর্তন হয় না ($y' = y$ এবং $z' = z$)। </div>
+        <div class="pt-step-explain">যদি গতির লম্ব দিকে দৈর্ঘ্য সংকুচিত হতো, তবে একই সমান ব্যাসার্ধের দুটি রিং বিপরীত দিকে অতিক্রম করার সময় একটি অপরটির ভেতর দিয়ে প্রবেশ করত যা উভয় পর্যবেক্ষকের জন্য পরস্পরবিরোধী ফলাফল তৈরি করত (যা আপেক্ষিকতার প্রথম স্বীকার্যের বিরোধী)। এজন্যই দৈর্ঘ্য সংকোচন কেবল গতির অভিমুখে ঘটে, লম্ব অভিমুখে ঘটে না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. পৃথিবীতে অবস্থানরত পর্যবেক্ষকের নিকট রকেটটির আপাত দৈর্ঘ্য কত মনে হবে?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{রকেটের স্থির দৈর্ঘ্য, } L_0 = 120\ \text{m}$</div>
+        <div class="pt-step">$\text{রকেটের বেগ, } v = 0.6c$</div>
+        <div class="pt-step">$\text{পৃথিবীর পর্যবেক্ষকের নিকট আপাত দৈর্ঘ্য, } L = ?$</div>
+
+        <div class="pt-step-explain">দৈর্ঘ্য সংকোচনের সূত্রানুসারে:</div>
+        <div class="pt-step">$L = L_0 \sqrt{1 - \frac{v^2}{c^2}}$</div>
+        <div class="pt-step">$\Rightarrow L = 120 \sqrt{1 - \frac{(0.6c)^2}{c^2}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 120 \sqrt{1 - 0.36} \quad [(0.6)^2 = 0.36 \text{ বর্গ করে এবং } c^2 \text{ কেটে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 120 \sqrt{0.64} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 120 \cdot 0.8 \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 96\ \text{m} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, পৃথিবীতে অবস্থানরত পর্যবেক্ষকের নিকট রকেটটির আপাত দৈর্ঘ্য $96\ \text{m}$ মনে হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. রকেটটির বেগ কত হলে পৃথিবীর পর্যবেক্ষকের নিকট এর দৈর্ঘ্য স্থির দৈর্ঘ্যের অর্ধেক মনে হবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নানুসারে, পৃথিবীর পর্যবেক্ষকের নিকট রকেটের আপাত দৈর্ঘ্য স্থির দৈর্ঘ্যের অর্ধেক হবে, অর্থাৎ $L = \frac{L_0}{2}$। ধরি, এক্ষেত্রে রকেটের নির্ণেয় বেগ $v'$।</div>
+        <div class="pt-step-explain">দৈর্ঘ্য সংকোচনের সূত্রানুসারে:</div>
+        <div class="pt-step">$L = L_0 \sqrt{1 - \frac{(v')^2}{c^2}}$</div>
+        <div class="pt-step">$\Rightarrow \frac{L_0}{2} = L_0 \sqrt{1 - \frac{(v')^2}{c^2}} \quad [L = \frac{L_0}{2} \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{2} = \sqrt{1 - \frac{(v')^2}{c^2}} \quad [\text{উভয় পক্ষ হতে } L_0 \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে বর্গ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{4} = 1 - \frac{(v')^2}{c^2} \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{(v')^2}{c^2} = 1 - \frac{1}{4} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{(v')^2}{c^2} = \frac{4 - 1}{4} = \frac{3}{4} \quad [\text{লসাগু করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে বর্গমূল করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{v'}{c} = \frac{\sqrt{3}}{2} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow v' = \frac{\sqrt{3}}{2} \cdot c \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step">$\Rightarrow v' \approx 0.8660c \quad [\frac{\sqrt{3}}{2} \approx 0.866025 \text{ বসিয়ে}]$</div>
+        <div class="pt-step-explain">মান বসিয়ে মিটার প্রতি সেকেন্ডে প্রকাশ করলে ($c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$):</div>
+        <div class="pt-step">$\Rightarrow v' = 0.866025 \cdot \left( 3 \times 10^8 \right) \approx 2.5981 \times 10^8\ \text{m}\cdot\text{s}^{-1} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, রকেটটির বেগ আলোর বেগের $0.8660$ গুণ (বা $2.5981 \times 10^8\ \text{m}\cdot\text{s}^{-1}$) হলে এর দৈর্ঘ্য স্থির দৈর্ঘ্যের অর্ধেক মনে হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> একজন মহাকাশচারী একটি মহাকাশযানে চড়ে $0.9c$ বেগে পৃথিবী থেকে একটি নক্ষত্রের দিকে যাত্রা করলেন। পৃথিবী থেকে নক্ষত্রটির দূরত্ব $18\ \text{আলোকবর্ষ}$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. লরেঞ্জ রূপান্তর কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">আইনস্টাইনের বিশেষ আপেক্ষিকতা তত্ত্বের দুটি মৌলিক স্বীকার্যের ওপর ভিত্তি করে পরস্পরের সাপেক্ষে ধ্রুব বেগে গতিশীল দুটি জড় প্রসঙ্গ কাঠামোর স্থান ও কালের স্থানাঙ্কগুলোর মধ্যে সম্পর্ক স্থাপনকারী সমীকরণমালাকে লরেঞ্জ রূপান্তর (Lorentz Transformation) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. চিরায়ত বলবিদ্যা ও আপেক্ষিক বলবিদ্যার মধ্যে দুটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">চিরায়ত বলবিদ্যা ও আপেক্ষিক বলবিদ্যার মধ্যে দুটি প্রধান পার্থক্য নিচে দেওয়া হলো:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>চিরায়ত বলবিদ্যা (Classical Mechanics)</th>
+                    <th>আপেক্ষিক বলবিদ্যা (Relativistic Mechanics)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. স্থান, কাল ও বস্তুর ভরকে <strong>পরম বা ধ্রুব</strong> বলে বিবেচনা করা হয়।</td>
+                    <td>১. স্থান, কাল ও বস্তুর ভর পরম নয়; বরং পর্যবেক্ষকের গতির সাপেক্ষে <strong>আপেক্ষিক</strong>।</td>
+                </tr>
+                <tr>
+                    <td>২. আলোর বেগের তুলনায় <strong>অনেক কম বেগে</strong> গতিশীল বস্তুর ক্ষেত্রে এটি প্রযোজ্য।</td>
+                    <td>২. আলোর বেগের <strong>কাছাকাছি বেগে</strong> গতিশীল কণা বা বস্তুর ক্ষেত্রে এটি সঠিকভাবে প্রযোজ্য।</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. মহাকাশচারীর সাপেক্ষে পৃথিবী ও নক্ষত্রটির মধ্যবর্তী দূরত্ব কত মনে হবে?</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="145" viewBox="0 0 280 145" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrStar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- পৃথিবী -->
+                <circle cx="35" cy="75" r="16" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="18" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">পৃথিবী</text>
+
+                <!-- নক্ষত্র -->
+                <polygon points="245,57 250,69 263,69 253,77 257,89 245,81 233,89 237,77 227,69 240,69" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+                <text x="228" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#b45309">নক্ষত্র</text>
+
+                <!-- মহাকাশযান -->
+                <rect x="92" y="67" width="38" height="14" rx="7" fill="#0f766e"/>
+                <polygon points="130,67 142,74 130,81" fill="#0f766e"/>
+                <line x1="145" y1="74" x2="188" y2="74" stroke="#dc2626" stroke-width="2" marker-end="url(#arrStar)"/>
+                <text x="115" y="58" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">v = 0.9c</text>
+
+                <!-- দূরত্ব নির্দেশক -->
+                <line x1="52" y1="125" x2="225" y2="125" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/>
+                <text x="72" y="120" font-family="sans-serif" font-size="11" font-weight="bold" fill="#334155">স্থির দূরত্ব L₀ = 18 ly</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: পৃথিবী থেকে নক্ষত্রের যাত্রাপথে আপেক্ষিক দূরত্ব সংকোচন</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, পৃথিবী ও নক্ষত্র উভয়ই পরস্পরের সাপেক্ষে স্থির থাকায় এদের মধ্যবর্তী দূরত্বই হলো প্রকৃত বা স্থির দৈর্ঘ্য ($L_0$)। এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{পৃথিবী ও নক্ষত্রের মধ্যবর্তী স্থির দূরত্ব, } L_0 = 18\ \text{আলোকবর্ষ (ly)}$</div>
+        <div class="pt-step">$\text{মহাকাশযানের বেগ, } v = 0.9c$</div>
+        <div class="pt-step">$\text{মহাকাশচারীর সাপেক্ষে সংকুচিত দূরত্ব, } L = ?$</div>
+
+        <div class="pt-step-explain">দৈর্ঘ্য সংকোচনের সূত্রানুসারে:</div>
+        <div class="pt-step">$L = L_0 \sqrt{1 - \frac{v^2}{c^2}}$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow L = 18 \sqrt{1 - \frac{(0.9c)^2}{c^2}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 18 \sqrt{1 - 0.81} \quad [(0.9)^2 = 0.81 \text{ বর্গ করে এবং } c^2 \text{ কেটে}]$</div>
+        <div class="pt-step">$\Rightarrow L = 18 \sqrt{0.19} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow L \approx 18 \cdot 0.43589 \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow L \approx 7.8460\ \text{আলোকবর্ষ} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, মহাকাশচারীর সাপেক্ষে পৃথিবী ও নক্ষত্রটির মধ্যবর্তী দূরত্ব $7.8460\ \text{আলোকবর্ষ}$ মনে হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. মহাকাশচারীর নিজের ঘড়ি অনুযায়ী নক্ষত্রটিতে পৌঁছাতে কত সময় লাগবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">মহাকাশচারীর নিজের কাঠামোতে পৃথিবী ও নক্ষত্রটি $v = 0.9c$ বেগে তার দিকে এগিয়ে আসছে বলে মনে হবে এবং তাকে অতিক্রম করতে হবে সংকুচিত দূরত্ব $L = 7.8460\ \text{আলোকবর্ষ}$।</div>
+        <div class="pt-step-explain">উল্লেখ্য, $1\ \text{আলোকবর্ষ (light-year)} = c \times 1\ \text{বছর}$। সুতরাং $L = 7.8460c\ \text{বছর}$।</div>
+
+        <div class="pt-step-explain">মহাকাশচারীর নিজের ঘড়ি অনুযায়ী প্রয়োজনীয় সময় ($t_0$):</div>
+        <div class="pt-step">$t_0 = \frac{L}{v}$</div>
+        <div class="pt-step">$\Rightarrow t_0 = \frac{7.8460\ \text{আলোকবর্ষ}}{0.9c} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = \frac{7.8460 \cdot c \cdot \text{বছর}}{0.9c} \quad [1\ \text{আলোকবর্ষ} = c \cdot \text{বছর বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 = \frac{7.8460}{0.9}\ \text{বছর} \quad [c \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow t_0 \approx 8.7178\ \text{বছর} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>বিকল্প পদ্ধতি (পৃথিবীর সময়ের মাধ্যমে যাচাই):</strong></div>
+        <div class="pt-step-explain">পৃথিবীর সাপেক্ষে প্রয়োজনীয় সময় $t = \frac{L_0}{v} = \frac{18\ c\cdot\text{বছর}}{0.9c} = 20\ \text{বছর}$। কাল দীর্ঘায়ন সূত্র হতে:</div>
+        <div class="pt-step">$t_0 = t \sqrt{1 - \frac{v^2}{c^2}} = 20 \cdot 0.43589 = 8.7178\ \text{বছর}$</div>
+        <div class="pt-step-explain">অতএব, মহাকাশচারীর নিজের ঘড়ি অনুযায়ী নক্ষত্রটিতে পৌঁছাতে $8.7178\ \text{বছর}$ সময় লাগবে।</div>
+    </div>
+
+<!-- ==================== সৃজনশীল প্রশ্ন ৬ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৬:</strong> একটি কণার স্থির ভর $m_0 = 2\ \text{kg}$। কণাটি আলোর বেগের $0.6$ গুণ বেগে ($v = 0.6c$) মহাশূন্যে গতিশীল রয়েছে। [$c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$]
+        </div>
+
+        <div class="pt-sub-title">ক. ভর-শক্তি সমতুল্যতা সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>ভর-শক্তি সমতুল্যতা সূত্র:</strong> আইনস্টাইনের আপেক্ষিকতা তত্ত্ব অনুসারে ভর এবং শক্তি সম্পূর্ণ পৃথক বা স্বতন্ত্র কোনো রাশি নয়; বরং এরা একই মুদ্রার এপিঠ-ওপিঠ। নির্দিষ্ট পরিমাণ ভর ($m$) সম্পূর্ণরূপে শক্তিতে ($E$) কিংবা নির্দিষ্ট পরিমাণ শক্তি সম্পূর্ণরূপে ভরে রূপান্তরিত হতে পারে। গাণিতিকভাবে এই সমতুল্যতা প্রকাশিত হয় বিখ্যাত সমীকরণের মাধ্যমে: $E = m c^2$ (যেখানে $c$ হলো শূন্য মাধ্যমে আলোর বেগ)।</div>
+
+        <div class="pt-sub-title">খ. কোনো বস্তুর গতিবেগ বৃদ্ধির সাথে সাথে তার গতিশক্তি কেন চিরায়ত বলবিদ্যার সূত্র মেনে চলে না? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">চিরায়ত বলবিদ্যায় বস্তুর গতিশক্তি গণনার জন্য $E_k = \frac{1}{2}mv^2$ সূত্রটি ব্যবহার করা হয়, যেখানে বস্তুর ভরকে ধ্রুব ($m = m_0$) ধরা হয়। কিন্তু আইনস্টাইনের আপেক্ষিকতা তত্ত্ব অনুসারে, বস্তুর বেগ যখন আলোর বেগের ($c$) কাছাকাছি বা তুলনীয় হয়, তখন ভরের আপেক্ষিকতা অনুযায়ী বস্তুর গতিশীল ভর বৃদ্ধি পেতে থাকে ($m = \frac{m_0}{\sqrt{1 - v^2/c^2}}$)।</div>
+        <div class="pt-step-explain">বেগ বৃদ্ধির সাথে সাথে ভর বৃদ্ধি পাওয়ায় প্রযুক্ত বলের কার্যকারিতা পরিবর্তিত হয় এবং মোট শক্তি $E = mc^2$ এবং গতিশক্তি $E_k = (m - m_0)c^2$ সম্পর্ক অনুসরণ করে। তাই আলোর বেগের কাছাকাছি উচ্চ বেগে গতিশীল বস্তুর ক্ষেত্রে চিরায়ত বলবিদ্যার সূত্র আর কার্যকর থাকে না, আপেক্ষিক বলবিদ্যার সূত্র ব্যবহার করতে হয়।</div>
+
+        <div class="pt-sub-title">গ. গতিশীল অবস্থায় কণাটির আপেক্ষিক ভর নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="150" viewBox="0 0 280 150" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrRel" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+                    </marker>
+                </defs>
+                <!-- স্থির ভর -->
+                <circle cx="70" cy="65" r="24" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="50" y="69" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">m₀ = 2 kg</text>
+                <text x="52" y="102" font-family="sans-serif" font-size="10" fill="#64748b">স্থির অবস্থা</text>
+
+                <!-- গতিশীল ভর -->
+                <ellipse cx="205" cy="65" rx="28" ry="24" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <text x="187" y="69" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">m = ?</text>
+                <text x="182" y="102" font-family="sans-serif" font-size="10" fill="#64748b">v = 0.6c</text>
+
+                <!-- গতি নির্দেশক তিরচিহ্ন -->
+                <line x1="102" y1="65" x2="165" y2="65" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrRel)"/>
+            </svg>
+            <div class="diagram-caption">চিত্র: উচ্চ বেগে ($v = 0.6c$) কণার ভরের আপেক্ষিক বৃদ্ধি</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{কণার স্থির ভর, } m_0 = 2\ \text{kg}$</div>
+        <div class="pt-step">$\text{কণার বেগ, } v = 0.6c$</div>
+        <div class="pt-step">$\text{গতিশীল অবস্থায় আপেক্ষিক ভর, } m = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ভরের আপেক্ষিকতার সূত্র হলো:</div>
+        <div class="pt-step">$m = \frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}}$</div>
+        <div class="pt-step-explain">এখন মানগুলো সমীকরণে বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow m = \frac{2}{\sqrt{1 - \frac{(0.6c)^2}{c^2}}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow m = \frac{2}{\sqrt{1 - \frac{0.36c^2}{c^2}}} \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow m = \frac{2}{\sqrt{1 - 0.36}} \quad [c^2 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow m = \frac{2}{\sqrt{0.64}} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow m = \frac{2}{0.8} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow m = 2.5\ \text{kg} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গতিশীল অবস্থায় কণাটির আপেক্ষিক ভর হবে $2.5\ \text{kg}$।</div>
+
+        <div class="pt-sub-title">ঘ. কণাটির মোট আপেক্ষিক শক্তি এবং আপেক্ষিক গতিশক্তি নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে ও ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{স্থির ভর, } m_0 = 2\ \text{kg}$</div>
+        <div class="pt-step">$\text{আপেক্ষিক ভর, } m = 2.5\ \text{kg}$</div>
+        <div class="pt-step">$\text{আলোর বেগ, } c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: মোট আপেক্ষিক শক্তি ($E$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, মোট আপেক্ষিক শক্তির সূত্র হলো:</div>
+        <div class="pt-step">$E = m \cdot c^2$</div>
+        <div class="pt-step-explain">মান বসিয়ে পাই:</div>
+        <div class="pt-step">$E = 2.5 \cdot \left( 3 \times 10^8 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E = 2.5 \cdot \left( 9 \times 10^{16} \right) \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E = 2.25 \times 10^{17}\ \text{J} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: আপেক্ষিক গতিশক্তি ($E_k$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, আপেক্ষিক গতিশক্তি হলো মোট আপেক্ষিক শক্তি ($E$) এবং স্থির শক্তির ($E_0 = m_0 c^2$) পার্থক্য। অর্থাৎ:</div>
+        <div class="pt-step">$E_k = E - E_0 = (m - m_0) c^2$</div>
+        <div class="pt-step-explain">মান বসিয়ে পাই:</div>
+        <div class="pt-step">$E_k = (2.5 - 2) \cdot \left( 3 \times 10^8 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_k = 0.5 \cdot \left( 9 \times 10^{16} \right) \quad [\text{বিয়োগ ও বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_k = 4.5 \times 10^{16}\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, কণাটির মোট আপেক্ষিক শক্তি $2.25 \times 10^{17}\ \text{J}$ এবং আপেক্ষিক গতিশক্তি $4.5 \times 10^{16}\ \text{J}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৭ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৭:</strong> একটি ইলেকট্রনের স্থির ভর $m_0 = 9.11 \times 10^{-31}\ \text{kg}$। ইলেকট্রনটিকে ত্বান্বিত করার ফলে এর মোট আপেক্ষিক শক্তি স্থির শক্তির দ্বিগুণ ($E = 2E_0$) হয়ে গেল। [$c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$]
+        </div>
+
+        <div class="pt-sub-title">ক. স্থির শক্তি কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো বস্তু যখন সম্পূর্ণ স্থির অবস্থায় থাকে (অর্থাৎ এর বেগ শূন্য হয়, $v = 0$), তখন বস্তুটির স্থির ভরের ($m_0$) মধ্যে যে নিহিত শক্তি অবিনশ্বরভাবে থাকে তাকে স্থির শক্তি (Rest Energy) বলে। একে $E_0 = m_0 c^2$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <div class="pt-sub-title">খ. আপেক্ষিক গতিশক্তি ও চিরায়ত গতিশক্তির মধ্যে পার্থক্য কী? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আপেক্ষিক গতিশক্তি এবং চিরায়ত গতিশক্তির মধ্যে প্রধান পার্থক্যগুলো নিচে আলোচনা করা হলো:</div>
+        <div class="pt-step-explain">১. <strong>সংজ্ঞা ও সূত্র:</strong> চিরায়ত বলবিদ্যায় গতিশক্তি গণনা করা হয় $E_k = \frac{1}{2}mv^2$ সূত্রে, যেখানে ভর সর্বদা ধ্রুব থাকে। পক্ষান্তরে, আপেক্ষিক বলবিদ্যায় গতিশক্তি হলো $E_k = (m - m_0)c^2 = (\frac{m_0}{\sqrt{1 - v^2/c^2}} - m_0)c^2$, যেখানে বস্তুর বেগ বৃদ্ধির সাথে সাথে ভরের আপেক্ষিক বৃদ্ধি ঘটে।</div>
+        <div class="pt-step-explain">২. <strong>প্রয়োগক্ষেত্র:</strong> বস্তুর বেগ আলোর বেগের তুলনায় অত্যন্ত কম হলে ($v \ll c$) আপেক্ষিক গতিশক্তির সমীকরণটি দ্বিপাদ উপপাদ্য প্রয়োগ করে প্রায় চিরায়ত গতিশক্তির রূপ ধারণ করে। কিন্তু বেগ আলোর বেগের কাছাকাছি হলে ($v \approx c$) চিরায়ত সূত্র সম্পূর্ণ ভুল ফলাফল দেয় এবং আপেক্ষিক গতিশক্তি ব্যবহার করতে হয়।</div>
+
+        <div class="pt-sub-title">গ. ইলেকট্রনটির বেগ আলোর বেগের কত গুণ হবে? নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মোট আপেক্ষিক শক্তি, } E = 2 E_0$</div>
+        <div class="pt-step">$\text{আমরা জানি, মোট শক্তি } E = m c^2 \text{ এবং স্থির শক্তি } E_0 = m_0 c^2$</div>
+
+        <div class="pt-step-explain">শর্তানুসারে সমীকরণ গঠন করে পাই:</div>
+        <div class="pt-step">$m c^2 = 2 \left( m_0 c^2 \right)$</div>
+        <div class="pt-step">$\Rightarrow m = 2 m_0 \quad [\text{উভয় পক্ষ হতে } c^2 \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step-explain">এখন ভরের আপেক্ষিকতার সমীকরণে $m = 2m_0$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\frac{m_0}{\sqrt{1 - \frac{v^2}{c^2}}} = 2 m_0$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}} = 2 \quad [\text{উভয় পক্ষ হতে } m_0 \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে ব্যস্তকরণ (Invert) করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \sqrt{1 - \frac{v^2}{c^2}} = \frac{1}{2} \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে বর্গ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow 1 - \frac{v^2}{c^2} = \left( \frac{1}{2} \right)^2 = \frac{1}{4} \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{v^2}{c^2} = 1 - \frac{1}{4} = \frac{3}{4} \quad [\text{পক্ষান্তর ও লসাগু করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে বর্গমূল করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{v}{c} = \frac{\sqrt{3}}{2} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow v = \frac{\sqrt{3}}{2} \cdot c \approx 0.8660c \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step-explain">অতএব, ইলেকট্রনটির বেগ আলোর বেগের $0.8660$ গুণ হবে।</div>
+
+        <div class="pt-sub-title">ঘ. ইলেকট্রনটির আপেক্ষিক গতিশক্তি জুল ($\text{J}$) এককে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{স্থির ভর, } m_0 = 9.11 \times 10^{-31}\ \text{kg}$</div>
+        <div class="pt-step">$\text{আলোর বেগ, } c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$</div>
+        <div class="pt-step">$\text{মোট শক্তি, } E = 2 E_0 = 2 \left( m_0 c^2 \right)$</div>
+
+        <div class="pt-step-explain">আমরা জানি, আপেক্ষিক গতিশক্তি ($E_k$):</div>
+        <div class="pt-step">$E_k = E - E_0 = 2 E_0 - E_0 = E_0 = m_0 c^2 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$E_k = \left( 9.11 \times 10^{-31}\ \text{kg} \right) \cdot \left( 3 \times 10^8\ \text{m}\cdot\text{s}^{-1} \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_k = \left( 9.11 \times 10^{-31} \right) \cdot \left( 9 \times 10^{16} \right) \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_k = 81.99 \times 10^{-15}\ \text{J} = 8.199 \times 10^{-14}\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ইলেকট্রনটির আপেক্ষিক গতিশক্তি হবে $8.199 \times 10^{-14}\ \text{J}$।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

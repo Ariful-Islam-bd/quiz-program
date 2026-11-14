@@ -1,0 +1,371 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter5_electromagnetic_induction_ac_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৫: তড়িৎ চৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৫: তড়িৎ চৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: তড়িৎ চৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহের উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. চৌম্বক ফ্লাক্স (Magnetic Flux) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো চৌম্বক ক্ষেত্রের মধ্যে কোনো তল লম্বভাবে স্থাপন করলে ওই তলের মধ্য দিয়ে অতিক্রান্ত মোট চৌম্বক বলরেখার সংখ্যাকে চৌম্বক ফ্লাক্স ($\Phi_B$) বলে। গাণিতিকভাবে, চৌম্বক ক্ষেত্র ($\vec{B}$) এবং তলের ক্ষেত্রফলের ($\vec{A}$) স্কেলার গুণফল হলো চৌম্বক ফ্লাক্স:</div>
+        <div class="pt-step">$\Phi_B = \vec{B} \cdot \vec{A} = B A \cos\theta$</div>
+        <div class="pt-step-explain">এর এসআই একক ওয়েবার ($\text{Wb}$) বা টেসলা-মিটার স্কোয়ার ($\text{T}\cdot\text{m}^2$)।</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. ফ্যারাডের তড়িৎ চৌম্বকীয় আবেশের সূত্র দুটি (Faraday's Laws of Electromagnetic Induction) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>প্রথম সূত্র:</strong> যখনই কোনো বদ্ধ কুন্ডলী বা সার্কিটের সাথে জড়িত চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে, তখনই কুন্ডলীতে একটি তড়িচ্চালক শক্তি আবিষ্ট হয় এবং কুন্ডলীতে তড়িৎ প্রবাহিত হতে থাকে। চৌম্বক ফ্লাক্সের পরিবর্তনযতক্ষণ চলতে থাকে, আবেশও ততক্ষণ চলতে থাকে।</div>
+        <div class="pt-step-explain"><strong>দ্বিতীয় সূত্র:</strong> কুন্ডলীতে আবিষ্ট তড়িচ্চালক শক্তির মান কুন্ডলীর সাথে জড়িত চৌম্বক ফ্লাক্স পরিবর্তনের হারের সমানুপাতিক। যদি ফ্লাক্স পরিবর্তনের হার $\frac{d\Phi_B}{dt}$ হয়, তবে আবিষ্ট তড়িচ্চালক শক্তি $e = -N \frac{d\Phi_B}{dt}$ (যেখানে $N$ হলো কুন্ডলীর পাকসংখ্যা)।</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. লেঞ্জের সূত্রটি (Lenz's Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তড়িৎ চৌম্বকীয় আবেশের ক্ষেত্রে আবিষ্ট তড়িৎ প্রবাহ বা আবিষ্ট তড়িচ্চালক শক্তির দিক এমন হয় যে, এটি যে কারণে সৃষ্টি হয় অর্থাৎ চৌম্বক ফ্লাক্সের পরিবর্তনের মূল কারণকেই বাধা দেয়। এটি মূলত শক্তির নিত্যতা সূত্রকে সমর্থন করে।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. স্বাবেশ বা স্বকীয় আবেশ (Self-Induction) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো কুন্ডলীর মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের পরিবর্তনের ফলে ওই কুন্ডলীর সাথেই যে চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে এবং তার ফলে ওই কুন্ডীতেই যে আবিষ্ট তড়িচ্চালক শক্তি বা আবেশের সৃষ্টি হয়, তাকে স্বাবেশ বা স্বকীয় আবেশ বলে।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. স্বাবেশ গুণাঙ্ক বা স্বকীয় আবেশ গুণাঙ্ক (Self-Inductance) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো কুন্ডলীর মধ্য দিয়ে একক তড়িৎ প্রবাহ ($1\ \text{A}$) চালনা করলে কুন্ডলীর সাথে যে পরিমাণ চৌম্বক ফ্লাক্স আবদ্ধ থাকে, তাকে ওই কুন্ডলীর স্বাবেশ গুণাঙ্ক বা ইন্ডাকট্যান্স ($L$) বলে। গাণিতিকভাবে $\Phi_B = L \cdot I \Rightarrow L = \frac{\Phi_B}{I}$। এর এসআই একক হেনরি ($\text{H}$).</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. পারস্পরিক আবেশ (Mutual Induction) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">পাশাপাশি অবস্থিত দুটি কুন্ডলীর একটির মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের পরিবর্তন ঘٹاলে যদি দ্বিতীয় কুন্ডলীতে চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে এবং তার ফলে দ্বিতীয় কুন্ডলীতে তড়িচ্চালক শক্তি আবিষ্ট হয়, তবে এই ঘটনাকে পারস্পরিক আবেশ বলে। ট্রান্সফরমার এই নীতির ওপর ভিত্তি করে কাজ করে।</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. এডি কারেন্ট বা渦 তড়িৎ (Eddy Current) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">পরিবর্তনশীল চৌম্বক ক্ষেত্রের মধ্যে কোনো অখণ্ড ধাতুন্ড বা পরিবাহী রাখলে ফ্লাক্স পরিবর্তনের কারণে ধাতুন্ডের অভ্যন্তরে বৃত্তাকার বা ঘূর্ণায়মান যে আবিষ্ট তড়িৎ প্রবাহের সৃষ্টি হয়, তাকে এডি কারেন্ট বা ঘূর্ণি তড়িৎ বলে। এর ফলে প্রচুর তাপশক্তি অপচয় হয়।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. পরিবর্তী প্রবাহ বা এসি (Alternating Current - AC) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">যে তড়িৎ প্রবাহের মান ও দিক সময়ের সাথে নিয়মিতভাবে এবং নির্দিষ্ট সমসাময়িক ব্যবধানে পরিবর্তিত হয় (অর্থাৎ নির্দিষ্ট সময় পরপর দিক পরিবর্তন করে সমমানের দিকে অগ্রসর হয়), তাকে পরিবর্তী প্রবাহ বা এসি বলে। যেমন আমাদের দেশের গৃহস্থালি বিদ্যুৎ প্রতি সেকেন্ডে ৫০ বার দিক পরিবর্তন করে ($50\ \text{Hz}$)।</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. আরএমএস মান বা মূল গড় বর্গমান (Root Mean Square Value - RMS) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো পরিবর্তী প্রবাহের একটি পূর্ণ চক্রের তাৎক্ষণিক মানগুলোর বর্গের গড়মানের বর্গমূলকে ওই পরিবর্তী প্রবাহের আরএমএস মান বা কার্যকর মান ($I_{\text{rms}}$ বা $I_{\text{eff}}$) বলে। পরিবর্তী প্রবাহের শীর্ষ মান বা সর্বোচ্চ মানের $\frac{1}{\sqrt{2}}$ অংশ হলো এর আরএমএস মান, অর্থাৎ $I_{\text{rms}} = \frac{I_0}{\sqrt{2}} \approx 0.707 I_0$।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. আদর্শ ট্রান্সফরমার (Ideal Transformer) ও স্টেপ-আপ/স্টেপ-ডাউন ট্রান্সফরমার কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>আদর্শ ট্রান্সফরমার:</strong> যে ট্রান্সফরমারের চৌম্বক ফ্লাক্সের কোনো ক্ষয় হয় না এবং শক্তি অপচয় শূন্য (অর্থাৎ ইনপুট ক্ষমতা ও আউটপুট ক্ষমতা পরস্পর সমান, $P_{\text{in}} = P_{\text{out}}$), তাকে আদর্শ ট্রান্সফরমার বলে।</div>
+        <div class="pt-step-explain"><strong>স্টেপ-আপ ও স্টেপ-ডাউন:</strong> যে ট্রান্সফরমার নিম্ন ভোল্টেজকে উচ্চ ভোল্টেজে রূপান্তর করে তাকে স্টেপ-আপ ($N_s > N_p$) এবং যে ট্রান্সফরমার উচ্চ ভোল্টেজকে নিম্ন ভোল্টেজে রূপান্তর করে তাকে স্টেপ-ডাউন ($N_s < N_p$) ট্রান্সফরমার বলে।</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. লেঞ্জের সূত্র শক্তির নিত্যতা সূত্রকে সমর্থন করে—ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">লেঞ্জের সূত্রানুসারে, আবিষ্ট তড়িৎ প্রবাহের দিক এমন হয় যাতে এটি যে কারণে সৃষ্টি হয়েছে (অর্থাৎ চৌম্বক ফ্লাক্সের পরিবর্তন বা চুম্বকের গতি) তাকে বাধা দেয়।</div>
+        <div class="pt-step-explain">যেমন—একটি চৌম্বক উত্তর মেরুকে কুন্ডলীর দিকে এগিয়ে আনলে কুন্ডলীতে এমন একটি উত্তর মেরুর সৃষ্টি হয় যা চুম্বকটিকে repel বা বাধা দেয়। এই বাধাকে অতিক্রম করে চুম্বকটিকে কুন্ডলীর দিকে ঠেলে নিতে বাহ্যিক উৎস থেকে যান্ত্রিক কাজ করতে হয় এবং সেই যান্ত্রিক কাজই রূপান্তরিত হয়ে কুন্ডলীতে তড়িৎ শক্তিতে পরিণত হয়। যদি লেঞ্জের সূত্র বিপরীত হতো, তবে সামান্য ফ্লাক্স পরিবর্তনে স্বয়ংক্রিয়ভাবে অবিরাম শক্তি সৃষ্টি হতো যা শক্তির নিত্যতা সূত্রের পরিপন্থী হতো। তাই লেঞ্জের সূত্র শক্তির নিত্যতা সূত্রকে সমর্থন করে।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. একটি ইন্ডাকটর (Inductor) ডিসি (DC) সার্কিটে সাধারণ পরিবাহীর মতো আচরণ করলেও এসি (AC) সার্কিটে রোধের মতো বাধা সৃষ্টি করে কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">ইন্ডাকটরের আবেশীয় প্রতিঘাত $X_L = 2\pi f L$ (যেখানে $f$ হলো ফ্রিকোয়েন্সি বা কম্পাঙ্কা)।</div>
+        <div class="pt-step-explain">ডিসির (DC) ক্ষেত্রে ফ্রিকোয়েন্সি শূন্য ($f = 0$), তাই আবেশীয় প্রতিঘাত $X_L = 0$ হয়। ফলে ইন্ডাকটরটি ডিসি সার্কিটে কোনো বাধা সৃষ্টি করে না, কেবল তারের নিজস্ব সামান্য ওমিক রোধ ছাড়া সাধারণ পরিবাহীর মতো আচরণ করে। অপরদিকে, এসি (AC)-র ক্ষেত্রে নির্দিষ্ট ফ্রিকোয়েন্সি থাকায় ($f \neq 0$) ইন্ডাকটরটি ফ্লাক্স পরিবর্তনের মাধ্যমে বিপরীতমুখী আবিষ্ট তড়িচ্চালক শক্তি (ব্যাক ইএমএফ) সৃষ্টি করে, যা পরিবর্তী প্রবাহের বিরুদ্ধে একটি কার্যকর বাধা বা আবেশীয় reactance ($X_L$) হিসেবে কাজ করে।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. এসি (AC) কারেন্ট ডিসি (DC) কারেন্ট অপেক্ষা অধিক বিপজ্জনক কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">এসি (AC) কারেন্ট ডিসি (DC) কারেন্ট অপেক্ষা অধিক বিপজ্জনক হওয়ার কারণগুলো হলো:</div>
+        <div class="pt-step-explain">১. পরিবর্তী প্রবাহের দিক প্রতি সেকেন্ডে বহুবার পরিবর্তিত হয় এবং এর পিক ভ্যালু বা সর্বোচ্চ মান ($I_0 = \sqrt{2} I_{\text{rms}}$) কার্যকর মানের প্রায় $1.414$ গুণ বেশি হয়। ফলে $220\text{V}$ এসি লাইনে সর্বোচ্চ ভোল্টেজ প্রায় $311\text{V}$ পর্যন্ত পৌঁছায়, যা অনেক বেশি শক্তিশালী ও মারাত্মক।</div>
+        <div class="pt-step-explain">২. এসি প্রবাহের কম্পনের কারণে মানবদেহের পেশিগুলো এমনভাবে সংকুচিত হয় যে ব্যক্তি শক খাওয়ার পর তার হাত দিয়ে তারকে সহজে ছাড়িয়ে নিতে পারে না (muscular contraction/lock-on effect)।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. ট্রান্সফরমার কেন ডিসি (DC) তে কাজ করে না? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="150" viewBox="0 0 280 150" xmlns="http://www.w3.org/2000/svg">
+                <!-- ট্রান্সফরমার কোর -->
+                <rect x="70" y="30" width="140" height="90" rx="6" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+                <rect x="95" y="55" width="90" height="40" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+                
+                <!-- প্রাইমারি কুন্ডলী (বাম পাশে) -->
+                <path d="M 70 45 L 55 45 L 55 105 L 70 105" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+                <text x="32" y="78" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f766e">AC উৎস</text>
+
+                <!-- সেকেন্ডারি কুন্ডলী (ডান পাশে) -->
+                <path d="M 210 45 L 225 45 L 225 105 L 210 105" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+                <text x="232" y="78" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#dc2626">লোড/আউটপুট</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: ট্রান্সফরমারের রূপান্তর নীতি ও এসি সংযোগ</div>
+        </div>
+        <div class="pt-step-explain">ট্রান্সফরমার ফ্যারাডের তড়িৎ চৌম্বকীয় আবেশের সূত্রের ওপর ভিত্তি করে কাজ করে। এর জন্য প্রাইমারি কুন্ডলীতে এমন একটি তড়িৎ প্রবাহ প্রয়োজন যার মান ও দিক ক্রমাগত পরিবর্তিত হয় ($\frac{dI}{dt} \neq 0$), যাতে কোরের মধ্যে পরিবর্তনশীল চৌম্বক ফ্লাক্স তৈরি হয়ে সেকেন্ডারি কুন্ডলীতে ভোল্টেজ আবিষ্ট করতে পারে।</div>
+        <div class="pt-step-explain">পক্ষান্তরে, ডিসি (DC) প্রবাহের মান ও দিক সম্পূর্ণ স্থির থাকে ($\frac{dI}{dt} = 0$)। তাই ডিসি সরবরাহ করলে প্রাইমারি কুন্ডলীতে কোনো পরিবর্তনশীল ফ্লাক্স তৈরি হয় না, ফলে সেকেন্ডারি কুন্ডলীতে কোনো তড়িচ্চালক শক্তি আবিষ্ট হয় না এবং ট্রান্সফরমার কাজ করতে পারে না (বরং ডিসির শূন্য রোধের কারণে প্রাইমারি কুন্ডলী অতিরিক্ত গরম হয়ে পুড়ে যেতে পারে)।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. ট্রান্সফরমারের কোর ল্যামিনেটেড করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">ট্রান্সফরমারের প্রাইমারি কুন্ডলীতে পরিবর্তী প্রবাহ চললে কোরের ভেতরে পরিবর্তনশীল চৌম্বক ফ্লাক্সের কারণে এডি কারেন্ট বা ঘূর্ণি তড়িৎ ($\text{Eddy Current}$) উৎপন্ন হয়। এই ঘূর্ণি তড়িতের কারণে কোরের ভেতরে প্রচুর তাপশক্তি অপচয় হয় এবং ট্রান্সফরমারের কর্মদক্ষতা হ্রাস পায়।</div>
+        <div class="pt-step-explain">এই শক্তি অপচয় বা এডি কারেন্টের প্রভাব কমানোর জন্য আস্তরণযুক্ত বা ইনসুলেটেড পাতলা লোহার অনেকগুলো ল্যামিনেশন একত্রিত করে ট্রান্সফরমারের কোর তৈরি করা হয়। ল্যামিনেশনের কারণে ঘূর্ণি তড়িৎ প্রবাহের পথ দীর্ঘ ও বাধাগ্রস্ত হয়, ফলে এডি কারেন্টের অপচয় নূ্যনতম পর্যায়ে নেমে আসে।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. স্বাবেশ এবং পারস্পরিক আবেশের মধ্যে তিনটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>স্বাবেশ (Self-Induction)</th>
+                    <th>পারস্পরিক আবেশ (Mutual Induction)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. এটি একটিমাত্র <strong>একক কুন্ডলীর</strong> নিজের ভেতরের ঘটনা।</td>
+                    <td>১. এটি পাশাপাশি অবস্থিত <strong>দুটি পৃথক কুন্ডলীর</strong> মধ্যকার পারস্পরিক মিথস্ক্রিয়া।</td>
+                </tr>
+                <tr>
+                    <td>২. কুন্ডলীর নিজের প্রবাহমাত্রার পরিবর্তনের ফলে কুন্ডলীটিতেই তড়িচ্চালক শক্তি আবিষ্ট হয়।</td>
+                    <td>২. প্রথম কুন্ডলীর প্রবাহমাত্রার পরিবর্তনের ফলে দ্বিতীয় কুন্ডলীতে তড়িচ্চালক শক্তি আবিষ্ট হয়।</td>
+                </tr>
+                <tr>
+                    <td>৩. এর পরিমাপক রাশি হলো স্বাবেশ গুণাঙ্ক বা ইন্ডাকট্যান্স ($L$)।</td>
+                    <td>৩. এর পরিমাপক রাশি হলো পারস্পরিক আবেশ গুণাঙ্ক ($M$) বা মিউচুয়াল ইন্ডাকট্যান্স।</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

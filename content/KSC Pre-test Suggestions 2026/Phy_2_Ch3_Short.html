@@ -1,0 +1,397 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter3_current_electricity_definitions_short_qa.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৩: চল তড়িৎ (গুরুত্বপূর্ণ সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নোত্তর)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি প্রশ্নোত্তর কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল বিভাগ বা শিরোনাম */
+        .pt-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক ও খ মানের প্রশ্ন) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা সূত্রের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* তুলনা টেবিল */
+        .diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.96rem;
+        }
+
+        .diff-table th, .diff-table td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .diff-table th {
+            background-color: #eff6ff;
+            color: var(--primary-color);
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৩: চল তড়িৎ — উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞা এবং সংক্ষিপ্ত প্রশ্নোত্তর</p>
+    </div>
+
+    <!-- ==================== অংশ ১: গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক - ক নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ১: চল তড়িতের উল্লেখযোগ্য ও গুরুত্বপূর্ণ সংজ্ঞাসমূহ (জ্ঞানমূলক প্রশ্নোত্তর)</strong>
+        </div>
+
+        <!-- সংজ্ঞা ১ -->
+        <div class="pt-sub-title">১. তড়িৎ প্রবাহ (Electric Current) ও তাড়ন বেগ (Drift Velocity) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>তড়িৎ প্রবাহ ($I$):</strong> কোনো পরিবাহীর যেকোনো প্রস্থচ্ছেদের মধ্য দিয়ে একক সময়ে যে পরিমাণ আধান প্রবাহিত হয়, তাকে তড়িৎ প্রবাহ বলে ($I = \frac{Q}{t}$)। এর এসআই একক অ্যাম্পিয়ার ($\text{A}$)।</div>
+        <div class="pt-step-explain"><strong>তাড়ন বেগ ($v_d$):</strong> পরিবাহীর দুই প্রান্তে বিভব পার্থক্য প্রয়োগ করলে পরিবাহীর মুক্ত ইলেকট্রনগুলো যে গড় ধ্রুব বেগে নিম্ন বিভব হতে উচ্চ বিভবের দিকে অগ্রসর হয়, তাকে তাড়ন বেগ বলে। গাণিতিকভাবে $I = n A v_d e \Rightarrow v_d = \frac{I}{n A e}$।</div>
+
+        <!-- সংজ্ঞা ২ -->
+        <div class="pt-sub-title">২. ওহমের সূত্রটি (Ohm's Law) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তাপমাত্রা ও অন্যান্য ভৌত অবস্থা অপরিবর্তিত থাকলে কোনো পরিবাহীর মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহ ($I$) ওই পরিবাহীর দুই প্রান্তের বিভব পার্থক্যের ($V$) সমানুপাতিক। অর্থাৎ:</div>
+        <div class="pt-step">$I \propto V \Rightarrow V = I \cdot R \quad [\text{যেখানে } R \text{ হলো পরিবাহীর রোধ}]$</div>
+
+        <!-- সংজ্ঞা ৩ -->
+        <div class="pt-sub-title">৩. আপেক্ষিক রোধ বা রোধাঙ্ক (Resistivity) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">নির্দিষ্ট তাপমাত্রায় একক দৈর্ঘ্য ($1\ \text{m}$) এবং একক প্রস্থচ্ছেদের ক্ষেত্রফল ($1\ \text{m}^2$) বিশিষ্ট কোনো পরিবাহীর রোধকে ওই পরিবাহীর উপাদানের আপেক্ষিক রোধ ($\rho$) বলে। এর এসআই একক ওহম-মিটার ($\Omega\cdot\text{m}$) এবং গাণিতিকভাবে $\rho = \frac{R A}{L}$।</div>
+
+        <!-- সংজ্ঞা ৪ -->
+        <div class="pt-sub-title">৪. রোধের উষ্ণতা সহগ বা তাপমাত্রা গুণাঙ্ক (Temperature Coefficient of Resistance) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">$0^\circ\text{C}$ তাপমাত্রার একক রোধ বিশিষ্ট কোনো পরিবাহীর তাপমাত্রা $1^\circ\text{C}$ (বা $1\ \text{K}$) বৃদ্ধি করলে এর রোধের যে বৃদ্ধি ঘটে, তাকে ওই পরিবাহীর উপাদানের রোধের উষ্ণতা সহগ ($\alpha$) বলে। এর একক $\text{K}^{-1}$ বা $^\circ\text{C}^{-1}$ এবং গাণিতিকভাবে $\alpha = \frac{R_\theta - R_0}{R_0 \cdot \theta}$।</div>
+
+        <!-- সংজ্ঞা ৫ -->
+        <div class="pt-sub-title">৫. তড়িচ্চালক শক্তি (Electromotive Force - EMF) ও অভ্যন্তরীণ রোধ (Internal Resistance) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>তড়িচ্চালক শক্তি ($E$):</strong> একক ধনাত্মক আধানকে কোনো তড়িৎ কোষ সমেত সম্পূর্ণ বর্তনী একবার ঘুরিয়ে আনতে যে পরিমাণ কাজ সম্পাদিত হয় (অর্থাৎ কোষ হতে যে শক্তি সরবরাহ হয়), তাকে ওই কোষের তড়িচ্চালক শক্তি বলে।</div>
+        <div class="pt-step-explain"><strong>অভ্যন্তরীণ রোধ ($r$):</strong> তড়িৎ কোষের অভ্যন্তরে ব্যবহৃত রাসায়নিক দ্রব্য বা তড়িৎ বিশ্লেষ্য পদার্থ তড়িৎ প্রবাহের বিরুদ্ধে যে বাধার সৃষ্টি করে, তাকে কোষের অভ্যন্তরীণ রোধ বলে।</div>
+
+        <!-- সংজ্ঞা ৬ -->
+        <div class="pt-sub-title">৬. নষ্ট ভোল্ট বা হারানো ভোল্ট (Lost Volt) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">কোনো তড়িৎ কোষের অভ্যন্তরীণ রোধের ($r$) মধ্য দিয়ে তড়িৎ প্রবাহ ($I$) চালনা করার জন্য কোষের তড়িচ্চালক শক্তির ($E$) যে অংশ কোষের অভ্যন্তরেই ব্যয়িত হয় এবং বহিঃবর্তনীতে পাওয়া যায় না, তাকে নষ্ট ভোল্ট বা হারানো ভোল্ট ($v = I \cdot r$) বলে।</div>
+
+        <!-- সংজ্ঞা ৭ -->
+        <div class="pt-sub-title">৭. কার্শফের সূত্র দুটি (Kirchhoff's Laws) বিবৃত কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>প্রথম সূত্র বা বিন্দু সূত্র (KCL):</strong> তড়িৎ বর্তনীর কোনো সংযোগ বিন্দুতে মিলিত প্রবাহমাত্রাগুলোর বীজগাণিতিক যোগফল শূন্য হয় ($\sum I = 0$)। এটি আধানের নিত্যতা সূত্র মেনে চলে।</div>
+        <div class="pt-step-explain"><strong>দ্বিতীয় সূত্র বা লুপ সূত্র (KVL):</strong> কোনো আবদ্ধ তড়িৎ বর্তনীর বিভিন্ন অংশগুলোর রোধ এবং তাদের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহের গুণফলগুলোর বীজগাণিতিক যোগফল ওই বর্তনীর অন্তর্ভুক্ত মোট তড়িচ্চালক শক্তির সমান হয় ($\sum I R = \sum E$)। এটি শক্তির নিত্যতা সূত্র মেনে চলে।</div>
+
+        <!-- সংজ্ঞা ৮ -->
+        <div class="pt-sub-title">৮. হুইটস্টোন ব্রিজ নীতি (Wheatstone Bridge Principle) কী?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">চারটি রোধ ($P, Q, R, S$) শ্রেণিবদ্ধভাবে যুক্ত করে একটি আবদ্ধ চতুর্ভুজ গঠন করলে এবং এর যেকোনো দুটি বিপরীত সংযোগ বিন্দুর মাঝে একটি তড়িৎ কোষ ও অপর দুটি বিপরীত সংযোগ বিন্দুর মাঝে একটি গ্যালভানোমিটার যুক্ত করলে ব্রিজের সাম্যাবস্থায় (অর্থাৎ গ্যালভানোমিটারের বিক্ষেপ শূন্য হলে, $I_g = 0$) রোধ চারটির অনুপাত পরস্পর সমান হয়। অর্থাৎ:</div>
+        <div class="pt-step">$\frac{P}{Q} = \frac{R}{S}$</div>
+
+        <!-- সংজ্ঞা ৯ -->
+        <div class="pt-sub-title">৯. শান্ট (Shunt) কাকে বলে?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">অধিক তড়িৎ প্রবাহের হাত থেকে গ্যালভানোমিটারের মতো সূক্ষ্ম ও সংবেদনশীল তড়িৎ যন্ত্রকে রক্ষা করার জন্য অথবা অ্যামিটারের পাল্লা বৃদ্ধির জন্য এর সাথে সমান্তরালে যে অতি ক্ষুদ্র মানের রোধ ($S$) যুক্ত করা হয়, তাকে শান্ট বলে।</div>
+
+        <!-- সংজ্ঞা ১০ -->
+        <div class="pt-sub-title">১০. কিলোওয়াট-ঘণ্টা বা বি.ও.টি. একক (B.O.T. Unit) কী?</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">$1\ \text{kW}$ ($1000\ \text{W}$) ক্ষমতাসম্পন্ন কোনো তড়িৎ যন্ত্র $1\ \text{ঘণ্টা}$ ($3600\ \text{s}$) ধরে চললে যে পরিমাণ তড়িৎ শক্তি ব্যয় হয়, তাকে $1\ \text{কিলোওয়াট-ঘণ্টা}$ বা $1\ \text{B.O.T.}$ (Board of Trade) একক বলে। বাণিজ্যিকভাবে একে $1\ \text{ইউনিট}$ বিদ্যুৎ বলা হয় এবং $1\ \text{kWh} = 3.6 \times 10^6\ \text{J}$।</div>
+    </div>
+
+    <!-- ==================== অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (খ নং উপযোগী) ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>অংশ ২: গুরুত্বপূর্ণ সংক্ষিপ্ত ও অনুধাবনমূলক প্রশ্নোত্তর (২ নম্বরের জন্য উপযোগী)</strong>
+        </div>
+
+        <!-- প্রশ্ন ১ -->
+        <div class="pt-sub-title">১. তাপমাত্রা বৃদ্ধি করলে ধাতব পরিবাহীর রোধ বৃদ্ধি পায়, কিন্তু অর্ধপরিবাহীর (Semiconductor) রোধ হ্রাস পায় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>ধাতব পরিবাহীর ক্ষেত্রে:</strong> ধাতব পরিবাহীতে প্রচুর মুক্ত ইলেকট্রন থাকে। তাপমাত্রা বৃদ্ধি করলে পরিবাহীর অণু-পরমাণুগুলোর তাপীয় কম্পন বৃদ্ধি পায়, ফলে মুক্ত ইলেকট্রনগুলোর চলাচলে সংঘর্ষের হার বেড়ে যায়। এতে ইলেকট্রনের তাড়ন বেগ হ্রাস পায় এবং পরিবাহীর রোধ বৃদ্ধি পায়।</div>
+        <div class="pt-step-explain"><strong>অর্ধপরিবাহীর ক্ষেত্রে:</strong> সাধারণ তাপমাত্রায় অর্ধপরিবাহীতে (যেমন—সিলিকন, জার্মেনিয়াম) মুক্ত ইলেকট্রনের সংখ্যা খুব কম থাকে। তাপমাত্রা বৃদ্ধি করলে সমযোজী বন্ধন ভেঙে প্রচুর সংখ্যক নতুন মুক্ত ইলেকট্রন ও হোলের (আধান বাহক) সৃষ্টি হয়। আধান বাহকের এই ব্যাপক বৃদ্ধির কারণে তড়িৎ পরিবাহিতা বেড়ে যায় এবং রোধ দ্রুত হ্রাস পায়।</div>
+
+        <!-- প্রশ্ন ২ -->
+        <div class="pt-sub-title">২. কোষের প্রান্তীয় বিভব পার্থক্য ($V$) সর্বদা তড়িচ্চালক শক্তি ($E$) অপেক্ষা কম হয় কেন? (অথবা কখন $V = E$ হয়?) ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">যখন কোনো তড়িৎ কোষকে বহিঃবর্তনীতে যুক্ত করে তড়িৎ প্রবাহ ($I$) চালনা করা হয়, তখন কোষের নিজস্ব অভ্যন্তরীণ রোধের ($r$) মধ্য দিয়েও তড়িৎ প্রবাহিত হয়। ফলে কোষের ভেতরে $I \cdot r$ পরিমাণ বিভব পতন (নষ্ট ভোল্ট) ঘটে।</div>
+        <div class="pt-step-explain">তাই বহিঃবর্তনীর দুই প্রান্তে প্রাপ্ত প্রান্তীয় বিভব পার্থক্য হয় $V = E - I \cdot r$। যেহেতু $I \cdot r > 0$, তাই প্রান্তীয় বিভব পার্থক্য ($V$) সর্বদা তড়িচ্চালক শক্তি ($E$) অপেক্ষা কম হয়। কেবল বর্তনী খোলা অবস্থায় থাকলে ($I = 0$) অথবা আদর্শ কোষের ক্ষেত্রে ($r = 0$) প্রান্তীয় বিভব পার্থক্য ও তড়িচ্চালক শক্তি সমান হয় ($V = E$)।</div>
+
+        <!-- প্রশ্ন ৩ -->
+        <div class="pt-sub-title">৩. একটি তামার তারকে টেনে লম্বা করে দৈর্ঘ্য দ্বিগুণ করলে এর রোধ চারগুণ হয়, কিন্তু আপেক্ষিক রোধ অপরিবর্তিত থাকে কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">তারটিকে টেনে লম্বা করলে এর মোট আয়তন ($V = A \cdot L$) অপরিবর্তিত থাকে। দৈর্ঘ্য দ্বিগুণ ($L' = 2L$) করলে প্রস্থচ্ছেদের ক্ষেত্রফল অর্ধেক ($A' = \frac{A}{2}$) হয়ে যায়।</div>
+        <div class="pt-step-explain">আমরা জানি, রোধ $R = \rho \frac{L}{A}$। সুতরাং নতুন রোধ হবে:</div>
+        <div class="pt-step">$R' = \rho \cdot \left( \frac{L'}{A'} \right) = \rho \cdot \left( \frac{2L}{A/2} \right) = 4 \left( \rho \frac{L}{A} \right) = 4R$</div>
+        <div class="pt-step-explain">অপরদিকে, আপেক্ষিক রোধ ($\rho$) কেবল পরিবাহীর উপাদান ও তাপমাত্রার ওপর নির্ভর করে, এর দৈর্ঘ্য বা প্রস্থচ্ছেদের ক্ষেত্রফলের ওপর নির্ভর করে না। যেহেতু তারটির উপাদান (তামা) ও তাপমাত্রা অপরিবর্তিত আছে, তাই এর আপেক্ষিক রোধ একই থাকে।</div>
+
+        <!-- প্রশ্ন ৪ -->
+        <div class="pt-sub-title">৪. গ্যালভানোমিটারের সাথে শান্ট (Shunt) সমান্তরালে যুক্ত করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="135" viewBox="0 0 280 135" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrShunt" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+                    </marker>
+                </defs>
+                <!-- মূল তার ও সংযোগ বিন্দু -->
+                <line x1="20" y1="65" x2="75" y2="65" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrShunt)"/>
+                <text x="35" y="55" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">I</text>
+                <circle cx="75" cy="65" r="3.5" fill="#1e3a8a"/>
+
+                <!-- উপরের শাখা: গ্যালভানোমিটার G -->
+                <polyline points="75,65 75,30 122,30" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+                <circle cx="140" cy="30" r="16" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="135" y="34" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">G</text>
+                <polyline points="156,30 205,30 205,65" fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+                <text x="92" y="23" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e3a8a">Ig (অল্প প্রবাহ)</text>
+
+                <!-- নিচের শাখা: শান্ট S -->
+                <polyline points="75,65 75,100 112,100" fill="none" stroke="#0f766e" stroke-width="1.8"/>
+                <rect x="112" y="92" width="56" height="16" rx="2" fill="#f0fdf4" stroke="#0f766e" stroke-width="2"/>
+                <text x="136" y="104" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">S</text>
+                <polyline points="168,100 205,100 205,65" fill="none" stroke="#0f766e" stroke-width="1.8"/>
+                <text x="92" y="122" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">Is (মূল প্রবাহ)</text>
+
+                <!-- নির্গমন তার -->
+                <circle cx="205" cy="65" r="3.5" fill="#1e3a8a"/>
+                <line x1="205" y1="65" x2="260" y2="65" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrShunt)"/>
+                <text x="228" y="55" font-family="sans-serif" font-size="11" font-weight="bold" fill="#dc2626">I</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: গ্যালভানোমিটারের ($G$) সাথে সমান্তরালে যুক্ত শান্ট ($S$)</div>
+        </div>
+        <div class="pt-step-explain">গ্যালভানোমিটার একটি অত্যন্ত সংবেদনশীল যন্ত্র যার কুণ্ডলী খুব সরু তামার তার দিয়ে তৈরি; ফলে এর মধ্য দিয়ে সামান্য বেশি তড়িৎ প্রবাহিত হলেই কুণ্ডলী পুড়ে বা নষ্ট হয়ে যেতে পারে।</div>
+        <div class="pt-step-explain">শান্ট হলো অতি ক্ষুদ্র মানের একটি রোধ যা গ্যালভানোমিটারের সাথে <strong>সমান্তরালে</strong> যুক্ত করা হয়। সমান্তরাল সমবায়ে প্রবাহ রোধের ব্যস্তানুপাতে বিভক্ত হয় বলে মূল তড়িৎ প্রবাহের ($I$) সিংহভাগ ($I_s$) কম রোধের শান্টের মধ্য দিয়ে প্রবাহিত হয় এবং গ্যালভানোমিটারের মধ্য দিয়ে অতি সামান্য ও নিরাপদ মাত্রার তড়িৎ ($I_g$) প্রবাহিত হয়। ফলে যন্ত্রটি সুরক্ষিত থাকে।</div>
+
+        <!-- প্রশ্ন ৫ -->
+        <div class="pt-sub-title">৫. অ্যামিটারকে বর্তনীতে শ্রেণিতে এবং ভোল্টমিটারকে সমান্তরালে যুক্ত করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain"><strong>অ্যামিটার শ্রেণিতে:</strong> অ্যামিটার বর্তনীর মূল তড়িৎ প্রবাহ পরিমাপ করে এবং এর রোধ অত্যন্ত নগণ্য (আদর্শ অ্যামিটারের রোধ শূন্য)। একে বর্তনীর সাথে শ্রেণিতে যুক্ত করলে বর্তনীর মোট রোধের তেমন কোনো পরিবর্তন ঘটে না এবং সম্পূর্ণ তড়িৎ প্রবাহ অ্যামিটারের মধ্য দিয়ে প্রবাহিত হয়ে সঠিক পাঠ পাওয়া যায়।</div>
+        <div class="pt-step-explain"><strong>ভোল্টমিটার সমান্তরালে:</strong> ভোল্টমিটার দুটি বিন্দুর বিভব পার্থক্য পরিমাপ করে এবং এর রোধ অত্যন্ত বেশি (আদর্শ ভোল্টমিটারের রোধ অসীম)। একে সমান্তরালে যুক্ত করলে ভোল্টমিটারের মধ্য দিয়ে প্রায় কোনো তড়িৎ প্রবাহিত হয় না; ফলে মূল বর্তনীর প্রবাহ অপরিবর্তিত থাকে এবং দুই বিন্দুর প্রকৃত বিভব পার্থক্য সঠিকভাবে পরিমাপ করা যায়।</div>
+
+        <!-- প্রশ্ন ৬ -->
+        <div class="pt-sub-title">৬. বাসাবাড়ির বৈদ্যুতিক যন্ত্রপাতি সমান্তরাল সমবায়ে যুক্ত করা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <div class="pt-step-explain">বাসাবাড়ির বৈদ্যুতিক যন্ত্রপাতি (বাতি, পাখা, টিভি, ফ্রিজ ইত্যাদি) সমান্তরাল সমবায়ে যুক্ত করার প্রধান কারণগুলো হলো:</div>
+        <div class="pt-step-explain">১. সমান্তরাল সমবায়ে প্রতিটি যন্ত্রের দুই প্রান্তে মূল সরবরাহ লাইনের সমান বিভব পার্থক্য ($220\ \text{V}$) বজায় থাকে, ফলে প্রতিটি যন্ত্র পূর্ণ ক্ষমতায় কাজ করতে পারে।</div>
+        <div class="pt-step-explain">২. প্রতিটি যন্ত্রের জন্য আলাদা সুইচ ব্যবহার করে ইচ্ছামতো একটি যন্ত্র চালু বা বন্ধ রাখা যায় এবং কোনো একটি যন্ত্র নষ্ট বা ফিউজ হয়ে গেলেও বাকি যন্ত্রগুলোর তড়িৎ প্রবাহ বন্ধ হয় না।</div>
+
+        <!-- প্রশ্ন ৭ -->
+        <div class="pt-sub-title">৭. তড়িচ্চালক শক্তি ($E$) এবং বিভব পার্থক্যের ($V$) মধ্যে তিনটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">উত্তর:</div>
+        <table class="diff-table">
+            <thead>
+                <tr>
+                    <th>তড়িচ্চালক শক্তি ($E$)</th>
+                    <th>বিভব পার্থক্য ($V$)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>১. একক ধনাত্মক আধানকে কোষ সমেত <strong>সম্পূর্ণ বর্তনী</strong> ঘুরিয়ে আনতে কৃতকাজকে তড়িচ্চালক শক্তি বলে।</td>
+                    <td>১. একক ধনাত্মক আধানকে বর্তনীর <strong>এক বিন্দু হতে অপর বিন্দুতে</strong> নিতে কৃতকাজকে বিভব পার্থক্য বলে।</td>
+                </tr>
+                <tr>
+                    <td>২. বর্তনী খোলা বা বিচ্ছিন্ন অবস্থায় থাকলেও কোষের তড়িচ্চালক শক্তি বজায় থাকে।</td>
+                    <td>২. বর্তনী খোলা অবস্থায় থাকলে বহিঃবর্তনীর কোনো অংশে বিভব পার্থক্য থাকে না।</td>
+                </tr>
+                <tr>
+                    <td>৩. এর মান কোষের অভ্যন্তরীণ রোধের ওপর নির্ভর করে না এবং এটি সর্বদা বিভব পার্থক্য অপেক্ষা বড় ($E > V$)।</td>
+                    <td>৩. এর মান কোষের অভ্যন্তরীণ রোধ ও বহিঃরোধের ওপর নির্ভর করে ($V = E - Ir$)।</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

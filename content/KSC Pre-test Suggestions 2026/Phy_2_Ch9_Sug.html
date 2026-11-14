@@ -1,0 +1,583 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter9_atomic_nuclear_physics_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ৯: পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান (সৃজনশীল সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* চিত্রের বক্স (সর্বোচ্চ প্রস্থ 280px অনুযায়ী SVG নিয়ন্ত্রণ) */
+        .pt-diagram-box {
+            margin: 14px 0;
+            text-align: center;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px dashed #cbd5e1;
+        }
+
+        .diagram-box svg {
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .diagram-caption {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ৯: পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> একটি তেজস্ক্রিয় মৌলের অর্ধায়ু $15\ \text{দিন}$। প্রাথমিক অবস্থায় মৌলটির $10\ \text{g}$ নমুনা নেওয়া হলো। অপরদিকে, হিলিয়াম নিউক্লিয়াসের ($^4_2\text{He}$) প্রকৃত ভর $4.0015\ \text{amu}$। একটি প্রোটনের ভর $1.00728\ \text{amu}$ এবং একটি নিউট্রনের ভর $1.00867\ \text{amu}$। [$1\ \text{amu} = 931.5\ \text{MeV}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. নিউক্লিয়ার চেইন বিক্রিয়া কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">যে স্বয়ংক্রিয় ও ধারাবাহিক নিউক্লিয় ফিশন বিক্রিয়ায় একটি ভারী নিউক্লিয়াসের বিভাজন থেকে নির্গত নিউট্রনগুলো পুনরায় নতুন নতুন ভারী নিউক্লিয়াসকে আঘাত করে বিভাজিত করে এবং এভাবে বিক্রিয়াটি ক্রমাগত চলতে থাকে, তাকে নিউক্লিয়ার চেইন বিক্রিয়া বা শৃঙ্খল বিক্রিয়া (Nuclear Chain Reaction) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ক্ষয় ধ্রুবক ও অর্ধায়ুর মধ্যে সম্পর্কটি প্রতিষ্ঠা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">মনে করি, প্রাথমিক অবস্থায় ($t = 0$ সময়ে) কোনো তেজস্ক্রিয় পদার্থে অক্ষত পরমাণুর সংখ্যা $N_0$ এবং $t$ সময় পর অবশিষ্ট অক্ষত পরমাণুর সংখ্যা $N$। তেজস্ক্রিয় ক্ষয়ের সূচকীয় সূত্রানুসারে আমরা জানি:</div>
+        <div class="pt-step">$N = N_0 e^{-\lambda t} \quad [\text{যেখানে } \lambda \text{ হলো ক্ষয় ধ্রুবক}]$</div>
+        <div class="pt-step-explain">অর্ধায়ুর ($T_{1/2}$) সংজ্ঞানুসারে, $t = T_{1/2}$ সময়ে অবশিষ্ট পরমাণুর সংখ্যা প্রাথমিক পরমাণুর অর্ধেক হয়, অর্থাৎ $N = \frac{N_0}{2}$। সমীকরণে মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\frac{N_0}{2} = N_0 e^{-\lambda T_{1/2}} \quad [N = \frac{N_0}{2} \text{ এবং } t = T_{1/2} \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{2} = e^{-\lambda T_{1/2}} \quad [\text{উভয় পক্ষ হতে } N_0 \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow e^{\lambda T_{1/2}} = 2 \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষে স্বাভাবিক লগারিদম ($\ln$) নিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \ln\left( e^{\lambda T_{1/2}} \right) = \ln(2)$</div>
+        <div class="pt-step">$\Rightarrow \lambda T_{1/2} = 0.693 \quad [\ln(e^x) = x \text{ এবং } \ln(2) \approx 0.69315 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow T_{1/2} = \frac{0.693}{\lambda} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এটিই ক্ষয় ধ্রুবক ($\lambda$) ও অর্ধায়ুর ($T_{1/2}$) মধ্যকার নির্ণেয় সম্পর্ক (এরা পরস্পর ব্যস্তানুপাতিক)।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. কত দিন পর উক্ত তেজস্ক্রিয় মৌলটির $75\%$ ক্ষয়প্রাপ্ত হবে? নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="165" viewBox="0 0 280 165" xmlns="http://www.w3.org/2000/svg">
+                <!-- অক্ষদ্বয় -->
+                <line x1="35" y1="135" x2="260" y2="135" stroke="#475569" stroke-width="1.5"/>
+                <line x1="35" y1="15" x2="35" y2="135" stroke="#475569" stroke-width="1.5"/>
+                
+                <!-- সূচকীয় ক্ষয় বক্ররেখা -->
+                <path d="M 35 25 Q 75 85 115 80 T 195 107.5 T 255 125" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+                
+                <!-- 1ম অর্ধায়ু বিন্দু (50%) -->
+                <circle cx="115" cy="80" r="3.5" fill="#dc2626"/>
+                <line x1="35" y1="80" x2="115" y2="80" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"/>
+                <line x1="115" y1="80" x2="115" y2="135" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"/>
+                <text x="12" y="83" font-family="sans-serif" font-size="10" font-weight="bold" fill="#334155">50%</text>
+                <text x="98" y="148" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e3a8a">T½=15d</text>
+
+                <!-- ২য় অর্ধায়ু বিন্দু (25% অবশিষ্ট / 75% ক্ষয়) -->
+                <circle cx="195" cy="107.5" r="3.5" fill="#0f766e"/>
+                <line x1="35" y1="107.5" x2="195" y2="107.5" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"/>
+                <line x1="195" y1="107.5" x2="195" y2="135" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"/>
+                <text x="12" y="110" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">25%</text>
+                <text x="175" y="148" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">2T½=30d</text>
+                <text x="8" y="28" font-family="sans-serif" font-size="10" font-weight="bold" fill="#334155">100%</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: অর্ধায়ু অনুযায়ী তেজস্ক্রিয় ক্ষয় ও $75\%$ ক্ষয়প্রাপ্ত হওয়ার সময়</div>
+        </div>
+
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মৌলটির অর্ধায়ু, } T_{1/2} = 15\ \text{দিন}$</div>
+        <div class="pt-step">$\text{মৌলটির প্রাথমিক ভর, } m_0 = 10\ \text{g}$</div>
+        <div class="pt-step">$\text{ক্ষয়প্রাপ্ত অংশ} = 75\%$</div>
+        <div class="pt-step">$\text{সুতরাং, অবশিষ্ট অংশ, } m = 100\% - 75\% = 25\% \text{ of } m_0 = \frac{25}{100} \cdot m_0 = \frac{m_0}{4}$</div>
+        <div class="pt-step">$\text{নির্ণেয় সময়, } t = ?$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: ক্ষয় ধ্রুবক ($\lambda$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\lambda = \frac{0.693}{T_{1/2}} = \frac{0.693}{15}\ \text{দিন}^{-1} = 0.0462\ \text{দিন}^{-1} \quad [\text{মান বসিয়ে ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: প্রয়োজনীয় সময় ($t$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">তেজস্ক্রিয় ক্ষয়ের সূত্র হতে পাই:</div>
+        <div class="pt-step">$m = m_0 e^{-\lambda t}$</div>
+        <div class="pt-step">$\Rightarrow \frac{m_0}{4} = m_0 e^{-\lambda t} \quad [m = \frac{m_0}{4} \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{4} = e^{-\lambda t} \quad [\text{উভয় পক্ষ হতে } m_0 \text{ বাদ দিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow e^{\lambda t} = 4 \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষে স্বাভাবিক লগারিদম ($\ln$) নিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \lambda t = \ln(4)$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{\ln(4)}{\lambda} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{1.38629}{0.0462} \quad [\ln(4) \approx 1.38629 \text{ এবং } \lambda = 0.0462 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t \approx 30.0063\ \text{দিন} \approx 30\ \text{দিন} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain"><em>(বিকল্প সহজ ধারণা: $1$ অর্ধায়ুতে $50\%$ ক্ষয় হয় এবং $2$ অর্ধায়ুতে অবশিষ্ট $50\%$-এর অর্ধেক অর্থাৎ মোট $75\%$ ক্ষয় হয়। তাই $t = 2 \times 15 = 30\ \text{দিন}$।)</em></div>
+        <div class="pt-step-explain">অতএব, $30\ \text{দিন}$ পর উক্ত তেজস্ক্রিয় মৌলটির $75\%$ ক্ষয়প্রাপ্ত হবে।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. হিলিয়াম নিউক্লিয়াসটির ভর ত্রুটি ও নিউক্লিয়ন প্রতি বন্ধন শক্তি নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">হিলিয়াম নিউক্লিয়াসের ($^4_2\text{He}$) গঠনে দেখা যায়:</div>
+        <div class="pt-step">$\text{প্রোটন সংখ্যা, } Z = 2$</div>
+        <div class="pt-step">$\text{ভর সংখ্যা, } A = 4$</div>
+        <div class="pt-step">$\text{নিউট্রন সংখ্যা, } N = A - Z = 4 - 2 = 2 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\text{একটি প্রোটনের ভর, } m_p = 1.00728\ \text{amu}$</div>
+        <div class="pt-step">$\text{একটি নিউট্রনের ভর, } m_n = 1.00867\ \text{amu}$</div>
+        <div class="pt-step">$\text{হিলিয়াম নিউক্লিয়াসের প্রকৃত ভর, } M = 4.0015\ \text{amu}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: ভর ত্রুটি ($\Delta m$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, ভর ত্রুটি হলো নিউক্লিয়াসের গঠনকারী উপাদানগুলোর মোট ভর এবং নিউক্লিয়াসের প্রকৃত ভরের পার্থক্য। অর্থাৎ:</div>
+        <div class="pt-step">$\Delta m = \left( Z \cdot m_p + N \cdot m_n \right) - M$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 2 \cdot 1.00728 + 2 \cdot 1.00867 \right) - 4.0015 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 2.01456 + 2.01734 \right) - 4.0015 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 4.03190 - 4.0015 \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 0.0304\ \text{amu} \quad [\text{বিয়োগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: মোট বন্ধন শক্তি ($B.E.$) ও নিউক্লিয়ন প্রতি বন্ধন শক্তি নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু $1\ \text{amu} = 931.5\ \text{MeV}$, তাই মোট বন্ধন শক্তি:</div>
+        <div class="pt-step">$B.E. = \Delta m \cdot 931.5\ \text{MeV}$</div>
+        <div class="pt-step">$\Rightarrow B.E. = 0.0304 \cdot 931.5\ \text{MeV} = 28.3176\ \text{MeV} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">এখন, হিলিয়াম নিউক্লিয়াসে মোট নিউক্লিয়ন সংখ্যা (ভর সংখ্যা) $A = 4$। সুতরাং নিউক্লিয়ন প্রতি বন্ধন শক্তি:</div>
+        <div class="pt-step">$\text{নিউক্লিয়ন প্রতি বন্ধন শক্তি} = \frac{B.E.}{A} = \frac{28.3176}{4}\ \text{MeV} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{নিউক্লিয়ন প্রতি বন্ধন শক্তি} = 7.0794\ \text{MeV} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, হিলিয়াম নিউক্লিয়াসটির ভর ত্রুটি $0.0304\ \text{amu}$ এবং নিউক্লিয়ন প্রতি বন্ধন শক্তি $7.0794\ \text{MeV}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> রেডন গ্যাসের অর্ধায়ু $3.82\ \text{দিন}$। কোনো একটি আবদ্ধ পাত্রে প্রাথমিক অবস্থায় $20\ \text{mg}$ রেডন গ্যাস রাখা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তেজস্ক্রিয় ক্ষয় ধ্রুবক কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থের একটি পরমাণুর একক সময়ে ভাঙন বা ক্ষয় হওয়ার সম্ভাব্যতাকে ওই তেজস্ক্রিয় পদার্থের ক্ষয় ধ্রুবক বা অবক্ষয় ধ্রুবক (Radioactive Decay Constant) বলে। একে $\lambda$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. তেজস্ক্রিয়তা একটি স্বতঃস্ফূর্ত ও নিউক্লিয় ঘটনা—ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">১. <strong>স্বতঃস্ফূর্ত ঘটনা:</strong> তেজস্ক্রিয় মৌলের পরমাণুর ভাঙন কোনো বাহ্যিক প্রভাবক যেমন—তাপ, চাপ, তড়িৎ ক্ষেত্র, চৌম্বক ক্ষেত্র বা কোনো রাসায়নিক বিক্রিয়ার ওপর নির্ভর করে না। এটি সম্পূর্ণ নিজস্ব অভ্যন্তরীণ অস্থিতিশীলতার কারণে অবিরাম ও স্বতঃস্ফূর্তভাবে ঘটে চলে।</div>
+        <div class="pt-step-explain">২. <strong>নিউক্লিয় ঘটনা:</strong> রাসায়নিক বিক্রিয়ায় পরমাণুর সর্ববহিঃস্থ কক্ষপথের ইলেকট্রন অংশগ্রহণ করে, কিন্তু তেজস্ক্রিয় বিকিরণ ($\alpha, \beta, \gamma$ রশ্মি নিঃসরণ) ঘটে সরাসরি পরমাণুর কেন্দ্রস্থিত নিউক্লিয়াসের প্রোটন ও নিউট্রনের পুনর্বিন্যাস বা ভাঙনের ফলে। তাই তেজস্ক্রিয়তা একটি সম্পূর্ণ নিউক্লিয় ঘটনা।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. রেডন গ্যাসের ক্ষয় ধ্রুবক নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{রেডন গ্যাসের অর্ধায়ু, } T_{1/2} = 3.82\ \text{দিন}$</div>
+        <div class="pt-step">$\text{ক্ষয় ধ্রুবক, } \lambda = ?$</div>
+
+        <div class="pt-step-explain">আমরা জানি, ক্ষয় ধ্রুবক ও অর্ধায়ুর মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$\lambda = \frac{0.693}{T_{1/2}}$</div>
+        <div class="pt-step-explain">মান বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \lambda = \frac{0.693}{3.82}\ \text{দিন}^{-1} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \lambda \approx 0.1814\ \text{দিন}^{-1} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">সেকেন্ড এককে প্রকাশ করতে চাইলে ($1\ \text{দিন} = 86400\ \text{s}$):</div>
+        <div class="pt-step">$\Rightarrow \lambda = \frac{0.1814}{86400}\ \text{s}^{-1} \approx 2.0997 \times 10^{-6}\ \text{s}^{-1} \quad [\text{সেকেন্ডে রূপান্তর করে}]$</div>
+        <div class="pt-step-explain">অতএব, রেডন গ্যাসের ক্ষয় ধ্রুবক $0.1814\ \text{দিন}^{-1}$ (বা $2.0997 \times 10^{-6}\ \text{s}^{-1}$)।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. কত দিন পর উক্ত পাত্রে রেডন গ্যাসের পরিমাণ হ্রাস পেয়ে $2.5\ \text{mg}$-এ দাঁড়াবে? গাণিতিক বিশ্লেষণের মাধ্যমে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{রেডন গ্যাসের প্রাথমিক ভর, } m_0 = 20\ \text{mg}$</div>
+        <div class="pt-step">$\text{অবশিষ্ট রেডন গ্যাসের ভর, } m = 2.5\ \text{mg}$</div>
+        <div class="pt-step">$\text{ক্ষয় ধ্রুবক, } \lambda = 0.1814\ \text{দিন}^{-1} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step">$\text{প্রয়োজনীয় সময়, } t = ?$</div>
+
+        <div class="pt-step-explain">তেজস্ক্রিয় ক্ষয়ের সূত্রানুসারে আমরা জানি:</div>
+        <div class="pt-step">$m = m_0 e^{-\lambda t}$</div>
+        <div class="pt-step">$\Rightarrow \frac{m}{m_0} = e^{-\lambda t} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow e^{\lambda t} = \frac{m_0}{m} \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow e^{\lambda t} = \frac{20}{2.5} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow e^{\lambda t} = 8 \quad [20 \text{ কে } 2.5 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষে স্বাভাবিক লগারিদম ($\ln$) নিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \lambda t = \ln(8)$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{\ln(8)}{\lambda} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow t = \frac{2.07944}{0.1814} \quad [\ln(8) \approx 2.07944 \text{ এবং } \lambda = 0.1814 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow t \approx 11.4633\ \text{দিন} \approx 11.46\ \text{দিন} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain"><em>(বিকল্প যাচাই: $8 = 2^3$, অর্থাৎ ৩টি অর্ধায়ু পার হবে; $t = 3 \times 3.82 = 11.46\ \text{দিন}$।)</em></div>
+        <div class="pt-step-explain">অতএব, $11.46\ \text{দিন}$ পর উক্ত পাত্রে রেডন গ্যাসের পরিমাণ হ্রাস পেয়ে $2.5\ \text{mg}$-এ দাঁড়াবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> একটি তেজস্ক্রিয় মৌলের ক্ষয় ধ্রুবক $0.015\ \text{year}^{-1}$। প্রাথমিক অবস্থায় মৌলটির পরমাণু সংখ্যা $6 \times 10^{20}$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. গড় আয়ু কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থের সবগুলো পরমাণুর মোট আয়ুকে প্রাথমিক পরমাণু সংখ্যা দ্বারা ভাগ করলে যে গড় সময় পাওয়া যায়, তাকে ওই তেজস্ক্রিয় পদার্থের গড় আয়ু (Mean Life বা Average Life) বলে। একে $\tau$ দ্বারা প্রকাশ করা হয় এবং $\tau = \frac{1}{\lambda}$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. কোনো তেজস্ক্রিয় পদার্থ সম্পূর্ণরূপে ক্ষয় হতে অসীম সময়ের প্রয়োজন হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">তেজস্ক্রিয় ক্ষয়ের সূচকীয় সূত্রানুসারে, $t$ সময় পর অবশিষ্ট অক্ষত পরমাণুর সংখ্যা হলো $N = N_0 e^{-\lambda t}$।</div>
+        <div class="pt-step-explain">কোনো তেজস্ক্রিয় পদার্থ সম্পূর্ণরূপে ক্ষয় হওয়ার অর্থ হলো অবশিষ্ট পরমাণুর সংখ্যা শূন্য হওয়া, অর্থাৎ $N = 0$। সমীকরণে $N = 0$ বসালে পাই: $0 = N_0 e^{-\lambda t} \Rightarrow e^{-\lambda t} = 0 \Rightarrow \frac{1}{e^{\lambda t}} = 0$। যেহেতু $N_0 \neq 0$ এবং $\lambda \neq 0$, তাই কেবলমাত্র $t = \infty$ (অসীম) হলেই $e^{\lambda t} = \infty$ এবং $\frac{1}{\infty} = 0$ হওয়া সম্ভব। অর্থাৎ প্রতিটি অর্ধায়ুতে অবশিষ্ট পরমাণুর কেবল অর্ধেক ক্ষয় হতে থাকে বলে এটি কখনোই সসীম সময়ে সম্পূর্ণ নিঃশেষ হয় না, বরং অসীম সময়ের প্রয়োজন হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. মৌলটির অর্ধায়ু ও গড় আয়ু নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{ক্ষয় ধ্রুবক, } \lambda = 0.015\ \text{year}^{-1}$</div>
+        <div class="pt-step">$\text{অর্ধায়ু, } T_{1/2} = ? \quad \text{এবং} \quad \text{গড় আয়ু, } \tau = ?$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: অর্ধায়ু ($T_{1/2}$) নির্ণয়:</strong></div>
+        <div class="pt-step">$T_{1/2} = \frac{0.693}{\lambda}$</div>
+        <div class="pt-step">$\Rightarrow T_{1/2} = \frac{0.693}{0.015}\ \text{year} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow T_{1/2} = 46.2\ \text{year} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: গড় আয়ু ($\tau$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, গড় আয়ু হলো ক্ষয় ধ্রুবকের বিপরীত রাশি:</div>
+        <div class="pt-step">$\tau = \frac{1}{\lambda}$</div>
+        <div class="pt-step">$\Rightarrow \tau = \frac{1}{0.015}\ \text{year} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \tau \approx 66.6667\ \text{year} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, মৌলটির অর্ধায়ু $46.2\ \text{বছর}$ এবং গড় আয়ু $66.6667\ \text{বছর}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $100\ \text{বছর}$ পর মৌলটির কত শতাংশ অবশিষ্ট থাকবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{ক্ষয় ধ্রুবক, } \lambda = 0.015\ \text{year}^{-1}$</div>
+        <div class="pt-step">$\text{অতিক্রান্ত সময়, } t = 100\ \text{year}$</div>
+        <div class="pt-step">$\text{প্রাথমিক পরমাণু সংখ্যা, } N_0 = 6 \times 10^{20}$</div>
+
+        <div class="pt-step-explain">তেজস্ক্রিয় ক্ষয়ের সূত্রানুসারে:</div>
+        <div class="pt-step">$N = N_0 e^{-\lambda t}$</div>
+        <div class="pt-step">$\Rightarrow \frac{N}{N_0} = e^{-\lambda t} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{N}{N_0} = e^{-\left( 0.015 \cdot 100 \right)} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{N}{N_0} = e^{-1.5} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{N}{N_0} = \frac{1}{e^{1.5}} \quad [\text{ঋণাত্মক সূচককে ধনাত্মক করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{N}{N_0} \approx \frac{1}{4.48169} \approx 0.22313 \quad [e^{1.5} \approx 4.48169 \text{ বসিয়ে ও ভাগ করে}]$</div>
+
+        <div class="pt-step-explain">শতকরা হারে অবশিষ্ট অংশ নির্ণয় করতে $100\%$ দ্বারা গুণ করে পাই:</div>
+        <div class="pt-step">$\text{অবশিষ্ট অংশের শতকরা হার} = \left( \frac{N}{N_0} \right) \cdot 100\%$</div>
+        <div class="pt-step">$\Rightarrow \text{অবশিষ্ট অংশের শতকরা হার} = 0.22313 \cdot 100\% = 22.313\% \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, $100\ \text{বছর}$ পর মৌলটির $22.313\%$ অবশিষ্ট থাকবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> অক্সিজেন নিউক্লিয়াসের ($^{16}_8\text{O}$) প্রকৃত ভর $15.9949\ \text{amu}$। একটি প্রোটনের ভর $1.00728\ \text{amu}$ এবং একটি নিউট্রনের ভর $1.00867\ \text{amu}$। [$1\ \text{amu} = 931.5\ \text{MeV}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. ভর ত্রুটি কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো স্থায়ী নিউক্লিয়াসের গঠনকারী মুক্ত নিউক্লিয়নগুলোর (প্রোটন ও নিউট্রন) মোট ভর এবং ওই নিউক্লিয়াসের প্রকৃত ভরের মধ্যকার পার্থক্যকে ভর ত্রুটি (Mass Defect) বলে। একে $\Delta m$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. নিউক্লিয়াসের বন্ধন শক্তি বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">নিউক্লিয়াসের ভেতরে ধনাত্মক চার্জযুক্ত প্রোটনগুলোর মধ্যে তীব্র কুলম্ব বিকর্ষণ বল থাকা সত্ত্বেও সবল নিউক্লিয় বলের প্রভাবে নিউক্লিয়নগুলো একত্রে আবদ্ধ থাকে। </div>
+        <div class="pt-step-explain">একটি নিউক্লিয়াসকে ভেঙে এর উপাদান নিউক্লিয়নগুলোকে (প্রোটন ও নিউট্রন) পরস্পর থেকে সম্পূর্ণ বিচ্ছিন্ন বা অসীম দূরত্বে সরিয়ে নিতে বাইরে থেকে যে ন্যূনতম শক্তির প্রয়োজন হয় (অথবা মুক্ত নিউক্লিয়নগুলো একত্রিত হয়ে নিউক্লিয়াস গঠনের সময় যে পরিমাণ শক্তি নির্গত হয়), তাকে ওই নিউক্লিয়াসের বন্ধন শক্তি (Binding Energy) বলে। ভর ত্রুটির সমতুল্য শক্তিই হলো বন্ধন শক্তি ($B.E. = \Delta m \cdot c^2$)।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. অক্সিজেন নিউক্লিয়াসটির ভর ত্রুটি নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-diagram-box">
+            <svg width="280" height="150" viewBox="0 0 280 150" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrBind" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+                    </marker>
+                </defs>
+                <!-- মুক্ত নিউক্লিয়ন (8p + 8n) -->
+                <circle cx="45" cy="50" r="7" fill="#dc2626"/>
+                <circle cx="65" cy="45" r="7" fill="#1e3a8a"/>
+                <circle cx="55" cy="70" r="7" fill="#1e3a8a"/>
+                <circle cx="75" cy="68" r="7" fill="#dc2626"/>
+                <circle cx="42" cy="88" r="7" fill="#1e3a8a"/>
+                <circle cx="68" cy="90" r="7" fill="#dc2626"/>
+                <text x="32" y="116" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#334155">8p + 8n (মুক্ত)</text>
+                <text x="24" y="130" font-family="sans-serif" font-size="10" fill="#64748b">মোট ভর = 16.1276 amu</text>
+
+                <!-- তিরচিহ্ন -->
+                <line x1="95" y1="70" x2="155" y2="70" stroke="#0f766e" stroke-width="2" marker-end="url(#arrBind)"/>
+                <text x="102" y="60" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0f766e">- Δm (শক্তি)</text>
+
+                <!-- আবদ্ধ অক্সিজেন নিউক্লিয়াস -->
+                <circle cx="205" cy="70" r="24" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+                <text x="190" y="74" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">¹⁶₈O</text>
+                <text x="165" y="116" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e3a8a">আবদ্ধ নিউক্লিয়াস</text>
+                <text x="160" y="130" font-family="sans-serif" font-size="10" fill="#64748b">প্রকৃত ভর = 15.9949 amu</text>
+            </svg>
+            <div class="diagram-caption">চিত্র: $^{16}_8\text{O}$ নিউক্লিয়াস গঠনে ভর ত্রুটি ($\Delta m$) ও বন্ধন শক্তি</div>
+        </div>
+
+        <div class="pt-step-explain">অক্সিজেন নিউক্লিয়াসের ($^{16}_8\text{O}$) ক্ষেত্রে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রোটন সংখ্যা, } Z = 8$</div>
+        <div class="pt-step">$\text{ভর সংখ্যা, } A = 16$</div>
+        <div class="pt-step">$\text{নিউট্রন সংখ্যা, } N = A - Z = 16 - 8 = 8 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\text{একটি প্রোটনের ভর, } m_p = 1.00728\ \text{amu}$</div>
+        <div class="pt-step">$\text{একটি নিউট্রনের ভর, } m_n = 1.00867\ \text{amu}$</div>
+        <div class="pt-step">$\text{অক্সিজেন নিউক্লিয়াসের প্রকৃত ভর, } M = 15.9949\ \text{amu}$</div>
+
+        <div class="pt-step-explain">ভর ত্রুটির সূত্রানুসারে পাই:</div>
+        <div class="pt-step">$\Delta m = \left( Z \cdot m_p + N \cdot m_n \right) - M$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 8 \cdot 1.00728 + 8 \cdot 1.00867 \right) - 15.9949 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 8.05824 + 8.06936 \right) - 15.9949 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 16.12760 - 15.9949 \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 0.1327\ \text{amu} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, অক্সিজেন নিউক্লিয়াসটির ভর ত্রুটি $0.1327\ \text{amu}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. অক্সিজেন নিউক্লিয়াসটির মোট বন্ধন শক্তি এবং নিউক্লিয়ন প্রতি বন্ধন শক্তি নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">এখানে ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{ভর ত্রুটি, } \Delta m = 0.1327\ \text{amu}$</div>
+        <div class="pt-step">$\text{মোট নিউক্লিয়ন সংখ্যা (ভর সংখ্যা), } A = 16$</div>
+        <div class="pt-step">$\text{একক রূপান্তর, } 1\ \text{amu} = 931.5\ \text{MeV}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: মোট বন্ধন শক্তি ($B.E.$) নির্ণয়:</strong></div>
+        <div class="pt-step">$B.E. = \Delta m \cdot 931.5\ \text{MeV}$</div>
+        <div class="pt-step">$\Rightarrow B.E. = 0.1327 \cdot 931.5\ \text{MeV} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow B.E. = 123.61005\ \text{MeV} \approx 123.6101\ \text{MeV} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: নিউক্লিয়ন প্রতি বন্ধন শক্তি নির্ণয়:</strong></div>
+        <div class="pt-step">$\text{নিউক্লিয়ন প্রতি বন্ধন শক্তি} = \frac{B.E.}{A}$</div>
+        <div class="pt-step">$\Rightarrow \text{নিউক্লিয়ন প্রতি বন্ধন শক্তি} = \frac{123.61005}{16}\ \text{MeV} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{নিউক্লিয়ন প্রতি বন্ধন শক্তি} \approx 7.7256\ \text{MeV} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, অক্সিজেন নিউক্লিয়াসটির মোট বন্ধন শক্তি $123.6101\ \text{MeV}$ এবং নিউক্লিয়ন প্রতি বন্ধন শক্তি $7.7256\ \text{MeV}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> ইউরেনিয়াম নিউক্লিয়াসের ($^{235}_{92}\text{U}$) প্রকৃত ভর $235.0439\ \text{amu}$। একটি প্রোটন ও একটি নিউট্রনের ভর যথাক্রমে $1.0073\ \text{amu}$ ও $1.0087\ \text{amu}$। হিলিয়াম নিউক্লিয়াসের ($^4_2\text{He}$) নিউক্লিয়ন প্রতি বন্ধন শক্তি $7.07\ \text{MeV}$। [$1\ \text{amu} = 931.5\ \text{MeV}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. নিউক্লিয় ফিশন কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">যে নিউক্লিয় বিক্রিয়ায় একটি ভারী পরমাণুর নিউক্লিয়াসকে (যেমন—ইউরেনিয়াম-$235$) উপযুক্ত গতিসম্পন্ন নিউট্রন দ্বারা আঘাত করলে সেটি ভেঙে প্রায় সমান ভরের দুটি হালকা নিউক্লিয়াসে বিভক্ত হয় এবং সেই সাথে কয়েকটি নতুন নিউট্রন ও বিপুল পরিমাণ শক্তি নির্গত হয়, তাকে নিউক্লিয় ফিশন (Nuclear Fission) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. ভারী নিউক্লিয়াসের তুলনায় মাঝারি ভরের নিউক্লিয়াসগুলো অধিক স্থায়ী হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">কোনো নিউক্লিয়াসের স্থায়িত্ব নির্ধারিত হয় তার <strong>নিউক্লিয়ন প্রতি বন্ধন শক্তির (Binding Energy per Nucleon)</strong> ওপর, মোট বন্ধন শক্তির ওপর নয়।</div>
+        <div class="pt-step-explain">মাঝারি ভরের নিউক্লিয়াসগুলোর (যেমন—লোহা $^{56}_{26}\text{Fe}$, ক্রোমিয়াম ইত্যাদি যাদের ভর সংখ্যা $A \approx 50$ থেকে $80$-এর মধ্যে) নিউক্লিয়ন প্রতি বন্ধন শক্তির মান সর্বাধিক (প্রায় $8.5\ \text{MeV}$ থেকে $8.8\ \text{MeV}$)। অপরদিকে, অত্যন্ত ভারী নিউক্লিয়াসগুলোর (যেমন—ইউরেনিয়াম $^{235}_{92}\text{U}$) আকার বড় হওয়ায় প্রোটনগুলোর মধ্যে কুলম্ব বিকর্ষণ বল বৃদ্ধি পায়, ফলে এদের নিউক্লিয়ন প্রতি বন্ধন শক্তি কমে গিয়ে প্রায় $7.6\ \text{MeV}$-এ নেমে আসে। তাই ভারী নিউক্লিয়াসের তুলনায় মাঝারি ভরের নিউক্লিয়াসগুলো অধিক স্থায়ী হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. $^{235}_{92}\text{U}$ নিউক্লিয়াসটির মোট বন্ধন শক্তি $\text{MeV}$ এককে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">ইউরেনিয়াম নিউক্লিয়াসের ($^{235}_{92}\text{U}$) ক্ষেত্রে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রোটন সংখ্যা, } Z = 92$</div>
+        <div class="pt-step">$\text{ভর সংখ্যা, } A = 235$</div>
+        <div class="pt-step">$\text{নিউট্রন সংখ্যা, } N = A - Z = 235 - 92 = 143 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\text{একটি প্রোটনের ভর, } m_p = 1.0073\ \text{amu}$</div>
+        <div class="pt-step">$\text{একটি নিউট্রনের ভর, } m_n = 1.0087\ \text{amu}$</div>
+        <div class="pt-step">$\text{ইউরেনিয়াম নিউক্লিয়াসের প্রকৃত ভর, } M = 235.0439\ \text{amu}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: ইউরেনিয়াম নিউক্লিয়াসের ভর ত্রুটি ($\Delta m$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\Delta m = \left( Z \cdot m_p + N \cdot m_n \right) - M$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 92 \cdot 1.0073 + 143 \cdot 1.0087 \right) - 235.0439 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = \left( 92.6716 + 144.2441 \right) - 235.0439 \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 236.9157 - 235.0439 \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta m = 1.8718\ \text{amu} \quad [\text{বিয়োগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: মোট বন্ধন শক্তি ($B.E.$) নির্ণয়:</strong></div>
+        <div class="pt-step">$B.E. = \Delta m \cdot 931.5\ \text{MeV}$</div>
+        <div class="pt-step">$\Rightarrow B.E. = 1.8718 \cdot 931.5\ \text{MeV} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow B.E. = 1743.5817\ \text{MeV} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, $^{235}_{92}\text{U}$ নিউক্লিয়াসটির মোট বন্ধন শক্তি $1743.5817\ \text{MeV}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $^{235}_{92}\text{U}$ এবং $^4_2\text{He}$ নিউক্লিয়াস দুটির মধ্যে কোনটি অধিক স্থায়ী? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">আমরা জানি, কোনো নিউক্লিয়াসের স্থায়িত্ব নির্ভর করে তার <strong>নিউক্লিয়ন প্রতি বন্ধন শক্তির</strong> ওপর। যে নিউক্লিয়াসের নিউক্লিয়ন প্রতি বন্ধন শক্তি যত বেশি, সেই নিউক্লিয়াসটি তত বেশি স্থায়ী।</div>
+
+        <div class="pt-step-explain"><strong>১. $^{235}_{92}\text{U}$ নিউক্লিয়াসের নিউক্লিয়ন প্রতি বন্ধন শক্তি নির্ণয়:</strong></div>
+        <div class="pt-step-explain">‘গ’ হতে প্রাপ্ত মোট বন্ধন শক্তি $B.E. = 1743.5817\ \text{MeV}$ এবং মোট নিউক্লিয়ন সংখ্যা $A = 235$। সুতরাং:</div>
+        <div class="pt-step">$\text{নিউক্লিয়ন প্রতি বন্ধন শক্তি } \left( ^{235}_{92}\text{U} \right) = \frac{1743.5817}{235}\ \text{MeV} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \text{নিউক্লিয়ন প্রতি বন্ধন শক্তি } \left( ^{235}_{92}\text{U} \right) \approx 7.4195\ \text{MeV} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২. $^4_2\text{He}$ নিউক্লিয়াসের নিউক্লিয়ন প্রতি বন্ধন শক্তি (উদ্দীপক হতে):</strong></div>
+        <div class="pt-step">$\text{নিউক্লিয়ন প্রতি বন্ধন শক্তি } \left( ^4_2\text{He} \right) = 7.07\ \text{MeV}$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$7.4195\ \text{MeV} > 7.07\ \text{MeV}$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যেহেতু $^{235}_{92}\text{U}$ নিউক্লিয়াসটির নিউক্লিয়ন প্রতি বন্ধন শক্তি ($7.4195\ \text{MeV}$), $^4_2\text{He}$ নিউক্লিয়াসের নিউক্লিয়ন প্রতি বন্ধন শক্তি ($7.07\ \text{MeV}$) অপেক্ষা বেশি, তাই নিউক্লিয়াস দুটির মধ্যে <strong>$^{235}_{92}\text{U}$ নিউক্লিয়াসটি অধিক স্থায়ী</strong>।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

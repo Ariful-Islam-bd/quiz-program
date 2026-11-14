@@ -1,0 +1,705 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter2_electrostatics_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ২: স্থির তড়িৎ (সৃজনশীল প্রশ্ন ও সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ২: স্থির তড়িৎ — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> বায়ু মাধ্যমে $ABC$ একটি সমবাহু ত্রিভুজ যার প্রতিটি বাহুর দৈর্ঘ্য $0.2\ \text{m}$। ত্রিভুজটির $A$ ও $B$ বিন্দুতে যথাক্রমে $+4 \times 10^{-9}\ \text{C}$ এবং $-4 \times 10^{-9}\ \text{C}$ চার্জ স্থাপন করা হলো। অপরদিকে, $2\ \mu\text{F}$ ও $4\ \mu\text{F}$ ধারকত্বের দুটি ধারককে শ্রেণিতে যুক্ত করে $12\ \text{V}$ ব্যাটারির সাথে সংযুক্ত করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তড়িৎ দ্বিমেরু কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">দুটি সমপরিমাণ কিন্তু বিপরীতধর্মী বিন্দু চার্জ খুব ক্ষুদ্র দূরত্বে অবস্থান করলে যে তড়িৎ ব্যবস্থা গঠিত হয়, তাকে তড়িৎ দ্বিমেরু (Electric Dipole) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. বিন্দু চার্জ বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">কোনো চার্জিত বস্তুর আকার যদি এর পারিপার্শ্বিক দূরত্বের তুলনায় অত্যন্ত নগণ্য হয়, তবে ওই চার্জকে বিন্দু চার্জ (Point Charge) বলে।</div>
+        <div class="pt-step-explain">ব্যাখ্যা: কুলম্বের সূত্র শুধুমাত্র বিন্দু চার্জের ক্ষেত্রে প্রযোজ্য। বাস্তবে কোনো চার্জই জ্যামিতিক বিন্দুর মতো শূন্য আয়তনের নয়। কিন্তু দুটি চার্জিত গোলকের ব্যাসার্ধ যদি তাদের মধ্যবর্তী দূরত্বের তুলনায় খুবই ছোট হয়, তবে তাদের চার্জকে একটি নির্দিষ্ট বিন্দুতে কেন্দ্রীভূত বলে ধরে নেওয়া হয়। যেমন— $1\ \text{mm}$ ব্যাসার্ধের দুটি চার্জিত গোলককে $10\ \text{m}$ দূরে রাখলে এদেরকে বিন্দু চার্জ হিসেবে গণ্য করা হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. উদ্দীপকের $C$ বিন্দুতে লব্ধি তড়িৎ প্রাবল্য নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{সমবাহু ত্রিভুজের প্রতিটি বাহুর দৈর্ঘ্য, } r = AB = BC = AC = 0.2\ \text{m}$</div>
+        <div class="pt-step">$A \text{ বিন্দুতে স্থাপিত চার্জ, } q_1 = +4 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$B \text{ বিন্দুতে স্থাপিত চার্জ, } q_2 = -4 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$\text{কুলম্বের ধ্রুবক, } \frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\ \text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: $A$ বিন্দুর চার্জের জন্য $C$ বিন্দুতে তড়িৎ প্রাবল্য ($E_1$) নির্ণয়:</strong></div>
+        <div class="pt-step">$E_1 = \frac{1}{4\pi\varepsilon_0} \cdot \frac{|q_1|}{r^2}$</div>
+        <div class="pt-step">$\Rightarrow E_1 = \left( 9 \times 10^9 \right) \cdot \frac{4 \times 10^{-9}}{\left( 0.2 \right)^2} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_1 = \frac{36}{0.04} \quad [10^9 \text{ ও } 10^{-9} \text{ কাটাকাটি এবং বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_1 = 900\ \text{N}\cdot\text{C}^{-1} \quad [\text{ভাগ করে, দিক } AC \text{ বরাবর বাইরের দিকে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: $B$ বিন্দুর চার্জের জন্য $C$ বিন্দুতে তড়িৎ প্রাবল্য ($E_2$) নির্ণয়:</strong></div>
+        <div class="pt-step">$E_2 = \frac{1}{4\pi\varepsilon_0} \cdot \frac{|q_2|}{r^2}$</div>
+        <div class="pt-step">$\Rightarrow E_2 = \left( 9 \times 10^9 \right) \cdot \frac{4 \times 10^{-9}}{\left( 0.2 \right)^2} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_2 = \frac{36}{0.04} \quad [\text{হিসাব করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_2 = 900\ \text{N}\cdot\text{C}^{-1} \quad [\text{ভাগ করে, দিক } CB \text{ বরাবর } B \text{-এর দিকে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: $E_1$ ও $E_2$-এর মধ্যবর্তী কোণ ($\theta$) এবং লব্ধি প্রাবল্য ($E$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু $ABC$ একটি সমবাহু ত্রিভুজ, তাই এর প্রতিটি অন্তঃস্থ কোণ $60^\circ$। $E_1$ ক্রিয়া করে $AC$-এর বর্ধিতাংশ বরাবর এবং $E_2$ ক্রিয়া করে $CB$ বরাবর। সুতরাং এদের মধ্যবর্তী কোণ:</div>
+        <div class="pt-step">$\theta = 180^\circ - 60^\circ = 120^\circ \quad [\text{সরলকোণ হতে অন্তঃস্থ কোণ বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">ভেক্টর যোগের সামান্তরিক সূত্রানুসারে $C$ বিন্দুতে লব্ধি তড়িৎ প্রাবল্য:</div>
+        <div class="pt-step">$E = \sqrt{E_1^2 + E_2^2 + 2 \cdot E_1 \cdot E_2 \cdot \cos(\theta)}$</div>
+        <div class="pt-step">$\Rightarrow E = \sqrt{\left( 900 \right)^2 + \left( 900 \right)^2 + 2 \cdot 900 \cdot 900 \cdot \cos(120^\circ)} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E = \sqrt{\left( 900 \right)^2 + \left( 900 \right)^2 + 2 \cdot \left( 900 \right)^2 \cdot \left( -\frac{1}{2} \right)} \quad [\cos(120^\circ) = -\frac{1}{2} \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E = \sqrt{\left( 900 \right)^2 + \left( 900 \right)^2 - \left( 900 \right)^2} \quad [2 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow E = \sqrt{\left( 900 \right)^2} = 900\ \text{N}\cdot\text{C}^{-1} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step-explain">অতএব, উদ্দীপকের $C$ বিন্দুতে লব্ধি তড়িৎ প্রাবল্য $900\ \text{N}\cdot\text{C}^{-1}$ (যা $AB$ বাহুর সমান্তরালে $A$ থেকে $B$-এর দিকে ক্রিয়াশীল)।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $C$ বিন্দুতে তড়িৎ বিভব শূন্য হবে কি? এবং ধারক দুটির সমবায়ে সঞ্চিত মোট শক্তির পরিমাণ গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: $C$ বিন্দুতে তড়িৎ বিভব ($V_C$) যাচাই:</strong></div>
+        <div class="pt-step-explain">যেহেতু তড়িৎ বিভব একটি স্কেলার রাশি, তাই $C$ বিন্দুতে মোট বিভব হবে $A$ ও $B$ বিন্দুর চার্জের জন্য সৃষ্ট বিভবের বীজগাণিতিক যোগফল।</div>
+        <div class="pt-step">$V_C = V_A + V_B$</div>
+        <div class="pt-step">$\Rightarrow V_C = \frac{1}{4\pi\varepsilon_0} \cdot \frac{q_1}{r} + \frac{1}{4\pi\varepsilon_0} \cdot \frac{q_2}{r} \quad [\text{বিভবের সূত্র বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_C = \left( 9 \times 10^9 \right) \cdot \frac{+4 \times 10^{-9}}{0.2} + \left( 9 \times 10^9 \right) \cdot \frac{-4 \times 10^{-9}}{0.2} \quad [\text{চিহ্নসহ মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_C = 180 - 180 = 0\ \text{V} \quad [\text{হিসাব ও বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">সুতরাং, হ্যাঁ, $C$ বিন্দুতে তড়িৎ বিভব শূন্য হবে।</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: ধারক দুটির সমবায়ে সঞ্চিত মোট শক্তি ($U$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{১ম ধারকের ধারকত্ব, } C_1 = 2\ \mu\text{F} = 2 \times 10^{-6}\ \text{F} \quad [\text{মাইক্রোফ্যারাডকে ফ্যারাডে নিয়ে}]$</div>
+        <div class="pt-step">$\text{২য় ধারকের ধারকত্ব, } C_2 = 4\ \mu\text{F} = 4 \times 10^{-6}\ \text{F}$</div>
+        <div class="pt-step">$\text{বিভব পার্থক্য, } V = 12\ \text{V}$</div>
+        <div class="pt-step-explain">যেহেতু ধারক দুটি শ্রেণি সমবায়ে যুক্ত, তাই তুল্য ধারকত্ব ($C_s$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$\frac{1}{C_s} = \frac{1}{C_1} + \frac{1}{C_2}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{C_s} = \frac{1}{2} + \frac{1}{4} \quad [\mu\text{F} \text{ এককে মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{C_s} = \frac{2 + 1}{4} = \frac{3}{4} \quad [\text{লসাগু করে}]$</div>
+        <div class="pt-step">$\Rightarrow C_s = \frac{4}{3}\ \mu\text{F} = \frac{4}{3} \times 10^{-6}\ \text{F} \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step-explain">এখন, সমবায়ে সঞ্চিত মোট শক্তি ($U$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$U = \frac{1}{2} \cdot C_s \cdot V^2$</div>
+        <div class="pt-step">$\Rightarrow U = \frac{1}{2} \cdot \left( \frac{4}{3} \times 10^{-6} \right) \cdot \left( 12 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U = \left( \frac{2}{3} \times 10^{-6} \right) \cdot 144 \quad [\text{কাটাকাটি ও বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U = 2 \cdot 48 \times 10^{-6} \quad [144 \text{ কে } 3 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U = 96 \times 10^{-6}\ \text{J} = 9.6 \times 10^{-5}\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ধারক দুটির সমবায়ে সঞ্চিত মোট শক্তির পরিমাণ $9.6 \times 10^{-5}\ \text{J}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> একটি সমান্তরাল পাত ধারকের প্রতিটি পাতের ক্ষেত্রফল $0.04\ \text{m}^2$ এবং পাতদ্বয়ের মধ্যবর্তী দূরত্ব $2\ \text{mm}$। পাতদ্বয়ের মধ্যবর্তী স্থান বায়ু দ্বারা পূর্ণ অবস্থায় ধারকটিকে $100\ \text{V}$ বিভব পার্থক্যে আহিত করা হলো। পরবর্তীতে ব্যাটারি বিচ্ছিন্ন করে পাতদ্বয়ের মাঝে $K = 5$ পরাবৈদ্যুতিক ধ্রুবক বিশিষ্ট একটি মাধ্যম প্রবেশ করানো হলো। [$\varepsilon_0 = 8.854 \times 10^{-12}\ \text{C}^2\cdot\text{N}^{-1}\cdot\text{m}^{-2}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. পরাবৈদ্যুতিক ধ্রুবক কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো নির্দিষ্ট মাধ্যমে দুটি বিন্দু চার্জের মধ্যবর্তী আকর্ষণ বা বিকর্ষণ বলের তুলনায় শূন্য বা বায়ু মাধ্যমে ওই একই দূরত্বে রাখা ওই চার্জদ্বয়ের মধ্যবর্তী বল যত গুণ বেশি হয়, সেই অনুপাতকে ওই মাধ্যমের পরাবৈদ্যুতিক ধ্রুবক (Dielectric Constant) বলে। একে $K$ বা $\varepsilon_r$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. চার্জের কোয়ান্টায়ন বলতে কী বুঝ?</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">প্রকৃতিতে যেকোনো আহিত বস্তুতে মোট চার্জের পরিমাণ ইলেকট্রনের চার্জের ($e = 1.6 \times 10^{-19}\ \text{C}$) অখণ্ড বা পূর্ণ সংখ্যার গুণিতক হয়, ভগ্নাংশ হতে পারে না—চার্জের এই ধর্মকেই চার্জের কোয়ান্টায়ন (Quantization of Charge) বলে।</div>
+        <div class="pt-step-explain">গাণিতিকভাবে, কোনো বস্তুতে মোট চার্জ $Q = \pm ne$, যেখানে $n = 1, 2, 3, \dots$ একটি পূর্ণ সংখ্যা। অর্থাৎ কোনো বস্তুতে $0.5e$ বা $2.3e$ পরিমাণ চার্জ থাকা সম্ভব নয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বায়ু মাধ্যমে ধারকটির ধারকত্ব ও সঞ্চিত চার্জ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রতিটি পাতের ক্ষেত্রফল, } A = 0.04\ \text{m}^2$</div>
+        <div class="pt-step">$\text{পাতদ্বয়ের মধ্যবর্তী দূরত্ব, } d = 2\ \text{mm} = 2 \times 10^{-3}\ \text{m} \quad [\text{মিলিমিটারকে মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{শূন্যস্থানের ভেদনযোগ্যতা, } \varepsilon_0 = 8.854 \times 10^{-12}\ \text{C}^2\cdot\text{N}^{-1}\cdot\text{m}^{-2}$</div>
+        <div class="pt-step">$\text{বিভব পার্থক্য, } V_0 = 100\ \text{V}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: বায়ু মাধ্যমে ধারকত্ব ($C_0$) নির্ণয়:</strong></div>
+        <div class="pt-step">$C_0 = \frac{\varepsilon_0 \cdot A}{d}$</div>
+        <div class="pt-step">$\Rightarrow C_0 = \frac{\left( 8.854 \times 10^{-12} \right) \cdot 0.04}{2 \times 10^{-3}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow C_0 = \frac{3.5416 \times 10^{-13}}{2 \times 10^{-3}} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow C_0 = 1.7708 \times 10^{-10}\ \text{F} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: সঞ্চিত চার্জ ($Q_0$) নির্ণয়:</strong></div>
+        <div class="pt-step">$Q_0 = C_0 \cdot V_0$</div>
+        <div class="pt-step">$\Rightarrow Q_0 = \left( 1.7708 \times 10^{-10} \right) \cdot 100 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow Q_0 = 1.7708 \times 10^{-8}\ \text{C} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বায়ু মাধ্যমে ধারকটির ধারকত্ব $1.7708 \times 10^{-10}\ \text{F}$ এবং সঞ্চিত চার্জ $1.7708 \times 10^{-8}\ \text{C}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. পরাবৈদ্যুতিক মাধ্যম প্রবেশ করানোর ফলে ধারকটির সঞ্চিত শক্তির কীরূপ পরিবর্তন ঘটবে? গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>ধাপ ১: বায়ু মাধ্যমে প্রাথমিক সঞ্চিত শক্তি ($U_0$) নির্ণয়:</strong></div>
+        <div class="pt-step">$U_0 = \frac{1}{2} \cdot C_0 \cdot V_0^2$</div>
+        <div class="pt-step">$\Rightarrow U_0 = \frac{1}{2} \cdot \left( 1.7708 \times 10^{-10} \right) \cdot \left( 100 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U_0 = \left( 0.8854 \times 10^{-10} \right) \cdot 10^4 \quad [\text{ভাগ ও বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U_0 = 8.854 \times 10^{-7}\ \text{J} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: পরাবৈদ্যুতিক মাধ্যম প্রবেশ করানোর পর চূড়ান্ত সঞ্চিত শক্তি ($U$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু ব্যাটারি বিচ্ছিন্ন করা হয়েছে, তাই ধারকে সঞ্চিত মোট চার্জ ($Q_0$) স্থির থাকবে। কিন্তু $K = 5$ পরাবৈদ্যুতিক মাধ্যম প্রবেশ করানোর ফলে নতুন ধারকত্ব ($C$) হবে:</div>
+        <div class="pt-step">$C = K \cdot C_0 = 5 \cdot \left( 1.7708 \times 10^{-10} \right) = 8.854 \times 10^{-10}\ \text{F}$</div>
+        <div class="pt-step-explain">চার্জ স্থির থাকায় চূড়ান্ত সঞ্চিত শক্তি নির্ণয়ের জন্য $U = \frac{Q_0^2}{2C}$ সূত্র ব্যবহার করে পাই:</div>
+        <div class="pt-step">$U = \frac{Q_0^2}{2C} = \frac{Q_0^2}{2 \cdot K \cdot C_0} = \frac{U_0}{K} \quad [\text{যেহেতু } U_0 = \frac{Q_0^2}{2C_0}]$</div>
+        <div class="pt-step">$\Rightarrow U = \frac{8.854 \times 10^{-7}}{5} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U = 1.7708 \times 10^{-7}\ \text{J} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: সঞ্চিত শক্তির পরিবর্তন ($\Delta U$) ও তুলনা:</strong></div>
+        <div class="pt-step">$\Delta U = U_0 - U$</div>
+        <div class="pt-step">$\Rightarrow \Delta U = \left( 8.854 \times 10^{-7} \right) - \left( 1.7708 \times 10^{-7} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta U = 7.0832 \times 10^{-7}\ \text{J} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> ব্যাটারি বিচ্ছিন্ন অবস্থায় পরাবৈদ্যুতিক মাধ্যম প্রবেশ করানোর ফলে ধারকটির সঞ্চিত শক্তি হ্রাস পেয়ে পূর্বের $\frac{1}{5}$ গুণ হবে অর্থাৎ সঞ্চিত শক্তি $7.0832 \times 10^{-7}\ \text{J}$ পরিমাণ কমে যাবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> $3\ \mu\text{F}$, $6\ \mu\text{F}$ এবং $4\ \mu\text{F}$ ধারকত্বের তিনটি ধারক দেওয়া আছে। প্রথম দুটি ধারককে শ্রেণিতে যুক্ত করে এদের সমবায়ের সাথে তৃতীয় ধারকটিকে সমান্তরালে যুক্ত করে $12\ \text{V}$ ব্যাটারির সাথে সংযোগ দেওয়া হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. ধারকত্ব কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো পরিবাহীর বিভব এক একক বৃদ্ধি করতে যে পরিমাণ চার্জের প্রয়োজন হয়, তাকে ওই পরিবাহীর ধারকত্ব (Capacitance) বলে। একে $C$ দ্বারা প্রকাশ করা হয় এবং এর এসআই একক ফ্যারাড ($\text{F}$)।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. কোনো পরিবাহীর ধারকত্ব $5\ \mu\text{F}$ বলতে কী বোঝায়?</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">কোনো পরিবাহীর ধারকত্ব $5\ \mu\text{F}$ বলতে বোঝায় যে, ওই পরিবাহীর বিভব $1\ \text{V}$ বৃদ্ধি করতে হলে পরিবাহীটিতে $5\ \mu\text{C}$ বা $5 \times 10^{-6}\ \text{C}$ চার্জ প্রদান করতে হবে।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বর্তনীর তুল্য ধারকত্ব নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{১ম ধারকের ধারকত্ব, } C_1 = 3\ \mu\text{F}$</div>
+        <div class="pt-step">$\text{২য় ধারকের ধারকত্ব, } C_2 = 6\ \mu\text{F}$</div>
+        <div class="pt-step">$\text{৩য় ধারকের ধারকত্ব, } C_3 = 4\ \mu\text{F}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: শ্রেণি সমবায়ের তুল্য ধারকত্ব ($C_s$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">$C_1$ ও $C_2$ শ্রেণিতে যুক্ত থাকায় এদের তুল্য ধারকত্ব $C_s$ হলে:</div>
+        <div class="pt-step">$\frac{1}{C_s} = \frac{1}{C_1} + \frac{1}{C_2}$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{C_s} = \frac{1}{3} + \frac{1}{6} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{1}{C_s} = \frac{2 + 1}{6} = \frac{3}{6} = \frac{1}{2} \quad [\text{লসাগু ও কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow C_s = 2\ \mu\text{F} \quad [\text{ব্যস্তকরণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: সম্পূর্ণ বর্তনীর তুল্য ধারকত্ব ($C_p$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখন $C_s$ ও $C_3$ সমান্তরাল সমবায়ে যুক্ত থাকায় বর্তনীর চূড়ান্ত তুল্য ধারকত্ব:</div>
+        <div class="pt-step">$C_p = C_s + C_3$</div>
+        <div class="pt-step">$\Rightarrow C_p = 2 + 4 = 6\ \mu\text{F} = 6 \times 10^{-6}\ \text{F} \quad [\text{মান বসিয়ে যোগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্তনীর তুল্য ধারকত্ব $6\ \mu\text{F}$ বা $6 \times 10^{-6}\ \text{F}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. শ্রেণিতে যুক্ত $3\ \mu\text{F}$ ধারক এবং সমান্তরালে যুক্ত $4\ \mu\text{F}$ ধারকের মধ্যে কোনটিতে বেশি শক্তি সঞ্চিত হবে? গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">বর্তনীর মোট বিভব পার্থক্য $V = 12\ \text{V}$। যেহেতু শ্রেণি সমবায় ($C_s$) এবং $C_3$ পরস্পর সমান্তরালে যুক্ত, তাই উভয় শাখার দুই প্রান্তের বিভব পার্থক্যই $12\ \text{V}$ হবে।</div>
+
+        <div class="pt-step-explain"><strong>১ম ক্ষেত্র: শ্রেণিতে যুক্ত $3\ \mu\text{F}$ ($C_1$) ধারকে সঞ্চিত শক্তি ($U_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">শ্রেণি সমবায়ে যুক্ত প্রতিটি ধারকের মধ্য দিয়ে সমপরিমাণ চার্জ ($Q_s$) প্রবাহিত হয়। সুতরাং:</div>
+        <div class="pt-step">$Q_s = C_s \cdot V$</div>
+        <div class="pt-step">$\Rightarrow Q_s = \left( 2 \times 10^{-6} \right) \cdot 12 = 2.4 \times 10^{-5}\ \text{C} \quad [\text{মান বসিয়ে গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, $3\ \mu\text{F}$ ($C_1 = 3 \times 10^{-6}\ \text{F}$) ধারকে সঞ্চিত শক্তি:</div>
+        <div class="pt-step">$U_1 = \frac{Q_s^2}{2 \cdot C_1}$</div>
+        <div class="pt-step">$\Rightarrow U_1 = \frac{\left( 2.4 \times 10^{-5} \right)^2}{2 \cdot \left( 3 \times 10^{-6} \right)} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U_1 = \frac{5.76 \times 10^{-10}}{6 \times 10^{-6}} \quad [\text{বর্গ ও গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U_1 = 0.96 \times 10^{-4}\ \text{J} = 9.6 \times 10^{-5}\ \text{J} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২য় ক্ষেত্র: সমান্তরালে যুক্ত $4\ \mu\text{F}$ ($C_3$) ধারকে সঞ্চিত শক্তি ($U_3$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">$C_3 = 4 \times 10^{-6}\ \text{F}$ ধারকটির দুই প্রান্তের বিভব পার্থক্য $V = 12\ \text{V}$। সুতরাং এতে সঞ্চিত শক্তি:</div>
+        <div class="pt-step">$U_3 = \frac{1}{2} \cdot C_3 \cdot V^2$</div>
+        <div class="pt-step">$\Rightarrow U_3 = \frac{1}{2} \cdot \left( 4 \times 10^{-6} \right) \cdot \left( 12 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U_3 = \left( 2 \times 10^{-6} \right) \cdot 144 \quad [\text{কাটাকাটি ও বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U_3 = 2.88 \times 10^{-4}\ \text{J} = 28.8 \times 10^{-5}\ \text{J} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$U_3 = 28.8 \times 10^{-5}\ \text{J} \text{ এবং } U_1 = 9.6 \times 10^{-5}\ \text{J}$</div>
+        <div class="pt-step">$\therefore U_3 > U_1$</div>
+        <div class="pt-step-explain">গাণিতিক বিশ্লেষণ থেকে দেখা যাচ্ছে যে, সমান্তরালে যুক্ত $4\ \mu\text{F}$ ধারকটিতে বেশি শক্তি ($2.88 \times 10^{-4}\ \text{J}$) সঞ্চিত হবে (যা $3\ \mu\text{F}$ ধারকের সঞ্চিত শক্তির $3$ গুণ)।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> একটি সমান্তরাল পাত ধারকের প্রতিটি পাতের ক্ষেত্রফল $0.05\ \text{m}^2$ এবং পাতদ্বয়ের মধ্যবর্তী দূরত্ব $1.5\ \text{mm}$। পাতদ্বয়ের মাঝে $K = 4$ পরাবৈদ্যুতিক ধ্রুবক বিশিষ্ট একটি মাধ্যম প্রবেশ করিয়ে ধারকটিকে $200\ \text{V}$ বিভব পার্থক্যে আহিত করা হলো। [$\varepsilon_0 = 8.854 \times 10^{-12}\ \text{C}^2\cdot\text{N}^{-1}\cdot\text{m}^{-2}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. পরাবৈদ্যুতিক ধ্রুবক কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">কোনো পরাবৈদ্যুতিক মাধ্যম পূর্ণ অবস্থায় কোনো ধারকের ধারকত্ব এবং শূন্য বা বায়ু মাধ্যম পূর্ণ অবস্থায় ওই একই ধারকের ধারকত্বের অনুপাতকে ওই মাধ্যমের পরাবৈদ্যুতিক ধ্রুবক ($K$) বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. সমান্তরাল পাত ধারকের পাতদ্বয়ের মধ্যবর্তী দূরত্ব অর্ধেক করলে ধারকত্বের কীরূপ পরিবর্তন হয়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আমরা জানি, কোনো সমান্তরাল পাত ধারকের ধারকত্ব $C = \frac{K \varepsilon_0 A}{d}$, যেখানে $d$ হলো পাতদ্বয়ের মধ্যবর্তী দূরত্ব। ক্ষেত্রফল ($A$) ও মাধ্যম ($K$) স্থির থাকলে ধারকত্ব দূরত্বের ব্যস্তানুপাতিক ($C \propto \frac{1}{d}$)।</div>
+        <div class="pt-step-explain">এখন পাতদ্বয়ের মধ্যবর্তী দূরত্ব অর্ধেক অর্থাৎ $d' = \frac{d}{2}$ করা হলে নতুন ধারকত্ব হবে:</div>
+        <div class="pt-step">$C' = \frac{K \varepsilon_0 A}{\frac{d}{2}} = 2 \cdot \left( \frac{K \varepsilon_0 A}{d} \right) = 2C$</div>
+        <div class="pt-step-explain">অর্থাৎ, পাতদ্বয়ের মধ্যবর্তী দূরত্ব অর্ধেক করলে ধারকত্ব পূর্বের দ্বিগুণ হয়ে যাবে।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. ধারকটির ধারকত্ব ও সঞ্চিত চার্জের পরিমাণ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{পাতের ক্ষেত্রফল, } A = 0.05\ \text{m}^2$</div>
+        <div class="pt-step">$\text{পাতদ্বয়ের মধ্যবর্তী দূরত্ব, } d = 1.5\ \text{mm} = 1.5 \times 10^{-3}\ \text{m} \quad [\text{মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{পরাবৈদ্যুতিক ধ্রুবক, } K = 4$</div>
+        <div class="pt-step">$\text{বিভব পার্থক্য, } V = 200\ \text{V}$</div>
+        <div class="pt-step">$\text{শূন্যস্থানের ভেদনযোগ্যতা, } \varepsilon_0 = 8.854 \times 10^{-12}\ \text{C}^2\cdot\text{N}^{-1}\cdot\text{m}^{-2}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: ধারকত্ব ($C$) নির্ণয়:</strong></div>
+        <div class="pt-step">$C = \frac{K \cdot \varepsilon_0 \cdot A}{d}$</div>
+        <div class="pt-step">$\Rightarrow C = \frac{4 \cdot \left( 8.854 \times 10^{-12} \right) \cdot 0.05}{1.5 \times 10^{-3}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow C = \frac{1.7708 \times 10^{-12}}{1.5 \times 10^{-3}} \quad [\text{লবের সংখ্যাগুলো গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow C \approx 1.1805 \times 10^{-9}\ \text{F} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: সঞ্চিত চার্জ ($Q$) নির্ণয়:</strong></div>
+        <div class="pt-step">$Q = C \cdot V$</div>
+        <div class="pt-step">$\Rightarrow Q = \left( 1.18053 \times 10^{-9} \right) \cdot 200 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow Q \approx 2.3611 \times 10^{-7}\ \text{C} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ধারকটির ধারকত্ব $1.1805 \times 10^{-9}\ \text{F}$ এবং সঞ্চিত চার্জ $2.3611 \times 10^{-7}\ \text{C}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. যদি পরাবৈদ্যুতিক মাধ্যমটি সরিয়ে নেওয়া হয় (ব্যাটারি সংযুক্ত অবস্থায়), তবে সঞ্চিত শক্তির কীরূপ পরিবর্তন ঘটবে? গাণিতিকভাবে যাচাই কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>ধাপ ১: পরাবৈদ্যুতিক মাধ্যমসহ প্রাথমিক সঞ্চিত শক্তি ($U_1$) নির্ণয়:</strong></div>
+        <div class="pt-step">$U_1 = \frac{1}{2} \cdot C \cdot V^2$</div>
+        <div class="pt-step">$\Rightarrow U_1 = \frac{1}{2} \cdot \left( 1.18053 \times 10^{-9} \right) \cdot \left( 200 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U_1 = \frac{1}{2} \cdot \left( 1.18053 \times 10^{-9} \right) \cdot 40000 \quad [\text{বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow U_1 = \left( 1.18053 \times 10^{-9} \right) \cdot 20000 \quad [\text{কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow U_1 \approx 2.3611 \times 10^{-5}\ \text{J} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: পরাবৈদ্যুতিক মাধ্যম সরিয়ে নেওয়ার পর চূড়ান্ত সঞ্চিত শক্তি ($U_2$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু ব্যাটারি সংযুক্ত অবস্থায় আছে, তাই পাতদ্বয়ের মধ্যবর্তী বিভব পার্থক্য ($V = 200\ \text{V}$) স্থির থাকবে। মাধ্যমটি সরিয়ে নিলে বায়ু মাধ্যমে নতুন ধারকত্ব ($C_0$) হবে:</div>
+        <div class="pt-step">$C_0 = \frac{C}{K} = \frac{1.18053 \times 10^{-9}}{4} = 2.9513 \times 10^{-10}\ \text{F} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">সুতরাং, বায়ু মাধ্যমে সঞ্চিত শক্তি ($U_2$):</div>
+        <div class="pt-step">$U_2 = \frac{1}{2} \cdot C_0 \cdot V^2 = \frac{U_1}{K}$</div>
+        <div class="pt-step">$\Rightarrow U_2 = \frac{2.3611 \times 10^{-5}}{4} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow U_2 \approx 5.9027 \times 10^{-6}\ \text{J} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: শক্তির পরিবর্তন ($\Delta U$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\Delta U = U_1 - U_2$</div>
+        <div class="pt-step">$\Rightarrow \Delta U = \left( 2.3611 \times 10^{-5} \right) - \left( 0.5903 \times 10^{-5} \right) \quad [\text{একই ঘাতে প্রকাশ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta U = 1.7708 \times 10^{-5}\ \text{J} \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> ব্যাটারি সংযুক্ত অবস্থায় পরাবৈদ্যুতিক মাধ্যমটি সরিয়ে নিলে ধারকটির সঞ্চিত শক্তি হ্রাস পেয়ে পূর্বের এক-চতুর্থাংশ হবে অর্থাৎ $1.7708 \times 10^{-5}\ \text{J}$ শক্তি কমে যাবে (অতিরিক্ত শক্তি ব্যাটারিতে ফিরে যাবে)।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> $0.1\ \text{m}$ বাহুবিশিষ্ট একটি বর্গক্ষেত্র $ABCD$-এর $A, B$ ও $C$ কৌণিক বিন্দুতে যথাক্রমে $+2 \times 10^{-9}\ \text{C}$, $-3 \times 10^{-9}\ \text{C}$ এবং $+4 \times 10^{-9}\ \text{C}$ চার্জ স্থাপন করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তড়িৎ বিভব কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">অসীম দূরত্ব থেকে প্রতি একক ধনাত্মক আধানকে তড়িৎ ক্ষেত্রের কোনো বিন্দুতে আনতে যে পরিমাণ কাজ সম্পন্ন হয়, তাকে ওই বিন্দুর তড়িৎ বিভব (Electric Potential) বলে। এর একক ভোল্ট ($\text{V}$)।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. পৃথিবীর বিভব শূন্য ধরা হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">পৃথিবী একটি বিশাল আকারের পরিবাহী এবং এর ধারকত্ব অসীম ($C \to \infty$)। আমরা জানি, বিভব $V = \frac{Q}{C}$। যেহেতু পৃথিবীর ধারকত্ব $C$ অসীম, তাই পৃথিবীতে কিছু পরিমাণ চার্জ প্রদান করলে বা পৃথিবী থেকে কিছু চার্জ সরিয়ে নিলে পৃথিবীর বিভবের কোনো ব্যবহারিক পরিবর্তন ঘটে না ($V = \frac{Q}{\infty} = 0$)। সমুদ্রপৃষ্ঠের উচ্চতাকে যেভাবে শূন্য ধরে অন্যান্য স্থানের উচ্চতা মাপা হয়, ঠিক তেমনি সুবিধার জন্য পৃথিবীর বিভবকে শূন্য ($0\ \text{V}$) ধরা হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বর্গক্ষেত্রটির $D$ বিন্দুতে মোট তড়িৎ বিভব নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{বর্গক্ষেত্রের প্রতিটি বাহুর দৈর্ঘ্য, } a = AD = CD = 0.1\ \text{m}$</div>
+        <div class="pt-step">$B \text{ বিন্দু হতে } D \text{ বিন্দুর কর্ণ দূরত্ব, } BD = \sqrt{a^2 + a^2} = a\sqrt{2} = 0.1\sqrt{2}\ \text{m} \quad [\text{পিথাগোরাসের সূত্র হতে}]$</div>
+        <div class="pt-step">$A \text{ বিন্দুর চার্জ, } q_A = +2 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$B \text{ বিন্দুর চার্জ, } q_B = -3 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$C \text{ বিন্দুর চার্জ, } q_C = +4 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$\text{কুলম্বের ধ্রুবক, } k = \frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\ \text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$</div>
+
+        <div class="pt-step-explain">আমরা জানি, $D$ বিন্দুতে মোট তড়িৎ বিভব ($V_D$) হবে তিনটি চার্জের জন্য সৃষ্ট বিভবের বীজগাণিতিক সমষ্টি:</div>
+        <div class="pt-step">$V_D = V_A + V_B + V_C$</div>
+        <div class="pt-step">$\Rightarrow V_D = k \cdot \left( \frac{q_A}{AD} + \frac{q_B}{BD} + \frac{q_C}{CD} \right) \quad [k \text{ কমন নিয়ে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো চিহ্নসহ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow V_D = \left( 9 \times 10^9 \right) \cdot \left( \frac{2 \times 10^{-9}}{0.1} + \frac{-3 \times 10^{-9}}{0.1\sqrt{2}} + \frac{4 \times 10^{-9}}{0.1} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_D = \left( 9 \times 10^9 \right) \cdot \left( \frac{10^{-9}}{0.1} \right) \cdot \left( 2 - \frac{3}{\sqrt{2}} + 4 \right) \quad [\frac{10^{-9}}{0.1} \text{ কমন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_D = 90 \cdot \left( 6 - \frac{3}{1.41421} \right) \quad [10^9 \text{ ও } 10^{-9} \text{ কাটাকাটি এবং } \sqrt{2} \approx 1.41421 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_D = 90 \cdot \left( 6 - 2.12132 \right) \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow V_D = 90 \cdot 3.87868 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow V_D \approx 349.0812\ \text{V} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্গক্ষেত্রটির $D$ বিন্দুতে মোট তড়িৎ বিভব $349.0812\ \text{V}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. বর্গক্ষেত্রটির কেন্দ্রে বিভব শূন্য করতে হলে $D$ বিন্দুতে কী পরিমাণ চার্জ স্থাপন করতে হবে? গাণিতিক বিশ্লেষণের মাধ্যমে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">ধরি, বর্গক্ষেত্রটির কেন্দ্র $O$ এবং কেন্দ্রে বিভব শূন্য করতে হলে $D$ বিন্দুতে $q_D$ পরিমাণ চার্জ স্থাপন করতে হবে।</div>
+        <div class="pt-step-explain">বর্গক্ষেত্রের প্রতিটি কৌণিক বিন্দু ($A, B, C, D$) হতে কেন্দ্র $O$-এর দূরত্ব সমান। ধরি, এই দূরত্ব $r$। অর্থাৎ:</div>
+        <div class="pt-step">$r = OA = OB = OC = OD = \frac{\text{কর্ণ}}{2} = \frac{0.1\sqrt{2}}{2}\ \text{m}$</div>
+        <div class="pt-step-explain">প্রশ্নমতে, কেন্দ্র $O$-তে মোট তড়িৎ বিভব $V_O = 0$ হতে হবে। সুতরাং:</div>
+        <div class="pt-step">$V_O = V_A + V_B + V_C + V_D = 0$</div>
+        <div class="pt-step">$\Rightarrow \frac{k \cdot q_A}{r} + \frac{k \cdot q_B}{r} + \frac{k \cdot q_C}{r} + \frac{k \cdot q_D}{r} = 0 \quad [\text{বিভবের সূত্র বসিয়ে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষ থেকে $\frac{k}{r}$ কমন নিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{k}{r} \cdot \left( q_A + q_B + q_C + q_D \right) = 0 \quad [\frac{k}{r} \text{ কমন নিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow q_A + q_B + q_C + q_D = 0 \quad [\text{যেহেতু } \frac{k}{r} \neq 0]$</div>
+        <div class="pt-step-explain">এখন $q_A, q_B$ ও $q_C$-এর মান চিহ্নসহ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \left( +2 \times 10^{-9} \right) + \left( -3 \times 10^{-9} \right) + \left( +4 \times 10^{-9} \right) + q_D = 0 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \left( +3 \times 10^{-9} \right) + q_D = 0 \quad [\text{যোগ-বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow q_D = -3 \times 10^{-9}\ \text{C} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">অতএব, বর্গক্ষেত্রটির কেন্দ্রে বিভব শূন্য করতে হলে $D$ বিন্দুতে $-3 \times 10^{-9}\ \text{C}$ চার্জ স্থাপন করতে হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৬ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৬:</strong> $10\ \text{cm}$ ব্যাসার্ধের একটি ফাঁপা ধাতব গোলককে $5 \times 10^{-8}\ \text{C}$ চার্জে আহিত করা হলো। গোলকটির কেন্দ্র থেকে $5\ \text{cm}$ এবং $20\ \text{cm}$ দূরে দুটি বিন্দু যথাক্রমে $P$ ও $Q$ অবস্থিত।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. সমবিভব তল কী?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের যে তলের প্রতিটি বিন্দুতে তড়িৎ বিভবের মান সমান থাকে, তাকে সমবিভব তল (Equipotential Surface) বলে। সমবিভব তলের ওপর এক বিন্দু থেকে অন্য বিন্দুতে চার্জ সরাতে কোনো কাজ করতে হয় না।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. দুটি সমবিভব তল পরস্পরকে ছেদ করে না কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">দুটি সমবিভব তলের বিভব সবসময় ভিন্ন ভিন্ন হয়। যদি দুটি সমবিভব তল পরস্পরকে কোনো বিন্দুতে ছেদ করত, তবে ওই ছেদবিন্দুতে তড়িৎ বিভবের দুটি ভিন্ন মান পাওয়া যেত। কিন্তু তড়িৎ ক্ষেত্রের একটি নির্দিষ্ট বিন্দুতে বিভবের কেবল একটিই নির্দিষ্ট মান থাকতে পারে, দুটি ভিন্ন মান থাকা অসম্ভব। তাই দুটি সমবিভব তল কখনোই পরস্পরকে ছেদ করতে পারে না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. গোলকটির পৃষ্ঠে ও $Q$ বিন্দুতে তড়িৎ বিভব নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গোলকের ব্যাসার্ধ, } R = 10\ \text{cm} = 0.1\ \text{m} \quad [\text{মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{গোলকের চার্জ, } q = 5 \times 10^{-8}\ \text{C}$</div>
+        <div class="pt-step">$\text{কেন্দ্র হতে } Q \text{ বিন্দুর দূরত্ব, } r_Q = 20\ \text{cm} = 0.2\ \text{m}$</div>
+        <div class="pt-step">$\text{কুলম্বের ধ্রুবক, } \frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\ \text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$</div>
+
+        <div class="pt-step-explain"><strong>প্রথম অংশ: গোলকটির পৃষ্ঠে তড়িৎ বিভব ($V_S$) নির্ণয়:</strong></div>
+        <div class="pt-step">$V_S = \frac{1}{4\pi\varepsilon_0} \cdot \frac{q}{R}$</div>
+        <div class="pt-step">$\Rightarrow V_S = \left( 9 \times 10^9 \right) \cdot \frac{5 \times 10^{-8}}{0.1} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_S = \frac{450}{0.1} = 4500\ \text{V} \quad [\text{গুণ ও ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: $Q$ বিন্দুতে তড়িৎ বিভব ($V_Q$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু $r_Q = 0.2\ \text{m} > R$, তাই $Q$ বিন্দুটি গোলকের বাইরে অবস্থিত। সুতরাং $Q$ বিন্দুতে বিভব:</div>
+        <div class="pt-step">$V_Q = \frac{1}{4\pi\varepsilon_0} \cdot \frac{q}{r_Q}$</div>
+        <div class="pt-step">$\Rightarrow V_Q = \left( 9 \times 10^9 \right) \cdot \frac{5 \times 10^{-8}}{0.2} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow V_Q = \frac{450}{0.2} = 2250\ \text{V} \quad [\text{গুণ ও ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, গোলকটির পৃষ্ঠে তড়িৎ বিভব $4500\ \text{V}$ এবং $Q$ বিন্দুতে তড়িৎ বিভব $2250\ \text{V}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. $P$ বিন্দুতে তড়িৎ বিভবের মান কত হবে এবং $Q$ বিন্দু হতে $2\ \text{C}$ চার্জকে গোলকটির পৃষ্ঠে আনতে কৃতকাজ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: $P$ বিন্দুতে তড়িৎ বিভব ($V_P$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">কেন্দ্র হতে $P$ বিন্দুর দূরত্ব $r_P = 5\ \text{cm} = 0.05\ \text{m}$, যা গোলকের ব্যাসার্ধ ($R = 0.1\ \text{m}$) অপেক্ষা কম। অর্থাৎ $P$ বিন্দুটি ফাঁপা ধাতব গোলকের অভ্যন্তরে অবস্থিত।</div>
+        <div class="pt-step-explain">আমরা জানি, কোনো আহিত ফাঁপা বা নিরেট পরিবাহী গোলকের অভ্যন্তরে তড়িৎ প্রাবল্য শূন্য ($E = 0$) হয় বলে এর অভ্যন্তরের যেকোনো বিন্দুতে বিভবের মান গোলকের পৃষ্ঠের বিভবের সমান হয়। সুতরাং:</div>
+        <div class="pt-step">$V_P = V_S = 4500\ \text{V} \quad [\text{‘গ’ হতে প্রাপ্ত পৃষ্ঠের বিভব}]$</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: $Q$ বিন্দু হতে গোলকটির পৃষ্ঠে চার্জ আনতে কৃতকাজ ($W$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{স্থানান্তরিত চার্জ, } q_0 = 2\ \text{C}$</div>
+        <div class="pt-step">$Q \text{ বিন্দুর বিভব, } V_Q = 2250\ \text{V} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step">$\text{গোলকের পৃষ্ঠের বিভব, } V_S = 4500\ \text{V} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step-explain">বিভব পার্থক্যের সংজ্ঞানুসারে, $Q$ বিন্দু হতে গোলকের পৃষ্ঠে চার্জ আনতে কৃতকাজ:</div>
+        <div class="pt-step">$W = q_0 \cdot \left( V_S - V_Q \right)$</div>
+        <div class="pt-step">$\Rightarrow W = 2 \cdot \left( 4500 - 2250 \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 2 \cdot 2250 \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 4500\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, $P$ বিন্দুতে তড়িৎ বিভবের মান $4500\ \text{V}$ এবং $Q$ বিন্দু হতে $2\ \text{C}$ চার্জকে গোলকটির পৃষ্ঠে আনতে কৃতকাজ $4500\ \text{J}$।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৭ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৭:</strong> বায়ু মাধ্যমে $30\ \text{cm}$ ব্যবধানে অবস্থিত $A$ ও $B$ বিন্দুতে যথাক্রমে $+9 \times 10^{-9}\ \text{C}$ এবং $+16 \times 10^{-9}\ \text{C}$ দুটি বিন্দু চার্জ স্থাপন করা হলো।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তড়িৎ প্রাবল্য কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের কোনো বিন্দুতে একটি একক ধনাত্মক বিন্দু আধান স্থাপন করলে সেটি যে পরিমাণ স্থির তড়িৎ বল অনুভব করে, তাকে ওই বিন্দুর তড়িৎ প্রাবল্য বা তড়িৎ ক্ষেত্র প্রাবল্য (Electric Field Intensity) বলে। একে $\vec{E}$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. তড়িৎ বলরেখাগুলো বদ্ধ বক্ররেখা নয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">তড়িৎ বলরেখা সর্বদা ধনাত্মক চার্জ থেকে উৎপন্ন হয় এবং ঋণাত্মক চার্জে গিয়ে শেষ হয়। ধনাত্মক ও ঋণাত্মক চার্জ প্রকৃতিতে স্বাধীন ও বিচ্ছিন্নভাবে থাকতে পারে। কোনো বলরেখা ঋণাত্মক চার্জে প্রবেশ করার পর তা পুনরায় ওই চার্জের ভেতর দিয়ে ঘুরে ধনাত্মক চার্জে ফিরে আসে না। অর্থাৎ এদের শুরু ও শেষ বিন্দু আলাদা হওয়ায় তড়িৎ বলরেখাগুলো খোলা বক্ররেখা হয়, বদ্ধ বক্ররেখা হয় না।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. চার্জদ্বয়ের সংযোগ সরলরেখার মধ্যবিন্দুতে লব্ধি তড়িৎ প্রাবল্য নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$A \text{ ও } B \text{ বিন্দুর মধ্যবর্তী দূরত্ব, } d = 30\ \text{cm} = 0.3\ \text{m} \quad [\text{মিটারে রূপান্তর করে}]$</div>
+        <div class="pt-step">$A \text{ বিন্দুতে চার্জ, } q_1 = +9 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$B \text{ বিন্দুতে চার্জ, } q_2 = +16 \times 10^{-9}\ \text{C}$</div>
+        <div class="pt-step">$\text{ধরি, সংযোগ রেখার মধ্যবিন্দু } O \text{। সুতরাং, } r = OA = OB = \frac{0.3}{2} = 0.15\ \text{m}$</div>
+        <div class="pt-step">$\text{কুলম্বের ধ্রুবক, } k = \frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\ \text{N}\cdot\text{m}^2\cdot\text{C}^{-2}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: $q_1$ চার্জের জন্য মধ্যবিন্দু $O$-তে তড়িৎ প্রাবল্য ($E_1$) নির্ণয়:</strong></div>
+        <div class="pt-step">$E_1 = k \cdot \frac{q_1}{r^2}$</div>
+        <div class="pt-step">$\Rightarrow E_1 = \left( 9 \times 10^9 \right) \cdot \frac{9 \times 10^{-9}}{\left( 0.15 \right)^2} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_1 = \frac{81}{0.0225} \quad [10^9 \text{ ও } 10^{-9} \text{ কাটাকাটি এবং বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_1 = 3600\ \text{N}\cdot\text{C}^{-1} \quad [\text{ভাগ করে, দিক } A \text{ হতে } B \text{-এর দিকে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: $q_2$ চার্জের জন্য মধ্যবিন্দু $O$-তে তড়িৎ প্রাবল্য ($E_2$) নির্ণয়:</strong></div>
+        <div class="pt-step">$E_2 = k \cdot \frac{q_2}{r^2}$</div>
+        <div class="pt-step">$\Rightarrow E_2 = \left( 9 \times 10^9 \right) \cdot \frac{16 \times 10^{-9}}{\left( 0.15 \right)^2} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow E_2 = \frac{144}{0.0225} \quad [\text{হিসাব করে}]$</div>
+        <div class="pt-step">$\Rightarrow E_2 = 6400\ \text{N}\cdot\text{C}^{-1} \quad [\text{ভাগ করে, দিক } B \text{ হতে } A \text{-এর দিকে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: মধ্যবিন্দুতে লব্ধি তড়িৎ প্রাবল্য ($E$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু $E_1$ ও $E_2$ পরস্পর বিপরীত দিকে ক্রিয়াশীল এবং $E_2 > E_1$, তাই লব্ধি প্রাবল্য হবে এদের বিয়োগফলের সমান:</div>
+        <div class="pt-step">$E = E_2 - E_1$</div>
+        <div class="pt-step">$\Rightarrow E = 6400 - 3600 = 2800\ \text{N}\cdot\text{C}^{-1} \quad [\text{মান বসিয়ে বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, চার্জদ্বয়ের সংযোগ সরলরেখার মধ্যবিন্দুতে লব্ধি তড়িৎ প্রাবল্য $2800\ \text{N}\cdot\text{C}^{-1}$ (যা $B$ হতে $A$-এর দিকে ক্রিয়াশীল)।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. চার্জদ্বয়ের সংযোগ রেখার কোন বিন্দুতে লব্ধি তড়িৎ প্রাবল্য শূন্য হবে? গাণিতিক বিশ্লেষণের মাধ্যমে অবস্থান নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">যেহেতু দুটি চার্জই সমধর্মী (ধনাত্মক), তাই এদের সংযোগ সরলরেখার মধ্যবর্তী কোনো বিন্দুতে প্রাবল্যদ্বয় পরস্পর বিপরীতমুখী হবে এবং কোনো একটি বিন্দুতে লব্ধি প্রাবল্য শূন্য হবে।</div>
+        <div class="pt-step-explain">ধরি, $A$ বিন্দুতে অবস্থিত $q_1$ চার্জ হতে $x\ \text{m}$ দূরে সংযোগ রেখার ওপর অবস্থিত $P$ বিন্দুতে লব্ধি তড়িৎ প্রাবল্য শূন্য হবে।</div>
+        <div class="pt-step">$\text{সুতরাং, } A \text{ বিন্দু হতে } P \text{ বিন্দুর দূরত্ব, } r_1 = x\ \text{m}$</div>
+        <div class="pt-step">$\text{এবং } B \text{ বিন্দু হতে } P \text{ বিন্দুর দূরত্ব, } r_2 = \left( 0.3 - x \right)\ \text{m}$</div>
+        <div class="pt-step-explain">$P$ বিন্দুতে লব্ধি প্রাবল্য শূন্য হওয়ার শর্তানুসারে, $q_1$ ও $q_2$ চার্জের জন্য সৃষ্ট প্রাবল্যদ্বয় পরস্পর সমান ও বিপরীতমুখী হতে হবে:</div>
+        <div class="pt-step">$E_1 = E_2$</div>
+        <div class="pt-step">$\Rightarrow \frac{k \cdot q_1}{r_1^2} = \frac{k \cdot q_2}{r_2^2} \quad [\text{প্রাবল্যের সূত্র বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{q_1}{x^2} = \frac{q_2}{\left( 0.3 - x \right)^2} \quad [\text{উভয় পক্ষ হতে } k \text{ বাদ দিয়ে ও মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{9 \times 10^{-9}}{x^2} = \frac{16 \times 10^{-9}}{\left( 0.3 - x \right)^2} \quad [q_1 \text{ ও } q_2 \text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{9}{x^2} = \frac{16}{\left( 0.3 - x \right)^2} \quad [\text{উভয় পক্ষ হতে } 10^{-9} \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে বর্গমূল (ধনাত্মক মান নিয়ে) করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{3}{x} = \frac{4}{0.3 - x} \quad [\text{বর্গমূল করে}]$</div>
+        <div class="pt-step">$\Rightarrow 4x = 3 \cdot \left( 0.3 - x \right) \quad [\text{আড়গুণন করে}]$</div>
+        <div class="pt-step">$\Rightarrow 4x = 0.9 - 3x \quad [\text{ব্র্যাকেট তুলে গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow 4x + 3x = 0.9 \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow 7x = 0.9 \quad [\text{যোগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow x = \frac{0.9}{7} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow x \approx 0.1286\ \text{m} = 12.86\ \text{cm} \quad [\text{দশমিকে প্রকাশ করে}]$</div>
+        <div class="pt-step-explain">অতএব, চার্জদ্বয়ের সংযোগ সরলরেখার অভ্যন্তরে $+9 \times 10^{-9}\ \text{C}$ ($A$ বিন্দু) চার্জ থেকে $0.1286\ \text{m}$ বা $12.86\ \text{cm}$ দূরে লব্ধি তড়িৎ প্রাবল্য শূন্য হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৮ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৮:</strong> $2 \times 10^{-6}\ \text{kg}$ ভরের একটি ক্ষুদ্র চার্জিত বস্তু $2.45 \times 10^4\ \text{N}\cdot\text{C}^{-1}$ প্রাবল্যের একটি সুষম তড়িৎ ক্ষেত্রের মধ্যে শূন্যে স্থির অবস্থায় ভেসে আছে। তড়িৎ ক্ষেত্রটি উল্লম্বভাবে ওপরের দিকে ক্রিয়াশীল। [$g = 9.8\ \text{m}\cdot\text{s}^{-2}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. গাউসের সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>গাউসের সূত্র:</strong> শূন্যস্থানে অবস্থিত যেকোনো বদ্ধ তলের মধ্য দিয়ে অতিক্রান্ত মোট তড়িৎ ফ্লাক্স ($\Phi_E$) ওই বদ্ধ তল দ্বারা আবদ্ধ মোট চার্জের ($q$) $\frac{1}{\varepsilon_0}$ গুণের সমান। গাণিতিকভাবে, $\Phi_E = \oint \vec{E} \cdot d\vec{A} = \frac{q}{\varepsilon_0}$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. চার্জের কোয়ান্টায়ন বলতে কী বোঝায়? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">কোনো বস্তুতে মোট চার্জের পরিমাণ প্রকৃতির ক্ষুদ্রতম ও মৌলিক চার্জ অর্থাৎ একটি ইলেকট্রনের চার্জের ($e = 1.6 \times 10^{-19}\ \text{C}$) পূর্ণ সংখ্যার গুণিতক হয়, কখনো ভগ্নাংশ হতে পারে না—চার্জের এই বিচ্ছিন্ন বা অবিভাজ্য ধর্মকেই চার্জের কোয়ান্টায়ন বলে।</div>
+        <div class="pt-step-explain">অর্থাৎ কোনো বস্তুতে মোট চার্জ $q = \pm ne$, যেখানে $n = 1, 2, 3, \dots$ একটি পূর্ণ সংখ্যা। ইলেকট্রন আদান-প্রদানের মাধ্যমেই বস্তু আহিত হয় এবং আস্ত ইলেকট্রন ছাড়া ভগ্নাংশ ইলেকট্রন স্থানান্তর সম্ভব নয় বলেই চার্জ কোয়ান্টায়িত হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. বস্তুটির চার্জের মান ও প্রকৃতি নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{বস্তুটির ভর, } m = 2 \times 10^{-6}\ \text{kg}$</div>
+        <div class="pt-step">$\text{তড়িৎ ক্ষেত্রের প্রাবল্য, } E = 2.45 \times 10^4\ \text{N}\cdot\text{C}^{-1} \quad [\text{উল্লম্বভাবে ওপরের দিকে}]$</div>
+        <div class="pt-step">$\text{অভিকর্ষজ ত্বরণ, } g = 9.8\ \text{m}\cdot\text{s}^{-2}$</div>
+        <div class="pt-step">$\text{বস্তুটির চার্জ, } q = ?$</div>
+
+        <div class="pt-step-explain"><strong>চার্জের প্রকৃতি:</strong> বস্তুটির ওজন ($mg$) সর্বদা উল্লম্বভাবে নিচের দিকে ক্রিয়াশীল। বস্তুটিকে শূন্যে স্থির অবস্থায় ভাসিয়ে রাখতে হলে এর ওপর তড়িৎ বল ($F_e = qE$) অবশ্যই উল্লম্বভাবে ওপরের দিকে ক্রিয়া করতে হবে। যেহেতু তড়িৎ ক্ষেত্রটিও ওপরের দিকে ক্রিয়াশীল এবং একমাত্র <strong>ধনাত্মক চার্জের</strong> ওপরই তড়িৎ ক্ষেত্রের দিকে বল ক্রিয়া করে, তাই বস্তুটি অবশ্যই <strong>ধনাত্মক চার্জে</strong> চার্জিত।</div>
+
+        <div class="pt-step-explain"><strong>চার্জের মান নির্ণয়:</strong> সাম্যাবস্থায়, ঊর্ধ্বমুখী তড়িৎ বল = নিম্নমুখী ওজন। অর্থাৎ:</div>
+        <div class="pt-step">$q \cdot E = m \cdot g$</div>
+        <div class="pt-step">$\Rightarrow q = \frac{m \cdot g}{E} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow q = \frac{\left( 2 \times 10^{-6} \right) \cdot 9.8}{2.45 \times 10^4} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow q = \frac{19.6 \times 10^{-6}}{2.45 \times 10^4} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow q = 8 \times 10^{-10}\ \text{C} \quad [\text{ভাগ করে, যেহেতু } \frac{19.6}{2.45} = 8]$</div>
+        <div class="pt-step-explain">অতএব, বস্তুটির চার্জের মান $8 \times 10^{-10}\ \text{C}$ এবং এর প্রকৃতি ধনাত্মক।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. তড়িৎ ক্ষেত্রের দিক হঠাৎ বিপরীতমুখী করে দিলে বস্তুটি $0.2\ \text{s}$-এ কত দূরত্ব অতিক্রম করবে? গাণিতিকভাবে নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">তড়িৎ ক্ষেত্রের দিক হঠাৎ বিপরীতমুখী (অর্থাৎ উল্লম্বভাবে নিচের দিকে) করে দিলে ধনাত্মক চার্জযুক্ত বস্তুটির ওপর তড়িৎ বল ($qE$) এবং অভিকর্ষজ বল বা ওজন ($mg$) উভয়ই একই দিকে অর্থাৎ উল্লম্বভাবে নিচের দিকে ক্রিয়া করবে।</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{বস্তুর আদিবেগ, } u = 0\ \text{m}\cdot\text{s}^{-1} \quad [\text{স্থির অবস্থা হতে যাত্রা শুরু করায়}]$</div>
+        <div class="pt-step">$\text{অতিক্রান্ত সময়, } t = 0.2\ \text{s}$</div>
+        <div class="pt-step">$\text{বস্তুর ভর, } m = 2 \times 10^{-6}\ \text{kg}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: বস্তুটির ওপর ক্রিয়াশীল মোট নিম্নমুখী লব্ধি বল ($F$) ও ত্বরণ ($a$) নির্ণয়:</strong></div>
+        <div class="pt-step">$F = mg + qE$</div>
+        <div class="pt-step-explain">যেহেতু পূর্বের সাম্যাবস্থা হতে আমরা জানি $qE = mg$, তাই $qE$-এর স্থলে $mg$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow F = mg + mg = 2mg \quad [qE = mg \text{ বসিয়ে}]$</div>
+        <div class="pt-step-explain">নিউটনের ২য় সূত্রানুসারে, বস্তুটির নিম্নমুখী লব্ধি ত্বরণ ($a$):</div>
+        <div class="pt-step">$a = \frac{F}{m} = \frac{2mg}{m} = 2g \quad [m \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow a = 2 \cdot 9.8 = 19.6\ \text{m}\cdot\text{s}^{-2} \quad [g = 9.8 \text{ বসিয়ে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: $0.2\ \text{s}$-এ অতিক্রান্ত দূরত্ব ($h$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">গতির সমীকরণ ব্যবহার করে পাই:</div>
+        <div class="pt-step">$h = u \cdot t + \frac{1}{2} \cdot a \cdot t^2$</div>
+        <div class="pt-step">$\Rightarrow h = 0 \cdot 0.2 + \frac{1}{2} \cdot 19.6 \cdot \left( 0.2 \right)^2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow h = 0 + 9.8 \cdot 0.04 \quad [\text{ভাগ ও বর্গ করে}]$</div>
+        <div class="pt-step">$\Rightarrow h = 0.392\ \text{m} = 39.2\ \text{cm} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, তড়িৎ ক্ষেত্রের দিক হঠাৎ বিপরীতমুখী করে দিলে বস্তুটি $0.2\ \text{s}$-এ নিচের দিকে $0.392\ \text{m}$ বা $39.2\ \text{cm}$ দূরত্ব অতিক্রম করবে।</div>
+    </div>
+
+</div>
+
+</body>
+</html>

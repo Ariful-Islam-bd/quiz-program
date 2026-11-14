@@ -1,0 +1,607 @@
+﻿<!-- File Path: /physics_2nd_paper/chapter1_thermodynamics_solutions.html -->
+<!-- Version: 1.0.0 -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পদার্থবিজ্ঞান ২য় পত্র - অধ্যায় ১: তাপগতিবিদ্যা (সৃজনশীল প্রশ্ন ও সমাধান)</title>
+    
+    <!-- বাংলা ফন্ট (Hind Siliguri) লোড করার জন্য -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+
+    <!-- KaTeX CSS ও JS লোড করার জন্য -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+        });"></script>
+
+    <style>
+        /* মূল ভেরিয়েবল ও থিম সেটআপ */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --primary-color: #1e3a8a;
+            --secondary-color: #0f766e;
+            --text-main: #1e293b;
+            --text-muted: #64748b; /* অনুজ্জ্বল ব্যাখ্যার জন্য */
+            --border-color: #e2e8f0;
+            --step-bg: #f8fafc;
+            --sub-title-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Bengali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
+            padding: 20px;
+        }
+
+        .pt-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-banner h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .header-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* প্রতিটি সৃজনশীল প্রশ্নের কার্ড ডিজাইন */
+        .pt-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        /* মূল উদ্দীপক বা প্রধান প্রশ্ন */
+        .pt-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            padding: 15px 18px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* সাব-প্রশ্ন (ক, খ, গ, ঘ) */
+        .pt-sub-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background-color: var(--sub-title-bg);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 22px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        /* সমাধানের শিরোনাম */
+        .pt-solution-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* গাণিতিক সমীকরণ বা হিসাবের লাইন */
+        .pt-step {
+            font-size: 1.06rem;
+            color: #0f172a;
+            background-color: var(--step-bg);
+            padding: 8px 14px;
+            margin: 6px 0;
+            border-radius: 5px;
+            border-left: 3px solid #cbd5e1;
+            overflow-x: auto;
+        }
+
+        /* ব্যাখ্যামূলক ও নির্দেশনামূলক বাংলা লাইন (অনুজ্জ্বল রঙ) */
+        .pt-step-explain {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin: 6px 0;
+            padding-left: 6px;
+        }
+
+        /* KaTeX ফন্ট সাইজ সামঞ্জস্য */
+        .katex {
+            font-size: 1.08em;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .pt-container { padding: 15px 5px 40px; width: 100%; }
+            .pt-card { padding: 18px 10px; margin-bottom: 20px; border-radius: 8px; }
+            .pt-title { font-size: 1.05rem; padding: 10px 12px; }
+            .pt-sub-title { font-size: 1rem; padding: 8px 12px; }
+            .pt-step { font-size: 0.95rem; padding: 6px 10px; }
+            .pt-step-explain { font-size: 0.9rem; }
+            .katex { font-size: 1em; }
+        }
+        /* ট্যাব বার ডিজাইন */
+        .tab-bar { position: sticky; top: 0; z-index: 100; display: flex; gap: 8px; overflow-x: auto; white-space: nowrap; padding: 12px 16px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); scrollbar-width: thin; margin-bottom: 20px; }
+        .tab-bar::-webkit-scrollbar { height: 5px; }
+        .tab-bar::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 10px; }
+        .tab-bar a { flex: 0 0 auto; padding: 8px 16px; border-radius: 30px; font-size: .88rem; font-weight: 600; text-decoration: none; color: #64748b; background: #f1f5f9; transition: .25s; border: 1px solid transparent; }
+        .tab-bar a:hover { background: #e0e7ff; color: #1e3a8a; }
+        .tab-bar a.active { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(30,58,138,.35); }
+
+        /* ডার্ক মোড সাপোর্ট */
+        body.dark .tab-bar { background: #1e293b; }
+        body.dark .tab-bar a { background: #334155; color: #cbd5e1; }
+        body.dark .tab-bar a:hover { background: #475569; color: #fff; }
+        body.dark .tab-bar a.active { background: linear-gradient(135deg, #3b82f6, #0ea5e9); }
+    </style>
+</head>
+<body>
+<div class="pt-container">
+    <div class="header-banner">
+        <h1>পদার্থবিজ্ঞান ২য় পত্র</h1>
+        <p>অধ্যায় ১: তাপগতিবিদ্যা — সৃজনশীল প্রশ্ন ও বিস্তারিত সমাধান</p>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ১ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ১:</strong> কোনো একটি সিলিন্ডারে $27^\circ\text{C}$ তাপমাত্রায় এবং $1 \times 10^5\ \text{Pa}$ চাপে $2\ \text{mole}$ দ্বিপরমাণুক গ্যাস ($\gamma = 1.4$) আবদ্ধ আছে। প্রথমে গ্যাসটিকে সমোষ্ণ প্রক্রিয়ায় প্রসারিত করে আয়তন দ্বিগুণ করা হলো। পরবর্তীতে একই প্রাথমিক অবস্থা থেকে গ্যাসটিকে রুদ্ধতাপীয় প্রক্রিয়ায় প্রসারিত করে আয়তন দ্বিগুণ করা হলো। [$R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. এন্ট্রপি কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">রুদ্ধতাপীয় প্রক্রিয়ায় বস্তুর যে তাপীয় ধর্ম স্থির থাকে তাকে এন্ট্রপি বলে। অন্যভাবে বলা যায়, কোনো সিস্টেমের বিশৃঙ্খলার পরিমাপককেই এন্ট্রপি বলে। একে $S$ দ্বারা প্রকাশ করা হয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. রুদ্ধতাপীয় রেখা সমোষ্ণ রেখা অপেক্ষা অধিক খাড়া কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আমরা জানি, সমোষ্ণ প্রক্রিয়ায় আদর্শ গ্যাসের সমীকরণ হলো:</div>
+        <div class="pt-step">$PV = \text{ধ্রুবক}$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে অন্তরীকরণ (Differentiation) করে পাই:</div>
+        <div class="pt-step">$\Rightarrow P \cdot dV + V \cdot dP = 0 \quad [\text{গুণের অন্তরীকরণ সূত্র প্রয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow V \cdot dP = -P \cdot dV \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{dP}{dV} = -\frac{P}{V} \quad [\text{সমোষ্ণ লেখের ঢাল}]$</div>
+        <div class="pt-step-explain">আবার, রুদ্ধতাপীয় প্রক্রিয়ায় আদর্শ গ্যাসের সমীকরণ হলো:</div>
+        <div class="pt-step">$PV^\gamma = \text{ধ্রুবক}$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে অন্তরীকরণ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow P \cdot \gamma V^{\gamma - 1} \cdot dV + V^\gamma \cdot dP = 0 \quad [\text{গুণের অন্তরীকরণ সূত্র প্রয়োগ করে}]$</div>
+        <div class="pt-step-explain">উভয় পক্ষকে $V^{\gamma - 1}$ দ্বারা ভাগ করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \gamma P \cdot dV + V \cdot dP = 0 \quad [\text{সূচকের নিয়মে ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow V \cdot dP = -\gamma P \cdot dV \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow \frac{dP}{dV} = -\gamma \left( \frac{P}{V} \right) \quad [\text{রুদ্ধতাপীয় লেখের ঢাল}]$</div>
+        <div class="pt-step-explain">সুতরাং দেখা যাচ্ছে, রুদ্ধতাপীয় রেখার ঢাল = $\gamma \times$ সমোষ্ণ রেখার ঢাল। যেহেতু গ্যাসের মোলার আপেক্ষিক তাপদ্বয়ের অনুপাত $\gamma$ এর মান সর্বদা $1$ অপেক্ষা বড় ($\gamma > 1$), তাই রুদ্ধতাপীয় রেখার ঢাল সমোষ্ণ রেখার ঢালের চেয়ে $\gamma$ গুণ বেশি। ঢাল বেশি হওয়ার কারণেই $P-V$ লেখচিত্রে রুদ্ধতাপীয় রেখা সমোষ্ণ রেখা অপেক্ষা অধিক খাড়া হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. সমোষ্ণ প্রক্রিয়ায় গ্যাসটির কৃতকাজ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{গ্যাসের মোল সংখ্যা, } n = 2\ \text{mol}$</div>
+        <div class="pt-step">$\text{প্রাথমিক তাপমাত্রা, } T = 27^\circ\text{C} = \left( 27 + 273 \right)\ \text{K} = 300\ \text{K} \quad [\text{সেলসিয়াসকে কেলভিনে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{ধরি, গ্যাসটির প্রাথমিক আয়তন} = V_1$</div>
+        <div class="pt-step">$\text{সুতরাং, গ্যাসটির চূড়ান্ত আয়তন, } V_2 = 2V_1 \quad [\text{যেহেতু আয়তন দ্বিগুণ করা হয়েছে}]$</div>
+        <div class="pt-step">$\text{সার্বজনীন গ্যাস ধ্রুবক, } R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step-explain">আমরা জানি, সমোষ্ণ প্রক্রিয়ায় গ্যাস কর্তৃক কৃতকাজ ($W$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$W = nRT \ln\left( \frac{V_2}{V_1} \right)$</div>
+        <div class="pt-step-explain">এখন সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow W = 2 \cdot 8.314 \cdot 300 \cdot \ln\left( \frac{2V_1}{V_1} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 4988.4 \cdot \ln(2) \quad [\text{গুণ করে ও } V_1 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step-explain">ক্যালকুলেটরের সাহায্যে $\ln(2) \approx 0.69315$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow W = 4988.4 \cdot 0.69315 \quad [\ln(2)\text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W \approx 3457.7095\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, সমোষ্ণ প্রক্রিয়ায় গ্যাসটির কৃতকাজ $3457.7095\ \text{J}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. কোন প্রক্রিয়ায় গ্যাসটির বিশৃঙ্খলা বা এন্ট্রপির পরিবর্তন বেশি হবে? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">উদ্দীপক অনুযায়ী গ্যাসটিকে দুটি ভিন্ন প্রক্রিয়ায় (সমোষ্ণ ও রুদ্ধতাপীয়) প্রসারিত করা হয়েছে। উভয় প্রক্রিয়ায় এন্ট্রপির পরিবর্তন নির্ণয় করে তুলনা করা হলো:</div>
+        
+        <div class="pt-step-explain"><strong>১ম ক্ষেত্র: সমোষ্ণ প্রক্রিয়ায় এন্ট্রপির পরিবর্তন ($\Delta S_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, সমোষ্ণ প্রক্রিয়ায় তাপমাত্রা স্থির থাকে বলে গৃহীত তাপ সম্পূর্ণরূপে কাজে রূপান্তরিত হয়। অর্থাৎ, $dQ = dW$।</div>
+        <div class="pt-step-explain">সুতরাং, সমোষ্ণ প্রক্রিয়ায় মোট গৃহীত তাপ:</div>
+        <div class="pt-step">$Q = W = 3457.7095\ \text{J} \quad [\text{‘গ’ হতে প্রাপ্ত}]$</div>
+        <div class="pt-step">$\text{স্থির তাপমাত্রা, } T = 300\ \text{K}$</div>
+        <div class="pt-step-explain">এন্ট্রপির পরিবর্তনের সংজ্ঞানুসারে, সমোষ্ণ প্রক্রিয়ায় এন্ট্রপির পরিবর্তন:</div>
+        <div class="pt-step">$\Delta S_1 = \frac{Q}{T}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = \frac{3457.7095}{300} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 \approx 11.5257\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>২য় ক্ষেত্র: রুদ্ধতাপীয় প্রক্রিয়ায় এন্ট্রপির পরিবর্তন ($\Delta S_2$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">আমরা জানি, রুদ্ধতাপীয় প্রক্রিয়ায় সিস্টেমের সাথে পরিবেশের কোনো তাপের আদান-প্রদান ঘটে না। অর্থাৎ, তাপের পরিবর্তন $dQ = 0$।</div>
+        <div class="pt-step-explain">সুতরাং, রুদ্ধতাপীয় প্রক্রিয়ায় এন্ট্রপির পরিবর্তন:</div>
+        <div class="pt-step">$\Delta S_2 = \int \frac{dQ}{T} = \frac{0}{T} = 0\ \text{J}\cdot\text{K}^{-1} \quad [dQ = 0 \text{ বসিয়ে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও সিদ্ধান্ত:</strong></div>
+        <div class="pt-step">$\Delta S_1 = 11.5257\ \text{J}\cdot\text{K}^{-1} \text{ এবং } \Delta S_2 = 0\ \text{J}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step">$\therefore \Delta S_1 > \Delta S_2$</div>
+        <div class="pt-step-explain">গাণিতিক বিশ্লেষণ থেকে স্পষ্ট দেখা যাচ্ছে যে, রুদ্ধতাপীয় প্রক্রিয়ায় এন্ট্রপির পরিবর্তন শূন্য, কিন্তু সমোষ্ণ প্রক্রিয়ায় এন্ট্রপির পরিবর্তন ধনাত্মক ($11.5257\ \text{J}\cdot\text{K}^{-1}$)। তাই সমোষ্ণ প্রক্রিয়ায় গ্যাসটির বিশৃঙ্খলা বা এন্ট্রপির পরিবর্তন বেশি হবে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ২ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ২:</strong> একটি কার্নো ইঞ্জিন $227^\circ\text{C}$ তাপমাত্রার তাপ উৎস থেকে $1200\ \text{J}$ তাপ গ্রহণ করে এবং তাপ গ্রাহকে $700\ \text{J}$ তাপ বর্জন করে। ইঞ্জিনটির কার্যকরী পদার্থ হিসেবে $1\ \text{mole}$ আদর্শ গ্যাস ব্যবহৃত হয়।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তাপগতিবিদ্যার ১ম সূত্রটি বিবৃত কর।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>তাপগতিবিদ্যার ১ম সূত্র (জুলের বিবৃতি):</strong> যখন কোনো কাজ সম্পূর্ণরূপে তাপে অথবা তাপ সম্পূর্ণরূপে কাজে রূপান্তরিত হয়, তখন কাজ ও তাপ পরস্পরের সমানুপাতিক হয়। অর্থাৎ, $W \propto Q$ বা $W = JQ$ (যেখানে $J$ হলো তাপের যান্ত্রিক সমতা)।</div>
+        <div class="pt-step-explain"><strong>ক্লসিয়াসের সাধারণ বিবৃতি:</strong> কোনো সিস্টেমে তাপশক্তি সরবরাহ করা হলে তার কিছু অংশ সিস্টেমের অভ্যন্তরীণ শক্তি বৃদ্ধিতে ব্যয় হয় এবং বাকি অংশ বাহ্যিক কাজ সম্পাদনে ব্যয় হয়। অর্থাৎ, $dQ = dU + dW$।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. $C_p > C_v$ কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">স্থির আয়তনে ($C_v$) $1\ \text{mole}$ গ্যাসের তাপমাত্রা $1\ \text{K}$ বৃদ্ধি করতে যে তাপ দেওয়া হয়, গ্যাসের আয়তন স্থির থাকায় বাহ্যিক কোনো কাজ ($dW = P \cdot dV = 0$) সম্পাদিত হয় না। ফলে সরবরাহকৃত সম্পূর্ণ তাপ কেবল গ্যাসের অভ্যন্তরীণ শক্তি বৃদ্ধিতে ব্যয় হয়।</div>
+        <div class="pt-step-explain">অপরদিকে, স্থির চাপে ($C_p$) $1\ \text{mole}$ গ্যাসের তাপমাত্রা $1\ \text{K}$ বৃদ্ধি করতে তাপ দেওয়া হলে গ্যাসের অভ্যন্তরীণ শক্তি বৃদ্ধির পাশাপাশি গ্যাসটি প্রসারিত হয়। এই প্রসারণের জন্য পারিপার্শ্বিক চাপের বিরুদ্ধে বাহ্যিক কাজ ($dW = P \cdot dV = R$) সম্পাদন করতে হয়। তাই স্থির চাপে তাপমাত্রা $1\ \text{K}$ বাড়াতে অভ্যন্তরীণ শক্তি বৃদ্ধি ও বাহ্যিক কাজ উভয়ের জন্য অতিরিক্ত তাপের প্রয়োজন হয়। গাণিতিকভাবে, $C_p - C_v = R$। যেহেতু $R$ একটি ধনাত্মক রাশি, তাই সর্বদা $C_p > C_v$ হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. ইঞ্জিনটির তাপ গ্রাহকের তাপমাত্রা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{তাপ উৎসের তাপমাত্রা, } T_1 = 227^\circ\text{C} = \left( 227 + 273 \right)\ \text{K} = 500\ \text{K} \quad [\text{কেলভিনে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{তাপ উৎস হতে গৃহীত তাপ, } Q_1 = 1200\ \text{J}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকে বর্জিত তাপ, } Q_2 = 700\ \text{J}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকের তাপমাত্রা, } T_2 = ?$</div>
+        <div class="pt-step-explain">আমরা জানি, কার্নো ইঞ্জিনের ক্ষেত্রে গৃহীত ও বর্জিত তাপের অনুপাত উৎস ও গ্রাহকের তাপমাত্রার অনুপাতের সমান। অর্থাৎ:</div>
+        <div class="pt-step">$\frac{Q_1}{Q_2} = \frac{T_1}{T_2}$</div>
+        <div class="pt-step-explain">সমীকরণটিকে ব্যস্তকরণ (উভয় পক্ষকে উল্টে দিয়ে) করে পাই:</div>
+        <div class="pt-step">$\Rightarrow \frac{Q_2}{Q_1} = \frac{T_2}{T_1} \quad [\text{ব্যস্তকরণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 = \left( \frac{Q_2}{Q_1} \right) \cdot T_1 \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow T_2 = \left( \frac{700}{1200} \right) \cdot 500 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 = \left( \frac{7}{12} \right) \cdot 500 \quad [\text{লব ও হরকে } 100 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 = \frac{3500}{12} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 \approx 291.6667\ \text{K} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">সেলসিয়াস স্কেলে প্রকাশ করলে:</div>
+        <div class="pt-step">$\Rightarrow T_2 = \left( 291.6667 - 273 \right)^\circ\text{C} = 18.6667^\circ\text{C} \quad [273 \text{ বিয়োগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ইঞ্জিনটির তাপ গ্রাহকের তাপমাত্রা $291.6667\ \text{K}$ বা $18.6667^\circ\text{C}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. "প্রত্যাগামী প্রক্রিয়ায় জগতের এন্ট্রপির পরিবর্তন শূন্য বা মোট এন্ট্রপি স্থির থাকে"—উদ্দীপকের ইঞ্জিনটির ক্ষেত্রে উক্তিটির সত্যতা যাচাই কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">উদ্দীপকের ইঞ্জিনটি একটি কার্নো ইঞ্জিন, যা একটি আদর্শ প্রত্যাগামী ইঞ্জিন। এক পূর্ণ চক্রে জগতের মোট এন্ট্রপির পরিবর্তন নির্ণয় করে উক্তিটির সত্যতা যাচাই করা হলো:</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে ও ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{তাপ উৎসের তাপমাত্রা, } T_1 = 500\ \text{K}$</div>
+        <div class="pt-step">$\text{তাপ উৎস হতে গৃহীত তাপ, } Q_1 = 1200\ \text{J}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকের তাপমাত্রা, } T_2 = \frac{3500}{12}\ \text{K} \approx 291.6667\ \text{K}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকে বর্জিত তাপ, } Q_2 = 700\ \text{J}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: তাপ উৎসের এন্ট্রপির পরিবর্তন ($\Delta S_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু তাপ উৎস $Q_1$ পরিমাণ তাপ বর্জন করে (অর্থাৎ উৎস থেকে তাপ হ্রাস পায়), তাই উৎসের এন্ট্রপি হ্রাস পাবে (ঋণাত্মক হবে):</div>
+        <div class="pt-step">$\Delta S_1 = -\frac{Q_1}{T_1}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = -\frac{1200}{500} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = -2.4\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: তাপ গ্রাহকের এন্ট্রপির পরিবর্তন ($\Delta S_2$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">যেহেতু তাপ গ্রাহক $Q_2$ পরিমাণ তাপ গ্রহণ করে (অর্থাৎ গ্রাহকে তাপ বৃদ্ধি পায়), তাই গ্রাহকের এন্ট্রপি বৃদ্ধি পাবে (ধনাত্মক হবে):</div>
+        <div class="pt-step">$\Delta S_2 = +\frac{Q_2}{T_2}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = \frac{700}{\frac{3500}{12}} \quad [\text{নিখুঁত হিসাবের জন্য } T_2 \text{-এর ভগ্নাংশ মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = \frac{700 \cdot 12}{3500} \quad [\text{ভগ্নাংশের নিচের হরকে উপরে গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = \frac{8400}{3500} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = +2.4\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: জগতের মোট এন্ট্রপির পরিবর্তন ($\Delta S$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">কার্নো চক্রের বাকি দুটি ধাপ (রুদ্ধতাপীয় প্রসারণ ও সংকোচন) রুদ্ধতাপীয় হওয়ায় সেগুলোতে তাপের আদান-প্রদান শূন্য ($dQ = 0$), ফলে এন্ট্রপির পরিবর্তনও শূন্য। সুতরাং এক পূর্ণ চক্রে জগতের মোট এন্ট্রপির পরিবর্তন:</div>
+        <div class="pt-step">$\Delta S = \Delta S_1 + \Delta S_2$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = -2.4 + 2.4 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = 0\ \text{J}\cdot\text{K}^{-1} \quad [\text{যোগ-বিয়োগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যেহেতু জগতের মোট এন্ট্রপির পরিবর্তন $\Delta S = 0$, তাই উদ্দীপকের ইঞ্জিনটির ক্ষেত্রে "প্রত্যাগামী প্রক্রিয়ায় জগতের এন্ট্রপির পরিবর্তন শূন্য বা মোট এন্ট্রপি স্থির থাকে"—উক্তিটি সম্পূর্ণ সত্য।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৩ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৩:</strong> $0^\circ\text{C}$ তাপমাত্রার $50\ \text{g}$ বরফকে প্রথমে $0^\circ\text{C}$ তাপমাত্রার পানিতে এবং পরবর্তীতে $100^\circ\text{C}$ তাপমাত্রার পানিতে পরিণত করা হলো। বরফ গলনের আপেক্ষিক সুপ্ততাপ $3.36 \times 10^5\ \text{J}\cdot\text{kg}^{-1}$ এবং পানির আপেক্ষিক তাপ $4200\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. এন্ট্রপি কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">রুদ্ধতাপীয় প্রক্রিয়ায় বস্তুর যে তাপীয় ধর্ম স্থির থাকে তাকে এন্ট্রপি বলে। গাণিতিকভাবে, কোনো সিস্টেম কর্তৃক গৃহীত বা বর্জিত তাপ এবং পরম তাপমাত্রার অনুপাতই হলো এন্ট্রপির পরিবর্তন ($dS = \frac{dQ}{T}$)।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. তাপমাত্রা স্থির থাকা সত্ত্বেও অবস্থা পরিবর্তনের সময় এন্ট্রপির পরিবর্তন ঘটে কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আমরা জানি, এন্ট্রপির পরিবর্তনের সূত্র হলো $dS = \frac{dQ}{T}$। কোনো পদার্থের অবস্থা পরিবর্তনের সময় (যেমন: বরফ গলে পানি হওয়া বা পানি বাষ্পে পরিণত হওয়া) বস্তুর তাপমাত্রা ($T$) স্থির থাকে, কিন্তু পদার্থটি সুপ্ততাপ ($dQ = mL$) গ্রহণ বা বর্জন করে।</div>
+        <div class="pt-step-explain">যেহেতু অবস্থা পরিবর্তনের সময় তাপের আদান-প্রদান ঘটে ($dQ \neq 0$) এবং তাপমাত্রা $T$ একটি নির্দিষ্ট ধ্রুব মান থাকে, তাই $\frac{dQ}{T}$-এর মান শূন্য হয় না। এছাড়া কঠিন অবস্থা থেকে তরল বা বায়বীয় অবস্থায় রূপান্তরিত হলে অণুগুলোর আন্তঃআণবিক বন্ধন ভেঙে যায় এবং অণুগুলোর ছোটাছুটি বা বিশৃঙ্খলা বৃদ্ধি পায়। আর বিশৃঙ্খলা বৃদ্ধি পাওয়ার অর্থই হলো এন্ট্রপির পরিবর্তন ঘটা।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. $0^\circ\text{C}$ তাপমাত্রার বরফকে $0^\circ\text{C}$ তাপমাত্রার পানিতে পরিণত করতে এন্ট্রপির পরিবর্তন নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{বরফের ভর, } m = 50\ \text{g} = \frac{50}{1000}\ \text{kg} = 0.05\ \text{kg} \quad [\text{গ্রামকে কিলোগ্রামে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{স্থির তাপমাত্রা, } T = 0^\circ\text{C} = \left( 0 + 273 \right)\ \text{K} = 273\ \text{K} \quad [\text{কেলভিনে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{বরফ গলনের আপেক্ষিক সুপ্ততাপ, } L_f = 3.36 \times 10^5\ \text{J}\cdot\text{kg}^{-1}$</div>
+        <div class="pt-step-explain">প্রথমে $0^\circ\text{C}$ তাপমাত্রার বরফকে $0^\circ\text{C}$ তাপমাত্রার পানিতে পরিণত করতে প্রয়োজনীয় সুপ্ততাপ ($Q_1$) নির্ণয় করি:</div>
+        <div class="pt-step">$Q_1 = m \cdot L_f$</div>
+        <div class="pt-step">$\Rightarrow Q_1 = 0.05 \cdot \left( 3.36 \times 10^5 \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow Q_1 = 16800\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">এখন, স্থির তাপমাত্রায় এন্ট্রপির পরিবর্তনের ($\Delta S_1$) সূত্র প্রয়োগ করে পাই:</div>
+        <div class="pt-step">$\Delta S_1 = \frac{Q_1}{T}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = \frac{16800}{273} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 \approx 61.5385\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step-explain">অতএব, $0^\circ\text{C}$ তাপমাত্রার বরফকে $0^\circ\text{C}$ তাপমাত্রার পানিতে পরিণত করতে এন্ট্রপির পরিবর্তন $61.5385\ \text{J}\cdot\text{K}^{-1}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. সম্পূর্ণ প্রক্রিয়ায় মোট এন্ট্রপির পরিবর্তন নির্ণয় করে কোন ধাপে বিশৃঙ্খলার মাত্রা বেশি বেড়েছে তা গাণিতিকভাবে বিশ্লেষণ কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">সম্পূর্ণ প্রক্রিয়াটি দুটি ধাপে সম্পন্ন হয়েছে:</div>
+        <div class="pt-step-explain"><strong>১ম ধাপ ($0^\circ\text{C}$ বরফ থেকে $0^\circ\text{C}$ পানি):</strong></div>
+        <div class="pt-step-explain">‘গ’ হতে প্রাপ্ত ১ম ধাপে এন্ট্রপির পরিবর্তন:</div>
+        <div class="pt-step">$\Delta S_1 = 61.5385\ \text{J}\cdot\text{K}^{-1}$</div>
+
+        <div class="pt-step-explain"><strong>২য় ধাপ ($0^\circ\text{C}$ পানি থেকে $100^\circ\text{C}$ পানি):</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{পানির ভর, } m = 0.05\ \text{kg}$</div>
+        <div class="pt-step">$\text{পানির আপেক্ষিক তাপ, } s = 4200\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step">$\text{আদি তাপমাত্রা, } T_1 = 0^\circ\text{C} = \left( 0 + 273 \right)\ \text{K} = 273\ \text{K}$</div>
+        <div class="pt-step">$\text{চূড়ান্ত তাপমাত্রা, } T_2 = 100^\circ\text{C} = \left( 100 + 273 \right)\ \text{K} = 373\ \text{K}$</div>
+        <div class="pt-step-explain">আমরা জানি, তাপমাত্রা পরিবর্তনের ক্ষেত্রে এন্ট্রপির পরিবর্তনের ($\Delta S_2$) সূত্র হলো:</div>
+        <div class="pt-step">$\Delta S_2 = m \cdot s \cdot \ln\left( \frac{T_2}{T_1} \right)$</div>
+        <div class="pt-step-explain">সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = 0.05 \cdot 4200 \cdot \ln\left( \frac{373}{273} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = 210 \cdot \ln\left( 1.36630 \right) \quad [\text{গুণ ও ভাগ করে}]$</div>
+        <div class="pt-step-explain">ক্যালকুলেটরের সাহায্যে $\ln\left( \frac{373}{273} \right) \approx 0.31211$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = 210 \cdot 0.31211 \quad [\ln\text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 \approx 65.5425\ \text{J}\cdot\text{K}^{-1} \quad [\text{গুণ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>সম্পূর্ণ প্রক্রিয়ায় মোট এন্ট্রপির পরিবর্তন ($\Delta S$):</strong></div>
+        <div class="pt-step">$\Delta S = \Delta S_1 + \Delta S_2$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = 61.5385 + 65.5425 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = 127.0810\ \text{J}\cdot\text{K}^{-1} \quad [\text{যোগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>তুলনা ও বিশ্লেষণ:</strong></div>
+        <div class="pt-step">$\Delta S_1 = 61.5385\ \text{J}\cdot\text{K}^{-1} \text{ এবং } \Delta S_2 = 65.5425\ \text{J}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step">$\therefore \Delta S_2 > \Delta S_1$</div>
+        <div class="pt-step-explain">যেহেতু এন্ট্রপি হলো সিস্টেমের বিশৃঙ্খলার পরিমাপক এবং ২য় ধাপে এন্ট্রপির পরিবর্তন ($\Delta S_2$) ১ম ধাপের চেয়ে বেশি, তাই ২য় ধাপে অর্থাৎ $0^\circ\text{C}$ তাপমাত্রার পানিকে $100^\circ\text{C}$ তাপমাত্রার পানিতে পরিণত করার সময় বিশৃঙ্খলার মাত্রা বেশি বেড়েছে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৪ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৪:</strong> একটি তাপ ইঞ্জিন $400\ \text{K}$ তাপমাত্রার তাপ উৎস থেকে $800\ \text{J}$ তাপ গ্রহণ করে এবং তাপ গ্রাহকে $500\ \text{J}$ তাপ বর্জন করে। তাপ গ্রাহকের তাপমাত্রা $250\ \text{K}$।
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. তাপগতিবিদ্যার ২য় সূত্রের ক্লসিয়াসের বিবৃতিটি লেখ।</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain"><strong>ক্লসিয়াসের বিবৃতি:</strong> বাহ্যিক কোনো শক্তির সাহায্য ছাড়া কোনো স্বয়ংক্রিয় যন্ত্রের পক্ষে নিম্ন তাপমাত্রার বস্তু হতে উচ্চ তাপমাত্রার বস্তুতে তাপ স্থানান্তর করা সম্ভব নয়।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. প্রত্যাগামী ও অপ্রত্যাগামী প্রক্রিয়ার মধ্যে দুটি পার্থক্য লেখ।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">প্রত্যাগামী ও অপ্রত্যাগামী প্রক্রিয়ার মধ্যে দুটি প্রধান পার্থক্য নিচে দেওয়া হলো:</div>
+        <div class="pt-step-explain"><strong>১. প্রক্রিয়ার গতি ও সাম্যাবস্থা:</strong> প্রত্যাগামী প্রক্রিয়া একটি অত্যন্ত ধীরগতির প্রক্রিয়া, যেখানে প্রতিটি স্তরে তাপগতীয় সাম্যাবস্থা বজায় থাকে। অপরদিকে, অপ্রত্যাগামী প্রক্রিয়া একটি দ্রুতগতির বা স্বতঃস্ফূর্ত প্রক্রিয়া, যেখানে তাপগতীয় সাম্যাবস্থা বজায় থাকে না।</div>
+        <div class="pt-step-explain"><strong>২. এন্ট্রপির পরিবর্তন:</strong> প্রত্যাগামী প্রক্রিয়ায় জগতের মোট এন্ট্রপির পরিবর্তন শূন্য হয় অর্থাৎ এন্ট্রপি স্থির থাকে ($\Delta S = 0$)। অপরদিকে, অপ্রত্যাগামী প্রক্রিয়ায় জগতের মোট এন্ট্রপি বৃদ্ধি পায় ($\Delta S > 0$)।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. ইঞ্জিনটির কর্মদক্ষতা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{তাপ উৎস হতে গৃহীত তাপ, } Q_1 = 800\ \text{J}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকে বর্জিত তাপ, } Q_2 = 500\ \text{J}$</div>
+        <div class="pt-step">$\text{ইঞ্জিনটির কর্মদক্ষতা, } \eta = ?$</div>
+        <div class="pt-step-explain">আমরা জানি, তাপ ইঞ্জিনের কর্মদক্ষতা ($\eta$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$\eta = \left( 1 - \frac{Q_2}{Q_1} \right) \times 100\%$</div>
+        <div class="pt-step-explain">সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow \eta = \left( 1 - \frac{500}{800} \right) \times 100\% \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \eta = \left( 1 - \frac{5}{8} \right) \times 100\% \quad [\text{লব ও হরকে } 100 \text{ দ্বারা ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \eta = \left( \frac{8 - 5}{8} \right) \times 100\% \quad [\text{লসাগু করে}]$</div>
+        <div class="pt-step">$\Rightarrow \eta = \left( \frac{3}{8} \right) \times 100\% \quad [\text{বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \eta = 0.375 \times 100\% \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow \eta = 37.5\% \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, ইঞ্জিনটির কর্মদক্ষতা $37.5\%$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. ইঞ্জিনটি প্রত্যাগামী না অপ্রত্যাগামী? এন্ট্রপির পরিবর্তনের সাহায্যে গাণিতিক যুক্তিসহ মতামত দাও।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain">কোনো ইঞ্জিন প্রত্যাগামী না অপ্রত্যাগামী তা যাচাই করার জন্য এক পূর্ণ চক্রে জগতের মোট এন্ট্রপির পরিবর্তন ($\Delta S$) নির্ণয় করতে হয়। যদি $\Delta S = 0$ হয় তবে ইঞ্জিনটি প্রত্যাগামী, আর যদি $\Delta S > 0$ হয় তবে ইঞ্জিনটি অপ্রত্যাগামী।</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{তাপ উৎসের তাপমাত্রা, } T_1 = 400\ \text{K}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকের তাপমাত্রা, } T_2 = 250\ \text{K}$</div>
+        <div class="pt-step">$\text{তাপ উৎস হতে গৃহীত তাপ, } Q_1 = 800\ \text{J}$</div>
+        <div class="pt-step">$\text{তাপ গ্রাহকে বর্জিত তাপ, } Q_2 = 500\ \text{J}$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ১: তাপ উৎসের এন্ট্রপির পরিবর্তন ($\Delta S_1$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">তাপ উৎস $Q_1$ পরিমাণ তাপ বর্জন করে বলে এর এন্ট্রপি হ্রাস পায়:</div>
+        <div class="pt-step">$\Delta S_1 = -\frac{Q_1}{T_1}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = -\frac{800}{400} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_1 = -2\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ২: তাপ গ্রাহকের এন্ট্রপির পরিবর্তন ($\Delta S_2$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">তাপ গ্রাহক $Q_2$ পরিমাণ তাপ গ্রহণ করে বলে এর এন্ট্রপি বৃদ্ধি পায়:</div>
+        <div class="pt-step">$\Delta S_2 = +\frac{Q_2}{T_2}$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = +\frac{500}{250} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S_2 = +2\ \text{J}\cdot\text{K}^{-1} \quad [\text{ভাগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>ধাপ ৩: জগতের মোট এন্ট্রপির পরিবর্তন ($\Delta S$) নির্ণয়:</strong></div>
+        <div class="pt-step">$\Delta S = \Delta S_1 + \Delta S_2$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = -2 + 2 \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow \Delta S = 0\ \text{J}\cdot\text{K}^{-1} \quad [\text{যোগ-বিয়োগ করে}]$</div>
+
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> গাণিতিক বিশ্লেষণ থেকে দেখা যাচ্ছে যে, ইঞ্জিনটির এক পূর্ণ চক্রে জগতের মোট এন্ট্রপির পরিবর্তন শূন্য ($\Delta S = 0$)। যেহেতু শুধুমাত্র প্রত্যাগামী প্রক্রিয়ায় জগতের মোট এন্ট্রপির পরিবর্তন শূন্য হয়, তাই উদ্দীপকের ইঞ্জিনটি একটি <strong>প্রত্যাগামী ইঞ্জিন</strong>।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৫ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৫:</strong> $27^\circ\text{C}$ তাপমাত্রায় এবং $1 \times 10^5\ \text{N}\cdot\text{m}^{-2}$ চাপে থাকা $3\ \text{mole}$ অক্সিজেন গ্যাসকে ($\gamma = 1.4$) সমোষ্ণ প্রক্রিয়ায় সংকুচিত করে আয়তন এক-তৃতীয়াংশ করা হলো। [$R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. সমোষ্ণ প্রক্রিয়া কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের তাপমাত্রা সর্বদা স্থির রেখে চাপ ও আয়তনের পরিবর্তন ঘটানো হয়, তাকে সমোষ্ণ প্রক্রিয়া বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. সমোষ্ণ প্রক্রিয়ায় সিস্টেমের অভ্যন্তরীণ শক্তির পরিবর্তন শূন্য হয় কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">আমরা জানি, কোনো আদর্শ গ্যাসের অভ্যন্তরীণ শক্তি ($U$) শুধুমাত্র এর পরম তাপমাত্রার ($T$) ওপর নির্ভরশীল, গ্যাসের চাপ বা আয়তনের ওপর নির্ভর করে না। গাণিতিকভাবে, অভ্যন্তরীণ শক্তির পরিবর্তন হলো:</div>
+        <div class="pt-step">$dU = n \cdot C_v \cdot dT$</div>
+        <div class="pt-step-explain">সমোষ্ণ প্রক্রিয়ায় সিস্টেমের তাপমাত্রা সর্বদা স্থির থাকে, অর্থাৎ তাপমাত্রার কোনো পরিবর্তন হয় না ($dT = 0$)। সমীকরণে $dT = 0$ বসালে আমরা পাই:</div>
+        <div class="pt-step">$dU = n \cdot C_v \cdot 0 = 0$</div>
+        <div class="pt-step-explain">এ কারণেই সমোষ্ণ প্রক্রিয়ায় সিস্টেমের অভ্যন্তরীণ শক্তির পরিবর্তন শূন্য হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. সংকোচনের পর গ্যাসটির চূড়ান্ত চাপ নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">প্রশ্নমতে, এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রাথমিক চাপ, } P_1 = 1 \times 10^5\ \text{N}\cdot\text{m}^{-2}$</div>
+        <div class="pt-step">$\text{ধরি, গ্যাসটির প্রাথমিক আয়তন} = V_1$</div>
+        <div class="pt-step">$\text{সুতরাং, গ্যাসটির চূড়ান্ত আয়তন, } V_2 = \frac{V_1}{3} \quad [\text{যেহেতু আয়তন এক-তৃতীয়াংশ করা হয়েছে}]$</div>
+        <div class="pt-step">$\text{চূড়ান্ত চাপ, } P_2 = ?$</div>
+        <div class="pt-step-explain">যেহেতু প্রক্রিয়াটি সমোষ্ণ, তাই এটি বয়েলের সূত্র মেনে চলে। বয়েলের সূত্রানুসারে:</div>
+        <div class="pt-step">$P_1 \cdot V_1 = P_2 \cdot V_2$</div>
+        <div class="pt-step">$\Rightarrow P_2 = \frac{P_1 \cdot V_1}{V_2} \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step-explain">এখন সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow P_2 = \frac{\left( 1 \times 10^5 \right) \cdot V_1}{\frac{V_1}{3}} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow P_2 = \frac{\left( 1 \times 10^5 \right) \cdot V_1 \cdot 3}{V_1} \quad [\text{হরকে উল্টে গুণ করে}]$</div>
+        <div class="pt-step">$\Rightarrow P_2 = 3 \times 10^5\ \text{N}\cdot\text{m}^{-2} \quad [V_1 \text{ কাটাকাটি ও গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, সংকোচনের পর গ্যাসটির চূড়ান্ত চাপ $3 \times 10^5\ \text{N}\cdot\text{m}^{-2}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. উক্ত সংকোচন প্রক্রিয়ায় গ্যাসটির ওপর কৃতকাজ নির্ণয় কর এবং এই প্রক্রিয়ায় তাপের কী ঘটেছে তা তাপগতিবিদ্যার ১ম সূত্রের আলোকে ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: কৃতকাজ ($W$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{মোল সংখ্যা, } n = 3\ \text{mol}$</div>
+        <div class="pt-step">$\text{স্থির তাপমাত্রা, } T = 27^\circ\text{C} = \left( 27 + 273 \right)\ \text{K} = 300\ \text{K} \quad [\text{কেলভিনে রূপান্তর করে}]$</div>
+        <div class="pt-step">$\text{প্রাথমিক আয়তন} = V_1 \text{ এবং চূড়ান্ত আয়তন, } V_2 = \frac{V_1}{3}$</div>
+        <div class="pt-step">$\text{সার্বজনীন গ্যাস ধ্রুবক, } R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step-explain">সমোষ্ণ প্রক্রিয়ায় কৃতকাজ ($W$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$W = nRT \ln\left( \frac{V_2}{V_1} \right)$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow W = 3 \cdot 8.314 \cdot 300 \cdot \ln\left( \frac{\frac{V_1}{3}}{V_1} \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 7482.6 \cdot \ln\left( \frac{1}{3} \right) \quad [\text{গুণ করে ও } V_1 \text{ কাটাকাটি করে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 7482.6 \cdot \left( -\ln(3) \right) \quad [\ln\left(\frac{1}{x}\right) = -\ln(x) \text{ সূত্র প্রয়োগ করে}]$</div>
+        <div class="pt-step-explain">ক্যালকুলেটরের সাহায্যে $\ln(3) \approx 1.09861$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow W = -7482.6 \cdot 1.09861 \quad [\ln(3)\text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W \approx -8220.4765\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">এখানে ঋণাত্মক চিহ্ন নির্দেশ করে যে গ্যাসটির ওপর বাহ্যিক এজেন্ট কর্তৃক কাজ সম্পাদিত হয়েছে। সুতরাং, গ্যাসটির ওপর কৃতকাজের পরিমাণ $8220.4765\ \text{J}$।</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: তাপগতিবিদ্যার ১ম সূত্রের আলোকে তাপের অবস্থা ব্যাখ্যা:</strong></div>
+        <div class="pt-step-explain">তাপগতিবিদ্যার ১ম সূত্রানুসারে আমরা জানি:</div>
+        <div class="pt-step">$dQ = dU + dW$</div>
+        <div class="pt-step-explain">যেহেতু প্রক্রিয়াটি সমোষ্ণ, তাই তাপমাত্রা স্থির থাকায় অভ্যন্তরীণ শক্তির পরিবর্তন $dU = 0$। সুতরাং:</div>
+        <div class="pt-step">$\Rightarrow dQ = 0 + dW \quad [dU = 0 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow dQ = dW = -8220.4765\ \text{J} \quad [dW \text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> যেহেতু $dQ$-এর মান ঋণাত্মক ($-8220.4765\ \text{J}$), এর অর্থ হলো গ্যাসটিকে সংকুচিত করার ফলে গ্যাসের ওপর কৃতকাজের সমপরিমাণ অর্থাৎ $8220.4765\ \text{J}$ তাপশক্তি সিস্টেম থেকে পরিবেশে বর্জিত হয়েছে।</div>
+    </div>
+
+    <!-- ==================== সৃজনশীল প্রশ্ন ৬ ==================== -->
+    <div class="pt-card">
+        <div class="pt-title">
+            <strong>সৃজনশীল প্রশ্ন ৬:</strong> স্বাভাবিক তাপমাত্রা ও চাপে ($273\ \text{K}$ এবং $1.013 \times 10^5\ \text{Pa}$) রক্ষিত $2\ \text{mole}$ হিলিয়াম গ্যাসকে ($\gamma = 1.67$) হঠাৎ প্রসারিত করে আয়তন দ্বিগুণ করা হলো। [$R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$]
+        </div>
+
+        <!-- প্রশ্ন ক -->
+        <div class="pt-sub-title">ক. রুদ্ধতাপীয় প্রক্রিয়া কাকে বলে?</div>
+        <div class="pt-solution-title">সমাধান (ক):</div>
+        <div class="pt-step-explain">যে তাপগতীয় প্রক্রিয়ায় সিস্টেম থেকে তাপ বাইরে যায় না কিংবা বাইরে থেকে কোনো তাপ সিস্টেমের ভেতরে আসে না (অর্থাৎ সিস্টেমের মোট তাপ ধ্রুব থাকে), তাকে রুদ্ধতাপীয় প্রক্রিয়া বলে।</div>
+
+        <!-- প্রশ্ন খ -->
+        <div class="pt-sub-title">খ. রুদ্ধতাপীয় রেখা সমোষ্ণ রেখা অপেক্ষা অধিক খাড়া কেন? ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (খ):</div>
+        <div class="pt-step-explain">সমোষ্ণ প্রক্রিয়ায় $PV = \text{ধ্রুবক}$। একে অন্তরীকরণ করলে সমোষ্ণ রেখার ঢাল পাওয়া যায়:</div>
+        <div class="pt-step">$\left( \frac{dP}{dV} \right)_{\text{সমোষ্ণ}} = -\frac{P}{V}$</div>
+        <div class="pt-step-explain">আবার, রুদ্ধতাপীয় প্রক্রিয়ায় $PV^\gamma = \text{ধ্রুবক}$। একে অন্তরীকরণ করলে রুদ্ধতাপীয় রেখার ঢাল পাওয়া যায়:</div>
+        <div class="pt-step">$\left( \frac{dP}{dV} \right)_{\text{রুদ্ধতাপীয়}} = -\gamma \left( \frac{P}{V} \right)$</div>
+        <div class="pt-step-explain">উভয় সমীকরণ তুলনা করে দেখা যায় যে, রুদ্ধতাপীয় রেখার ঢাল সমোষ্ণ রেখার ঢালের $\gamma$ গুণ। যেহেতু $\gamma > 1$ (হিলিয়ামের ক্ষেত্রে $\gamma = 1.67$), তাই রুদ্ধতাপীয় রেখার ঢাল সমোষ্ণ রেখা অপেক্ষা বেশি হয়। আর ঢাল বেশি হওয়ার কারণেই রুদ্ধতাপীয় রেখা সমোষ্ণ রেখা অপেক্ষা অধিক খাড়া হয়।</div>
+
+        <!-- প্রশ্ন গ -->
+        <div class="pt-sub-title">গ. প্রসারণের পর গ্যাসটির চূড়ান্ত তাপমাত্রা নির্ণয় কর।</div>
+        <div class="pt-solution-title">সমাধান (গ):</div>
+        <div class="pt-step-explain">উদ্দীপকে গ্যাসটিকে "হঠাৎ প্রসারিত" করার কথা বলা হয়েছে, যা একটি রুদ্ধতাপীয় প্রক্রিয়া নির্দেশ করে।</div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে:</div>
+        <div class="pt-step">$\text{প্রাথমিক তাপমাত্রা, } T_1 = 273\ \text{K}$</div>
+        <div class="pt-step">$\text{ধরি, গ্যাসটির প্রাথমিক আয়তন} = V_1$</div>
+        <div class="pt-step">$\text{সুতরাং, গ্যাসটির চূড়ান্ত আয়তন, } V_2 = 2V_1 \quad [\text{যেহেতু আয়তন দ্বিগুণ করা হয়েছে}]$</div>
+        <div class="pt-step">$\text{হিলিয়াম গ্যাসের ক্ষেত্রে, } \gamma = 1.67$</div>
+        <div class="pt-step">$\text{চূড়ান্ত তাপমাত্রা, } T_2 = ?$</div>
+        <div class="pt-step-explain">আমরা জানি, রুদ্ধতাপীয় প্রক্রিয়ায় তাপমাত্রা ও আয়তনের মধ্যকার সম্পর্ক হলো:</div>
+        <div class="pt-step">$T_1 \cdot V_1^{\gamma - 1} = T_2 \cdot V_2^{\gamma - 1}$</div>
+        <div class="pt-step">$\Rightarrow T_2 = T_1 \cdot \left( \frac{V_1}{V_2} \right)^{\gamma - 1} \quad [\text{পক্ষান্তর ও সূচকের নিয়ম প্রয়োগ করে}]$</div>
+        <div class="pt-step-explain">সমীকরণে মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow T_2 = 273 \cdot \left( \frac{V_1}{2V_1} \right)^{1.67 - 1} \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 = 273 \cdot \left( \frac{1}{2} \right)^{0.67} \quad [V_1 \text{ কাটাকাটি ও পাওয়ার বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 = 273 \cdot \left( 0.5 \right)^{0.67} \quad [\text{ভগ্নাংশকে দশমিকে রূপান্তর করে}]$</div>
+        <div class="pt-step-explain">ক্যালকুলেটরের সাহায্যে $(0.5)^{0.67} \approx 0.62851$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow T_2 = 273 \cdot 0.62851 \quad [\text{পাওয়ারের মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow T_2 \approx 171.5823\ \text{K} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, প্রসারণের পর গ্যাসটির চূড়ান্ত তাপমাত্রা $171.5823\ \text{K}$।</div>
+
+        <!-- প্রশ্ন ঘ -->
+        <div class="pt-sub-title">ঘ. উক্ত রুদ্ধতাপীয় প্রসারণে কৃতকাজ নির্ণয় কর এবং গ্যাসটি শীতল হওয়ার কারণ গাণিতিকভাবে ব্যাখ্যা কর।</div>
+        <div class="pt-solution-title">সমাধান (ঘ):</div>
+        <div class="pt-step-explain"><strong>প্রথম অংশ: রুদ্ধতাপীয় প্রসারণে কৃতকাজ ($W$) নির্ণয়:</strong></div>
+        <div class="pt-step-explain">এখানে দেওয়া আছে ও ‘গ’ হতে প্রাপ্ত মানসমূহ:</div>
+        <div class="pt-step">$\text{মোল সংখ্যা, } n = 2\ \text{mol}$</div>
+        <div class="pt-step">$\text{সার্বজনীন গ্যাস ধ্রুবক, } R = 8.314\ \text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$</div>
+        <div class="pt-step">$\text{আদি তাপমাত্রা, } T_1 = 273\ \text{K}$</div>
+        <div class="pt-step">$\text{চূড়ান্ত তাপমাত্রা, } T_2 = 171.5823\ \text{K}$</div>
+        <div class="pt-step">$\text{মোলার আপেক্ষিক তাপদ্বয়ের অনুপাত, } \gamma = 1.67$</div>
+        <div class="pt-step-explain">আমরা জানি, রুদ্ধতাপীয় প্রক্রিয়ায় কৃতকাজ ($W$) নির্ণয়ের সূত্র হলো:</div>
+        <div class="pt-step">$W = \frac{nR}{\gamma - 1} \cdot \left( T_1 - T_2 \right)$</div>
+        <div class="pt-step-explain">মানগুলো বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow W = \frac{2 \cdot 8.314}{1.67 - 1} \cdot \left( 273 - 171.5823 \right) \quad [\text{মান বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow W = \frac{16.628}{0.67} \cdot 101.4177 \quad [\text{গুণ ও বিয়োগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow W = 24.81791 \cdot 101.4177 \quad [\text{ভাগ করে}]$</div>
+        <div class="pt-step">$\Rightarrow W \approx 2516.9752\ \text{J} \quad [\text{গুণ করে}]$</div>
+        <div class="pt-step-explain">অতএব, রুদ্ধতাপীয় প্রসারণে কৃতকাজ $2516.9752\ \text{J}$।</div>
+
+        <div class="pt-step-explain"><strong>দ্বিতীয় অংশ: গ্যাসটি শীতল হওয়ার গাণিতিক ব্যাখ্যা:</strong></div>
+        <div class="pt-step-explain">তাপগতিবিদ্যার ১ম সূত্রানুসারে আমরা জানি:</div>
+        <div class="pt-step">$dQ = dU + dW$</div>
+        <div class="pt-step-explain">যেহেতু প্রক্রিয়াটি রুদ্ধতাপীয়, তাই বাইরে থেকে কোনো তাপ সরবরাহ করা হয়নি অর্থাৎ $dQ = 0$। সমীকরণে $dQ = 0$ বসিয়ে পাই:</div>
+        <div class="pt-step">$\Rightarrow 0 = dU + dW \quad [dQ = 0 \text{ বসিয়ে}]$</div>
+        <div class="pt-step">$\Rightarrow dU = -dW \quad [\text{পক্ষান্তর করে}]$</div>
+        <div class="pt-step">$\Rightarrow dU = -2516.9752\ \text{J} \quad [dW \text{-এর মান বসিয়ে}]$</div>
+        <div class="pt-step-explain">আবার, অভ্যন্তরীণ শক্তির পরিবর্তন $dU = n \cdot C_v \cdot dT$। যেহেতু $dU$ ঋণাত্মক ($-2516.9752\ \text{J}$) এবং $n$ ও $C_v$ ধনাত্মক, তাই তাপমাত্রার পরিবর্তন $dT$-ও ঋণাত্মক হবে।</div>
+        <div class="pt-step">$dT = T_2 - T_1 = 171.5823\ \text{K} - 273\ \text{K} = -101.4177\ \text{K}$</div>
+        <div class="pt-step-explain"><strong>সিদ্ধান্ত:</strong> রুদ্ধতাপীয় প্রসারণে গ্যাসটি বাইরে থেকে কোনো তাপ না পেয়ে নিজস্ব অভ্যন্তরীণ শক্তি ব্যয় করে প্রসারণের কাজ সম্পাদন করেছে। ফলে গ্যাসের অভ্যন্তরীণ শক্তি $2516.9752\ \text{J}$ হ্রাস পেয়েছে এবং তাপমাত্রা $101.4177\ \text{K}$ কমে যাওয়ায় গ্যাসটি শীতল হয়ে গেছে।</div>
+    </div>
+
+</div>
+
+</body>
+</html>
