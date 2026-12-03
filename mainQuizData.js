@@ -85297,7 +85297,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0001",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "বর্গের বাহুর দৈর্ঘ্য 'ক' একক হলে, বর্গক্ষেত্রের ক্ষেত্রফল কত হবে?",
@@ -85309,7 +85308,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0002",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "যদি কোনো বর্গক্ষেত্রের বাহুর দৈর্ঘ্য $৭$ মিটার হয়, তবে ঐ বর্গের ক্ষেত্রফল কত?",
@@ -85321,12 +85319,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0003",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার $২$-তম শক্তিকে কী বলা হয়?",
@@ -85338,12 +85330,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0004",
-    "board_info": [
-      {
-        "board": "সফিউদ্দিন সরকার একাডেমী এন্ড কলেজ, গাজীপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনটি পূর্ণবর্গ সংখ্যা?",
@@ -85355,12 +85341,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0005",
-    "board_info": [
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর; বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনটি পূর্ণবর্গ সংখ্যা?",
@@ -85372,12 +85352,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0006",
-    "board_info": [
-      {
-        "board": "বরিশাল সরকারি বালিকা উচ্চ বিদ্যালয়, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনটি পূর্ণবর্গ সংখ্যা?",
@@ -85389,7 +85363,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0007",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৮৪$ এর বর্গ নিচের কোনটি?",
@@ -85401,7 +85374,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0008",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১৬$ এর বর্গ কত?",
@@ -85413,7 +85385,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0009",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "পূর্ণবর্গ সংখ্যার বর্গমূল একটি—",
@@ -85425,7 +85396,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0010",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার একক স্থানীয় অঙ্ক $১$ বা $৯$ হলে, এর বর্গসংখ্যার একক স্থানীয় অঙ্ক কত হবে?",
@@ -85437,7 +85407,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0011",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার একক স্থানীয় অঙ্ক $২$ বা $৮$ হলে, এর বর্গসংখ্যার একক স্থানীয় অঙ্ক কত হবে?",
@@ -85449,7 +85418,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0012",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার একক স্থানীয় অঙ্ক $৩$ বা $৭$ হলে, তার বর্গসংখ্যার একক স্থানীয় অঙ্ক হবে—",
@@ -85461,7 +85429,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0013",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার একক স্থানীয় অঙ্ক নিচের কোনটি হলে, তা পূর্ণবর্গ সংখ্যা হবে না?",
@@ -85473,7 +85440,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0014",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১০২৭$ থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85485,7 +85451,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0015",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩১৩০$ এর সাথে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85497,7 +85462,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0016",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৫৬২৯$ থেকে নিচের কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে, বিয়োগফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85509,7 +85473,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0017",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২৩৮০৫$ কে কোন ক্ষুদ্রতম সংখ্যা দ্বারা গুণ করলে গুণফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85521,7 +85484,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0018",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৬৭৫$ কে নিচের কোন ক্ষুদ্রতম সংখ্যা দ্বারা গুণ করলে গুণফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85533,16 +85495,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0019",
-    "board_info": [
-      {
-        "board": "সফিউদ্দিন সরকার একাডেমী এন্ড কলেজ, গাজীপুর",
-        "years": []
-      },
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১৪৭$ কে কত দ্বারা গুণ করলে গুণফল পূর্ণবর্গ হবে?",
@@ -85554,7 +85506,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0020",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৪৩২$ কে নিচের কোন ক্ষুদ্রতম সংখ্যা দ্বারা গুণ করলে গুণফল পূর্ণবর্গ হবে?",
@@ -85566,12 +85517,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0021",
-    "board_info": [
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪৬৩৯$ থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল পূর্ণবর্গ হবে?",
@@ -85583,12 +85528,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0022",
-    "board_info": [
-      {
-        "board": "খুলনা জিলা স্কুল, খুলনা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৬৫১২০১$ এর সাথে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85600,12 +85539,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0023",
-    "board_info": [
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১৩০$ থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85617,12 +85550,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0024",
-    "board_info": [
-      {
-        "board": "ব্লু বার্ড স্কুল এন্ড কলেজ, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২ \\times ৩ \\times ৫ \\times ২ \\times ৫ \\times ১৭$ কে কত দ্বারা গুণ করলে একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85634,12 +85561,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0025",
-    "board_info": [
-      {
-        "board": "বরিশাল সরকারি বালিকা উচ্চ বিদ্যালয়, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৮৬৫৫$ থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল একটি পূর্ণবর্গ সংখ্যা হবে?",
@@ -85651,12 +85572,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0026",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১৮$ কে কোন ক্ষুদ্রতম সংখ্যা দ্বারা গুণ করলে গুণফল পূর্ণবর্গ হবে?",
@@ -85668,12 +85583,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0027",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪৫$ এর সাথে কত যোগ করলে যোগফল পূর্ণবর্গ সংখ্যা হবে?",
@@ -85685,12 +85594,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0028",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "বর্গমূলকে নিচের কোন চিহ্নের মাধ্যমে প্রকাশ করা যায়?",
@@ -85702,12 +85605,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0029",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\sqrt{৮}$ এর মান কোনটি?",
@@ -85719,12 +85616,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0030",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\sqrt{২}, \\sqrt{৩}, \\sqrt{৫}, \\sqrt{৬}$ সংখ্যাগুলো কী ধরনের?",
@@ -85736,7 +85627,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0031",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৬৪$ এর বর্গমূল কত?",
@@ -85748,7 +85638,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0032",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৯৬১$ এর বর্গমূল কত?",
@@ -85760,12 +85649,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0033",
-    "board_info": [
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৬২৫$ এর বর্গমূল কত?",
@@ -85777,7 +85660,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0034",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২৩০৪$ এর বর্গমূল নিচের কোনটি?",
@@ -85789,7 +85671,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0035",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২০২৫$ এর বর্গমূল কত?",
@@ -85801,7 +85682,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0036",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৪২২৫$ সংখ্যাটির বর্গমূল সংখ্যার একক স্থানীয় অঙ্ক কত?",
@@ -85813,7 +85693,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0037",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার প্রতি জোড়া মৌলিক উৎপাদকের জন্য ঐ সংখ্যার বর্গমূলে কয়টি করে গুণনীয়ক নিতে হয়?",
@@ -85825,12 +85704,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0038",
-    "board_info": [
-      {
-        "board": "নবাব ফয়জুন্নেছা সরকারি বালিকা উচ্চ বিদ্যালয়, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪৭০৮৯$ সংখ্যাটির বর্গমূল কত অঙ্কবিশিষ্ট হবে?",
@@ -85842,12 +85715,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0039",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সংখ্যাটি $৮$ এর মৌলিক গুণনীয়ক?",
@@ -85859,12 +85726,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0040",
-    "board_info": [
-      {
-        "board": "ব্লু বার্ড স্কুল এন্ড কলেজ, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪৪৮৯$ এর বর্গমূল কত?",
@@ -85876,12 +85737,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0041",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১৬ সংখ্যাটির—<ol type='i'><li>বর্গমূল একটি পূর্ণবর্গ সংখ্যা</li><li>বর্গের একক স্থানীয় অঙ্ক ৬</li><li>বর্গমূল একটি পূর্ণসংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85893,12 +85748,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0042",
-    "board_info": [
-      {
-        "board": "রাজবাড়ী সরকারি উচ্চ বিদ্যালয়, রাজবাড়ী",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ্য করো:<ol type='i'><li>$৪৬$ একটি পূর্ণবর্গ সংখ্যা</li><li>$১২১$ একটি পূর্ণবর্গ সংখ্যা</li><li>$৮১$ এর বর্গমূল $৯$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85910,7 +85759,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0043",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৪$ এর—<ol type='i'><li>বর্গমূল ২</li><li>দ্বিগুণ $৮$</li><li>বর্গ $১৬$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85922,7 +85770,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0044",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো সংখ্যার বর্গের একক স্থানীয় অঙ্ক ৬ হলে সংখ্যাটির একক স্থানীয় অঙ্ক—<ol type='i'><li>$৪$ হতে পারে</li><li>$৬$ হতে পারে</li><li>$৮$ হতে পারে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85934,7 +85781,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0045",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৪৯$ সংখ্যাটি—<ol type='i'><li>বিজোড় সংখ্যা</li><li>পূর্ণবর্গ সংখ্যা</li><li>দুই অঙ্কবিশিষ্ট সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85946,7 +85792,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0046",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "২৫ এর—<ol><li>বর্গমূল বোঝাতে লেখা হয় $\\sqrt{২৫}$</li><li>বর্গমূল $৫$</li><li>বর্গ $৫০$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -85958,7 +85803,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0047",
-    "board_info": [],
     "group": true,
     "stimulant": "দুটি ক্রমিক সংখ্যার বর্গের অন্তর ৭।",
     "questions": [
@@ -85986,7 +85830,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0049",
-    "board_info": [],
     "group": true,
     "stimulant": "$২৮৯$ একটি সংখ্যা।",
     "questions": [
@@ -86014,7 +85857,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0051",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২২০৫$ কে নিচের কোন বৃহত্তম সংখ্যা দ্বারা ভাগ করলে ভাগফল পূর্ণবর্গ হবে?",
@@ -86026,7 +85868,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0052",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩০৭২$ কে নিচের কোন ক্ষুদ্রতম সংখ্যা দ্বারা ভাগ করলে, ভাগফল পূর্ণবর্গ হবে?",
@@ -86038,12 +85879,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p1_q0053",
-    "board_info": [
-      {
-        "board": "বরিশাল সরকারি বালিকা উচ্চ বিদ্যালয়, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৯৭২$ কে কত দ্বারা ভাগ দিলে ভাগফল পূর্ণবর্গ হবে?",
@@ -86055,7 +85890,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0001",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "দশমিক ভগ্নাংশের কয়টি অংশ থাকে?",
@@ -86067,7 +85901,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0002",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "দশমিক বিন্দুর বাম দিকের অংশ হচ্ছে—",
@@ -86079,7 +85912,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0003",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "দশমিক বিন্দুর এক জোড়া শূন্যের জন্য বর্গমূলে দশমিক বিন্দুর পর কয়টি শূন্য দিতে হয়?",
@@ -86091,7 +85923,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0004",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১.২১$ এর বর্গমূল কত?",
@@ -86103,7 +85934,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0005",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$০.৪৯$ এর বর্গমূল নিচের কোনটি?",
@@ -86115,7 +85945,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0006",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$০.০০২৫$ এর বর্গমূল কত?",
@@ -86127,7 +85956,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0007",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$০.০০৫৩২৯$ এর বর্গমূল নিচের কোনটি?",
@@ -86139,7 +85967,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0008",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "বর্গমূলে যত দশমিক স্থান পর্যন্ত আসন্ন মান নির্ণয় করতে হবে এর পরের অঙ্কটি $৫$, $৬$, $৭$, $৮$ বা $৯$ হলে পূর্বের অঙ্কের সাথে কত যোগ করতে হবে?",
@@ -86151,7 +85978,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0009",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১২.২১$ এর দুই দশমিক স্থান পর্যন্ত বর্গমূল কত?",
@@ -86163,7 +85989,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0010",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৯.২৫৩$ এর তিন দশমিক স্থান পর্যন্ত আসন্ন বর্গমূল কত?",
@@ -86175,12 +86000,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0011",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১.১০২৫$ এর বর্গমূল কত?",
@@ -86192,12 +86011,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0012",
-    "board_info": [
-      {
-        "board": "রাজবাড়ী সরকারি উচ্চ বিদ্যালয়, রাজবাড়ী",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২.৫$ এর বর্গমূল কত?",
@@ -86209,16 +86022,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0013",
-    "board_info": [
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      },
-      {
-        "board": "খুলনা জিলা স্কুল, খুলনা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$০.০০২৯১৬$ এর বর্গমূল কোনটি?",
@@ -86230,12 +86033,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0014",
-    "board_info": [
-      {
-        "board": "বরিশাল সরকারি বালিকা উচ্চ বিদ্যালয়, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "দুই দশমিক স্থান পর্যন্ত $৫$ এর বর্গমূলের আসন্ন মান কত?",
@@ -86247,12 +86044,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0015",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১২.২৫$ সংখ্যাটির বর্গমূলের একক স্থানে নিচের কোন অঙ্কটি হতে পারে?",
@@ -86264,7 +86055,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0016",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "দশমিক ভগ্নাংশের—<ol type='i'><li>দুইটি অংশ থাকে</li><li>দশমিক বিন্দুর বামদিকের অংশ হচ্ছে অখণ্ড বা পূর্ণ অংশ</li><li>দশমিক বিন্দুর ডানদিকের অংশ হচ্ছে দশমিক অংশ</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86276,7 +86066,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0017",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{৬৪}{৩৬}$ কে লঘিষ্ঠ আকারে প্রকাশ করলে নিচের কোনটি হবে?",
@@ -86288,7 +86077,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0018",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{৪০৫}{২০০০}$ এর লঘিষ্ঠ আকার নিচের কোনটি?",
@@ -86300,7 +86088,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0019",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{১৬}{২৫}$ ভগ্নাংশটি কোন ধরনের ভগ্নাংশ?",
@@ -86312,7 +86099,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0020",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি পূর্ণবর্গ ভগ্নাংশ?",
@@ -86324,12 +86110,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0021",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি পূর্ণবর্গ ভগ্নাংশ?",
@@ -86341,12 +86121,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0022",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি পূর্ণবর্গ ভগ্নাংশ?",
@@ -86358,7 +86132,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0023",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{২৫}{৩৬}$ ভগ্নাংশের—<ol type='i'><li>লব ২৫</li><li>হর ৩৬</li><li>লঘিষ্ঠ আকার $\\frac{৫}{৬}$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86370,7 +86143,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0024",
-    "board_info": [],
     "group": true,
     "stimulant": "$\\frac{৯৮}{১৬২}$ একটি ভগ্নাংশ।<br>উপরের তথ্য থেকে নিচের প্রশ্ন দুইটির উত্তর দাও:",
     "questions": [
@@ -86398,7 +86170,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0026",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "ভগ্নাংশের লবের বর্গমূলকে হরের বর্গমূল দ্বারা ভাগ করলে ভগ্নাংশের কী পাওয়া যায়?",
@@ -86410,7 +86181,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0027",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{৪৯}{৬৪}$ এর বর্গমূল নিচের কোনটি?",
@@ -86422,7 +86192,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0028",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৮৩ \\frac{১}{৮১}$ এর বর্গমূল কত?",
@@ -86434,7 +86203,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0029",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২ \\frac{৮}{১৫}$ এর তিন দশমিক স্থান পর্যন্ত আসন্ন বর্গমূল নিচের কোনটি?",
@@ -86446,7 +86214,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0030",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{১৪৪}{২৮৯}$ এর বর্গমূল কত?",
@@ -86458,7 +86225,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0031",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩ \\frac{২২}{৪৯}$ এর বর্গমূল নিচের কোনটি?",
@@ -86470,7 +86236,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0032",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{৪৪১}{১০০০০}$ এর বর্গমূল কত?",
@@ -86482,12 +86247,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0033",
-    "board_info": [
-      {
-        "board": "সফিউদ্দিন সরকার একাডেমী এন্ড কলেজ, গাজীপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\frac{২৮৯}{৩৬১}$ এর বর্গমূল কত?",
@@ -86499,7 +86258,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0034",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১, ২, ৩, ৪, ...$ সংখ্যাগুলো কোন ধরনের সংখ্যা?",
@@ -86511,12 +86269,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0035",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালিকা বিদ্যালয়, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "শূন্য কী ধরনের সংখ্যা?",
@@ -86528,7 +86280,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0036",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১.৫$ ও $\\frac{২০৩}{২০০}$ সংখ্যাদ্বয় কোন ধরনের সংখ্যা?",
@@ -86540,12 +86291,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0037",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি অমূলদ সংখ্যা?",
@@ -86557,12 +86302,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0038",
-    "board_info": [
-      {
-        "board": "অভিজিলা সরকারি বালিকা বিদ্যালয়, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি মূলদ সংখ্যা?",
@@ -86574,12 +86313,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0039",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি অমূলদ সংখ্যা?",
@@ -86591,12 +86324,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0040",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি অমূলদ সংখ্যা?",
@@ -86608,12 +86335,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0041",
-    "board_info": [
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\sqrt{২}, \\sqrt{৩}, \\sqrt{৫}$ কোন ধরণের সংখ্যা?",
@@ -86625,20 +86346,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0042",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      },
-      {
-        "board": "খুলনা জিলা স্কুল, খুলনা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "দুইটি ক্রমিক সংখ্যার বর্গের অন্তর ২৫। একটি সংখ্যা ১২, অপরটি কত?",
@@ -86650,12 +86357,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0043",
-    "board_info": [
-      {
-        "board": "যশোর সরকারি বালিকা উচ্চ বিদ্যালয়, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "সরকারি বালিকা উচ্চ বিদ্যালয়ের ৪৯ জন শিক্ষার্থীকে গার্ল গাইডস এর প্রোগ্রামের জন্য বর্গাকারে সাজানো হলো। প্রত্যেক সারিতে শিক্ষার্থী সংখ্যা কত?",
@@ -86667,12 +86368,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0044",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "দুইটি ক্রমিক সংখ্যার বর্গের অন্তর ১৩। তাদের একটি ৭ হলে অপরটি কত?",
@@ -86684,16 +86379,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0045",
-    "board_info": [
-      {
-        "board": "নবাব ফয়জুন্নেছা সরকারি বালিকা উচ্চ বিদ্যালয়, কুমিল্লা",
-        "years": []
-      },
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সংখ্যাটিকে বর্গ করে ২৯ যোগ করলে ৭৫৮ হয়?",
@@ -86705,7 +86390,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0046",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩৬$ এর বর্গমূল—<ol type='i'><li>৬</li><li>অমূলদ সংখ্যা</li><li>মূলদ সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86717,7 +86401,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0047",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩$ এর বর্গমূল—<ol type='i'><li>$১.৭৩২ ......$</li><li>$১.৭৩$ (দুই দশমিক স্থান পর্যন্ত আসন্ন মান)</li><li>মূলদ সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86729,12 +86412,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0048",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ্য করো:<ol type='i'><li>$০.০০০১$ এর বর্গমূল $০.০১$</li><li>$\\frac{১৬}{২২৫}$ একটি পূর্ণবর্গ ভগ্নাংশ</li><li>$\\sqrt{৩}$ এর মান প্রায় $২$ এর সমান</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86746,12 +86423,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0049",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\sqrt{৮১}$ একটি মূলদ সংখ্যা। কারণ—<ol type='i'><li>একে দুটি স্বাভাবিক সংখ্যার ভগ্নাংশ আকারে প্রকাশ করা যায়</li><li>এর বর্গমূল একটি অমূলদ সংখ্যা</li><li>এর দশমিক বিন্দুর পরে অঙ্ক সংখ্যা নির্দিষ্ট</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86763,12 +86434,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0050",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ; ভোলা সরকারি উচ্চ বিদ্যালয়, ভোলা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "অমূলদ সংখ্যা—<ol type='i'><li>যার দশমিকের পরের অংক সংখ্যা অনির্দিষ্ট</li><li>যা ভগ্নাংশ আকারে প্রকাশ করা যায় না</li><li>পূর্ণবর্গ সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86780,7 +86445,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0051",
-    "board_info": [],
     "group": true,
     "stimulant": "নিচের তথ্য থেকে দুইটি প্রশ্নের উত্তর দাও:<br>দুটি ক্রমিক সংখ্যার বর্গের অন্তর ১১।",
     "questions": [
@@ -86808,12 +86472,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0053",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্য থেকে দুইটি প্রশ্নের উত্তর দাও:<br>দুটি ক্রমিক সংখ্যার বর্গের অন্তর ২১।",
     "questions": [
@@ -86841,12 +86499,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0055",
-    "board_info": [
-      {
-        "board": "ফয়জুর রহমান আইডিয়াল ইনস্টিটিউশন, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্য থেকে দুইটি প্রশ্নের উত্তর দাও:<br>একটি বাগানে $১০$টি গাছের সারি আছে।",
     "questions": [
@@ -86874,12 +86526,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0057",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্য থেকে দুইটি প্রশ্নের উত্তর দাও:<br>একটি সৈন্যদলকে $৫$, $৬$, $৩$, $৯$ সারিতে সাজানো যায় কিন্তু বর্গাকারে সাজানো যায় না।",
     "questions": [
@@ -86907,12 +86553,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0059",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "$১২$ ও $\\sqrt{১৮}$ দুটি সংখ্যা।<br>উপরের তথ্যের ভিত্তিতে দুইটি প্রশ্নের উত্তর দাও",
     "questions": [
@@ -86940,12 +86580,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0061",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্য থেকে দুইটি প্রশ্নের উত্তর দাও:<br>কোনো বাগানে $১৮০০$টি চারাগাছ বর্গাকারে লাগাতে গিয়ে $৩৬$টি চারা বেশি হলো।",
     "questions": [
@@ -86973,7 +86607,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0063",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$০.০১$ এর বর্গমূল নিচের কোনটি?",
@@ -86985,7 +86618,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0064",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১৬$ সংখ্যাটি—<ol type='i'><li>একটি মূলদ সংখ্যা</li><li>একটি পূর্ণবর্গ সংখ্যা</li><li>মৌলিক সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -86997,7 +86629,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0065",
-    "board_info": [],
     "group": true,
     "stimulant": "দুটি ক্রমিক সংখ্যার বর্গের অন্তর $১৯$।<br>উপরের তথ্যানুসারে দুইটি প্রশ্নের উত্তর দাও:",
     "questions": [
@@ -87025,7 +86656,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0067",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩ \\times ৭ \\times ৫ \\times ৭ \\times ৩$ কে কত দ্বারা গুণ বা ভাগ করলে পূর্ণবর্গসংখ্যা হবে?",
@@ -87037,7 +86667,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch1p2_q0068",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি অমূলদ সংখ্যা?",
@@ -87049,7 +86678,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
 {
     "id": "class7_math_ch2p1_q0001",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "অনুপাতে তিনটি রাশি থাকলে তাকে কী বলে?",
@@ -87061,7 +86689,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0002",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি বাক্সের দৈর্ঘ্য, প্রস্থ ও উচ্চতার অনুপাতকে কী অনুপাত বলে?",
@@ -87073,7 +86700,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0003",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$\\text{লাল} : \\text{সাদা} = ১৫ : ৪১$, $\\text{সাদা} : \\text{হলুদ} = ৪১ : ৬৫$ একত্রে হয় $\\text{লাল} : \\text{সাদা} : \\text{হলুদ} = ১৫ : ৪১ : ৬৫$ এই ধরনের অনুপাতকে কী অনুপাত বলে?",
@@ -87085,7 +86711,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0004",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৫ : ৩$ এবং $২ : ৫$ এর ধারাবাহিক অনুপাত নিচের কোনটি?",
@@ -87097,7 +86722,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0005",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৫ : ৭$ ও $৯ : ১১$ এর ধারাবাহিক অনুপাত নিচের কোনটি?",
@@ -87109,12 +86733,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0006",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\text{ক} : \\text{খ} = ৪ : ৫$, $\\text{খ} : \\text{গ} = ৭ : ৯$ হলে $\\text{ক} : \\text{খ} : \\text{গ}$, নিচের কোনটি দ্বারা প্রকাশ পায়?",
@@ -87126,16 +86744,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0007",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালক উচ্চ বিদ্যালয়, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$\\text{ক} : \\text{খ} = ৪ : ৫$, $\\text{খ} : \\text{গ} = ৭ : ১১$ হলে, $\\text{ক} : \\text{খ} : \\text{গ}$ এর মান কত?",
@@ -87147,12 +86755,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0008",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি $৫ : ৪$ এবং $৬ : ৭$ এর ধারাবাহিক অনুপাত?",
@@ -87164,12 +86766,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0009",
-    "board_info": [
-      {
-        "board": "খুলনা জিলা স্কুল, খুলনা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "তিন বা ততোধিক রাশির অনুপাতকে বলা হয়—",
@@ -87181,7 +86777,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0010",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "বহুরাশিক অনুপাত হলো—<ol type='i'><li>তিন বা ততোধিক রাশির অনুপাত</li><li>দুইটি রাশির অনুপাত</li><li>$\\text{দৈর্ঘ্য} : \\text{প্রস্থ} : \\text{উচ্চতা} = ৭ : ৫ : ৩$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87193,7 +86788,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0011",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২ : ৩$ এবং $৪ : ৫$ দুইটি অনুপাত এর—<ol type='i'><li>ধারাবাহিক অনুপাত $৮ : ১২ : ১৫$</li><li>ধারাবাহিক অনুপাতের মধ্যপদ $১২$</li><li>ধারাবাহিক অনুপাত $৪ : ৬ : ১০$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87205,7 +86799,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0012",
-    "board_info": [],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>১০০ টাকাকে তিন বোন কণা, কলি, হেনার মধ্যে $৫ : ৩ : ২$ অনুপাতে ভাগ করে দেওয়া হয়।",
     "questions": [
@@ -87233,12 +86826,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0014",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে তিনটি প্রশ্নের উত্তর দাও:<br>রনি ও জনির আয়ের অনুপাত $৫ : ৪$ এবং জনি ও সানির আয়ের অনুপাত $৮ : ৭$। রনির আয় $১০,০০০$ টাকা।",
     "questions": [
@@ -87276,7 +86863,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0017",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "চারটি রাশির ১ম ও ২য় রাশির অনুপাত এবং ৩য় ও ৪র্থ রাশির অনুপাত পরস্পর সমান হলে, রাশিটি কী অনুপাত তৈরি করে?",
@@ -87288,7 +86874,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0018",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৭, ১৬$ এবং $১৪$ যথাক্রমে ২য়, ৩য় ও ৪র্থ রাশি হলে ১ম রাশিটি কত?",
@@ -87300,7 +86885,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0019",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "তিনটি ক্রমিক সমানুপাতীর প্রান্তীয় রাশি দুটি $২৫$ ও $৮১$ হলে মধ্য সমানুপাতটি কত?",
@@ -87312,7 +86896,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0020",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "তিনটি ক্রমিক সমানুপাতীর প্রান্তীয় রাশি দুটি ৫ ও ৪৫ হলে মধ্য সমানুপাতটি কত?",
@@ -87324,12 +86907,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0021",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ক্রমিক সমানুপাতের ১ম ও মধ্য সমানুপাতী যথাক্রমে ৫ এবং ১০ হলে ৩য় রাশি কোনটি?",
@@ -87341,12 +86918,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0022",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২৪টি ডিমের দাম ২৪০ টাকা হলে এক হালি ডিমের দাম কত?",
@@ -87358,12 +86929,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0023",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪$, $৪ \\frac{১}{২}$, $২$ এর চতুর্থ সমানুপাতী কোনটি?",
@@ -87375,16 +86940,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0024",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালিকা উচ্চ বিদ্যালয়",
-        "years": []
-      },
-      {
-        "board": "যশোর জিলা স্কুল, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ক্রমিক সমানুপাতের ১ম ও ৩য় রাশি যথাক্রমে ৪ ও ১৬ হলে মধ্যরাশি কত?",
@@ -87396,20 +86951,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0025",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালক উচ্চ বিদ্যালয়",
-        "years": []
-      },
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "সফিউদ্দিন সরকার একাডেমী এন্ড কলেজ, গাজীপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৫, ৮$ এবং $১৫$ এর চতুর্থ সমানুপাতী নিচের কোনটি?",
@@ -87421,12 +86962,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0026",
-    "board_info": [
-      {
-        "board": "সফিউদ্দিন সরকার একাডেমী এন্ড কলেজ, গাজীপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক্রমিক সমানুপাতে প্রান্তীয় রাশি দুটি ৬, ২৪ হলে, মধ্যরাশি কত?",
@@ -87438,12 +86973,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0027",
-    "board_info": [
-      {
-        "board": "পুলিশ লাইন মাধ্যমিক বিদ্যালয়, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৮, ৭$ এবং $১৪$ এর তৃতীয় রাশিটি কত?",
@@ -87455,12 +86984,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0028",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৮ : \\text{ক} :: \\text{ক} : ৭২$ সমানুপাতে 'ক' এর মান কত?",
@@ -87472,12 +86995,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0029",
-    "board_info": [
-      {
-        "board": "সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১১ : ২৫ :: \\Box : ১০০$-এই সমানুপাতের শূন্যস্থানের সংখ্যাটি কত?",
@@ -87489,12 +87006,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0030",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোন অনুপাতের মান $\\frac{৫}{৭}$ এবং উত্তর রাশি ১১২ হলে, পূর্বরাশি কত?",
@@ -87506,12 +87017,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0031",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২০ মিটার কাপড়কে তিন বোন শিলা, মিলা ও দোলার মধ্যে ৫ : ৩ : ২ অনুপাতে ভাগ করলে, শিলা কতটুকু পাবে?",
@@ -87523,7 +87028,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0032",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "১৫টি কলমের বিক্রয়মূল্য ৯০ টাকা, প্রতিটি কলমের বিক্রয়মূল্য কত?",
@@ -87535,7 +87039,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0033",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একজন দোকানদারের ৫০ কেজির ১ বস্তা চাল ১৬০০ টাকায় কিনলেন। প্রতি কেজি চালের ক্রয়মূল্য কত?",
@@ -87547,12 +87050,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0034",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২৪টি ডিমের দাম ২৪০ টাকা হলে, এক হালি ডিমের দাম কত?",
@@ -87564,12 +87061,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0035",
-    "board_info": [
-      {
-        "board": "নবাব ফয়জুন্নেছা সরকারি বালিকা উচ্চ বিদ্যালয়, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১০৫ কেজি ডালের দাম ৪৩০৫ টাকা হলে ১ কেজি ডালের দাম কত?",
@@ -87581,12 +87072,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0036",
-    "board_info": [
-      {
-        "board": "বিদ্যাময়ী সরকারি বালিকা উচ্চ বিদ্যালয়, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "রিনা প্রতি কেজি ৪০ টাকা দরে ৫০ কেজি চাল কিনল। সে কত টাকার চাল ক্রয় করে?",
@@ -87598,12 +87083,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0037",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১০টি আমের দাম ৮৫ টাকা হলে ৮টি আমের দাম কত?",
@@ -87615,7 +87094,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0038",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "সমানুপাতের—<ol type='i'><li>১ম ও ২য় রাশি হচ্ছে প্রান্তীয় রাশি</li><li>১ম ও ৪র্থ রাশি হচ্ছে প্রান্তীয় রাশি</li><li>২য় ও ৩য় রাশি হচ্ছে মধ্য রাশি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87627,7 +87105,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0039",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "ক্রমিক সমানুপাতের—<ol type='i'><li>তিনটি রাশিই সমজাতীয়</li><li>২য় রাশি হচ্ছে ১ম ও ৩য় রাশির মধ্যরাশি</li><li>৩য় রাশি হলো ১ম ও ২য় রাশির মধ্যরাশি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87639,12 +87116,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0040",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "সমানুপাতে—<ol type='i'><li>চারটি রাশি থাকে</li><li>দুটি রাশি থাকে</li><li>১ম ও ২য় রাশির অনুপাত এবং ৩য় ও ৪র্থ রাশির অনুপাত পরস্পর সমান</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87656,12 +87127,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0041",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক্রমিক সমানুপাতের—<ol type='i'><li>তিনটি রাশিই এক জাতীয়</li><li>১ম ও ৩য় রাশির গুণফল মধ্য রাশির সমান</li><li>১ম ও ৩য় রাশিকে প্রান্তীয় এবং ২য় রাশিকে মধ্যরাশি বলে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87673,12 +87138,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0042",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক্রমিক সমানুপাতের—<ol type='i'><li>তিনটি রাশিই একই জাতীয়</li><li>১ম রাশিকে ২য় ও ৩য় রাশির মধ্য সমানুপাতী বলে</li><li>১ম ও ৩য় রাশি ৪ ও ১৬ হলে, মধ্যসমানুপাতী ৮</li></ol><br>নিচের কোনটি সঠিক?",
@@ -87690,12 +87149,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p1_q0043",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>কিছু টাকা $১ : ২ : ৫$ অনুপাতে তিনজন বালকের মধ্যে ভাগ করে দেওয়া হলো। এতে দ্বিতীয় বালক $১৩০$ টাকা পেল।",
     "questions": [
@@ -87723,7 +87176,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0001",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো দ্রব্যের ক্রয়মূল্যের সাথে নির্দিষ্ট হারে প্রদানকৃত করকে কী বলে?",
@@ -87735,12 +87187,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0002",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সম্পর্কটি সঠিক?",
@@ -87752,16 +87198,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0003",
-    "board_info": [
-      {
-        "board": "বীরশ্রেষ্ঠ নূর মোহাম্মদ পাবলিক কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "বিদ্যাময়ী সরকারি বালিকা উচ্চ বিদ্যালয়, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "লাভ ও ক্ষতি কিসের উপর নির্ভর করে?",
@@ -87773,12 +87209,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0004",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ৮০ টাকায় বিক্রয় করায় ২০ টাকা ক্ষতি হলো। শতকরা কত ক্ষতি হবে?",
@@ -87790,12 +87220,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0005",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যদি ১ ইউএস ডলার ১২৫ টাকা হয়, তবে ৪৬৫০ ডলার ক্রয় করতে বাংলাদেশি কত টাকা লাগবে?",
@@ -87807,12 +87231,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0006",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি গাড়ির বিক্রয়মূল্য ক্রয়মূল্যের $\\frac{৯}{১০}$ অংশের সমান। শতকরা লাভ বা ক্ষতি কত?",
@@ -87824,7 +87242,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0007",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একজন কমলা বিক্রেতা প্রতি শত কমলা ১০০০ টাকায় কিনে ১১০০ টাকায় বিক্রয় করলেন। তার কত লাভ হলো?",
@@ -87836,7 +87253,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0008",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো দ্রব্যের ক্রয়মূল্য ৪০ টাকা, ভ্যাট ৫% হলে, দ্রব্যটি কিনতে কত টাকা লাগবে?",
@@ -87848,7 +87264,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0009",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "প্রতি ৫ টাকায় ১ টাকা ক্ষতি হলে শতকরা ক্ষতি কত?",
@@ -87860,7 +87275,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0010",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি শার্ট ১০% লাভে বিক্রয় করা হলো। শার্টটির ক্রয়মূল্য ১০০ টাকা হলে বিক্রয়মূল্য কত?",
@@ -87872,12 +87286,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0011",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ১০০ টাকায় বিক্রয় করার ২০ টাকা ক্ষতি হলো। দ্রব্যটির ক্রয়মূল্য কত?",
@@ -87889,12 +87297,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0012",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "এক হালি কমলা ৮০ টাকায় বিক্রয় করায় ২০ টাকা ক্ষতি হলো। শতকরা কত ক্ষতি হলো?",
@@ -87906,24 +87308,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0013",
-    "board_info": [
-      {
-        "board": "রাজবাড়ী সরকারি উচ্চ বিদ্যালয়, রাজবাড়ী",
-        "years": []
-      },
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "মতিঝিল মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, বরিশাল",
-        "years": []
-      },
-      {
-        "board": "বীরশ্রেষ্ঠ নূর মোহাম্মদ পাবলিক কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি জিনিস ২৪ টাকায় বিক্রি করলে ২০% লাভ হয়, জিনিসটির ক্রয়মূল্য কত?",
@@ -87935,20 +87319,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0014",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "মতিঝিল বালিকা উচ্চ বিদ্যালয় ও উচ্চ বিদ্যালয়, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "বীরশ্রেষ্ঠ নূর মোহাম্মদ পাবলিক কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যদি ১৫ টি কলমের ক্রয়মূল্য ৭৫ টাকা এবং বিক্রয়মূল্য ৯০ টাকা হয়, তবে শতকরা লাভের পরিমাণ কত?",
@@ -87960,12 +87330,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0015",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "এক ডজন কমলা ৩৭.৫০ টাকায় ক্রয় করে ৩৯.৭৫ টাকায় বিক্রয় করলে, শতকরা কত লাভ হবে?",
@@ -87977,12 +87341,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0016",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৫ টাকায় ১টি বলপেন কিনে ৬ টাকায় বিক্রয় করলে লাভ হয়—",
@@ -87994,12 +87352,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0017",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ১০ টাকায় ক্রয় করে ৮ টাকায় বিক্রয় করলে শতকরা কত ক্ষতি হয়?",
@@ -88011,12 +87363,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0018",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ৭৬০ টাকায় বিক্রয় করায় ৪০ টাকা ক্ষতি হলো। ক্ষতির শতকরা হার কত?",
@@ -88028,12 +87374,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0019",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বলপেন ৪ টাকায় ক্রয় করে ৫ টাকায় বিক্রয় করলে শতকরা কত লাভ হবে?",
@@ -88045,16 +87385,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0020",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি গাড়ির বিক্রয়মূল্য ক্রয়মূল্যের $\\frac{৪}{৫}$ অংশ। শতকরা ক্ষতি কত হবে?",
@@ -88066,12 +87396,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0021",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ঘড়ি ১০% লাভে ৫৫০ টাকায় বিক্রয় করা হলো। ঘড়িটির ক্রয়মূল্য কত?",
@@ -88083,24 +87407,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0022",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "শহীদ বীর উত্তম লেঃ আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "বিদ্যাময়ী সরকারি বালিকা উচ্চ বিদ্যালয়, ময়মনসিংহ",
-        "years": []
-      },
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একজন দোকানদার একটি দিয়াশলাই বক্স ১.৫০ টাকায় ক্রয় করে ২.০০ টাকায় বিক্রয় করল। তার শতকরা কত লাভ হবে?",
@@ -88112,12 +87418,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0023",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "আলী ২৫০ টাকা দরে ৪ কেজি মিষ্টি কিনল। ভ্যাটের হার ৮% হলে সে দোকানদারকে কত টাকা দিবে?",
@@ -88129,16 +87429,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0024",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      },
-      {
-        "board": "নবাব ফয়জুন্নেছা সরকারি বালিকা উচ্চ বিদ্যালয়, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি জিনিস ৫০৪ টাকায় বিক্রি করলে ১৬% ক্ষতি হয়। জিনিসটির ক্রয়মূল্য কত?",
@@ -88150,12 +87440,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0025",
-    "board_info": [
-      {
-        "board": "অন্নদা সরকারি উচ্চ বিদ্যালয়, ব্রাহ্মণবাড়িয়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "জসিম সাহেব বাজার থেকে ৫ কেজি মিষ্টি ২০০ টাকা দরে কিনে ৪% হারে ভ্যাট দিলেন। ভ্যাটের পরিমাণ কত টাকা?",
@@ -88167,12 +87451,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0026",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ৭৫ টাকায় বিক্রয় করায় ২৫ টাকা ক্ষতি হলো। শতকরা ক্ষতি কত?",
@@ -88184,12 +87462,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0027",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক্রয়মূল্য বিক্রয়মূল্যের দ্বিগুণ হলে শতকরা লাভ বা ক্ষতির পরিমাণ কত?",
@@ -88201,12 +87473,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0028",
-    "board_info": [
-      {
-        "board": "সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো দ্রব্য p টাকায় বিক্রয় করায় q% ক্ষতি হলে দ্রব্যটির ক্রয়মূল্য কত টাকা?",
@@ -88218,12 +87484,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0029",
-    "board_info": [
-      {
-        "board": "কুমিল্লা জিলা স্কুল, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ঘড়ি ১০% ক্ষতিতে বিক্রয় করা হলো। বিক্রয়মূল্য ৪৫ টাকা বেশি হলে ৫% লাভ হতো। ঘড়িটির ক্রয়মূল্য কত?",
@@ -88235,7 +87495,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0030",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো জিনিস যে মূল্যে—<ol type='i'><li>ক্রয় করা হয় তা ক্রয়মূল্য</li><li>বিক্রয় করা হয় তা বিক্রয়মূল্য</li><li>বিক্রয় করা হয় তার চেয়ে বেশি লাভ হয়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88247,7 +87506,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0031",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "ক্ষতির ক্ষেত্রে—<ol type='i'><li>ক্রয়মূল্য > বিক্রয়মূল্য</li><li>ক্রয়মূল্য = বিক্রয়মূল্য - লাভ</li><li>বিক্রয়মূল্য = ক্রয়মূল্য - ক্ষতি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88259,7 +87517,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0032",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি জিনিস ২০০ টাকায় ক্রয় করে ২২০ টাকায় বিক্রয় করলে—<ol type='i'><li>২০ টাকা লাভ হয়</li><li>২০ টাকা ক্ষতি হয়</li><li>$১০\\%$ লাভ হয়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88271,7 +87528,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0033",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ্য করো:<ol type='i'><li>১০\% ক্ষতি অর্থাৎ ক্রয়মূল্য ১০০ টাকা হলে ক্ষতি হবে ১০ টাকা</li><li>বিক্রয়মূল্য = ক্রয়মূল্য - ক্ষতি</li><li>ক্রয়মূল্য - বিক্রয়মূল্য = লাভ</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88283,12 +87539,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0034",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১৫% ক্ষতি বলতে—<ol type='i'><li>ক্রয়মূল্য ১০০ টাকা হলে বিক্রয়মূল্য ১৫ টাকা বোঝায়</li><li>১০০ টাকায় ১৫ টাকা ক্ষতি হয়</li><li>কোনো জিনিসের ক্রয়মূল্য ২০ টাকা হলে বিক্রয়মূল্য ১৭ টাকা হবে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88300,12 +87550,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0035",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "<ol type='i'><li>বিক্রয়মূল্য = ক্রয়মূল্য - ক্ষতি</li><li>ক্রয়মূল্য ৮৮ টাকা এবং বিক্রয়মূল্য ১০০ টাকা হলে লাভ হয় $১২\\%$</li><li>৫০ টাকার দ্রব্য ৬৫ টাকায় বিক্রয় করায় $৩০\\%$ লাভ হয়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88317,12 +87561,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0036",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যখন লাভ হয়—<ol type='i'><li>ক্রয়মূল্য বিক্রয়মূল্যের চেয়ে কম হয়</li><li>ক্রয়মূল্য বিক্রয়মূল্যের চেয়ে বেশি হয়</li><li>বিক্রয়মূল্য ক্রয়মূল্যের চেয়ে বেশি হয়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88334,12 +87572,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0037",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "<ol type='i'><li>লাভ = বিক্রয়মূল্য - ক্রয়মূল্য</li><li>ক্ষতি = বিক্রয়মূল্য - ক্রয়মূল্য</li><li>১ কিলোমিটার = ১০ হেক্টোমিটার</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88351,12 +87583,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0038",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ্য করো:<ol type='i'><li>লাভ-ক্ষতি নির্ভর করে ক্রয়মূল্যের উপর</li><li>কোনো দ্রব্যের ক্রয়মূল্য জানা থাকলে লাভ বা ক্ষতি নির্ণয় করা যায়</li><li>লাভ বা ক্ষতিকে শতকরায় প্রকাশ করা যায়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88368,12 +87594,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0039",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "প্রতি হালি কলার ক্রয়মূল্য ৬০ টাকা এবং বিক্রয়মূল্য ৫০ টাকা হলে—<ol type='i'><li>৫ ডজন কলার ক্রয়মূল্য ৯০০ টাকা</li><li>৫ ডজন কলার বিক্রয়মূল্য ৭৫০ টাকা</li><li>প্রতি হালিতে লাভ ১০ টাকা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88385,7 +87605,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0040",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "ক্রয়মূল্য, বিক্রয়মূল্য, লাভ-ক্ষতি সম্পর্কের ক্ষেত্রে—<ol type='i'><li>বিক্রয়মূল্য = ক্রয়মূল্য - ক্ষতি</li><li>লাভ = বিক্রয়মূল্য - ক্রয়মূল্য</li><li>ক্রয়মূল্য = বিক্রয়মূল্য + ক্ষতি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88397,12 +87616,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0041",
-    "board_info": [
-      {
-        "board": "সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি দ্রব্য ২৭৫ টাকায় বিক্রয় করায় ৪৫ টাকা ক্ষতি হলো—<ol type='i'><li>দ্রব্যটির ক্রয়মূল্য ২৩০ টাকা</li><li>শতকরা ক্ষতি হয়েছে $১৪\\frac{১}{১৬}\\%$</li><li>দ্রব্যটির ২৭৫ টাকার পরিবর্তে ৩৫০ টাকায় বিক্রয় করলে লাভ হতো ৩০ টাকা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -88414,7 +87627,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0042",
-    "board_info": [],
     "group": true,
     "stimulant": "৭৫ টাকায় ১৫টি বলপেন ক্রয় করে ৯০ টাকায় বিক্রয় করা হলো।<br>উপরের তথ্যের আলোকে দুইটি প্রশ্নের উত্তর দাও।",
     "questions": [
@@ -88442,7 +87654,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0044",
-    "board_info": [],
     "group": true,
     "stimulant": "একটি জিনিস ৫০৪ টাকায় বিক্রয় করলে ১৬% ক্ষতি হয়।",
     "questions": [
@@ -88470,7 +87681,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0046",
-    "board_info": [],
     "group": true,
     "stimulant": "নিচের উদ্দীপকটি পড়ে প্রশ্ন দুটির উত্তর দাও:<br>একটি ঘড়ির বিক্রয়মূল্য ক্রয়মূল্যের $\\frac{৪}{৫}$ অংশের সমান। ঘড়িটির ক্রয়মূল্য ৭৫০ টাকা।",
     "questions": [
@@ -88498,12 +87708,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0048",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে প্রশ্ন তিনটির উত্তর দাও:<br>একজন কমলা বিক্রেতা ৫০ টি কমলা ৬২৫ টাকায় ক্রয় করে ৭৫০ টাকায় বিক্রয় করল।",
     "questions": [
@@ -88541,12 +87745,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0051",
-    "board_info": [
-      {
-        "board": "সরকারি পি এন বালিকা উচ্চ বিদ্যালয়, রাজশাহী",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে তিনটি প্রশ্নের উত্তর দাও:<br>একজন দোকানদার ৭৫ টাকায় ১৫টি কলা ক্রয় করে ৯০ টাকায় বিক্রয় করলেন।",
     "questions": [
@@ -88584,12 +87782,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0054",
-    "board_info": [
-      {
-        "board": "যশোর জেলা স্কুল, যশোর",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>একটি ঘড়ির বিক্রয়মূল্য ক্রয়মূল্যের $\\frac{৫}{৪}$ অংশের সমান।",
     "questions": [
@@ -88617,12 +87809,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0056",
-    "board_info": [
-      {
-        "board": "ব্লু বার্ড স্কুল এন্ড কলেজ, সিলেট",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>একটি ঘড়ির বিক্রয়মূল্য ক্রয়মূল্যের $\\frac{৪}{৫}$ অংশের সমান। ক্রয়মূল্য ৭৫০ টাকা।",
     "questions": [
@@ -88650,12 +87836,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p2_q0058",
-    "board_info": [
-      {
-        "board": "খুলনা জেলা স্কুল, খুলনা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "<b>একটি ছাগল ১০% ক্ষতিতে বিক্রয় করা হলো। বিক্রয়মূল্য ৪৫০ টাকা বেশি হলে ৫% লাভ হতো।</b><br> এই তথ্যের আলোকে নিচের তিনটি প্রশ্নের উত্তর দাও।",
     "questions": [
@@ -88693,12 +87873,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0001",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতস্বিনী নদীতে নৌকা যে গতিতে চলে তাকে কী বলে?",
@@ -88710,12 +87884,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0002",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নৌকার কার্যকরী গতিবেগ এবং নৌকার প্রকৃত গতিবেগ সমান হলে স্রোতের বেগ কত?",
@@ -88727,16 +87895,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0003",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের অনুকূলে নৌকার বেগের কীরূপ পরিবর্তন হয়?",
@@ -88748,16 +87906,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0004",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালিকা বিদ্যালয়, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "অন্নদা সরকারি উচ্চ বিদ্যালয়, ব্রাহ্মণবাড়িয়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্থির পানিতে নৌকার গতিবেগকে কী বলে?",
@@ -88769,12 +87917,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0005",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল এন্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের অনুকূলে নৌকার প্রকৃত বেগ ও কার্যকরী বেগের সম্পর্ক কী?",
@@ -88786,12 +87928,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0006",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ইঞ্জিন চালিত নৌকার প্রকৃত বেগ স্রোতের বেগের তিনগুণ। স্রোতের অনুকূলে নৌকার কার্যকরী বেগ ঘণ্টায় ৪০ কি.মি. হলে, নৌকার প্রকৃত বেগ ঘণ্টায় কত কি.মি.?",
@@ -88803,12 +87939,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0007",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ট্রেনের গতিবেগ ঘণ্টায় ৪৮ কি.মি.। ৩০ সেকেন্ডে ট্রেনটি একটি খুঁটি অতিক্রম করলে ট্রেনের দৈর্ঘ্য কত?",
@@ -88820,12 +87950,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0008",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল এন্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক একটি কাজ ১৫ দিনে এবং খ একটি কাজ ২০ দিনে করতে পারে। তারা একত্রে ১ দিনে কতটুকু কাজ করতে পারবে?",
@@ -88837,7 +87961,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0009",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "১০ জন লোক একটি কাজ ৭ দিনে করতে পারে। ৫ জন লোকের ঐ কাজটি করতে কত দিন লাগবে?",
@@ -88849,7 +87972,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0010",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "৮ জন লোক একটি কাজ ১০ দিনে করতে পারলে ১৬ জন লোক ঐ কাজ কত দিনে করতে পারবে?",
@@ -88861,7 +87983,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0011",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি নৌকা স্থির পানিতে ঘণ্টায় ৬ কি.মি. যেতে পারে। স্রোতের প্রতিকূলে যেতে নৌকাটির ৩ গুণ সময় লাগে। স্রোতের বেগ ঘণ্টায় কত?",
@@ -88873,7 +87994,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0012",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "হাবিবা ও হালিমা একটি কাজ একত্রে ২০ দিনে করতে পারে। তারা একত্রে ১ দিনে কত অংশ কাজ করবে?",
@@ -88885,16 +88005,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0013",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৬০ মিটার দৈর্ঘ্যের একটি ট্রেন ঘণ্টায় ৭২ কি.মি. বেগে চলছে। ট্রেনটির বেগ প্রতি সেকেন্ডে কত মিটার?",
@@ -88906,12 +88016,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0014",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৪ জন শ্রমিক ৬ দিনে ৮ বিঘা জমির ফসল উঠাতে পারে। ১ বিঘা জমির ফসল উঠাতে ১ জনের কত দিন সময় লাগবে?",
@@ -88923,16 +88027,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0015",
-    "board_info": [
-      {
-        "board": "ঢাকা রেসিডেনসিয়াল মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৫৫ জন লোক একটি কাজ ২০ দিনে করতে পারে। কতজন লোক ঐ কাজটি ২৫ দিনে করতে পারবে?",
@@ -88944,12 +88038,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0016",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল অ্যান্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৩ জন লোক ২ দিনে একটি জমির ধান কাটতে পারে। একজন লোক ১ দিনে ঐ জমির কত অংশ ধান কাটতে পারবে?",
@@ -88961,16 +88049,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0017",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "বরিশাল সরকারি বালিকা বিদ্যালয়, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১২ জনে একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে?",
@@ -88982,12 +88060,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0018",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৫ জন শ্রমিক একটি কাজ ৬ দিনে করে। ২৪ জন শ্রমিক উক্ত কাজ কত দিনে শেষ করতে পারবে?",
@@ -88999,12 +88071,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0019",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের অনুকূলে একটি নৌকা ৪ ঘণ্টায় ৩৬ কি.মি. পথ অতিক্রম করে। স্রোতের বেগ প্রতি ঘণ্টায় ৩ কি.মি. হলে, স্থির পানিতে নৌকার বেগ কত?",
@@ -89016,12 +88082,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0020",
-    "board_info": [
-      {
-        "board": "মতিঝিল সরকারি বালক উচ্চ বিদ্যালয়, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি পুকুরের দৈর্ঘ্য ৫ কিলোমিটার। একজন সাঁতারুর ঘণ্টায় ২০ কিলোমিটার বেগে ঐ পুকুর অতিক্রম করতে কত সময় লাগবে?",
@@ -89033,12 +88093,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0021",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যদি নৌকার প্রকৃত গতিবেগ ঘণ্টায় ৫ কি.মি., স্রোতের বেগ ঘণ্টায় ৭ কি.মি. হয়, তবে স্রোতের অনুকূলে নৌকার কার্যকরী বেগ কত কি.মি./ঘণ্টা?",
@@ -89050,12 +88104,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0022",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের প্রতিকূলে একটি জাহাজ ১০ ঘণ্টায় ৭০ কি.মি. পথ অতিক্রম করে। স্থির পানিতে জাহাজের গতিবেগ ৯ কি.মি. হলে, স্রোতের গতিবেগ প্রতি ঘণ্টায় কত?",
@@ -89067,12 +88115,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0023",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের প্রতিকূলে একটি জাহাজ ১১ ঘণ্টায় ৭৭ কি. মি. পথ অতিক্রম করে। স্থির পানিতে জাহাজের গতিবেগ প্রতি ঘণ্টায় ৯ কিলোমিটার হলে, স্রোতের গতিবেগ কত?",
@@ -89084,12 +88126,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0024",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি কাজ ২০ জন লোক ১৫ দিনে করতে পারে। ঐ কাজ ১৫ জন লোক কত দিনে করতে পারে?",
@@ -89101,12 +88137,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0025",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ইমন ৭ দিনে একটি কাজ করতে পারলে, সে ৩ দিনে ঐ কাজের কত অংশ করতে পারবে?",
@@ -89118,12 +88148,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0026",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্থির পানিতে একটি নৌকা ৩ ঘণ্টায় ১২ কি. মি. গেলে নৌকার বেগ ঘণ্টায় কত?",
@@ -89135,12 +88159,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0027",
-    "board_info": [
-      {
-        "board": "যশোর জেলা স্কুল, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "রনি একটি কাজ ১৬ দিনে করতে পারে। জনি উক্ত কাজ ১২ দিনে করতে পারে। তারা দুইজনে একত্রে কাজটি কতদিনে করতে পারবে?",
@@ -89152,12 +88170,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0028",
-    "board_info": [
-      {
-        "board": "যশোর জেলা স্কুল, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৪ জন শ্রমিক ৬ দিনে ৮ বিঘা জমির ফসল উঠাতে পারে। ১ বিঘা জমির ফসল উঠাতে ১ জনের কত দিন লাগবে?",
@@ -89169,12 +88181,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0029",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি নৌকা স্থির পানিতে ৩ ঘণ্টায় ১২ কি.মি. যায়। নৌকার বেগ কত কি.মি./ঘণ্টা?",
@@ -89186,12 +88192,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0030",
-    "board_info": [
-      {
-        "board": "নওয়াব ফয়জুন্নেছা সরকারি বালিকা উচ্চ বিদ্যালয়, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো একটি ট্যাংক একটি নল দ্বারা ৩০ মিনিটে পূর্ণ হয়। ১৮ মিনিটে ট্যাংকটির কত অংশ পূর্ণ হবে?",
@@ -89203,12 +88203,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0031",
-    "board_info": [
-      {
-        "board": "ব্লু বার্ড স্কুল এন্ড কলেজ, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ট্রেনের গতিবেগ ঘণ্টায় ৩০ কি.মি. হলে ৩০০ মিটার দূরত্ব অতিক্রম করতে ট্রেনটির কত সময় লাগবে?",
@@ -89220,12 +88214,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0032",
-    "board_info": [
-      {
-        "board": "সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্রোতের বেগ ৭ কি.মি., নৌকার প্রকৃত গতিবেগ ১০ কি.মি. হলে, স্রোতের প্রতিকূলে নৌকার কার্যকরী বেগ কত কি.মি./ঘণ্টা?",
@@ -89237,12 +88225,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0033",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১৮ জন লোক একটি কাজ ৬ দিনে করতে পারে। একই হারে ১২ জন লোকের কাজটি করতে কত দিন লাগবে?",
@@ -89254,12 +88236,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0034",
-    "board_info": [
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক ও খ একটি কাজ যথাক্রমে ২০ ও ৩০ দিনে করতে পারে। তারা একত্রে একদিনে কাজটির কত অংশ করতে পারে?",
@@ -89271,12 +88247,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0035",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১৫ জন লোক ১টি কাজ ২০ দিনে করলে ১ জন লোক ১ দিনে ঐ কাজটির কত অংশ করবে?",
@@ -89288,12 +88258,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0036",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি কাজের এক তৃতীয়াংশ ২ দিনে সম্পন্ন হয়। কাজটির অর্ধেক শেষ করতে কত দিন লাগবে?",
@@ -89305,12 +88269,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0037",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৫ টন খাবারে ১২০টি হাতির ৫৫ দিন চলে। ১৫০টি হাতির ঐ খাবারে কত দিন চলবে?",
@@ -89322,7 +88280,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0038",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি নৌকা স্থির পানিতে ২ ঘণ্টায় ১০ কি.মি. গেলে—<ol type='i'><li>নৌকাটির গতিবেগ ঘণ্টায় ৫ কি.মি.</li><li>নৌকাটির গতিবেগ ঘণ্টায় ২০ কি.মি.</li><li>নৌকাটি ৫ ঘণ্টায় ২৫ কি.মি. যাবে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89334,7 +88291,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0039",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "সময় ও কাজ বিষয়ক সমস্যায় যে দুইটি বা তিনটি ভিন্ন জাতীয় রাশি যুক্ত থাকে তা হলো—<ol type='i'><li>সময়ের পরিমাণ</li><li>কাজের পরিমাণ</li><li>কাজ সম্পাদনকারীর সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89346,7 +88302,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0040",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি চৌবাচ্চার দুইটি নল দ্বারা যথাক্রমে চৌবাচ্চাটি ২০ ও ৩০ মিনিটে পূর্ণ হলে—<ol type='i'><li>১ম নল দ্বারা ১ মিনিটে পূর্ণ হয় চৌবাচ্চাটির $\\frac{১}{২০}$ অংশ</li><li>২য় নল দ্বারা ১ মিনিটে পূর্ণ হয় চৌবাচ্চাটির $\\frac{১}{৩০}$ অংশ</li><li>১ম নলটি দ্বারা চৌবাচ্চাটি কম সময়ে পূর্ণ হয়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89358,12 +88313,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0041",
-    "board_info": [
-      {
-        "board": "সামসুল হক খান স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একজন শ্রমিক সপ্তাহে ৫৬০০ টাকা আয় করেন—<ol type='i'><li>তিনি দৈনিক আয় করেন ৮০০ টাকা</li><li>তিনি এপ্রিল মাসে আয় করেন ২৫০০০ টাকা</li><li>তিনি ১৭ দিনে আয় করেন ১৩৬০০ টাকা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89375,12 +88324,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0042",
-    "board_info": [
-      {
-        "board": "ঢাকা রেসিডেনসিয়াল মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নৌকার প্রকৃত গতিবেগ ঘণ্টায় $x$ কি.মি. এবং স্রোতের গতিবেগ ঘণ্টায় $y$ কি.মি. হলে—<ol type='i'><li>স্রোতের অনুকূলে নৌকার কার্যকরী গতিবেগ = $x + y$</li><li>স্রোতের প্রতিকূলে নৌকার কার্যকরী গতিবেগ = $x - y$</li><li>স্রোতের বেগ শূন্য হলে নৌকার গতিবেগই প্রকৃত গতিবেগ</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89392,12 +88335,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0043",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি নৌকা স্থির পানিতে ঘন্টায় ১০ কিলোমিটার যেতে পারে। স্রোতের বেগ ঘণ্টায় ৪ কিলোমিটার হলে—<ol type='i'><li>স্রোতের অনুকূলে কার্যকরী বেগের ঘণ্টায় ১৪ কিলোমিটার</li><li>স্রোতের প্রতিকূলে নৌকার কার্যকরী গতিবেগ ঘণ্টায় ৬ কিলোমিটার</li><li>স্রোতের অনুকূলে ৭০ কিলোমিটার যেতে নৌকাটির ৫ ঘণ্টা লাগবে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -89409,7 +88346,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0044",
-    "board_info": [],
     "group": true,
     "stimulant": "<b>হাবিবা ও হালিমা যথাক্রমে ২০ দিনে এবং ৩০ দিনে একটি কাজ করতে পারে।</b><br>উপরের এই তথ্যের আলোকে নিচের দুইটি প্রশ্নের উত্তর দাও:",
     "questions": [
@@ -89437,7 +88373,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0046",
-    "board_info": [],
     "group": true,
     "stimulant": "নিচের তথ্যের আলোকে তিনটি প্রশ্নের উত্তর দাও:<br><b>একজন নৌকার মাঝি স্রোতের প্রতিকূলে ৮ ঘণ্টায় ৩২ কি.মি. যেতে পারে। স্রোতের অনুকূলে ঐ পথ যেতে মাঝির ৪ ঘণ্টা লাগে।</b>",
     "questions": [
@@ -89475,7 +88410,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0049",
-    "board_info": [],
     "group": true,
     "stimulant": "ক একটি কাজ ২৪ দিনে করতে পারে। খ ঐ কাজটি ১২ দিনে করতে পারে।",
     "questions": [
@@ -89503,12 +88437,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0051",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "লিটন একা একটি কাজ ৬ ঘণ্টায় করতে পারে। সেলিম একা কাজটি ১২ ঘণ্টায় করতে পারে।",
     "questions": [
@@ -89536,7 +88464,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0053",
-    "board_info": [],
     "group": true,
     "stimulant": "১০০ মিটার দীর্ঘ একটি ট্রেনের গতিবেগ ঘণ্টায় ৪৮ কি.মি.। ঐ ট্রেনটি ২১ সেকেন্ডে একটি সেতু অতিক্রম করে।",
     "questions": [
@@ -89564,12 +88491,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0055",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিমোক্ত উদ্দীপকের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>একজন মাঝি স্রোতের প্রতিকূলে ৫ ঘণ্টায় ১০ কি.মি. যেতে পারে। স্রোতের অনুকূলে ঐ পথ যেতে মাঝির ২ ঘণ্টা সময় লাগে।",
     "questions": [
@@ -89597,24 +88518,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0057",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "শহীদ বীর উত্তম লে: আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "রাজশাহী গভ: ল্যাবরেটরি হাই স্কুল, রাজশাহী",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিমোক্ত উদ্দীপকের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>একটি চৌবাচ্চায় দুইটি নল আছে। ১ম ও ২য় নল দ্বারা যথাক্রমে ১২ ঘণ্টা ও ১৮ ঘণ্টায় খালি চৌবাচ্চাটি পূর্ণ হয়।",
     "questions": [
@@ -89642,12 +88545,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0059",
-    "board_info": [
-      {
-        "board": "কুমিল্লা জিলা স্কুল, কুমিল্লা; রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিমোক্ত উদ্দীপকের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>মলি একা একটি কাজ ৬ ঘণ্টায় করতে পারে। পলি একা ঐ কাজটি ১২ ঘণ্টায় করতে পারে।",
     "questions": [
@@ -89675,12 +88572,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch2p3_q0061",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "নিমোক্ত উদ্দীপকের আলোকে দুইটি প্রশ্নের উত্তর দাও:<br>১০০ মিটার দীর্ঘ একটি ট্রেনের গতিবেগ ঘণ্টায় ৩৬ কি.মি.। ঐ ট্রেনটি ৪৯০ সেকেন্ডে একটি সেতু অতিক্রম করল।",
     "questions": [
@@ -89708,12 +88599,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0001",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "মেট্রিক পদ্ধতিতে দৈর্ঘ্য পরিমাপের একক কী?",
@@ -89725,7 +88610,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0002",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "ব্রিটিশ পদ্ধতিতে দৈর্ঘ্য পরিমাপে একক কী?",
@@ -89737,7 +88621,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0003",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "মিটারের আসল নমুনাটি কোথায় সংরক্ষিত আছে?",
@@ -89749,12 +88632,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0004",
-    "board_info": [
-      {
-        "board": "ঢাকা রেসিডেন্সিয়াল মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "গ্রিক ভাষায় হেক্টো অর্থ কত গুণ?",
@@ -89766,12 +88643,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0005",
-    "board_info": [
-      {
-        "board": "ইবনে তাইমিয়া স্কুল এন্ড কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোন কোন ধাতুর সংমিশ্রণে মিটারের আসল নমুনা তৈরি হয়েছে?",
@@ -89783,7 +88654,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0006",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$1$ ফুটে কত ইঞ্চি?",
@@ -89795,7 +88665,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0007",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$1$ মাইল কত কিলোমিটার?",
@@ -89807,12 +88676,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0008",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ল্যাটিন ভাষায় ডেসি অর্থ কী?",
@@ -89824,16 +88687,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0009",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$10$ ইঞ্চি = কত সে.মি.?",
@@ -89845,12 +88698,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0010",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$2$ কি.মি. সমান কত মাইল?",
@@ -89862,16 +88709,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0011",
-    "board_info": [
-      {
-        "board": "সরকারি পিএন বালিকা উচ্চ বিদ্যালয়, রাজশাহী",
-        "years": []
-      },
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$8$ কি.মি. $9$ সে.মি. = কত মিটার?",
@@ -89883,12 +88720,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0012",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$5$ ইঞ্চি = কত সে.মি.?",
@@ -89900,12 +88731,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0013",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$2$ মাইল = কত গজ?",
@@ -89917,12 +88742,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0014",
-    "board_info": [
-      {
-        "board": "ইবনে তাইমিয়া স্কুল এন্ড কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$100$ মিটার দীর্ঘ একটি চলন্ত ট্রেন রেল লাইনের পাশে একটি খুঁটিকে অতিক্রম করতে কত দূরত্ব অতিক্রম করতে হবে?",
@@ -89934,7 +88753,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0015",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি সমবাহু ত্রিভুজের পরিসীমা $12$ সে.মি. হলে এর প্রতিটি বাহুর দৈর্ঘ্য কত হবে?",
@@ -89946,12 +88764,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0016",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি আয়তাকার জমির দৈর্ঘ্য প্রস্থের তিনগুণ এবং দৈর্ঘ্য $18$ মিটার হলে, প্রস্থ কত?",
@@ -89963,12 +88775,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0017",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বর্গাকার বাগানের পরিসীমা $56$ মিটার হলে, বাহুর দৈর্ঘ্য কত?",
@@ -89980,12 +88786,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0018",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ব্রিটিশ পদ্ধতিতে দৈর্ঘ্য পরিমাপ—<ol type='i'><li>$12$ ইঞ্চি = $1$ ফুট</li><li>$3$ ফুট = $0.9144$ মিটার</li><li>$1760$ গজ = $1$ মাইল</li></ol>উপরের তথ্যের ভিত্তিতে নিচের কোনটি সঠিক?",
@@ -89997,12 +88797,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0019",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ করো:<ol type='i'><li>বিক্রয়মূল্য = ক্রয়মূল্য + ক্ষতি</li><li>স্থির পানিতে নৌকার গতিবেগ হলো এর প্রকৃত গতিবেগ</li><li>$1$ মিটার = উত্তর মেরু থেকে বিষুব রেখা পর্যন্ত মোট দূরত্বের $1$ কোটি ভাগের $1$ ভাগ</li></ol>উপরের তথ্যের আলোকে নিচের কোনটি সঠিক?",
@@ -90014,7 +88808,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0020",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$3$ কিলোমিটার সমান—<ol type='i'><li>$1.86$ মাইল (প্রায়)</li><li>$300$ হেক্টোমিটার</li><li>$3000$ মিটার</li></ol>নিচের কোনটি সঠিক?",
@@ -90026,7 +88819,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0021",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "দৈর্ঘ্য পরিমাপের প্রচলিত পদ্ধতি—<ol type='i'><li>দুইটি</li><li>ব্রিটিশ পদ্ধতি</li><li>মেট্রিক পদ্ধতি</li></ol>উপরের তথ্যের ভিত্তিতে নিচের কোনটি সঠিক?",
@@ -90038,12 +88830,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0022",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "এক মাইলে—<ol type='i'><li>$0.62$ কি.মি. (প্রায়)</li><li>$1760$ গজ</li><li>$1.61$ কি.মি. (প্রায়)</li></ol>নিচের কোনটি সঠিক?",
@@ -90055,12 +88841,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0023",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল এন্ড কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "<ol type='i'><li>$1$ মাইল = $1.61$ কি.মি.</li><li>$1$ মিটার = $39.37$ ইঞ্চি</li><li>দৈর্ঘ্য পরিমাপের একক মিটার</li></ol>নিচের কোনটি সঠিক?",
@@ -90072,7 +88852,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0024",
-    "board_info": [],
     "group": true,
     "stimulant": "একটি আয়তাকার ক্ষেত্রের দৈর্ঘ্য প্রস্থের $3$ গুণ। এর চারদিকে একবার প্রদক্ষিণ করলে $1$ কিলোমিটার হাঁটা যায়।",
     "questions": [
@@ -90100,7 +88879,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0026",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোনো নির্দিষ্ট সীমারেখা দ্বারা আবদ্ধ ক্ষেত্রের পরিমাপকে কী বলে?",
@@ -90112,12 +88890,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0027",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ক্ষেত্রফলের অন্য নাম কী?",
@@ -90129,7 +88901,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0028",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$1$ বর্গ সেন্টিমিটার = কত বর্গ ইঞ্চি?",
@@ -90141,12 +88912,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0029",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$1$ বর্গফুট = কত বর্গ সে.মি.?",
@@ -90158,12 +88923,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0030",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$1$ বর্গমিটার সমান কত বর্গফুট?",
@@ -90175,12 +88934,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0031",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$1$ হেক্টর = কত?",
@@ -90192,12 +88945,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0032",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "এক একর = কত বর্গমিটার?",
@@ -90209,12 +88956,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0033",
-    "board_info": [
-      {
-        "board": "নেত্রকোণা কলেজিয়েট স্কুল, নেত্রকোণা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "সামান্তরিকের ক্ষেত্রফলের সূত্র কী?",
@@ -90226,7 +88967,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0034",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি আয়তাকার জমির দৈর্ঘ্য $40$ মিটার এবং প্রস্থ $15$ মিটার হলে ক্ষেত্রফল কত হবে?",
@@ -90238,12 +88978,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0035",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ত্রিভুজাকৃতি জমির ক্ষেত্রফল $216$ বর্গমিটার। এর ভূমি $18$ মিটার। এর উচ্চতার সমান দৈর্ঘ্যবিশিষ্ট একটি বর্গাকৃতি জমির ক্ষেত্রফল কত?",
@@ -90255,12 +88989,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0036",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি আয়তাকার জমির দৈর্ঘ্য $40$ মিটার এবং প্রস্থ $30$ মিটার। এর বাইরে দিয়ে $5$ মিটার চওড়া রাস্তা আছে। রাস্তার ক্ষেত্রফল কত?",
@@ -90272,12 +89000,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0037",
-    "board_info": [
-      {
-        "board": "সমাসুল হক খান স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো জমির দৈর্ঘ্য $20$ মিটার এবং প্রস্থ $15$ মিটার। ঐ জমির পরিসীমা কত?",
@@ -90289,12 +89011,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0038",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ত্রিভুজের ভূমি $20$ সে.মি. ও উচ্চতা $12$ সে.মি.। ত্রিভুজটির ক্ষেত্রফল কত?",
@@ -90306,12 +89022,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0039",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ত্রিভুজের ভূমির দৈর্ঘ্য $12$ মিটার এবং উচ্চতা $5$ মিটার; এর ক্ষেত্রফল কত?",
@@ -90323,12 +89033,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0040",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বর্গের বাহুর দৈর্ঘ্য $2.5$ সে.মি. হলে এর ক্ষেত্রফল কত?",
@@ -90340,12 +89044,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0041",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বর্গাকার জমির পরিসীমা $28$ মিটার হলে, এর ক্ষেত্রফল কত?",
@@ -90357,12 +89055,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0042",
-    "board_info": [
-      {
-        "board": "ইবনে তাইমিয়া স্কুল এন্ড কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বাগানের দৈর্ঘ্য বিস্তারের $2$ গুণ। দৈর্ঘ্য $20$ মি. হলে বাগানের ক্ষেত্রফল কত বর্গমিটার?",
@@ -90374,12 +89066,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0043",
-    "board_info": [
-      {
-        "board": "ইস্পাহানি পাবলিক স্কুল ও কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "বর্গের এক বাহুর দৈর্ঘ্য $12$ মিটার হলে এর ক্ষেত্রফল কত বর্গমিটার?",
@@ -90391,12 +89077,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0044",
-    "board_info": [
-      {
-        "board": "ব্রিটিশ স্কুল এন্ড কলেজ, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বর্গাকার বাগানের দৈর্ঘ্য $45$ মিটার হলে এর পরিসীমা কত?",
@@ -90408,12 +89088,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0045",
-    "board_info": [
-      {
-        "board": "সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়, সিলেট",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ত্রিভুজের ভূমি $4$ সে.মি. এবং ক্ষেত্রফল $5$ ব.সে.মি. হলে ত্রিভুজটির উচ্চতা কত?",
@@ -90425,12 +89099,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0046",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ত্রিভুজের ভূমি $8$ মি., উচ্চতা $3$ মি.। এর ক্ষেত্রফল কত?",
@@ -90442,12 +89110,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0047",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ঘনকের এক ধারের দৈর্ঘ্য $6$ মি.। ঘনকটির তলগুলোর ক্ষেত্রফল কত?",
@@ -90459,12 +89121,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0048",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ করো:<ol type='i'><li>$1$ হেক্টর = $2.47$ একর</li><li>$1$ একর = $4840$ বর্গগজ</li><li>$1$ ছটাক = $20$ গজ</li></ol>নিচের কোনটি সঠিক?",
@@ -90476,7 +89132,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0049",
-    "board_info": [],
     "group": true,
     "stimulant": "<svg width='300px' viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><path d='M40,120 100,20 280,20 220,120 40,120 M220,20 220,120 100,20 100,120' fill='none' stroke='black' stroke-width='2'/><text x='25' y='135' font-size='16' font-family='serif'>A</text><text x='90' y='15' font-size='16' font-family='serif'>B</text><text x='275' y='15' font-size='16' font-family='serif'>C</text><text x='225' y='135' font-size='16' font-family='serif'>D</text><text x='85' y='85' font-family='serif'>3</text><text x='100' y='135' font-family='serif'>6</text></svg><br>চিত্র: ABCD একটি সামান্তরিক যার ভিতরে একটি ত্রিভুজ ABD আছে। সামান্তরিকের ভূমি AD = 6 একক এবং উচ্চতা = 3 একক।",
     "questions": [
@@ -90504,12 +89159,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0051",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "আয়তাকার একটি বাগানের দৈর্ঘ্য $৩০$ মিটার ও প্রস্থ $২০$ মিটার। বাগানটির ভিতরে $৩$ মিটার চওড়া একটি রাস্তা আছে।",
     "questions": [
@@ -90537,12 +89186,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0053",
-    "board_info": [
-      {
-        "board": "শহীদ বীর উত্তম লে. আনোয়ার গার্লস কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একটি জমির দৈর্ঘ্য $৯০$ মিটার ও প্রস্থ $৮০$ মিটার।",
     "questions": [
@@ -90570,12 +89213,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0055",
-    "board_info": [
-      {
-        "board": "বগুড়া ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, বগুড়া",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একটি জমির দৈর্ঘ্য $২০$ মিটার ও প্রস্থ $১৫$ মিটার।",
     "questions": [
@@ -90603,12 +89240,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0057",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একটি সামান্তরিকের ভূমি $১২$ সে.মি. এবং ক্ষেত্রফল $৪৮$ বর্গ সে.মি.।",
     "questions": [
@@ -90636,12 +89267,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0059",
-    "board_info": [
-      {
-        "board": "ইবনে তাইমিয়া স্কুল এন্ড কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "$48$ মিটার দীর্ঘ একটি আয়তক্ষেত্রের দৈর্ঘ্য, প্রস্থের $3$ গুণ।",
     "questions": [
@@ -90669,12 +89294,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0061",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, বরিশাল",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একটি আয়তাকার বাগানের দৈর্ঘ্য ও প্রস্থ যথাক্রমে $৬০$ মিটার ও $৪০$ মিটার।",
     "questions": [
@@ -90702,16 +89321,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0063",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      },
-      {
-        "board": "রংপুর জিলা স্কুল, রংপুর",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একটি ত্রিভুজাকৃতি জমির ভূমি $১৮$ মিটার এবং উচ্চতা, ভূমির দুই-তৃতীয়াংশ।",
     "questions": [
@@ -90739,12 +89348,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0065",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$50$ কিলোগ্রাম = কত কুইন্টাল?",
@@ -90756,7 +89359,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0066",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কত ডিগ্রি সে. তাপমাত্রায় $1$ ঘন সে.মি. বিশুদ্ধ পানির ওজন $1$ গ্রাম?",
@@ -90768,12 +89370,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0067",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$4^\\circ$ সেলসিয়াস তাপমাত্রায় $1$ ঘন সে.মি. বিশুদ্ধ পানির ওজন কত?",
@@ -90785,12 +89381,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0068",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$8^\\circ$ তাপমাত্রায় $1000$ ঘন সে.মি. পানির ওজন কত কিলোগ্রাম?",
@@ -90802,12 +89392,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0069",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$10$ ঘন সে.মি. বিশুদ্ধ পানির ওজন কত?",
@@ -90819,12 +89403,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0070",
-    "board_info": [
-      {
-        "board": "সরকারি পিএন বালিকা উচ্চ বিদ্যালয়, রাজশাহী",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের তথ্যগুলো লক্ষ করো:<ol type='i'><li>আয়তক্ষেত্রের ক্ষেত্রফল = দৈর্ঘ্য $\\times$ প্রস্থ</li><li>$1$ কুইন্টাল = $1000$ কিলোগ্রাম</li><li>$3.5$ মিটারকে $350$ সে.মি. লেখা যায়</li></ol>নিচের কোনটি সঠিক?",
@@ -90836,12 +89414,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0071",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "একজন কৃষক $1.5$ হেক্টর জমিতে $36$ মেট্রিক টন আলু উৎপন্ন করেন।",
     "questions": [
@@ -90869,7 +89441,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0073",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "তরল পদার্থের আয়তন পরিমাপের একক কোনটি?",
@@ -90881,7 +89452,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0074",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$1$ ঘন ইঞ্চি = কত?",
@@ -90893,7 +89463,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0075",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$1$ লিটার পানির ওজন কত?",
@@ -90905,12 +89474,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0076",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$1$ ঘনমিটার = কত লিটার?",
@@ -90922,12 +89485,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0077",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি ঘনকের আয়তন $64$ ঘন সে.মি.। ঘনকটির ধার কত সে.মি.?",
@@ -90939,7 +89496,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0078",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "একটি মগের ভেতরের আয়তন $1.5$ লিটার হলে, $450$ লিটারে কত মগ পানি হবে?",
@@ -90951,12 +89507,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0079",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো পরিবারে দৈনিক $1.25$ লিটার দুধ লাগে। প্রতি লিটার দুধের দাম $60$ টাকা হলে, ঐ পরিবারে নভেম্বর মাসে কত টাকার দুধ লাগবে?",
@@ -90968,12 +89518,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class7_math_ch3_q0080",
-    "board_info": [
-      {
-        "board": "ইবনে তাইমিয়া স্কুল এন্ড কলেজ, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "একটি বালতির ভিতরের আয়তন $2.5$ লিটার হলে, $150$ লিটারে কয় বালতি পানি হবে?",
@@ -90985,7 +89529,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0001",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন প্যাটার্নটির পাশাপাশি দুইটি পদের পার্থক্য ৩?",
@@ -90997,7 +89540,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0002",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "কোন শর্তে ৫, ৭, ৯, ১১ সংখ্যাগুলোতে একটি প্যাটার্ন বিদ্যমান?",
@@ -91009,7 +89551,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0003",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "১১, ১৪, ১৭, ২০ এর পরবর্তী সংখ্যা কী হবে?",
@@ -91021,7 +89562,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0004",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি প্যাটার্ন?",
@@ -91033,12 +89573,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0005",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২০ এর মৌলিক গুণনীয়ক কোনটি?",
@@ -91050,12 +89584,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0006",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সংখ্যাগুলো ফিবোনাক্কি সংখ্যা?",
@@ -91067,12 +89595,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0007",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "০, ১, ১, ২, ৩, ........ প্যাটার্নটির ৯ম পদ কত?",
@@ -91084,12 +89606,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0008",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ থেকে ১৫ পর্যন্ত ক্রমিক স্বাভাবিক জোড় সংখ্যার সমষ্টি কত?",
@@ -91101,12 +89617,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0009",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ থেকে ২৫ পর্যন্ত মৌলিক সংখ্যা কতটি?",
@@ -91118,12 +89628,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0010",
-    "board_info": [
-      {
-        "board": "জুনিয়র বৃত্তি পরীক্ষা",
-        "years": ["২০২৫"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২৪ থেকে ৯৮ পর্যন্ত মোট মৌলিক সংখ্যা কতটি?",
@@ -91135,12 +89639,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0011",
-    "board_info": [
-      {
-        "board": "যশোর বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "০, ১, ১, ২, ৩, ৫, ৮, ১৩, ........ কোন ধরনের সংখ্যা প্যাটার্ন?",
@@ -91152,12 +89650,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0012",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "বিজোড় স্বাভাবিক সংখ্যার প্যাটার্নের বীজগাণিতিক রাশি নিচের কোনটি?",
@@ -91169,12 +89661,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0013",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$4k - 3$ রাশিটির কততম পদ $33$?",
@@ -91186,12 +89672,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0014",
-    "board_info": [
-      {
-        "board": "কুমিল্লা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৩০ থেকে ৭৫ এর মধ্যে মৌলিক সংখ্যা কতটি?",
@@ -91203,12 +89683,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0015",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১, ৩, ৭, ১৩, ২১, ........ তালিকার পরবর্তী সংখ্যা কত?",
@@ -91220,12 +89694,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0016",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৯, ১৬, ২৫, ৩৬, ........ তালিকার পরবর্তী সংখ্যা কত?",
@@ -91237,12 +89705,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0017",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "প্রথম ৬ টি বিজোড় স্বাভাবিক সংখ্যার যোগফল কত?",
@@ -91254,12 +89716,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0018",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি ফিবোনাক্কি সংখ্যার প্যাটার্ন?",
@@ -91271,12 +89727,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0019",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "০, ১, ৪, ৯, ১৬, ........ প্যাটার্নটির ষষ্ঠ পদটি কত?",
@@ -91288,12 +89738,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0020",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২৬ সংখ্যাটিকে দুইটি ভিন্ন মৌলিক সংখ্যার সমষ্টিরূপে কতভাবে প্রকাশ করা যায়?",
@@ -91305,12 +89749,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0021",
-    "board_info": [
-      {
-        "board": "ঝিনাইদহ বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ + ২ + ৩ + ......... + ২৫ = কত?",
@@ -91322,12 +89760,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0022",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ থেকে ২০ পর্যন্ত ক্রমিক স্বাভাবিক বিজোড় সংখ্যার সমষ্টি কত?",
@@ -91339,12 +89771,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0023",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সংখ্যাগুলো ফিবোনাক্কি?",
@@ -91356,12 +89782,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0024",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৫, ১২, ২০, ২৯, ..... তালিকার ৫ম সংখ্যাটি কত?",
@@ -91373,12 +89793,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0025",
-    "board_info": [
-      {
-        "board": "রু. বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১, ৫, ৬, ১১, ১৭, ২৮, ......... প্যাটার্নটির পরবর্তী সংখ্যাটি কত?",
@@ -91390,12 +89804,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0026",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৩, ৫, ৮, ১২, ........ তালিকার পরবর্তী সংখ্যা কত?",
@@ -91407,12 +89815,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0027",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোনটি ফিবোনাক্কি সংখ্যার প্যাটার্ন?",
@@ -91424,12 +89826,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0028",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২, ৩, ৫, ৭, ...... মৌলিক সংখ্যার প্যাটার্নটির ৭ম পদ কত?",
@@ -91441,12 +89837,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0029",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২, ৩, ৫, ৮, ........ তালিকার পরবর্তী সংখ্যা কত?",
@@ -91458,12 +89848,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0030",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২১-এর মৌলিক গুণনীয়ক কয়টি?",
@@ -91475,12 +89859,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0031",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ + ২ + ৩ + ৪ + ......... + ৪০ = কত?",
@@ -91492,12 +89870,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0032",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "০, ১, ১, ২, ৩, ৫, ৮, ......... প্যাটার্নটির পরবর্তী সংখ্যাটি কত?",
@@ -91509,16 +89881,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0033",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৭"]
-      },
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ + ২ + ৩ + ৪ + ৫ + ......... + ২০ = কত?",
@@ -91530,12 +89892,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0034",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৯, ৪, -১, -৬, ......... তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -91547,12 +89903,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0035",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১, ৩, __, ২৭, ৮১, ....এর ফাঁকা স্থানে কী বসবে?",
@@ -91564,16 +89914,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0036",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৬"]
-      },
-      {
-        "board": "যশোর বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "০, ১, ১, ২, ৩, ৫, ৮, ১৩ ........ এটি কোন ধরনের সংখ্যা প্যাটার্ন?",
@@ -91585,12 +89925,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0037",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১, ৪, ১০, ১৯, ৩১, .... তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -91602,16 +89936,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0038",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৬"]
-      },
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ থেকে ১০ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
@@ -91623,12 +89947,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0039",
-    "board_info": [
-      {
-        "board": "রু. বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২, ৩, ৫, ৮, ১২, ...... তালিকার পরবর্তী সংখ্যা কত?",
@@ -91640,12 +89958,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0040",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "২, ৫, ৮, ১১, ১৪, ......... প্যাটার্নের ১০ম পদ কত?",
@@ -91657,12 +89969,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0041",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৪"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৩০ থেকে ৫০ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
@@ -91674,7 +89980,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0042",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "১ - ১০ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
@@ -91686,7 +89991,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0043",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "১-এর চেয়ে বড় যেসব সংখ্যা ১ এবং সংখ্যাটি ছাড়া অন্য কোনো গুণনীয়ক নেই, সেসব সংখ্যাকে কি বলে?",
@@ -91698,7 +90002,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0044",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩, ৬, ১১, ১৮, ২৭, .........$ তালিকার পরবর্তী সংখ্যা কত?",
@@ -91710,7 +90013,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0045",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২, ৬, ১০, ১৪, .........$ তালিকার পরবর্তী দুইটি সংখ্যা কত?",
@@ -91722,7 +90024,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0046",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩২ + ৩৩ + ৩৪ + ৩৫ + ৩৬ + ৩৭ =$ কত?",
@@ -91734,7 +90035,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0047",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১০০০০, ১০০০, ১০০, .........$ সংখ্যাগুলো প্রতিবার-",
@@ -91746,7 +90046,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0048",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১ + ৩ + ৫ + ৭ + ......... + ৫৯ =$ কত?",
@@ -91758,7 +90057,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0049",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩১ - ৪০$ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
@@ -91770,7 +90068,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0050",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২৫, ৩১, ৩৭, ৪৩, ৪৯$ সংখ্যাগুলোর পরবর্তী সংখ্যা কত?",
@@ -91782,7 +90079,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0051",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৬৫, ৬৮, ৭১, ৭৪, ৭৭, .........$ সংখ্যাগুলোর পাশাপাশি দুইটি সংখ্যার পার্থক্য-",
@@ -91794,12 +90090,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0052",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মিরপুর, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২১$ থেকে $৪৩$ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
@@ -91811,12 +90101,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0053",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মিরপুর, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১২, ৫, -২, -৯, .........$ তালিকার পরবর্তী সংখ্যাটি কী?",
@@ -91828,12 +90112,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0054",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মিরপুর, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$০, ১, ১, ২, ৩, .........$ তালিকার $১২$তম সংখ্যাটি কত?",
@@ -91845,12 +90123,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0055",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "প্রথম ৭টি বিজোড় সংখ্যার যোগফল কত?",
@@ -91862,12 +90134,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0056",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$(২k - ১)$ বীজগাণিতিক রাশিটি কোন সংখ্যার প্যাটার্ন নির্দেশ করে-",
@@ -91879,12 +90145,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0057",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$০, ১, ১, ২, ৩, ৫ ...$ প্যাটার্নটির $৮$ম পদটি কত?",
@@ -91896,12 +90156,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0058",
-    "board_info": [
-      {
-        "board": "হালিশহর উচ্চ বালিকা বিদ্যালয়, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১০$ম মৌলিক সংখ্যা নিচের কোনটি?",
@@ -91913,12 +90167,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0059",
-    "board_info": [
-      {
-        "board": "গভর্নমেন্ট ল্যাবরেটরি হাই স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "ইরাটোস্থিনিস ছাঁকনির সাহায্যে কোন সংখ্যাকে নির্ণয় করা হয়?",
@@ -91930,12 +90178,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0060",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১$ থেকে $৩০$ পর্যন্ত সংখ্যাগুলোর মধ্যে কতটি মৌলিক সংখ্যা আছে?",
@@ -91947,12 +90189,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0061",
-    "board_info": [
-      {
-        "board": "ঢাকা রেসিডেন্সিয়াল মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২৫, ২০, ১৫, ১০, .........$ তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -91964,12 +90200,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0062",
-    "board_info": [
-      {
-        "board": "গভর্নমেন্ট ল্যাবরেটরি হাই স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪০$ থেকে $৭০$ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
@@ -91981,12 +90211,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0063",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২০$ থেকে $৭০$ পর্যন্ত মৌলিক সংখ্যা কতটি?",
@@ -91998,12 +90222,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0064",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ৪, ৫, ৯, ১৪, ২৩, ৩৭, .......$ তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -92015,12 +90233,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0065",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ১, ৮, ২১, ২২, ৪৩, .......$ তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -92032,12 +90244,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0066",
-    "board_info": [
-      {
-        "board": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফ পাবলিক কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$-২, ২, ০, ২, ২, ৪, ........$ তালিকায় পরবর্তী দুইটি সংখ্যা কি কি?",
@@ -92049,12 +90255,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0067",
-    "board_info": [
-      {
-        "board": "আদমজী ক্যান্টনমেন্ট পাবলিক স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ৫, ৬, ১১, ১৭, ২৮, ........$ প্যাটার্নটির পরবর্তী সংখ্যা কত?",
@@ -92066,12 +90266,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0068",
-    "board_info": [
-      {
-        "board": "বগুড়া জিলা স্কুল, বগুড়া",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ হতে ৫০ পর্যন্ত বিজোড় সংখ্যাগুলোর সমষ্টি কত?",
@@ -92083,12 +90277,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0069",
-    "board_info": [
-      {
-        "board": "যশোর জিলা স্কুল, যশোর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১ + ২ + ৩ + ৪ + ......... + ৪০ =$ কত?",
@@ -92100,12 +90288,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0070",
-    "board_info": [
-      {
-        "board": "কুমিল্লা জিলা স্কুল, কুমিল্লা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ হতে ১০০ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
@@ -92117,12 +90299,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0071",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "৯১-১০০ এর মধ্যে অবস্থিত মৌলিক সংখ্যা কয়টি?",
@@ -92134,12 +90310,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0072",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১৬, ৩৩, ৬৭, ১৩৫, ....$ ধারাটির পরবর্তী পদ কত?",
@@ -92151,12 +90321,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0073",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280px\" height=\"280px\"><circle cx=\"140\" cy=\"140\" r=\"120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"20\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55.1\" y1=\"55.1\" x2=\"224.9\" y2=\"224.9\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"55.1\" y1=\"224.9\" x2=\"224.9\" y2=\"55.1\" stroke=\"black\" stroke-width=\"2\"/><text x=\"115\" y=\"75\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৪</text><text x=\"165\" y=\"75\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৩</text><text x=\"190\" y=\"115\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">১</text><text x=\"205\" y=\"170\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৪৭</text><text x=\"175\" y=\"215\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">২৯</text><text x=\"120\" y=\"225\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">১৮</text><text x=\"75\" y=\"185\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">?</text><text x=\"75\" y=\"115\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৭</text></svg>",
     "q": "'?' চিহ্নিত ঘরে কোনটি বসবে?",
@@ -92168,12 +90332,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0074",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "১ম ৩০টি বিজোড় স্বাভাবিক সংখ্যার যোগফল কত?",
@@ -92185,12 +90343,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0075",
-    "board_info": [
-      {
-        "board": "রাজশাহী কলেজিয়েট স্কুল, রাজশাহী",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৩, ১০, ১৭, ২৪, ৩১$ তালিকার পরবর্তী সংখ্যাটি কত?",
@@ -92202,12 +90354,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0076",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "প্রথম ২১টি জোড় সংখ্যার যোগফল কত?",
@@ -92219,12 +90365,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0077",
-    "board_info": [
-      {
-        "board": "নিয়ামতপুর জিলা স্কুল, নিয়ামতপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪, -১, -১১, -২৬, -৪৬, ....$ প্যাটার্নটির পার্থক্যের প্যাটার্ন কোনটি?",
@@ -92236,12 +90376,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0078",
-    "board_info": [
-      {
-        "board": "যশোর বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$০, ১, ১, ২, ৩, ৫, ........$<ol type='i'><li>এরা ফিবোনাক্কি সংখ্যা</li><li>৭ম পদ ৮</li><li>প্রথম আটটি পদের সমষ্টি ৩৩</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92253,12 +90387,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0079",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ৩, ৫, ৭, ........, ৩১$ সংখ্যাগুলো-<ol type='i'><li>মৌলিক সংখ্যা</li><li>বিজোড় সংখ্যা</li><li>সংখ্যাগুলোর যোগফল ২৫৬</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92270,7 +90398,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0080",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২$ সংখ্যাটি-<ol type='i'><li>যৌগিক সংখ্যা</li><li>সবচেয়ে ছোট মৌলিক সংখ্যা</li><li>একমাত্র জোড় মৌলিক সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92282,7 +90409,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0081",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$১, ৬, ১১, ১৬, .....,$ তালিকার সংখ্যাগুলোতে-<ol type='i'><li>একটি প্যাটার্ন বিদ্যমান</li><li>কোনো প্যাটার্ন বিদ্যমান নেই</li><li>১ থেকে শুরু করে প্রতিবার ৫ যোগ করা হয়েছে</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92294,12 +90420,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0082",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$k^২ - ১$ একটি বীজগাণিতিক রাশি, যার-<ol type='i'><li>১ম পদ ০</li><li>১ম তিন পদের সমষ্টি ১১</li><li>প্রত্যেক পদ বিজোড়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92311,12 +90431,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0083",
-    "board_info": [
-      {
-        "board": "গভর্নমেন্ট ল্যাবরেটরি হাই স্কুল, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$২, ৪, ৮, ১৬, ...$ প্যাটার্নটিতে-<ol type='i'><li>পদগুলোর পার্থক্য হলো $২, ৪, ৮, ...$</li><li>১ম পদের ঘন ৩য় পদ</li><li>৪র্থ পদের বর্গমূল ২য় পদ</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92328,12 +90442,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0084",
-    "board_info": [
-      {
-        "board": "বীণাপাণি সরকারি বালিকা উচ্চ বিদ্যালয়, গোপালগঞ্জ",
-        "years": []
-      }
-    ],
     "group": true,
     "stimulant": "$২, ৪, ৬, ৮, ১০, ........$ কতগুলো সংখ্যা।",
     "questions": [
@@ -92361,7 +90469,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0086",
-    "board_info": [],
     "group": true,
     "stimulant": "দোলা ১ থেকে ২০ পর্যন্ত ক্রমিক স্বাভাবিক সংখ্যা লিখল।",
     "questions": [
@@ -92389,12 +90496,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0088",
-    "board_info": [
-      {
-        "board": "সি. বো.",
-        "years": ["১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১$ থেকে $১০$ পর্যন্ত কতটি সংখ্যাকে দুইটি বর্গের যোগফল হিসেবে প্রকাশ করা যায়?",
@@ -92406,12 +90507,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0089",
-    "board_info": [
-      {
-        "board": "সি. বো.",
-        "years": ["১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "নিচের কোন সংখ্যাকে দুইটি সংখ্যার বর্গের সমষ্টিরূপে প্রকাশ করা যায় না?",
@@ -92423,7 +90518,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0090",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৩^২ + ৪^২ =$ কত?",
@@ -92435,7 +90529,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0091",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$৫^২ + ৭^২ =$ কত?",
@@ -92447,7 +90540,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0092",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$২৯$ এর দুইটি বর্গের সমষ্টিরূপে প্রকাশিত রূপ?",
@@ -92459,12 +90551,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0093",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১$ থেকে $১০০$ পর্যন্ত কতটি সংখ্যাকে দুইটি বর্গের যোগফল হিসেবে প্রকাশ করা যায়?",
@@ -92476,12 +90562,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0094",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১৩০$ কে দুইটি সংখ্যার বর্গের সমষ্টিরূপে প্রকাশ করলে হবে-<ol type='i'><li>$৩^২ + ১১^২$</li><li>$৭^২ + ৯^২$</li><li>$১০^২ + ৪^২$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92493,12 +90573,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0095",
-    "board_info": [
-      {
-        "board": "ব. বো.",
-        "years": ["১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪২৫$ কে দুইটি বর্গের সমষ্টিরূপে প্রকাশ করলে হয়-<ol type='i'><li>$৫^২ + ২০^২$</li><li>$৮^২ + ১৯^২$</li><li>$১৩^২ + ১৬^২$</li></ol><br>নিচের কোনটি সঠিক?",
@@ -92510,12 +90584,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0096",
-    "board_info": [
-      {
-        "board": "য. বো.",
-        "years": ["১৮"]
-      }
-    ],
     "group": true,
     "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 120\" width=\"280px\" height=\"120px\"><rect x=\"10\" y=\"10\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40\" y1=\"10\" x2=\"40\" y2=\"100\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"100\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"10\" y1=\"40\" x2=\"100\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"10\" y1=\"70\" x2=\"100\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><text x=\"25\" y=\"32\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৪</text><text x=\"55\" y=\"32\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৯</text><text x=\"85\" y=\"32\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৮</text><text x=\"25\" y=\"62\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">১১</text><text x=\"55\" y=\"62\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">k</text><text x=\"85\" y=\"62\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৩</text><text x=\"25\" y=\"92\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৬</text><text x=\"55\" y=\"92\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">৫</text><text x=\"85\" y=\"92\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">১০</text></svg><br>একটি ৩ ক্রমের ম্যাজিক বর্গ",
     "questions": [
@@ -92543,12 +90611,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0098",
-    "board_info": [
-      {
-        "board": "কু. বো.",
-        "years": ["১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪$ ক্রমের ম্যাজিক বর্গের কোনাকুনি যোগফল কত?",
@@ -92560,16 +90622,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0099",
-    "board_info": [
-      {
-        "board": "জুনিয়র বৃত্তি পরীক্ষা",
-        "years": ["২৫"]
-      },
-      {
-        "board": "বা. বো.",
-        "years": ["১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৫$ ক্রমের ম্যাজিক বর্গের ম্যাজিক সংখ্যা কত?",
@@ -92581,16 +90633,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0100",
-    "board_info": [
-      {
-        "board": "ঢা. বো.",
-        "years": ["১৮"]
-      },
-      {
-        "board": "কু. বো.",
-        "years": ["১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪$-ক্রমের ম্যাজিক বর্গের ম্যাজিক সংখ্যা কত হবে?",
@@ -92602,12 +90644,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0101",
-    "board_info": [
-      {
-        "board": "কু. বো.",
-        "years": ["১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৩$ ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা নিচের কোনটি?",
@@ -92619,12 +90655,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0102",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০২১"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৫$ ক্রমের ম্যাজিক বর্গের ম্যাজিক সংখ্যা কত?",
@@ -92636,12 +90666,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0103",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০২১"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪$ ক্রমের ম্যাজিক বর্গ সংখ্যার কলাম সমান সংখ্যাগুলোর সমষ্টি কত?",
@@ -92653,12 +90677,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0104",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৭$ ক্রমের ম্যাজিক সংখ্যা কত?",
@@ -92670,12 +90688,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0105",
-    "board_info": [
-      {
-        "board": "ক্যান্টনমেন্ট পাবলিক স্কুল ও কলেজ, রংপুর",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৬$ ক্রমের ম্যাজিক বর্গের ম্যাজিক সংখ্যা কোনটি?",
@@ -92687,12 +90699,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0106",
-    "board_info": [
-      {
-        "board": "আইডিয়াল স্কুল অ্যান্ড কলেজ, মিরপুর, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "দুই অঙ্কের যেকোনো একটি সংখ্যা নাও। সংখ্যার অঙ্কদ্বয় স্থান বদল করে নতুন সংখ্যাটির সাথে আগের সংখ্যাটি যোগ করো। সংখ্যাটি কত দ্বারা নিঃশেষে বিভাজ্য?",
@@ -92704,12 +90710,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0107",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যদি $২৩$ এবং এর অঙ্কদ্বয়ের স্থান বিনিময় করে পাওয়া সংখ্যাটির যোগফলকে $১১$ দিয়ে ভাগ করা হয়, তাহলে ভাগশেষ নিচের কোনটি হবে?",
@@ -92721,12 +90721,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0108",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "দুই অঙ্কের সংখ্যা $৪৫$ এবং এর অঙ্কদ্বয়ের স্থান বিনিময় করে পাওয়া সংখ্যার যোগফল কত?",
@@ -92738,12 +90732,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0109",
-    "board_info": [
-      {
-        "board": "কঠিনমান",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৪৫$ সংখ্যার অঙ্কদ্বয়ের স্থান বিনিময় করে পাওয়া সংখ্যা এবং মূল সংখ্যার যোগফল সর্বদা নিচের কোনটি দ্বারা বিভাজ্য?",
@@ -92755,12 +90743,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0110",
-    "board_info": [
-      {
-        "board": "কঠিনমান",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "যদি $৪৩$ এবং এর অঙ্কদ্বয়ের স্থান বিনিময় করে পাওয়া সংখ্যাটির বিয়োগফলকে $৯$ দ্বারা ভাগ করা হয়, তাহলে ভাগশেষ কত হবে?",
@@ -92772,12 +90754,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0111",
-    "board_info": [
-      {
-        "board": "মাধ্যমিক",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৭২$ এবং এর অঙ্কদ্বয়ের স্থান বিনিময় করে পাওয়া সংখ্যাটির বিয়োগফল কত?",
@@ -92789,12 +90765,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0112",
-    "board_info": [
-      {
-        "board": "সহজমান",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৩২১$ কে বিপরীতক্রমে সাজিয়ে প্রাপ্ত সংখ্যার মধ্যে বড়টি থেকে ছোটটি বিয়োগ করলে বিয়োগফল কী হবে?",
@@ -92806,12 +90776,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0113",
-    "board_info": [
-      {
-        "board": "কঠিনমান",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "তিন অঙ্কের সংখ্যা $৭৫৪$ এবং এর বিপরীত সংখ্যার মধ্যে বড়টি থেকে ছোটটি বিয়োগ করে বিয়োগফলকে $৯৯$ দ্বারা ভাগ করলে ভাগশেষ কত?",
@@ -92823,12 +90787,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0114",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ৩, ৫, ৭, ......$ প্যাটার্নটি কোন বীজগাণিতিক রাশি দ্বারা প্রকাশ করা যায়?",
@@ -92840,12 +90798,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0115",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনো প্যাটার্নের বীজগাণিতিক রাশি $ক^২ - ১$ হলে, ৪র্থ পদ কোনটি?",
@@ -92857,12 +90809,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0116",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৭৭৬$ সংখ্যাটি কোন বীজগাণিতিক রাশির $১১১$ তম পদ?",
@@ -92874,12 +90820,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0117",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280px\" height=\"80px\"><polygon points=\"30,10 40,20 40,40 30,50 20,40 20,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"100,10 110,20 110,40 100,50 90,40 90,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"120,10 130,20 130,40 120,50 110,40 110,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"190,10 200,20 200,40 190,50 180,40 180,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"210,10 220,20 220,40 210,50 200,40 200,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"230,10 240,20 240,40 230,50 220,40 220,20\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">১ম চিত্র</text><text x=\"110\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">২য় চিত্র</text><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">৩য় চিত্র</text></svg>",
     "q": "প্যাটার্নটির ৪র্থ চিত্রে কাঠির সংখ্যা কত?",
@@ -92891,12 +90831,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0118",
-    "board_info": [
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$-১, ২, ৭, ১৪, ....$ এর বীজগাণিতিক রাশি কোনটি?",
@@ -92908,12 +90842,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0119",
-    "board_info": [
-      {
-        "board": "যশোর বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১০০০১$ কোন বীজগাণিতিক রাশির শততম পদ?",
@@ -92925,12 +90853,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0120",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$(ক^২ + ১)$ বীজগাণিতিক রাশিটির কত তম পদ $১০১$?",
@@ -92942,12 +90864,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0121",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৩ক + ১$ রাশিটির কততম পদ $৩১$?",
@@ -92959,12 +90875,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0122",
-    "board_info": [
-      {
-        "board": "দিনাজপুর বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$০, ৩, ৮, ১৫, ২৪, .......$ এই প্যাটার্নে ব্যবহৃত রাশি নিচের কোনটি?",
@@ -92976,12 +90886,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0123",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৭, ১১, ১৫, ১৯, .........$ তালিকাটির সংখ্যাগুলোকে কোনটি দ্বারা প্রকাশ করা যায়?",
@@ -92993,16 +90897,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0124",
-    "board_info": [
-      {
-        "board": "সিলেট বোর্ড",
-        "years": ["২০১৬"]
-      },
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৫"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$ক^২ - ১ = ২৪$ হলে $ক$ এর মান কত?",
@@ -93014,12 +90908,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0125",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৬"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কোনটি বিজোড় সংখ্যার প্যাটার্ন?",
@@ -93031,12 +90919,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0126",
-    "board_info": [
-      {
-        "board": "ঢাকা বোর্ড",
-        "years": ["২০১৫"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$১, ৩, ৫, ৭, .........$ এর সাধারণ রাশি কোনটি?",
@@ -93048,12 +90930,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0127",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৫"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$(৫ক + ২)$ প্যাটার্নে ৫ম পদ কত হবে?",
@@ -93065,7 +90941,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0128",
-    "board_info": [],
     "group": false,
     "stimulant": "",
     "q": "$(৪ক - ১)$ বীজগণিতীয় রাশির ১০ম পদ কত?",
@@ -93077,12 +90952,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0129",
-    "board_info": [
-      {
-        "board": "রাজউক উত্তরা মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 60\" width=\"280px\" height=\"60px\"><path D=\"M30,45 60,45 45,15 30,45\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path D=\"M130,45 100,45  115,15 145,15 130,45 115,15\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path D=\"M185,15 170,45 230,45 215,15 200,45 185,15 215,15\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/></svg>",
     "q": "প্যাটার্নটির ৪র্থ প্যাটার্নে কাঠির সংখ্যা কত?",
@@ -93094,12 +90963,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0130",
-    "board_info": [
-      {
-        "board": "হালিশহর উচ্চ বালিকা বিদ্যালয়, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "কাঠি দিয়ে ইংরেজি বর্ণমালার কয়েকটি বর্ণ I, V, N তৈরি করা হলে তা একটি প্যাটার্ন। পরবর্তী বর্ণ নিচের কোনটি?",
@@ -93111,12 +90974,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0131",
-    "board_info": [
-      {
-        "board": "ঢাকা রেসিডেন্সিয়াল মডেল কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৩, ৫, ৭, ৯, .....$ এর সাধারণ রাশি কোনটি?",
@@ -93128,12 +90985,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0132",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম কলেজিয়েট স্কুল, চট্টগ্রাম",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$৭, ১১, ১৫, ১৯, .........$ তালিকাটির সংখ্যাগুলোকে কোনটি দ্বারা প্রকাশ করা যায়?",
@@ -93145,12 +90996,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0133",
-    "board_info": [
-      {
-        "board": "বরিশাল জিলা স্কুল, বরিশাল",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 60\" width=\"280px\" height=\"60px\"><line x1=\"30\" y1=\"30\" x2=\"60\" y2=\"30\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"60,30 50,25 50,35\" fill=\"black\"/><line x1=\"100\" y1=\"10\" x2=\"100\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"100,40 95,30 105,30\" fill=\"black\"/><line x1=\"170\" y1=\"30\" x2=\"140\" y2=\"30\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"140,30 150,25 150,35\" fill=\"black\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"10\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"210,10 205,20 215,20\" fill=\"black\"/></svg>",
     "q": "প্যাটার্নটির ১১ তম আকৃতি নিচের কোনটি?",
@@ -93162,12 +91007,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0134",
-    "board_info": [
-      {
-        "board": "ময়মনসিংহ জিলা স্কুল, ময়মনসিংহ",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$-১, ২, ৭, ১৪ ...$ এর বীজগণিতীয় রাশি কোনটি?",
@@ -93179,12 +91018,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0135",
-    "board_info": [
-      {
-        "board": "কুমিল্লা বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$(ক^২ - ১)$ বীজগাণিতিক রাশির—<ol type='i'><li>প্রথম পদ শূন্য</li><li>প্রথম চারটি পদের সমষ্টি ২৬</li><li>পাশাপাশি দুইটি পদের পার্থক্য ৫</li></ol><br>নিচের কোনটি সঠিক?",
@@ -93196,12 +91029,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0136",
-    "board_info": [
-      {
-        "board": "বরিশাল বোর্ড",
-        "years": ["২০১৯"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্বাভাবিক সংখ্যার ক্ষেত্রে—<ol type='i'><li>$৫ক + ২$ রাশিটির ৭ম পদ ৩৭</li><li>$৮, ১৩, ১৮ ........$ এর ৫ম পদ ২৮</li><li>$ক^২ - ১$ এর ১০ম পদ ৮০</li></ol><br>নিচের কোনটি সঠিক?",
@@ -93213,12 +91040,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0137",
-    "board_info": [
-      {
-        "board": "চট্টগ্রাম বোর্ড",
-        "years": ["২০১৮"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্বাভাবিক সংখ্যার ক্ষেত্রে—<ol type='i'><li>$৩ক + ১$ রাশিটির ১০তম পদ ৩১</li><li>৩ ক্রমের ম্যাজিক বর্গের ম্যাজিক সংখ্যা ১৫</li><li>১ থেকে ১০ পর্যন্ত মৌলিক সংখ্যা ৫টি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -93230,16 +91051,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0138",
-    "board_info": [
-      {
-        "board": "কুমিল্লা বোর্ড",
-        "years": ["২০১৫"]
-      },
-      {
-        "board": "রাজশাহী বোর্ড",
-        "years": ["২০১৭"]
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "$(ক^২ - ১)$ একটি বীজগাণিতিক রাশি, যার—<ol type='i'><li>১ম পদ ০</li><li>১ম তিন পদের সমষ্টি ১১</li><li>প্রত্যেকটি পদ বিজোড়</li></ol><br>নিচের কোনটি সঠিক?",
@@ -93251,12 +91062,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0139",
-    "board_info": [
-      {
-        "board": "ভিকারুননিসা নূন স্কুল এন্ড কলেজ, ঢাকা",
-        "years": []
-      }
-    ],
     "group": false,
     "stimulant": "",
     "q": "স্বাভাবিক সংখ্যার ক্ষেত্রে—<ol type='i'><li>$(৩ক + ১)$ রাশিটির ১০ তম পদ ৩১</li><li>৩ ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা ১৫</li><li>১ থেকে ১০ পর্যন্ত মৌলিক সংখ্যা ৪টি</li></ol><br>নিচের কোনটি সঠিক?",
@@ -93268,7 +91073,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0140",
-    "board_info": [],
     "group": true,
     "stimulant": "নিচের চিত্রগুলো কতগুলো কাঠি দ্বারা তৈরি করা হয়েছে।<br><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 80\" width=\"280px\" height=\"80px\"><rect x=\"20\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"80\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"110\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"160\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"190\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"220\" y=\"20\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/></svg>",
     "questions": [
@@ -93296,7 +91100,6 @@ const MAIN_QUIZ_DATA_MAP = [
   },
   {
     "id": "class8_math_ch1_q0142",
-    "board_info": [],
     "group": true,
     "stimulant": "$(২ক + ১)$ একটি বীজগণিতীয় রাশি।",
     "questions": [
