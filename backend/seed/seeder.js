@@ -8,8 +8,8 @@ const dotenv = require('dotenv');
 const Question = require('../models/Question');
 const { MAIN_QUIZ_DATA_MAP } = require('../../mainQuizData');
 const { ASSORTED_QUIZ_INDEX } = require('../../assortedData');
-
-dotenv.config({ path: './.env' });
+const path = require('path');
+dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 
 mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log('MongoDB Connected for Seeding...'))
