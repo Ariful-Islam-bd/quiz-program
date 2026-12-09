@@ -90278,8 +90278,1197 @@ const MAIN_QUIZ_DATA_MAP = [
       }
     ]
   },
-
-
+  {
+    "id": "class8_math_ch10p2_q0001",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='70' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='135' y='106' font-size='13' font-family='sans-serif'>O</text><path d='M70,90 210,90 M210,90 130,21 M130,21 195,47 M195,47 70,90' stroke='black' stroke-width='1.2' fill='none'/><text x='60' y='94' font-size='13' font-family='sans-serif'>A</text><text x='214' y='94' font-size='13' font-family='sans-serif'>B</text><text x='125' y='15' font-size='13' font-family='sans-serif'>P</text><text x='200' y='50' font-size='13' font-family='sans-serif'>Q</text></svg>",
+    "q": "চিত্রে, $O$ বৃত্তের কেন্দ্র। বৃত্তের বৃহত্তম জ্যা কোনটি?",
+    "type": "MCQ",
+    "options": ["$PQ$", "$BP$", "$AQ$", "$AB$"],
+    "answer": [3],
+    "explain": "<b>বৃত্তের বৃহত্তম জ্যা:</b> বৃত্তের কেন্দ্রগামী জ্যা বা ব্যাসই হলো বৃত্তের বৃহত্তম জ্যা।<br><br>চিত্রে $O$ কেন্দ্রগামী জ্যা হলো $AB$। সুতরাং বৃত্তের বৃহত্তম জ্যা হলো $AB$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "'$O$' কেন্দ্রবিশিষ্ট বৃত্তে $AB$ ও $CD$ বৃত্তের দুইটি সমান জ্যা। $OM \\perp AB$, $ON \\perp CD$ হলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$OM < ON$", "$OM = ON$", "$OM > ON$", "$AM = ON$"],
+    "answer": [1],
+    "explain": "<b>উপপাদ্য:</b> বৃত্তের কেন্দ্র থেকে সকল সমান জ্যা সমদূরবর্তী।<br><br>এখানে $AB$ ও $CD$ সমান জ্যা এবং কেন্দ্র $O$ থেকে এদের লম্ব দূরত্ব যথাক্রমে $OM$ ও $ON$। তাই $OM = ON$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "$AB$ বৃত্তের ব্যাস এবং $CD$ ব্যাস ভিন্ন কোনো জ্যা হলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$AB = CD$", "$AB > CD$", "$AB < CD$", "$CD \\le AB$"],
+    "answer": [1],
+    "explain": "<b>ব্যাস ও জ্যার সম্পর্ক:</b> বৃত্তের ব্যাস হলো বৃত্তের বৃহত্তম জ্যা।<br><br>যেহেতু $AB$ বৃত্তের ব্যাস এবং $CD$ ব্যাস ভিন্ন অন্য একটি জ্যা, তাই ব্যাসের দৈর্ঘ্য জ্যা অপেক্ষা বড় হবে। অর্থাৎ $AB > CD$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0004",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='70' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='112' font-size='13' font-family='sans-serif'>O</text><line x1='70' y1='90' x2='210' y2='90' stroke='black' stroke-width='1.5'/><line x1='70' y1='90' x2='155' y2='22' stroke='black' stroke-width='1.3'/><line x1='155' y1='22' x2='210' y2='90' stroke='black' stroke-width='1.3'/><text x='58' y='94' font-size='13' font-family='sans-serif'>A</text><text x='215' y='94' font-size='13' font-family='sans-serif'>B</text><text x='152' y='16' font-size='13' font-family='sans-serif'>C</text></svg>",
+    "q": "$O$ কেন্দ্রবিশিষ্ট বৃত্তের $AB$ ব্যাস এবং $AC$ ও $BC$ ব্যাস ভিন্ন জ্যা হলে, নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$AB > AC + BC$", "$AB < AC$", "$AB < BC$", "$AB > AC$"],
+    "answer": [3],
+    "explain": "<b>বৃহত্তম জ্যা:</b> বৃত্তের ব্যাস হলো বৃত্তের বৃহত্তম জ্যা।<br><br>এখানে $AB$ ব্যাস এবং $AC$ ও $BC$ ব্যাস ভিন্ন জ্যা। ফলে ব্যাস $AB$ এর দৈর্ঘ্য $AC$ জ্যা অপেক্ষা বড়, অর্থাৎ $AB > AC$ (এবং $AB > BC$) হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0005",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='black'/><text x='135' y='105' font-size='13' font-family='sans-serif'>O</text><path d='M196,124 84,124 M84,124 140,90 M140,90 140,124' stroke='blue' stroke-width='1.3' transform='rotate(80 140 90)'/><path d='M84,124 196,124 M196,124 140,90 M140,90 140,124' stroke='black' stroke-width='1.3' transform='rotate(-100 140 90)'/><text x='162' y='25' font-size='13' font-family='sans-serif'>C</text><text x='183' y='152' font-size='13' font-family='sans-serif'>D</text><text x='85' y='38' font-size='13' font-family='sans-serif'>A</text><text x='110' y='165' font-size='13' font-family='sans-serif'>B</text><text x='92' y='100' font-size='12' font-family='sans-serif'>E</text><text x='178' y='90' font-size='12' font-family='sans-serif'>F</text></svg><br>চিত্রে $AB = CD$ এবং $OE \\perp AB, OF \\perp CD$।",
+    "q": "নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$OC = OF$", "$OE = OF$", "$OC = OE$", "$OF = CF$"],
+    "answer": [1],
+    "explain": "<b>সমান জ্যার ধর্ম:</b> বৃত্তের সমান সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী।<br><br>যেহেতু $AB = CD$ এবং কেন্দ্র $O$ থেকে এদের লম্ব দূরত্ব যথাক্রমে $OE$ ও $OF$, তাই $OE = OF$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের সকল সমান জ্যা কোনটি থেকে সমদূরবর্তী?",
+    "type": "MCQ",
+    "options": ["ব্যাস", "ব্যাসার্ধ", "কেন্দ্র", "আয়ত"],
+    "answer": [2],
+    "explain": "<b>বৃত্তের উপপাদ্য:</b> বৃত্তের সকল সমান জ্যা বৃত্তের <b>কেন্দ্র</b> থেকে সমদূরবর্তী।<br><br>অর্থাৎ সমান দৈর্ঘ্যের জ্যাগুলোর ওপর কেন্দ্র থেকে অঙ্কিত লম্বের দৈর্ঘ্য সমান হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0007",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='70' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='red'/><text x='136' y='82' font-size='13' font-family='sans-serif'>O</text><line x1='80' y1='55' x2='190' y2='41' stroke='black' stroke-width='1.3'/><line x1='70' y1='90' x2='207' y2='110' stroke='black' stroke-width='1.3'/><text x='55' y='95' font-size='13' font-family='sans-serif'>A</text><text x='193' y='42' font-size='13' font-family='sans-serif'>D</text><text x='65' y='59' font-size='13' font-family='sans-serif'>C</text><text x='214' y='95' font-size='13' font-family='sans-serif'>B</text></svg>",
+    "q": "বৃত্তটি $O$ কেন্দ্রবিশিষ্ট হলে—",
+    "type": "MCQ",
+    "options": ["$AB = CD$", "$AB > CD$", "$AB < CD$", "$AC = BD$"],
+    "answer": [1],
+    "explain": "<b>জ্যা ও দূরত্বের সম্পর্ক:</b> বৃত্তের কেন্দ্র থেকে কোনো জ্যার দূরত্ব যত কম হয়, জ্যাটি তত বড় হয়; আর দূরত্ব যত বেশি হয়, জ্যাটি তত ছোট হয়।<br><br>চিত্রে দেখা যায় $CD$ জ্যাটি কেন্দ্র থেকে তুলনামূলক দূরে এবং $AB$ জ্যাটি কেন্দ্রের কাছাকাছি, ফলে $AB > CD$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তে ব্যাসের দুই প্রান্ত থেকে এর বিপরীত দিকে দুইটি সমান জ্যা অঙ্কন করলে এরা—",
+    "type": "MCQ",
+    "options": ["ব্যাসার্ধ হয়", "ব্যাস হয়", "সমান্তরাল হয়", "অসমান্তরাল হয়"],
+    "answer": [2],
+    "explain": "<b>জ্যামিতিক বৈশিষ্ট্য:</b> বৃত্তের ব্যাসের দুই প্রান্ত থেকে এর বিপরীত পাশে দুইটি সমান জ্যা অঙ্কন করলে তারা পরস্পর <b>সমান্তরাল</b> হয়।<br><br>কারণ সমান জ্যাগুলো কেন্দ্র থেকে সমদূরত্বে থাকে এবং ব্যাসের বিপরীত পাশে অবস্থান করায় একান্তর কোণসমূহ সমান হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের দুইটি সমান জ্যা পরস্পরকে ছেদ করলে, তাদের একটির অংশদ্বয় অপরটির অংশদ্বয়ের—",
+    "type": "MCQ",
+    "options": ["সমান", "অসমান", "দ্বিগুণ", "চারগুণ"],
+    "answer": [0],
+    "explain": "<b>বৃত্তের সমান জ্যার ধর্ম:</b> বৃত্তের দুইটি সমান জ্যা পরস্পরকে ছেদ করলে একটি জ্যার অংশদ্বয় অপর জ্যার অনুরূপ অংশদ্বয়ের <b>সমান</b> হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$AB$ ও $CD$ জ্যা দুইটি বৃত্তের কেন্দ্র থেকে সমদূরবর্তী হলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$AB = CD$", "$AB > CD$", "$AB < CD$", "$AB \\ge CD$"],
+    "answer": [0],
+    "explain": "<b>উপপাদ্য:</b> বৃত্তের কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর সমান।<br><br>যেহেতু $AB$ ও $CD$ জ্যা দুইটি কেন্দ্র থেকে সমদূরবর্তী, তাই $AB = CD$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের $AB$ ও $CD$ দুইটি সমান জ্যা। $AB$ কেন্দ্র হতে $4$ মিটার দূরে। কেন্দ্র হতে $CD$ এর দূরত্ব কত?",
+    "type": "MCQ",
+    "options": ["$2$ মিটার", "$4$ মিটার", "$6$ মিটার", "$8$ মিটার"],
+    "answer": [1],
+    "explain": "<b>সমান জ্যার দূরত্ব:</b> বৃত্তের সমান জ্যাগুলো কেন্দ্র থেকে সমদূরবর্তী হয়।<br><br>এখানে $AB = CD$ এবং কেন্দ্র থেকে $AB$ এর দূরত্ব $4$ মিটার।<br>সুতরাং কেন্দ্র থেকে $CD$ এর দূরত্বও $4$ মিটার হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0012",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='70' fill='none' stroke='black' stroke-width='1.5' stroke-opacity='0.5'/><line x1='87' y1='136' x2='210' y2='85' stroke='black' stroke-width='1.3'/><line x1='123' y1='22' x2='194.5' y2='134'  stroke='black' stroke-width='1.3'/><text x='115' y='18' font-size='13' font-family='sans-serif'>C</text><text x='195' y='146' font-size='13' font-family='sans-serif'>D</text><text x='74' y='142' font-size='13' font-family='sans-serif'>A</text><text x='214' y='90' font-size='13' font-family='sans-serif'>B</text><text x='170' y='90' font-size='13' font-family='sans-serif'>E</text></svg>",
+    "q": "উপরের চিত্রে $AB = CD$ হলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$BE = DE$", "$AE = BE$", "$AE = DE$", "$BE = CE$"],
+    "answer": [0],
+    "explain": "<b>সমান জ্যা-র ছেদবিন্দুর ধর্ম:</b> বৃত্তের দুইটি সমান জ্যা পরস্পরকে ছেদ করলে তাদের একটির অংশদ্বয় অপরটির অংশদ্বয়ের সমান হয়।<br><br>চিত্রে $AB$ ও $CD$ সমান জ্যা পরস্পরকে $E$ বিন্দুতে ছেদ করেছে। ফলে $AE = CE$ এবং $BE = DE$ হবে। সঠিক সম্পর্কটি হলো $BE = DE$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ক্ষেত্রে—<ol type='i'><li>যেকোনো জ্যা-এর লম্বদ্বিখণ্ডক কেন্দ্রগামী</li><li>সমান সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী</li><li>বৃত্তের যে কোনো জ্যা-ই ব্যাস</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>i. বৃত্তের যেকোনো জ্যা-এর লম্বদ্বিখণ্ডক কেন্দ্রগামী — <b>সঠিক</b>।<br>ii. বৃত্তের সকল সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী — <b>সঠিক</b>।<br>iii. বৃত্তের বৃহত্তম জ্যা-ই ব্যাস, যেকোনো জ্যা ব্যাস নয় — <b>ভুল</b>।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের—<ol type='i'><li>সকল সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী</li><li>কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর সমান</li><li>কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর অসমান</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["ii ও iii", "i ও ii", "i ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>বৃত্তের উপপাদ্য অনুসারে:</b><br>i. বৃত্তের সকল সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী — <b>সঠিক</b>।<br>ii. বৃত্তের কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর সমান — <b>সঠিক</b>।<br>iii. কেন্দ্র থেকে সমদূরবর্তী জ্যাগুলো অসমান হয় না — <b>ভুল</b>।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0015",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='82' font-size='13' font-family='sans-serif'>O</text><line x1='75' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.5'/><line x1='92' y1='134' x2='188' y2='134' stroke='black' stroke-width='1.3'/><line x1='140' y1='90' x2='92' y2='134' stroke='black' stroke-width='1.2'/><line x1='140' y1='90' x2='188' y2='134' stroke='black' stroke-width='1.2'/><text x='62' y='94' font-size='13' font-family='sans-serif'>A</text><text x='210' y='94' font-size='13' font-family='sans-serif'>B</text><text x='80' y='142' font-size='13' font-family='sans-serif'>C</text><text x='192' y='142' font-size='13' font-family='sans-serif'>D</text></svg>",
+    "q": "চিত্রের $O$ কেন্দ্রবিশিষ্ট বৃত্তে—<ol type='i'><li>$AB$ ব্যাস</li><li>$OC = OD$</li><li>$AB > CD$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>চিত্র বিশ্লেষণ:</b><br>i. $AB$ রেখাংশ বৃত্তের কেন্দ্র $O$ দিয়ে গিয়েছে, তাই $AB$ বৃত্তের ব্যাস — <b>সঠিক</b>।<br>ii. $OC$ ও $OD$ উভয়ই একই বৃত্তের ব্যাসার্ধ হওয়ায় $OC = OD$ — <b>সঠিক</b>।<br>iii. ব্যাস হলো বৃত্তের বৃহত্তম জ্যা, তাই $AB > CD$ — <b>সঠিক</b>।<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তে ব্যাসের দুই প্রান্ত থেকে বিপরীত দিকে দুইটি—<ol type='i'><li>সমান জ্যা আঁকলে তারা সমান্তরাল হয়</li><li>সমান্তরাল জ্যা আঁকলে তারা অসমান হয়</li><li>সমান্তরাল জ্যা আঁকলে তারা সমান হয়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>জ্যামিতিক বৈশিষ্ট্য:</b><br>i. বৃত্তের ব্যাসের দুই প্রান্ত থেকে বিপরীত দিকে দুইটি সমান জ্যা আঁকলে তারা পরস্পর সমান্তরাল হয় — <b>সঠিক</b>।<br>ii. সমান্তরাল জ্যা আঁকলে তারা অসমান হয় না — <b>ভুল</b>।<br>iii. ব্যাসের দুই প্রান্ত থেকে বিপরীত দিকে দুইটি সমান্তরাল জ্যা আঁকলে তারা পরস্পর সমান হয় — <b>সঠিক</b>।<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0017",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='black'/><text x='145' y='95' font-size='13' font-family='sans-serif'>O</text><path d='M196,124 84,124 M84,124 140,90 M140,90 140,124' stroke='blue' stroke-width='1.3' transform='rotate(10 140 90)'/><path d='M84,124 196,124 M196,124 140,90 M140,90 140,124' stroke='black' stroke-width='1.3' transform='rotate(-190 140 90)'/><text x='66' y='70' font-size='13' font-family='sans-serif'>C</text><text x='192' y='47' font-size='13' font-family='sans-serif'>D</text><text x='68' y='120' font-size='13' font-family='sans-serif'>A</text><text x='193' y='142' font-size='13' font-family='sans-serif'>B</text><text x='132' y='137' font-size='12' font-family='sans-serif'>P</text><text x='128' y='52' font-size='12' font-family='sans-serif'>Q</text></svg>",
+    "q": "চিত্রে $O$ বৃত্তের কেন্দ্র এবং $AB = CD$ হলে—<ol type='i'><li>$AB$ ও $CD$ বৃত্তের দুইটি সমান ব্যাস</li><li>বৃত্তের ব্যাসার্ধ $AO = CO$</li><li>$OP = OQ$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>তথ্য বিশ্লেষণ:</b><br>i. $AB$ ও $CD$ কেন্দ্রগামী নয়, তাই এরা বৃত্তের ব্যাস নয় বরং সমান জ্যা — <b>ভুল</b>।<br>ii. $AO$ ও $CO$ উভয়ই বৃত্তের ব্যাসার্ধ হওয়ায় $AO = CO$ — <b>সঠিক</b>।<br>iii. সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী, তাই লম্ব দূরত্ব $OP = OQ$ — <b>সঠিক</b>।<br><br>সুতরাং ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p2_q0018",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='82' font-size='13' font-family='sans-serif'>O</text><line x1='75' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.5'/><line x1='96' y1='138' x2='184' y2='138' stroke='black' stroke-width='1.3'/><line x1='140' y1='90' x2='96' y2='138' stroke='black' stroke-width='1.2'/><line x1='140' y1='90' x2='184' y2='138' stroke='black' stroke-width='1.2'/><text x='62' y='94' font-size='13' font-family='sans-serif'>A</text><text x='210' y='94' font-size='13' font-family='sans-serif'>B</text><text x='82' y='144' font-size='13' font-family='sans-serif'>D</text><text x='188' y='144' font-size='13' font-family='sans-serif'>C</text></svg><br>চিত্রের $O$ কেন্দ্রবিশিষ্ট $ABCD$ একটি বৃত্ত।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তটির ব্যাস নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$AB$", "$CD$", "$AO$", "$ABCD$"],
+        "answer": [0],
+        "explain": "<b>বৃত্তের ব্যাস:</b> বৃত্তের কেন্দ্রগামী জ্যা-কে ব্যাস বলে। চিত্রে $AB$ রেখাংশটি কেন্দ্র $O$ দিয়ে গিয়েছে, তাই $AB$ বৃত্তটির ব্যাস।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বৃত্তটির ব্যাসার্ধ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$AB$", "$BC$", "$DC$", "$OC$"],
+        "answer": [3],
+        "explain": "<b>বৃত্তের ব্যাসার্ধ:</b> কেন্দ্র থেকে পরিধি পর্যন্ত দূরত্বকে ব্যাসার্ধ বলে। চিত্রে কেন্দ্র $O$ থেকে পরিধিস্থ $C$ বিন্দুর দূরত্ব $OC$ হলো বৃত্তটির ব্যাসার্ধ।",
+        "marks": 1
+      },
+    ]
+  },
+  {
+    "id": "class8_math_ch10p2_q0020",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='82' font-size='13' font-family='sans-serif'>O</text><line x1='75' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.5'/><line x1='96' y1='138' x2='184' y2='138' stroke='black' stroke-width='1.3'/><line x1='140' y1='90' x2='96' y2='138' stroke='black' stroke-width='1.2'/><line x1='140' y1='90' x2='184' y2='138' stroke='black' stroke-width='1.2'/><text x='62' y='94' font-size='13' font-family='sans-serif'>A</text><text x='210' y='94' font-size='13' font-family='sans-serif'>B</text><text x='82' y='144' font-size='13' font-family='sans-serif'>D</text><text x='188' y='144' font-size='13' font-family='sans-serif'>C</text></svg><br>চিত্রের $O$ কেন্দ্রবিশিষ্ট $ABCD$ একটি বৃত্ত।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 3,
+        "q": "$CD$ হচ্ছে বৃত্তের—",
+        "type": "MCQ",
+        "options": ["ব্যাস", "ব্যাসার্ধ", "জ্যা", "পরিধি"],
+        "answer": [2],
+        "explain": "<b>বৃত্তের জ্যা:</b> বৃত্তের পরিধির যেকোনো দুইটি বিন্দুর সংযোজক রেখাংশকে জ্যা বলে। চিত্রে $C$ ও $D$ পরিধিস্থ দুইটি বিন্দু হওয়ায় $CD$ বৃত্তের একটি <b>জ্যা</b>।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 4,
+        "q": "চিত্রের ক্ষেত্রে নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["$AB < CD$", "$AB > CD$", "$AO < CO$", "$AO > DO$"],
+        "answer": [1],
+        "explain": "<b>ব্যাস ও জ্যার তুলনা:</b> বৃত্তের ব্যাস হলো বৃহত্তম জ্যা। চিত্রে $AB$ ব্যাস এবং $CD$ ব্যাস ভিন্ন একটি জ্যা হওয়ায় $AB > CD$ হবে।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p2_q0022",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='black'/><text x='135' y='105' font-size='13' font-family='sans-serif'>O</text><path d='M196,124 84,124 M84,124 140,90 M140,90 140,124' stroke='blue' stroke-width='1.3' transform='rotate(80 140 90)'/><path d='M84,124 196,124 M196,124 140,90 M140,90 140,124' stroke='black' stroke-width='1.3' transform='rotate(-100 140 90)'/><text x='162' y='25' font-size='13' font-family='sans-serif'>C</text><text x='183' y='152' font-size='13' font-family='sans-serif'>D</text><text x='85' y='38' font-size='13' font-family='sans-serif'>A</text><text x='110' y='165' font-size='13' font-family='sans-serif'>B</text><text x='92' y='100' font-size='12' font-family='sans-serif'>E</text><text x='178' y='90' font-size='12' font-family='sans-serif'>F</text></svg><br>চিত্রে $AB = CD$ এবং $OE \\perp AB, OF \\perp CD$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["$OE = AE$", "$OE = AB$", "$AE = BE$", "$OF > OF$"],
+        "answer": [2],
+        "explain": "<b>কেন্দ্র থেকে জ্যা-এর ওপর লম্ব:</b> বৃত্তের কেন্দ্র থেকে ব্যাস ভিন্ন কোনো জ্যা-এর ওপর অঙ্কিত লম্ব ঐ জ্যা-কে সমদ্বিখণ্ডিত করে।<br><br>যেহেতু $OE \\perp AB$, তাই $E$ বিন্দুটি $AB$ এর মধ্যবিন্দু। অর্থাৎ $AE = BE$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$CF = 3$ সে.মি., $OF = 4$ সে.মি. হলে, $OC = ?$",
+        "type": "MCQ",
+        "options": ["$3.5$ সে.মি.", "$4.5$ সে.মি.", "$5$ সে.মি.", "$5.5$ সে.মি."],
+        "answer": [2],
+        "explain": "<b>সমকোণী ত্রিভুজ $\\triangle OCF$ এ:</b> যেহেতু $OF \\perp CD$, তাই $\\angle OFC = 90^{\\circ}$।<br><br>পিথাগোরাসের উপপাদ্য অনুসারে,<br>$OC^2 = CF^2 + OF^2$<br>$\\Rightarrow OC = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ সে.মি.।",
+        "marks": 1
+      },
+    ]
+  },
+  {
+    "id": "class8_math_ch10p2_q0024",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='black'/><text x='135' y='105' font-size='13' font-family='sans-serif'>O</text><path d='M196,124 84,124 M84,124 140,90 M140,90 140,124' stroke='blue' stroke-width='1.3' transform='rotate(80 140 90)'/><path d='M84,124 196,124 M196,124 140,90 M140,90 140,124' stroke='black' stroke-width='1.3' transform='rotate(-100 140 90)'/><text x='162' y='25' font-size='13' font-family='sans-serif'>C</text><text x='183' y='152' font-size='13' font-family='sans-serif'>D</text><text x='85' y='38' font-size='13' font-family='sans-serif'>A</text><text x='110' y='165' font-size='13' font-family='sans-serif'>B</text><text x='92' y='100' font-size='12' font-family='sans-serif'>E</text><text x='178' y='90' font-size='12' font-family='sans-serif'>F</text></svg><br>চিত্রে $O$ কেন্দ্রবিশিষ্ট বৃত্তে $AB$ জ্যা $= CD$ জ্যা, $OE \\perp AB$ এবং $OF \\perp CD$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["$OE = OF$", "$OC = OF$", "$OF = CF$", "$OC = OE$"],
+        "answer": [0],
+        "explain": "<b>সমান জ্যার দূরত্ব:</b> বৃত্তের সকল সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী।<br><br>এখানে $AB = CD$ এবং কেন্দ্র $O$ থেকে এদের লম্ব দূরত্ব যথাক্রমে $OE$ ও $OF$। তাই $OE = OF$ ঠিক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$CF = 3$ সে.মি. হলে, $AB$ কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$5$", "$4$", "$6$", "$3$"],
+        "answer": [2],
+        "explain": "<b>দৈর্ঘ্য নির্ণয়:</b> কেন্দ্র $O$ থেকে $CD$ জ্যা-এর ওপর লম্ব $OF$ জ্যা-টিকে সমদ্বিখণ্ডিত করে।<br><br>সুতরাং $CD = 2 \\times CF = 2 \\times 3 = 6$ সে.মি.।<br>যেহেতু $AB = CD$, তাই $AB = 6$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p2_q0026",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='1.5' fill='black'/><text x='135' y='105' font-size='13' font-family='sans-serif'>O</text><path d='M196,124 84,124 M84,124 140,90 M140,90 140,124' stroke='blue' stroke-width='1.3' transform='rotate(80 140 90)'/><path d='M84,124 196,124 M196,124 140,90 M140,90 140,124' stroke='black' stroke-width='1.3' transform='rotate(-90 140 90)'/><text x='162' y='25' font-size='13' font-family='sans-serif'>C</text><text x='183' y='152' font-size='13' font-family='sans-serif'>D</text><text x='85' y='38' font-size='13' font-family='sans-serif'>A</text><text x='110' y='165' font-size='13' font-family='sans-serif'>B</text><text x='92' y='100' font-size='12' font-family='sans-serif'>P</text><text x='178' y='90' font-size='12' font-family='sans-serif'>Q</text></svg><br>চিত্রে, $AP = 3$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$OP = OQ$ হলে $CD^2 =$ কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$6$", "$9$", "$25$", "$36$"],
+        "answer": [3],
+        "explain": "<b>বর্গ নির্ণয়:</b> বৃত্তের কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর সমান। যেহেতু $OP = OQ$, তাই $CD = AB$।<br><br>আবার, $OP \\perp AB$ হওয়ায় $AB = 2 \\times AP = 2 \\times 3 = 6$ সে.মি.।<br>সুতরাং $CD = 6$ সে.মি. এবং $CD^2 = 6^2 = 36$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AB = CD$ এবং $OP = 4$ সে.মি. হলে বৃত্তের ব্যাসার্ধ কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$3$", "$4$", "$5$", "$7$"],
+        "answer": [2],
+        "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> সমকোণী ত্রিভুজ $\\triangle OAP$ এ $OA$ হলো বৃত্তের ব্যাসার্ধ (অতিভুজ)।<br><br>পিথাগোরাসের উপপাদ্য অনুসারে,<br>ব্যাসার্ধ $OA = \\sqrt{AP^2 + OP^2}$<br>$= \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p2_q0028",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='76' font-size='13' font-family='sans-serif'>O</text><line x1='84' y1='60' x2='168' y2='148' stroke='black' stroke-width='1.3'/><line x1='196' y1='60' x2='112' y2='148' stroke='black' stroke-width='1.3'/><line x1='140' y1='90' x2='120' y2='98' stroke='black' stroke-width='1.1'/><line x1='140' y1='90' x2='160' y2='98' stroke='black' stroke-width='1.1'/><text x='70' y='58' font-size='13' font-family='sans-serif'>A</text><text x='170' y='160' font-size='13' font-family='sans-serif'>B</text><text x='200' y='58' font-size='13' font-family='sans-serif'>C</text><text x='102' y='160' font-size='13' font-family='sans-serif'>D</text><text x='105' y='108' font-size='12' font-family='sans-serif'>N</text><text x='164' y='108' font-size='12' font-family='sans-serif'>M</text><text x='136' y='136' font-size='12' font-family='sans-serif'>E</text></svg><br>$O$ কেন্দ্রবিশিষ্ট বৃত্তে $AB$ ও $CD$ দুইটি সমান জ্যা পরস্পর $E$ বিন্দুতে ছেদ করেছে।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$AE = 5$ সে.মি. হলে $CE =$ কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$4.5$", "$5.5$", "$6$", "$5$"],
+        "answer": [3],
+        "explain": "<b>সমান জ্যার ছেদবিন্দুর ধর্ম:</b> বৃত্তের দুইটি সমান জ্যা পরস্পরকে ছেদ করলে একটি জ্যার অংশদ্বয় অপর জ্যার অনুরূপ অংশদ্বয়ের সমান হয়।<br><br>চিত্রে $AB$ ও $CD$ সমান জ্যা পরস্পরকে $E$ বিন্দুতে ছেদ করেছে। তাই $AE = CE$ এবং $BE = DE$।<br>যেহেতু $AE = 5$ সে.মি., তাই $CE = 5$ সে.মি. হবে।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AB = 7$ সে.মি. হলে, এবং $AE = 5$ সে.মি. হলে, $DE =$ কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$2$", "$1.5$", "$1$", "$2.5$"],
+        "answer": [0],
+        "explain": "<b>হিসাব:</b> দেওয়া আছে, $AB = 7$ সে.মি. এবং $AE = 5$ সে.মি.।<br><br>চিত্র থেকে, $BE = AB - AE = 7 - 5 = 2$ সে.মি.।<br>যেহেতু সমান জ্যার অনুরূপ অংশদ্বয় সমান, তাই $DE = BE = 2$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি গাড়ির চাকার পরিধি $5.15$ মিটার হলে, চাকাটির ব্যাস কত?",
+    "type": "MCQ",
+    "options": ["$0.82$ মিটার", "$0.96$ মিটার", "$1.28$ মিটার", "$1.64$ মিটার"],
+    "answer": [3],
+    "explain": "<b>ব্যাস নির্ণয়:</b> আমরা জানি, বৃত্তের পরিধি $= \\pi d$ (যেখানে $d$ হলো ব্যাস এবং $\\pi \\approx 3.1416$)<br><br>দেওয়া আছে, পরিধি $= 5.15$ মিটার<br>সুতরাং ব্যাস $d = \\frac{\\text{পরিধি}}{\\pi} = \\frac{5.15}{3.1416} \\approx 1.639 \\approx 1.64$ মিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "$12$ সে.মি. ব্যাসের বৃত্তের পরিধি কত? ($\\pi = 3.14$)",
+    "type": "MCQ",
+    "options": ["$18.84$ সে.মি.", "$37.68$ সে.মি.", "$113.76$ সে.মি.", "$452.16$ সে.মি."],
+    "answer": [1],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 12$ সে.মি. এবং $\\pi = 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= 3.14 \\times 12 = 37.68$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের ব্যাস $2$ সে.মি. হলে তার পরিধি কত?",
+    "type": "MCQ",
+    "options": ["$3.14$ সে.মি.", "$6.28$ সে.মি.", "$12.57$ সে.মি.", "$25.13$ সে.মি."],
+    "answer": [1],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 2$ সে.মি. এবং $\\pi \\approx 3.1416$<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= 3.1416 \\times 2 = 6.2832 \\approx 6.28$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$6$ সে.মি. ব্যাসার্ধের বৃত্তের পরিধি কত?",
+    "type": "MCQ",
+    "options": ["$18.84$ সে.মি.", "$37.69$ সে.মি.", "$113.09$ সে.মি.", "$226.19$ সে.মি."],
+    "answer": [1],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 6$ সে.মি. এবং $\\pi \\approx 3.1416$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.1416 \\times 6 = 37.6992 \\approx 37.69$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের ব্যাস $10$ সে.মি. হলে এর পরিধি কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$3.14$", "$31.4$", "$62.8$", "$314$"],
+    "answer": [1],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 10$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= 3.14 \\times 10 = 31.4$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "$10$ সে.মি. ব্যাসের বৃত্তের পরিধি কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$15.70$ (প্রায়)", "$157.0$ (প্রায়)", "$31.4$ (প্রায়)", "$314.1$ (প্রায়)"],
+    "answer": [2],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 10$ সে.মি. এবং $\\pi \\approx 3.1416$<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= 3.1416 \\times 10 = 31.416 \\approx 31.4$ সে.মি. (প্রায়)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের ব্যাস $6$ সে.মি. হলে পরিধি কত?",
+    "type": "MCQ",
+    "options": ["$9\\pi$", "$6\\pi$", "$3\\pi$", "$2\\pi$"],
+    "answer": [1],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 6$ সে.মি.<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= \\pi \\times 6 = 6\\pi$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "অর্ধবৃত্তস্থ কোণের মান কত?",
+    "type": "MCQ",
+    "options": ["$180^{\\circ}$", "$120^{\\circ}$", "$100^{\\circ}$", "$90^{\\circ}$"],
+    "answer": [3],
+    "explain": "<b>উপপাদ্য:</b> অর্ধবৃত্তস্থ কোণ এক সমকোণ বা $90^{\\circ}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের পরিধি ও ব্যাসের অনুপাত কত?",
+    "type": "MCQ",
+    "options": ["$2\\pi$", "$2r$", "$r$", "$\\pi$"],
+    "answer": [3],
+    "explain": "<b>পরিধি ও ব্যাসের অনুপাত:</b> যেকোনো বৃত্তের পরিধি ($c$) ও ব্যাসের ($d$) অনুপাত একটি ধ্রুব সংখ্যা, যাকে গ্রিক অক্ষর $\\pi$ (পাই) দ্বারা নির্দেশ করা হয়।<br><br>অর্থাৎ $\\frac{\\text{পরিধি}}{\\text{ব্যাস}} = \\frac{2\\pi r}{2r} = \\pi$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$6$ সে.মি. ব্যাসবিশিষ্ট বৃত্তাকার বাগানের পরিধি কত?",
+    "type": "MCQ",
+    "options": ["$36\\pi$ সে.মি.", "$12\\pi$ সে.মি.", "$9\\pi$ সে.মি.", "$6\\pi$ সে.মি."],
+    "answer": [3],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তাকার বাগানের ব্যাস $d = 6$ সে.মি.<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= \\pi \\times 6 = 6\\pi$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সাইকেলের চাকার পরিধি $3.5$ মিটার। $7$ কিলোমিটার পথ যেতে চাকাটি কতবার ঘুরবে?",
+    "type": "MCQ",
+    "options": ["$20000$", "$2000$", "$200$", "$2$"],
+    "answer": [1],
+    "explain": "<b>ঘূর্ণন সংখ্যা নির্ণয়:</b><br>মোট অতিক্রান্ত দূরত্ব $= 7$ কিলোমিটার $= 7 \\times 1000 = 7000$ মিটার (যেহেতু $1$ কি.মি. $= 1000$ মিটার)<br>চাকার পরিধি $= 3.5$ মিটার<br><br>সুতরাং চাকাটি ঘুরবে $= \\frac{\\text{মোট দূরত্ব}}{\\text{চাকার পরিধি}} = \\frac{7000}{3.5} = \\frac{70000}{35} = 2000$ বার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\pi$ (পাই) এর ক্ষেত্রে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["মূলদ সংখ্যা", "অমূলদ সংখ্যা", "স্বাভাবিক সংখ্যা", "পূর্ণ সংখ্যা"],
+    "answer": [1],
+    "explain": "<b>$\\pi$ এর পরিচয়:</b> $\\pi$ (পাই) একটি <b>অমূলদ সংখ্যা</b>, কারণ একে দুইটি পূর্ণসংখ্যার অনুপাত ($\\frac{p}{q}$) আকারে প্রকাশ করা যায় না এবং এর দশমিক বিস্তৃতি অসীম ও অনাবৃত্ত ($3.14159265...$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ব্যাসার্ধ $5$ সে.মি. হলে পরিধি কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$31.42$", "$39.33$", "$78.65$", "$157.08$"],
+    "answer": [0],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 5$ সে.মি. এবং $\\pi \\approx 3.1416$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.1416 \\times 5 = 31.416 \\approx 31.42$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বৃত্তের পরিধি ও ব্যাসের অনুপাতকে কি দ্বারা নির্দেশ করা হয়?",
+    "type": "MCQ",
+    "options": ["$\\Delta$", "$\\pi$", "$O$", "$X$"],
+    "answer": [1],
+    "explain": "<b>ধ্রুবক $\\pi$:</b> যেকোনো বৃত্তের পরিধি ও ব্যাসের অনুপাত সর্বদা একটি ধ্রুব সংখ্যা, যাকে গ্রিক অক্ষর $\\pi$ (পাই) দ্বারা নির্দেশ করা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ব্যাস $d$ হলে, বৃত্তের পরিধি—",
+    "type": "MCQ",
+    "options": ["$\\pi d$", "$2\\pi d$", "$2\\pi^2 d$", "$4\\pi^2 d$"],
+    "answer": [0],
+    "explain": "<b>পরিধির সূত্র:</b> বৃত্তের ব্যাস $d$ হলে বৃত্তের পরিধি $= \\pi d$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ব্যাসার্ধ $r$ হলে, বৃত্তের পরিধি—",
+    "type": "MCQ",
+    "options": ["$\\pi d$", "$\\pi^2 r$", "$2\\pi r$", "$4\\pi r$"],
+    "answer": [2],
+    "explain": "<b>পরিধির সূত্র:</b> বৃত্তের ব্যাসার্ধ $r$ হলে বৃত্তের পরিধি $= 2\\pi r$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বৃত্তের ব্যাস $62$ সে.মি. হলে, এর ব্যাসার্ধ কত?",
+    "type": "MCQ",
+    "options": ["$26$ সে. মি.", "$31$ সে. মি.", "$32$ সে. মি.", "$124$ সে. মি."],
+    "answer": [1],
+    "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> বৃত্তের ব্যাসার্ধ হলো ব্যাসের অর্ধেক।<br><br>দেওয়া আছে, ব্যাস $= 62$ সে.মি.<br>সুতরাং ব্যাসার্ধ $= \\frac{62}{2} = 31$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বৃত্তের পরিধি $31.416$ সে. মি. এবং ব্যাস $10$ সে. মি. হলে, এর পরিধি ও ব্যাসের অনুপাত কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$3.1416$", "$314.16$", "$314160$"],
+    "answer": [1],
+    "explain": "<b>অনুপাত নির্ণয়:</b><br>পরিধি ও ব্যাসের অনুপাত $= \\frac{\\text{পরিধি}}{\\text{ব্যাস}} = \\frac{31.416}{10} = 3.1416$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের পরিধি $92$ সে. মি. হলে এর ব্যাসার্ধ কত? [$\\pi = 3.14$]",
+    "type": "MCQ",
+    "options": ["$4.6$ সে. মি.", "$14.6$ সে. মি.", "$46$ সে. মি.", "$184$ সে. মি."],
+    "answer": [1],
+    "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br><br>প্রশ্নমতে, $2\\pi r = 92$<br>$\\Rightarrow r = \\frac{92}{2 \\times 3.14} = \\frac{92}{6.28} \\approx 14.649 \\approx 14.6$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$35$ সে.মি. ব্যাসার্ধবিশিষ্ট বৃত্তের পরিধি কত? [$\\pi = \\frac{22}{7}$]",
+    "type": "MCQ",
+    "options": ["$27$ সে. মি.", "$105$ সে. মি.", "$110$ সে. মি.", "$220$ সে. মি."],
+    "answer": [3],
+    "explain": "<b>পরিধি নির্ণয়:</b> দেওয়া আছে, ব্যাসার্ধ $r = 35$ সে.মি. এবং $\\pi = \\frac{22}{7}$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times \\frac{22}{7} \\times 35 = 2 \\times 22 \\times 5 = 220$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি চাকার ব্যাসার্ধ $34$ সে. মি. হলে, চাকাটি একবার ঘুরলে কত সে. মি. দূরত্ব অতিক্রম করবে? [$\\pi = 3.14$]",
+    "type": "MCQ",
+    "options": ["$17$ সে. মি.", "$53.38$ সে. মি.", "$106.76$ সে. মি.", "$213.52$ সে. মি."],
+    "answer": [3],
+    "explain": "<b>অতিক্রান্ত দূরত্ব নির্ণয়:</b> কোনো চাকা একবার ঘুরলে তার পরিধির সমান দূরত্ব অতিক্রম করে।<br><br>দেওয়া আছে, ব্যাসার্ধ $r = 34$ সে.মি. এবং $\\pi = 3.14$<br>সুতরাং পরিধি $= 2\\pi r = 2 \\times 3.14 \\times 34 = 213.52$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0022",
+    "group": false,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='134' y='83' font-size='13' font-family='sans-serif'>O</text><line x1='140' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.3'/><text x='210' y='94' font-size='13' font-family='sans-serif'>A</text><text x='152' y='105' font-size='12' font-family='sans-serif'>৯ সে. মি.</text></svg>",
+    "q": "চিত্রে $O$ কেন্দ্রবিশিষ্ট বৃত্তের পরিধি কত? [$\\pi = 3.14$]",
+    "type": "MCQ",
+    "options": ["$9.42$ সে. মি.", "$28.26$ সে. মি.", "$56.52$ সে. মি.", "$18$ সে. মি."],
+    "answer": [2],
+    "explain": "<b>পরিধি নির্ণয়:</b> চিত্রানুসারে বৃত্তের ব্যাসার্ধ $OA = r = 9$ সে.মি. এবং $\\pi = 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.14 \\times 9 = 56.52$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "দৌড় প্রতিযোগিতার জন্য ট্র্যাক এর পরিধি কত হলে $10000$ মিটার দৌড়ে $16$ চক্কর দিতে হবে?",
+    "type": "MCQ",
+    "options": ["$750$ মি.", "$625$ মি.", "$518$ মি.", "$627$ মি."],
+    "answer": [1],
+    "explain": "<b>ট্র্যাকের দৈর্ঘ্য নির্ণয়:</b> $16$ চক্করে মোট অতিক্রান্ত দূরত্ব $= 10000$ মিটার<br><br>সুতরাং $1$ চক্করে অতিক্রান্ত দূরত্ব বা ট্র্যাকটির পরিধি হবে $= \\frac{10000}{16} = 625$ মিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তাকার চাকার ব্যাস $9$ সে.মি.। চাকাটি দুইবার ঘুরে কত মিটার পথ অতিক্রম করবে?",
+    "type": "MCQ",
+    "options": ["$28.26$ সে.মি.", "$0.2826$ সে.মি.", "$56.52$ সে.মি.", "$0.5652$ সে.মি."],
+    "answer": [2],
+    "explain": "<b>অতিক্রান্ত দূরত্ব নির্ণয়:</b> চাকার ব্যাস $d = 9$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>একবার ঘুরলে অতিক্রান্ত পথ (পরিধি) $= \\pi d = 3.14 \\times 9 = 28.26$ সে.মি.।<br>সুতরাং দুইবার ঘুরলে অতিক্রান্ত পথ $= 2 \\times 28.26 = 56.52$ সে.মি.। (দ্রষ্টব্য: প্রশ্নে মিটার চাওয়া হলেও অপশনসমূহ সে.মি.-এ দেওয়া আছে এবং সঠিক মান $56.52$ সে.মি.)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "$14$ সে. মি. ব্যাসার্ধের বৃত্তের পরিধি কত?",
+    "type": "MCQ",
+    "options": ["$20$ সে. মি.", "$79$ সে. মি.", "$88$ সে. মি.", "$80$ সে. মি."],
+    "answer": [2],
+    "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 14$ সে.মি. এবং $\\pi \\approx \\frac{22}{7}$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times \\frac{22}{7} \\times 14 = 2 \\times 22 \\times 2 = 88$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন বৃত্তের পরিধি $23$ সে.মি. হলে এর ব্যাসার্ধ কত?",
+    "type": "MCQ",
+    "options": ["$2.33$ সে.মি. (প্রায়)", "$3.66$ সে.মি. (প্রায়)", "$7.32$ সে.মি. (প্রায়)", "$11.5$ সে.মি. (প্রায়)"],
+    "answer": [1],
+    "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> বৃত্তের পরিধি $2\\pi r = 23$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>সুতরাং ব্যাসার্ধ $r = \\frac{23}{2\\pi} = \\frac{23}{2 \\times 3.14} = \\frac{23}{6.28} \\approx 3.66$ সে.মি. (প্রায়)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ক্ষেত্রে—<ol type='i'><li>প্রত্যেক জ্যা বৃত্তকে দুইটি চাপে বিভক্ত করে</li><li>যে কোনো জ্যা-এর লম্বদ্বিখণ্ডক কেন্দ্রগামী</li><li>পরিধি ও ব্যাসের অনুপাত ধ্রুব সংখ্যা</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>বৃত্তের বৈশিষ্ট্য যাচাই:</b><br>i. বৃত্তের যেকোনো জ্যা বৃত্তকে দুইটি চাপে (উপচাপ ও অধিচাপ বা দুইটি অর্ধবৃত্তে) বিভক্ত করে — <b>সঠিক</b>।<br>ii. বৃত্তের যেকোনো জ্যা-এর লম্বদ্বিখণ্ডক কেন্দ্রগামী — <b>সঠিক</b>।<br>iii. বৃত্তের পরিধি ও ব্যাসের অনুপাত সর্বদা একটি ধ্রুব সংখ্যা ($\\pi$) — <b>সঠিক</b>।<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "ধ্রুবক $\\pi$ সম্পর্কে যা বলা যায়—<ol type='i'><li>এটি একটি অমূলদ সংখ্যা</li><li>এর আসন্ন মান $\\frac{7}{22}$</li><li>এটি বৃত্তের পরিধি নির্ণয়ে ব্যবহৃত হয়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও iii", "ii ও iii", "i ও ii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>ধ্রুবক পাই ($\\pi$) সম্পর্কে তথ্য যাচাই:</b><br>i. $\\pi$ একটি অমূলদ সংখ্যা — <b>সঠিক</b>।<br>ii. $\\pi$ এর আসন্ন মান $\\frac{22}{7}$, $\\frac{7}{22}$ নয় — <b>ভুল</b>।<br>iii. বৃত্তের পরিধি ($2\\pi r$) নির্ণয়ে $\\pi$ ব্যবহৃত হয় — <b>সঠিক</b>।<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বৃত্তের পরিধি ও ব্যাসের অনুপাত—<ol type='i'><li>ধ্রুবক</li><li>$10$</li><li>$\\pi$ দ্বারা প্রকাশ করা হয়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>তথ্য যাচাই:</b><br>i. যেকোনো বৃত্তের পরিধি ও ব্যাসের অনুপাত একটি ধ্রুবক — <b>সঠিক</b>।<br>ii. এই অনুপাতের মান $10$ নয়, বরং প্রায় $3.1416$ — <b>ভুল</b>।<br>iii. এই ধ্রুব অনুপাতকে গ্রিক অক্ষর $\\pi$ দ্বারা প্রকাশ করা হয় — <b>সঠিক</b>।<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\pi$ এর আসন্ন মান বের করেছেন—<ol type='i'><li>আর্যভট্ট</li><li>শ্রীনিবাস রামানুজন</li><li>পিথাগোরাস</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>ঐতিহাসিক তথ্য:</b> প্রাচীন ভারতীয় গণিতবিদ <b>আর্যভট্ট</b> $\\pi$ এর আসন্ন মান ($3.1416$) নির্ণয় করেন এবং পরবর্তীতে মহান গণিতবিদ <b>শ্রীনিবাস রামানুজন</b> $\\pi$ এর মান নির্ণয়ের অসংখ্য সূত্র ও আসন্ন মান বের করেন।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0031",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='80' font-size='13' font-family='sans-serif'>O</text><line x1='84' y1='124' x2='196' y2='124' stroke='black' stroke-width='1.3'/><line x1='140' y1='90' x2='84' y2='124' stroke='black' stroke-width='1.2'/><line x1='140' y1='90' x2='140' y2='124' stroke='black' stroke-width='1.2'/><text x='74' y='132' font-size='13' font-family='sans-serif'>P</text><text x='200' y='132' font-size='13' font-family='sans-serif'>Q</text><text x='136' y='138' font-size='13' font-family='sans-serif'>D</text><text x='86' y='102' font-size='11' font-family='sans-serif'>13 সে.মি.</text><text x='143' y='110' font-size='11' font-family='sans-serif'>5 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তের পরিধি কত?",
+        "type": "MCQ",
+        "options": ["$5\\pi$", "$10\\pi$", "$13\\pi$", "$26\\pi$"],
+        "answer": [3],
+        "explain": "<b>পরিধি নির্ণয়:</b> চিত্রে বৃত্তের কেন্দ্র $O$ এবং ব্যাসার্ধ $OP = r = 13$ সে.মি.।<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times \\pi \\times 13 = 26\\pi$ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQ$ জ্যা এর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$24\\text{ cm}$", "$18\\text{ cm}$", "$16\\text{ cm}$", "$12\\text{ cm}$"],
+        "answer": [0],
+        "explain": "<b>জ্যা-এর দৈর্ঘ্য নির্ণয়:</b> সমকোণী ত্রিভুজ $\\triangle OPD$ এ $OP = 13\\text{ cm}$ (অতিভুজ) এবং লম্ব $OD = 5\\text{ cm}$।<br><br>পিথাগোরাসের উপপাদ্য অনুসারে,<br>$PD = \\sqrt{OP^2 - OD^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$।<br><br>যেহেতু কেন্দ্র থেকে জ্যা-এর ওপর অঙ্কিত লম্ব জ্যা-টিকে সমদ্বিখণ্ডিত করে, তাই $PQ = 2 \\times PD = 2 \\times 12 = 24\\text{ cm}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0033",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='80' font-size='13' font-family='sans-serif'>O</text><path d='M140,90 96,138 M96,138 184,138 M184,138 140,90 M140,90 140,138 h-8 v-8 h8' stroke='black' stroke-width='1.3' fill='none'/><text x='102' y='32' font-size='13' font-family='sans-serif'>R</text><text x='84' y='146' font-size='13' font-family='sans-serif'>P</text><text x='188' y='146' font-size='13' font-family='sans-serif'>Q</text><text x='135' y='152' font-size='13' font-family='sans-serif'>M</text></svg><br>$PQR$ বৃত্তের কেন্দ্র $O, OM \\perp PQ$ এবং $OP = 4$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "চিত্রে—<ol type='i'><li>$M, PQ$ এর মধ্যবিন্দু</li><li>$\\angle OPM = \\angle OQM$</li><li>$PQR$ বৃত্তের ক্ষেত্রফল $50.24$ বর্গ সে.মি. ($\\pi = 3.14$ ধরে)</li></ol><br>নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+        "answer": [3],
+        "explain": "<b>তথ্য যাচাই:</b><br>i. কেন্দ্র $O$ থেকে জ্যা $PQ$ এর ওপর লম্ব $OM$ জ্যা-টিকে সমদ্বিখণ্ডিত করে, তাই $M, PQ$ এর মধ্যবিন্দু — <b>সঠিক</b>।<br>ii. $\\triangle OPQ$ ত্রিভুজে $OP = OQ$ (একই বৃত্তের ব্যাসার্ধ) হওয়ায় সমান বাহুর বিপরীত কোণ সমান, অর্থাৎ $\\angle OPM = \\angle OQM$ — <b>সঠিক</b>।<br>iii. ব্যাসার্ধ $r = OP = 4$ সে.মি. হলে বৃত্তের ক্ষেত্রফল $= \\pi r^2 = 3.14 \\times 4^2 = 3.14 \\times 16 = 50.24$ বর্গ সে.মি. — <b>সঠিক</b>।<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQR$ বৃত্তের পরিধি কত? ($\\pi = \\frac{22}{7}$ ধরে)",
+        "type": "MCQ",
+        "options": ["$25.14$ সে.মি.", "$12.57$ সে.মি.", "$6.29$ সে.মি.", "$3.14$ সে.মি."],
+        "answer": [0],
+        "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = OP = 4$ সে.মি. এবং $\\pi = \\frac{22}{7}$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times \\frac{22}{7} \\times 4 = \\frac{176}{7} \\approx 25.14$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0035",
+    "group": true,
+    "stimulant": "একটি বৃত্তের ব্যাস $10$ মিটার। [$\\pi = 3.14$]",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তটির ব্যাসার্ধ কত?",
+        "type": "MCQ",
+        "options": ["$1$ মিটার", "$5$ মিটার", "$20$ মিটার", "$100$ মিটার"],
+        "answer": [1],
+        "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> বৃত্তের ব্যাসার্ধ হলো ব্যাসের অর্ধেক।<br><br>দেওয়া আছে, ব্যাস $= 10$ মিটার<br>সুতরাং ব্যাসার্ধ $= \\frac{10}{2} = 5$ মিটার।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বৃত্তটির পরিধি কত?",
+        "type": "MCQ",
+        "options": ["$13.14$ মিটার", "$15.7$ মিটার", "$31.4$ মিটার", "$62.8$ মিটার"],
+        "answer": [2],
+        "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাস $d = 10$ মিটার এবং $\\pi = 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= \\pi d$<br>$= 3.14 \\times 10 = 31.4$ মিটার।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0037",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><line x1='140' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.3'/><text x='125' y='94' font-size='13' font-family='sans-serif'>O</text><text x='210' y='94' font-size='13' font-family='sans-serif'>A</text><text x='143' y='108' font-size='12' font-family='sans-serif'>4 সে. মি.</text></svg><br>চিত্রে বৃত্তটির কেন্দ্র $O$। [$\\pi = 3.14$]",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তটির ব্যাস কত?",
+        "type": "MCQ",
+        "options": ["$2$ সে. মি.", "$8$ সে. মি.", "$5$ সে. মি.", "$16$ সে. মি."],
+        "answer": [1],
+        "explain": "<b>ব্যাস নির্ণয়:</b> চিত্রানুসারে কেন্দ্র $O$ থেকে পরিধি পর্যন্ত দূরত্ব বা ব্যাসার্ধ $OA = 4$ সে.মি.।<br><br>আমরা জানি, বৃত্তের ব্যাস $= 2 \\times \\text{ব্যাসার্ধ} = 2 \\times 4 = 8$ সে. মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বৃত্তটির পরিধি কত?",
+        "type": "MCQ",
+        "options": ["$3.14$ সে. মি.", "$6.28$ সে. মি.", "$7.14$ সে. মি.", "$25.12$ সে. মি."],
+        "answer": [3],
+        "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 4$ সে.মি. এবং $\\pi = 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.14 \\times 4 = 25.12$ সে. মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0039",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ক্ষেত্রফলের সূত্র কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\pi r^2$ বর্গ একক", "$\\frac{1}{3}\\pi r^2h$ বর্গ একক", "$2\\pi rh$ বর্গ একক", "$\\pi rl$ বর্গ একক"],
+    "answer": [0],
+    "explain": "<b>বৃত্তের ক্ষেত্রফলের সূত্র:</b> কোনো বৃত্তের ব্যাসার্ধ $r$ একক হলে বৃত্তক্ষেত্রের ক্ষেত্রফল $= \\pi r^2$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "একক ব্যাসার্ধবিশিষ্ট বৃত্তের ক্ষেত্রফল কত বর্গ একক?",
+    "type": "MCQ",
+    "options": ["$1$", "$2$", "$\\frac{\\pi}{2}$", "$\\pi$"],
+    "answer": [3],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> একক ব্যাসার্ধ অর্থাৎ ব্যাসার্ধ $r = 1$ একক।<br><br>আমরা জানি, বৃত্তের ক্ষেত্রফল $= \\pi r^2 = \\pi \\times 1^2 = \\pi$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "$6$ সে.মি. ব্যাসবিশিষ্ট বৃত্তের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$6\\pi$ বর্গ সে.মি.", "$9\\pi$ বর্গ সে.মি.", "$12\\pi$ বর্গ সে.মি.", "$36\\pi$ বর্গ সে.মি."],
+    "answer": [1],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> দেওয়া আছে, বৃত্তের ব্যাস $2r = 6$ সে.মি.<br><br>সুতরাং ব্যাসার্ধ $r = \\frac{6}{2} = 3$ সে.মি.।<br>অতএব, বৃত্তের ক্ষেত্রফল $= \\pi r^2 = \\pi \\times 3^2 = 9\\pi$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0042",
+    "group": false,
+    "stimulant": "",
+    "q": "$1256$ বর্গ সে.মি. ক্ষেত্রফলবিশিষ্ট বৃত্তের বৃহত্তম জ্যা এর দৈর্ঘ্য কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$20$", "$30$", "$40$", "$60$"],
+    "answer": [2],
+    "explain": "<b>বৃহত্তম জ্যা (ব্যাস) নির্ণয়:</b> বৃত্তের ব্যাসই হলো বৃহত্তম জ্যা।<br><br>প্রশ্নমতে, বৃত্তের ক্ষেত্রফল $\\pi r^2 = 1256$<br>$\\Rightarrow r^2 = \\frac{1256}{3.14} = 400 = 20^2$ (প্রায়)<br>$\\Rightarrow r = 20$ সে.মি. (প্রায়)।<br><br>সুতরাং বৃহত্তম জ্যা বা ব্যাস $= 2r = 2 \\times 20 = 40$ সে.মি. (প্রায়)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "$1760$ সে.মি. ব্যাসের একটি বৃত্তাকার ক্ষেত্রের ক্ষেত্রফল কোনটি?",
+    "type": "MCQ",
+    "options": ["$112.7$ বর্গ মিটার", "$155.26$ বর্গ মিটার", "$160.79$ বর্গ মিটার", "$243.16$ বর্গ মিটার"],
+    "answer": [3],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তাকার ক্ষেত্রের ব্যাস $= 1760$ সে.মি.<br><br>ব্যাসার্ধ $r = \\frac{1760}{2} = 880$ সে.মি. $= \\frac{880}{100}$ মিটার $= 8.8$ মিটার।<br><br>বৃত্তাকার ক্ষেত্রের ক্ষেত্রফল $= \\pi r^2$ বর্গ একক<br>$= 3.14 \\times (8.8)^2 = 3.14 \\times 77.44 = 243.16$ বর্গমিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0044",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ব্যাসার্ধ $2r$ হলে, বৃত্তের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$2\\pi r$", "$4\\pi r$", "$\\pi r^2$", "$4\\pi r^2$"],
+    "answer": [3],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $= 2r$ একক।<br><br>আমরা জানি, বৃত্তের ক্ষেত্রফল $= \\pi \\times (\\text{ব্যাসার্ধ})^2$<br>$= \\pi \\times (2r)^2 = \\pi \\times 4r^2 = 4\\pi r^2$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বৃত্তের ব্যাস $2r$ হলে বৃত্তের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$\\pi r^2$", "$2\\pi r^2$", "$\\frac{\\pi r^2}{2}$", "$2\\pi r$"],
+    "answer": [0],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তের ব্যাস $= 2r$ একক।<br><br>সুতরাং বৃত্তের ব্যাসার্ধ $= \\frac{\\text{ব্যাস}}{2} = \\frac{2r}{2} = r$ একক।<br>অতএব, বৃত্তের ক্ষেত্রফল $= \\pi r^2$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0046",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি কোনো বৃত্তের ক্ষেত্রফল $A$ এবং পরিধি $C$ হয়, তবে $A$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$Cr$", "$\\frac{2}{Cr}$", "$\\frac{Cr}{2}$", "$\\frac{Cr}{4}$"],
+    "answer": [2],
+    "explain": "<b>ক্ষেত্রফল ও পরিধির সম্পর্ক:</b> ধরি, বৃত্তের ব্যাসার্ধ $= r$।<br><br>তাহলে পরিধি $C = 2\\pi r$ এবং ক্ষেত্রফল $A = \\pi r^2$।<br>এখন, $A = \\pi r^2 = \\frac{1}{2} \\times (2\\pi r) \\times r = \\frac{Cr}{2}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের ব্যাস $10$ সে.মি.। বৃত্তের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$31.42$ বর্গ সে.মি.", "$62.83$ বর্গ সে.মি.", "$78.54$ বর্গ সে.মি.", "$314.16$ বর্গ সে.মি."],
+    "answer": [2],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তের ব্যাস $2r = 10$ সে.মি.<br><br>সুতরাং ব্যাসার্ধ $r = \\frac{10}{2} = 5$ সে.মি.।<br>বৃত্তের ক্ষেত্রফল $= \\pi r^2 = 3.1416 \\times 5^2 = 3.1416 \\times 25 = 78.54$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0048",
+    "group": false,
+    "stimulant": "",
+    "q": "$9.8$ মিটার ব্যাসের বৃত্তাকার একটি বাগানের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$75.09$ বর্গমিটার", "$75.39$ বর্গমিটার", "$75.69$ বর্গমিটার", "$75.01$ বর্গমিটার"],
+    "answer": [1],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তাকার বাগানের ব্যাস $= 9.8$ মিটার<br><br>ব্যাসার্ধ $r = \\frac{9.8}{2} = 4.9$ মিটার।<br>ক্ষেত্রফল $= \\pi r^2 = 3.14 \\times (4.9)^2 = 3.14 \\times 24.01 = 75.39$ বর্গমিটার (প্রায়)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0049",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ক্ষেত্রফল $120$ বর্গ সে. মি. হলে, বৃত্তের ব্যাসার্ধ কত?",
+    "type": "MCQ",
+    "options": ["$6.18$ সে.মি.", "$12.36$ সে.মি.", "$38.18$ সে.মি.", "$10$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>ব্যাসার্ধ নির্ণয়:</b> প্রশ্নমতে, বৃত্তের ক্ষেত্রফল $\\pi r^2 = 120$<br><br>$\\Rightarrow r^2 = \\frac{120}{3.1416} \\approx 38.197$<br>$\\Rightarrow r = \\sqrt{38.197} \\approx 6.18$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0050",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তের ক্ষেত্রফল $\\pi$ বর্গ একক হলে ব্যাস $=$ কত একক?",
+    "type": "MCQ",
+    "options": ["$4$", "$3$", "$2$", "$1$"],
+    "answer": [2],
+    "explain": "<b>ব্যাস নির্ণয়:</b> ধরি, বৃত্তটির ব্যাসার্ধ $= r$ একক।<br><br>ক্ষেত্রফল $= \\pi r^2$<br>শর্তমতে, $\\pi r^2 = \\pi$<br>$\\Rightarrow r^2 = 1 \\Rightarrow r = 1$ (যেহেতু ব্যাসার্ধ ধনাত্মক)।<br><br>সুতরাং ব্যাস $= 2r = 2 \\times 1 = 2$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0051",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বৃত্তাকার ফুলের বাগানের ব্যাস $12$ মিটার হলে—<ol type='i'><li>বাগানের ব্যাসার্ধ $6$ মিটার</li><li>বাগানের ক্ষেত্রফল $113.0976$ বর্গমিটার (প্রায়)</li><li>বাগানের পরিসীমা $37.699$ মিটার (প্রায়)</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br>বৃত্তাকার বাগানের ব্যাস $= 12$ মিটার হলে ব্যাসার্ধ $r = \\frac{12}{2} = 6$ মিটার — <b>i সঠিক</b>।<br><br>বাগানের ক্ষেত্রফল $= \\pi r^2 = 3.1416 \\times 6^2 = 3.1416 \\times 36 = 113.0976$ বর্গমিটার (প্রায়) — <b>ii সঠিক</b>।<br><br>বাগানের পরিসীমা $= 2\\pi r = 2 \\times 3.1416 \\times 6 = 37.6992 \\approx 37.699$ মিটার (প্রায়) — <b>iii সঠিক</b>।<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0052",
+    "group": false,
+    "stimulant": "",
+    "q": "বৃত্তের ব্যাসার্ধ $r$ হলে—<ol type='i'><li>পরিধি $2\\pi r$ একক</li><li>ব্যাস $2r$ একক</li><li>ক্ষেত্রফল $\\pi r^2$ বর্গ একক</li></ol><br>উপরের তথ্যের আলোকে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>বৃত্তের সূত্রাবলি:</b> ব্যাসার্ধ $r$ একক হলে,<br>i. বৃত্তের পরিধি $= 2\\pi r$ একক — <b>সঠিক</b>।<br>ii. বৃত্তের ব্যাস $= 2r$ একক — <b>সঠিক</b>।<br>iii. বৃত্তের ক্ষেত্রফল $= \\pi r^2$ বর্গ একক — <b>সঠিক</b>।<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0053",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='135' y='82' font-size='13' font-family='sans-serif'>O</text><line x1='140' y1='90' x2='205' y2='90' stroke='black' stroke-width='1.3'/><text x='152' y='105' font-size='12' font-family='sans-serif'>3 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তটির পরিধি কত সে. মি.?",
+        "type": "MCQ",
+        "options": ["$6$", "$7.5$", "$6.28$", "$18.84$"],
+        "answer": [3],
+        "explain": "<b>পরিধি নির্ণয়:</b> চিত্রে বৃত্তের ব্যাসার্ধ $r = 3$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.14 \\times 3 = 18.84$ সে. মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বৃত্তটির ক্ষেত্রফল কত বর্গ সে. মি.?",
+        "type": "MCQ",
+        "options": ["$9$", "$18.84$", "$14.13$", "$28.26$"],
+        "answer": [3],
+        "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 3$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, বৃত্তের ক্ষেত্রফল $= \\pi r^2$<br>$= 3.14 \\times 3^2 = 3.14 \\times 9 = 28.26$ বর্গ সে. মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0055",
+    "group": true,
+    "stimulant": "একটি গাড়ির চাকার ব্যাসার্ধ $= 4$ সেমি।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "গাড়ির চাকার পরিধির মান কত সেমি?",
+        "type": "MCQ",
+        "options": ["$24.13$", "$25.13$", "$26.13$", "$27.13$"],
+        "answer": [1],
+        "explain": "<b>পরিধি নির্ণয়:</b> চাকার ব্যাসার্ধ $r = 4$ সেমি এবং $\\pi \\approx 3.1416$<br><br>আমরা জানি, পরিধি $= 2\\pi r$<br>$= 2 \\times 3.1416 \\times 4 = 25.1328 \\approx 25.13$ সেমি।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "গাড়ির চাকার ক্ষেত্রফল কত বর্গ সেমি?",
+        "type": "MCQ",
+        "options": ["$16\\pi$", "$8\\pi$", "$4\\pi$", "$2\\pi$"],
+        "answer": [0],
+        "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> চাকার ব্যাসার্ধ $r = 4$ সেমি।<br><br>আমরা জানি, ক্ষেত্রফল $= \\pi r^2$<br>$= \\pi \\times 4^2 = 16\\pi$ বর্গ সেমি।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0057",
+    "group": true,
+    "stimulant": "<svg width='280px' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><circle cx='140' cy='90' r='65' fill='none' stroke='black' stroke-width='1.5'/><circle cx='140' cy='90' r='2.5' fill='black'/><text x='136' y='80' font-size='13' font-family='sans-serif'>O</text><path d='M75,90 205,90 M140,90 93,134 M93,134 188,134 M188,134 140,90 M140,90 140,134'  stroke='black' stroke-width='1.4'/><text x='62' y='94' font-size='13' font-family='sans-serif'>A</text><text x='210' y='94' font-size='13' font-family='sans-serif'>B</text><text x='80' y='142' font-size='13' font-family='sans-serif'>P</text><text x='190' y='142' font-size='13' font-family='sans-serif'>Q</text><text x='136' y='148' font-size='13' font-family='sans-serif'>M</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তের ব্যাসার্ধ কোনটি?",
+        "type": "MCQ",
+        "options": ["$OA$", "$OP$", "$OQ$", "সবগুলো"],
+        "answer": [3],
+        "explain": "<b>বৃত্তের ব্যাসার্ধ:</b> কেন্দ্র $O$ থেকে বৃত্তের পরিধিস্থ যেকোনো বিন্দুর দূরত্বই ব্যাসার্ধ।<br><br>চিত্রে $OA$, $OP$ এবং $OQ$ তিনটিই কেন্দ্র $O$ থেকে পরিধির বিন্দুর সংযোজক রেখাংশ। তাই এগুলো সবগুলোই বৃত্তের ব্যাসার্ধ।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AB = 5$ সে. মি. হলে বৃত্তের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$19.625$ বর্গ সে. মি.", "$17.25$ বর্গ সে. মি.", "$21.625$ বর্গ সে. মি.", "$20.953$ বর্গ সে. মি."],
+        "answer": [0],
+        "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> চিত্রে $AB$ হলো বৃত্তের ব্যাস, $2r = 5$ সে.মি.<br><br>সুতরাং ব্যাসার্ধ $r = \\frac{5}{2} = 2.5$ সে.মি.।<br>বৃত্তের ক্ষেত্রফল $= \\pi r^2 = 3.14 \\times (2.5)^2 = 3.14 \\times 6.25 = 19.625$ বর্গ সে. মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0059",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ $4$ সে.মি. এবং উচ্চতা $6$ সে.মি.। বেলনটির বক্রপৃষ্ঠের ক্ষেত্রফল কত? ($\\pi = 3.14$)",
+    "type": "MCQ",
+    "options": ["$75.36$ বর্গ সে.মি.", "$150.72$ বর্গ সে.মি.", "$226.08$ বর্গ সে.মি.", "$301.44$ বর্গ সে.মি."],
+    "answer": [1],
+    "explain": "<b>বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> বেলনের ব্যাসার্ধ $r = 4$ সে.মি., উচ্চতা $h = 6$ সে.মি. এবং $\\pi = 3.14$<br><br>আমরা জানি, বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.14 \\times 4 \\times 6 = 150.72$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0060",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ $5$ সে.মি. উচ্চতা $7$ সে.মি.। বেলনটির সমগ্রপৃষ্ঠের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$25\\pi$", "$50\\pi$", "$70\\pi$", "$120\\pi$"],
+    "answer": [3],
+    "explain": "<b>সমগ্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> বেলনের ব্যাসার্ধ $r = 5$ সে.মি. এবং উচ্চতা $h = 7$ সে.মি.।<br><br>আমরা জানি, সমবৃত্তভূমিক বেলনের সমগ্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi r(r + h)$<br>$= 2 \\times \\pi \\times 5 \\times (5 + 7) = 10\\pi \\times 12 = 120\\pi$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0061",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ $5$ সে.মি. ও উচ্চতা $7$ সে.মি.। বেলনটির বক্রতলের ক্ষেত্রফল কোনটি?",
+    "type": "MCQ",
+    "options": ["$109.9$ বর্গ সে.মি.", "$159.08$ বর্গ সে.মি.", "$219.8$ বর্গ সে.মি.", "$549.5$ বর্গ সে.মি."],
+    "answer": [2],
+    "explain": "<b>বক্রতলের ক্ষেত্রফল নির্ণয়:</b> বেলনের ব্যাসার্ধ $r = 5$ সে.মি., উচ্চতা $h = 7$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, সমবৃত্তভূমিক বেলনের বক্রতলের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.14 \\times 5 \\times 7 = 219.8$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0062",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের উচ্চতা $5$ সে.মি., ভূমির ব্যাসার্ধ $2$ সে.মি.। বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$10.2$ বর্গ সে.মি.", "$31.4$ বর্গ সে.মি.", "$40.3$ বর্গ সে.মি.", "$62.8$ বর্গ সে.মি."],
+    "answer": [3],
+    "explain": "<b>বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> উচ্চতা $h = 5$ সে.মি., ব্যাসার্ধ $r = 2$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>বক্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.14 \\times 2 \\times 5 = 62.8$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0063",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ $3.5$ সে.মি. ও উচ্চতা $4$ সে.মি. হলে, বেলনটির বক্রপৃষ্ঠের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$43.96$ বর্গ সে.মি.", "$87.92$ বর্গ সে.মি.", "$153.86$ বর্গ সে.মি.", "$164.85$ বর্গ সে.মি."],
+    "answer": [1],
+    "explain": "<b>বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> ব্যাসার্ধ $r = 3.5$ সে.মি., উচ্চতা $h = 4$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>সমবৃত্তভূমিক বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.14 \\times 3.5 \\times 4 = 87.92$ বর্গ সে.মি. (প্রায়)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0064",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক বেলনের ব্যাসার্ধ $3$ সে.মি. এবং উচ্চতা $6$ সে.মি. হলে সমগ্রতলের ক্ষেত্রফল কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$54\\pi$", "$36\\pi$", "$27\\pi$", "$18\\pi$"],
+    "answer": [0],
+    "explain": "<b>সমগ্রতলের ক্ষেত্রফল নির্ণয়:</b> ব্যাসার্ধ $r = 3$ সে.মি. এবং উচ্চতা $h = 6$ সে.মি.।<br><br>সমগ্রতলের ক্ষেত্রফল $= 2\\pi r(r + h)$<br>$= 2 \\times \\pi \\times 3 \\times (3 + 6) = 6\\pi \\times 9 = 54\\pi$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0065",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমবৃত্তভূমিক সিলিন্ডারের ব্যাসার্ধ $5$ সে. মি. এবং উচ্চতা $8$ সে. মি.। এর বক্রতলের ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$251.328$", "$296.73$", "$127.17$", "$84.78$"],
+    "answer": [0],
+    "explain": "<b>বক্রতলের ক্ষেত্রফল নির্ণয়:</b> ব্যাসার্ধ $r = 5$ সে.মি., উচ্চতা $h = 8$ সে.মি. এবং $\\pi \\approx 3.1416$<br><br>সিলিন্ডারের বক্রতলের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.1416 \\times 5 \\times 8 = 251.328$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0066",
+    "group": false,
+    "stimulant": "",
+    "q": "বেলনের ব্যাস $20$ সে.মি. এবং উচ্চতা $10$ সে.মি. হলে বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$2\\pi$", "$14\\pi$", "$100\\pi$", "$200\\pi$"],
+    "answer": [3],
+    "explain": "<b>বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> বেলনের ব্যাস $2r = 20$ সে.মি. এবং উচ্চতা $h = 10$ সে.মি.।<br><br>সুতরাং ব্যাসার্ধ $r = \\frac{20}{2} = 10$ সে.মি.।<br>বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi rh = 2 \\times \\pi \\times 10 \\times 10 = 200\\pi$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch10p3_q0067",
+    "group": true,
+    "stimulant": "$8$ সে.মি. ব্যাসবিশিষ্ট একটি সমবৃত্তভূমিক বেলনের উচ্চতা $12$ সে.মি.। ($\\pi = 3.14$)",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বেলনের একটি প্রান্ততলের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$25.12$ বর্গ সে.মি.", "$50.24$ বর্গ সে.মি.", "$64.00$ বর্গ সে.মি.", "$200.96$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>প্রান্ততলের ক্ষেত্রফল নির্ণয়:</b> বেলনের ব্যাস $= 8$ সে.মি. হলে, ব্যাসার্ধ $r = \\frac{8}{2} = 4$ সে.মি.।<br>বেলনের প্রান্ততলের ক্ষেত্রফল $= \\pi r^2 = 3.14 \\times 4^2 = 3.14 \\times 16 = 50.24$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বেলনটির বক্রপৃষ্ঠের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$96$ বর্গ সে.মি.", "$192$ বর্গ সে.মি.", "$301.44$ বর্গ সে.মি.", "$602.88$ বর্গ সে.মি."],
+        "answer": [2],
+        "explain": "<b>বক্রপৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> ব্যাসার্ধ $r = 4$ সে.মি., উচ্চতা $h = 12$ সে.মি. এবং $\\pi = 3.14$<br><br>আমরা জানি, বেলনের বক্রপৃষ্ঠের ক্ষেত্রফল $= 2\\pi rh$<br>$= 2 \\times 3.14 \\times 4 \\times 12 = 301.44$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0069",
+    "group": true,
+    "stimulant": "সমবৃত্তভূমিক বেলনের ভূমির ব্যাসার্ধ $3$ সে.মি. ও উচ্চতা $5$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বেলনটির ভূমির ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$9\\pi$ বর্গ সে.মি.", "$15\\pi$ বর্গ সে.মি.", "$25\\pi$ বর্গ সে.মি.", "$30\\pi$ বর্গ সে.মি."],
+        "answer": [0],
+        "explain": "<b>ভূমির ক্ষেত্রফল নির্ণয়:</b> সমবৃত্তভূমিক বেলনের ভূমির ব্যাসার্ধ $r = 3$ সে.মি.।<br><br>আমরা জানি, ভূমির ক্ষেত্রফল $= \\pi r^2$<br>$= \\pi \\times 3^2 = 9\\pi$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বেলনটির সমগ্র পৃষ্ঠের ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$56.56$ বর্গ সে.মি. (প্রায়)", "$94.20$ বর্গ সে.মি. (প্রায়)", "$150.72$ বর্গ সে.মি. (প্রায়)", "$251.20$ বর্গ সে.মি. (প্রায়)"],
+        "answer": [2],
+        "explain": "<b>সমগ্র পৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> ব্যাসার্ধ $r = 3$ সে.মি., উচ্চতা $h = 5$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>সমবৃত্তভূমিক বেলনের সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 2\\pi r(r + h)$<br>$= 2 \\times 3.14 \\times 3 \\times (3 + 5)$<br>$= 6 \\times 3.14 \\times 8 = 150.72$ বর্গ সে.মি. (প্রায়)।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch10p3_q0071",
+    "group": true,
+    "stimulant": "একটি বৃত্তের ব্যাসার্ধ $4$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "বৃত্তটির পরিধি কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$12.56$", "$25.12$", "$50.24$", "$100.48$"],
+        "answer": [1],
+        "explain": "<b>পরিধি নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 4$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, বৃত্তের পরিধি $= 2\\pi r$<br>$= 2 \\times 3.14 \\times 4 = 25.12$ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বৃত্তটির ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$12.56$", "$25.12$", "$50.24$", "$100.48$"],
+        "answer": [2],
+        "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> বৃত্তের ব্যাসার্ধ $r = 4$ সে.মি. এবং $\\pi \\approx 3.14$<br><br>আমরা জানি, বৃত্তের ক্ষেত্রফল $= \\pi r^2$<br>$= 3.14 \\times 4^2 = 3.14 \\times 16 = 50.24$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
 
 
 
