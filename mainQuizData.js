@@ -89781,6 +89781,1071 @@ const MAIN_QUIZ_DATA_MAP = [
     ]
   },
   {
+    "id": "class8_math_ch9_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের সমকোণের বিপরীত বাহুকে কী বলে?",
+    "type": "MCQ",
+    "options": ["লম্ব", "ভূমি", "মধ্যমা", "অতিভুজ"],
+    "answer": [3],
+    "explain": "<b>সমকোণী ত্রিভুজের বাহুর পরিচয়:</b> একটি সমকোণী ত্রিভুজে একটি কোণ সমকোণ ($90^\\circ$) হয়।<br>সমকোণের ঠিক বিপরীত পাশের সবচেয়ে বড় বাহুটিকে <b>অতিভুজ</b> বলা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এর $AC$ অতিভুজ হলে সমকোণ কোনটি হবে?",
+    "type": "MCQ",
+    "options": ["$\\angle ABC$", "$\\angle BAC$", "$\\angle CAB$", "$\\angle ACB$"],
+    "answer": [0],
+    "explain": "<b>সমকোণ নির্ণয়:</b> সমকোণী ত্রিভুজে অতিভুজের বিপরীত কোণই সমকোণ হয়।<br>এখানে $\\triangle ABC$ এর অতিভুজ $AC$। $AC$ বাহুর বিপরীত শীর্ষবিন্দু হলো $B$, তাই সমকোণটি হলো $\\angle ABC$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এর $\\angle B$ সমকোণ হলে অতিভুজ কী হবে?",
+    "type": "MCQ",
+    "options": ["$BC$", "$AC$", "$AB$", "$BA$"],
+    "answer": [1],
+    "explain": "<b>অতিভুজ নির্ণয়:</b> সমকোণের বিপরীত বাহুকে অতিভুজ বলে।<br>$\\triangle ABC$ এর $\\angle B$ সমকোণ হওয়ায় এর বিপরীত বাহু হলো $AC$। সুতরাং অতিভুজ $AC$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের ক্ষেত্রে দুইটি কোণ $45^\\circ$ হওয়ার শর্তটি কী?",
+    "type": "MCQ",
+    "options": ["ভূমি $=$ লম্ব", "ভূমি $>$ লম্ব", "ভূমি $<$ লম্ব", "ভূমি $\\ge$ লম্ব"],
+    "answer": [0],
+    "explain": "<b>সমকোণী ত্রিভুজের কোণের সম্পর্ক:</b> সমকোণী ত্রিভুজের একটি কোণ $90^\\circ$ এবং অপর একটি সূক্ষ্মকোণ $45^\\circ$ হলে, তৃতীয় কোণটি হবে $180^\\circ - (90^\\circ + 45^\\circ) = 45^\\circ$।<br>যেহেতু দুটি কোণ সমান ($45^\\circ$ করে), তাই তাদের বিপরীত বাহুদ্বয়ও সমান হবে। অর্থাৎ, <b>ভূমি $=$ লম্ব</b>।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের তিন কোণের সমষ্টি কত?",
+    "type": "MCQ",
+    "options": ["$90^\\circ$", "$120^\\circ$", "$180^\\circ$", "$270^\\circ$"],
+    "answer": [2],
+    "explain": "<b>ত্রিভুজের কোণের সমষ্টি:</b> যেকোনো ত্রিভুজের (সমকোণী ত্রিভুজসহ) তিন কোণের সমষ্টি সর্বদা দুই সমকোণ বা $180^\\circ$ এর সমান হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "তিনটি বাহুর দৈর্ঘ্য দেওয়া আছে। নিচের কোন ক্ষেত্রে ত্রিভুজ আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["$4$ সে.মি., $7$ সে.মি., $13$ সে.মি.", "$3$ সে.মি., $5$ সে.মি., $8$ সে.মি.", "$3$ সে.মি., $6$ সে.মি., $10$ সে.মি.", "$6$ সে.মি., $8$ সে.মি., $10$ সে.মি."],
+    "answer": [3],
+    "explain": "<b>ত্রিভুজ গঠনের শর্ত:</b> ত্রিভুজ আঁকতে হলে যেকোনো দুই বাহুর দৈর্ঘ্যের সমষ্টি তৃতীয় বাহুর দৈর্ঘ্য অপেক্ষা বৃহত্তর হতে হবে।<br>অপশনগুলোর মধ্যে দেখা যায়: $6 + 8 = 14 > 10$, যা শর্তটি মেনে চলে। তাই $6$ সে.মি., $8$ সে.মি., $10$ সে.মি. দ্বারা ত্রিভুজ আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন বাহুগুলো দ্বারা একটি সমকোণী ত্রিভুজ আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["$3, 4, 5$", "$4, 4, 5$", "$6, 7, 8$", "$1, 6, 7$"],
+    "answer": [0],
+    "explain": "<b>পিথাগোরাসের উপপাদ্য যাচাই:</b> সমকোণী ত্রিভুজের ক্ষেত্রে বৃহত্তম বাহুর বর্গ অপর দুই বাহুর বর্গের সমষ্টির সমান হয়।<br>$3, 4, 5$ এর ক্ষেত্রে: $5^2 = 25$ এবং $3^2 + 4^2 = 9 + 16 = 25$।<br>যেহেতু $5^2 = 3^2 + 4^2$, তাই এটি দ্বারা সমকোণী ত্রিভুজ আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন অনুপাতটি দ্বারা একটি সমকোণী ত্রিভুজ অঙ্কন করা যাবে?",
+    "type": "MCQ",
+    "options": ["$3 : 4 : 5$", "$3 : 5 : 7$", "$4 : 5 : 7$", "$4 : 9 : 10$"],
+    "answer": [0],
+    "explain": "<b>পিথাগোরীয় ত্রয়ী:</b> সমকোণী ত্রিভুজের বাহুগুলোর অনুপাতে বৃহত্তম অংশের বর্গ অপর দুই অংশের বর্গের সমষ্টির সমান হয়।<br>$3 : 4 : 5$ এর ক্ষেত্রে $5^2 = 3^2 + 4^2$ ($25 = 9 + 16$) সত্য। তাই এই অনুপাত দিয়ে সমকোণী ত্রিভুজ আঁকা যাবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "ত্রিভুজের বাহুগুলোর অনুপাত $1 : 1 : \\sqrt{2}$, ত্রিভুজটি কোন ধরনের?",
+    "type": "MCQ",
+    "options": ["সমকোণী", "সমবাহু", "স্থূলকোণী", "বিষমবাহু"],
+    "answer": [0],
+    "explain": "<b>ত্রিভুজের ধরন নির্ণয়:</b> বাহুগুলোর অনুপাত $1 : 1 : \\sqrt{2}$ হলে, বৃহত্তম অংশের বর্গ $= (\\sqrt{2})^2 = 2$।<br>অপর দুই অংশের বর্গের সমষ্টি $= 1^2 + 1^2 = 1 + 1 = 2$।<br>যেহেতু $(\\sqrt{2})^2 = 1^2 + 1^2$, তাই এটি একটি <b>সমকোণী</b> ত্রিভুজ।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন পরিমাপের জন্য একটি সমকোণী ত্রিভুজ আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["$5, 6, 7$", "$5, 12, 13$", "$6, 7, 10$", "$7, 8, 10$"],
+    "answer": [1],
+    "explain": "<b>পিথাগোরাসের উপপাদ্যের প্রয়োগ:</b> $5, 12, 13$ পরিমাপের ক্ষেত্রে বৃহত্তম বাহু $13$।<br>এখানে $13^2 = 169$ এবং $5^2 + 12^2 = 25 + 144 = 169$।<br>যেহেতু $13^2 = 5^2 + 12^2$, তাই $5, 12, 13$ পরিমাপ দ্বারা সমকোণী ত্রিভুজ আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন পরিমাপ দ্বারা সমকোণী ত্রিভুজ আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["$3, 4, 5$", "$4, 5, 6$", "$5, 6, 7$", "$5, 8, 10$"],
+    "answer": [0],
+    "explain": "<b>সমকোণী ত্রিভুজের শর্ত:</b> $3, 4, 5$ এর ক্ষেত্রে দেখা যায় $3^2 + 4^2 = 9 + 16 = 25 = 5^2$।<br>অর্থাৎ দুইটি বাহুর বর্গের সমষ্টি তৃতীয় বাহুর বর্গের সমান হওয়ায় এটি দ্বারা সমকোণী ত্রিভুজ আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন তিনটি বাহু দ্বারা ত্রিভুজ আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["$1, 1, \\sqrt{2}$", "$3, 5, 8$", "$3, 5, 9$", "$4, 6, 10$"],
+    "answer": [0],
+    "explain": "<b>ত্রিভুজ গঠনের শর্ত:</b> ত্রিভুজের যেকোনো দুই বাহুর যোগফল তৃতীয় বাহু অপেক্ষা বড় হতে হয়।<br>$1, 1, \\sqrt{2}$ এর ক্ষেত্রে $\\sqrt{2} \\approx 1.414$। এখানে $1 + 1 = 2 > 1.414$।<br>অন্য বিকল্পগুলোতে দুই বাহুর যোগফল তৃতীয় বাহুর সমান বা ছোট হওয়ায় ত্রিভুজ আঁকা যাবে না।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0013",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"150\" viewBox=\"0 0 280 150\" style=\"max-width:100%;height:auto;\"><polygon points=\"60,20 60,120 180,120\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"60,108 72,108 72,120\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"46\" y=\"22\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"46\" y=\"126\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"185\" y=\"126\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"125\" y=\"65\" font-size=\"12\" font-family=\"sans-serif\">13 সে.মি.</text><text x=\"100\" y=\"138\" font-size=\"12\" font-family=\"sans-serif\">12 সে.মি.</text></svg>",
+    "q": "$\\triangle ABC$ এর ক্ষেত্রফল কত বর্গ একক?",
+    "type": "MCQ",
+    "options": ["$156$ বর্গ একক", "$78$ বর্গ একক", "$60$ বর্গ একক", "$30$ বর্গ একক"],
+    "answer": [3],
+    "explain": "<b>সমকোণী ত্রিভুজের ক্ষেত্রফল নির্ণয়:</b> চিত্রে $\\angle B = 90^\\circ$, অতিভুজ $AC = 13$ এবং ভূমি $BC = 12$।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, লম্ব $AB = \\sqrt{AC^2 - BC^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5$ একক।<br>সুতরাং $\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 12 \\times 5 = 30$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0014",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"140\" viewBox=\"0 0 280 140\" style=\"max-width:100%;height:auto;\"><polygon points=\"60,20 60,110 170,110\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"60,98 72,98 72,110\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"18\" y=\"68\" font-size=\"12\" font-family=\"sans-serif\">6 সে.মি.</text><text x=\"95\" y=\"128\" font-size=\"12\" font-family=\"sans-serif\">8 সে.মি.</text></svg>",
+    "q": "ত্রিভুজটির ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$12$", "$24$", "$36$", "$48$"],
+    "answer": [1],
+    "explain": "<b>সমকোণী ত্রিভুজের ক্ষেত্রফল:</b> চিত্রে ত্রিভুজটি সমকোণী, যার ভূমি $= 8$ সে.মি. এবং উচ্চতা (লম্ব) $= 6$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 8 \\times 6 = 24$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$5$ মিটার ভূমি বিশিষ্ট কোনো ত্রিভুজের ক্ষেত্রফল $18$ বর্গমিটার হলে, উহার উচ্চতা হবে—",
+    "type": "MCQ",
+    "options": ["$3.6$ মি.", "$7.2$ মি.", "$1.8$ মি.", "$9$ মি."],
+    "answer": [1],
+    "explain": "<b>ত্রিভুজের উচ্চতা নির্ণয়:</b> আমরা জানি, ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা}$।<br>প্রশ্নমতে, $\\frac{1}{2} \\times 5 \\times \\text{উচ্চতা} = 18$<br>বা, $\\text{উচ্চতা} = \\frac{18 \\times 2}{5} = \\frac{36}{5} = 7.2$ মিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "ত্রিভুজের যেকোনো দুই বাহুর মধ্যবিন্দু সংযোজক রেখাংশ ত্রিভুজের মাঝে একটি ত্রিভুজ উৎপন্ন করে যার ক্ষেত্রফল হবে—",
+    "type": "MCQ",
+    "options": ["ত্রিভুজের ক্ষেত্রফলের সমান", "ত্রিভুজের ক্ষেত্রফলের এক চতুর্থাংশ", "ত্রিভুজের ক্ষেত্রফলের অর্ধাংশ", "ত্রিভুজের ক্ষেত্রফলের তিন চতুর্থাংশ"],
+    "answer": [1],
+    "explain": "<b>মধ্যবিন্দু উপপাদ্যের ক্ষেত্রফল:</b> ত্রিভুজের যেকোনো দুই বাহুর মধ্যবিন্দু সংযোজক রেখাংশ তৃতীয় বাহুর সমান্তরাল ও অর্ধেক হয় এবং এটি মূল ত্রিভুজের সাথে একটি সদৃশ কোণী ত্রিভুজ গঠন করে যার বাহুগুলো মূল ত্রিভুজের বাহুগুলোর $\\frac{1}{2}$ অংশ।<br>সদৃশ ত্রিভুজের ক্ষেত্রফলের অনুপাত অনুরূপ বাহুর বর্গের অনুপাতের সমান হওয়ায়, নতুন ত্রিভুজটির ক্ষেত্রফল মূল ত্রিভুজের ক্ষেত্রফলের $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ অংশ বা <b>এক চতুর্থাংশ</b> হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের পার্থক্য $25^\\circ$ হলে ক্ষুদ্রতম কোণটির মান কত ডিগ্রি?",
+    "type": "MCQ",
+    "options": ["$65$", "$57.5$", "$32.5$", "$45$"],
+    "answer": [2],
+    "explain": "<b>সূক্ষ্মকোণ নির্ণয়:</b> সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের সমষ্টি $90^\\circ$।<br>ধরি, ক্ষুদ্রতম কোণটি $x^\\circ$, তবে অপর কোণটি $(x + 25)^\\circ$।<br>প্রশ্নমতে, $x + (x + 25) = 90$<br>বা, $2x = 90 - 25 = 65$<br>বা, $x = \\frac{65}{2} = 32.5^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এ, $AB = AC$ এবং $\\angle A = 80^\\circ$, $\\angle B$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$40^\\circ$", "$50^\\circ$", "$60^\\circ$", "$100^\\circ$"],
+    "answer": [1],
+    "explain": "<b>সমদ্বিবাহু ত্রিভুজের কোণ নির্ণয়:</b> যেহেতু $AB = AC$, তাই $\\triangle ABC$ একটি সমদ্বিবাহু ত্রিভুজ এবং সমান বাহুদ্বয়ের বিপরীত কোণদ্বয় সমান, অর্থাৎ $\\angle B = \\angle C$।<br>ত্রিভুজের তিন কোণের সমষ্টি $180^\\circ$ হওয়ায়:<br>$\\angle A + \\angle B + \\angle C = 180^\\circ$<br>বা, $80^\\circ + \\angle B + \\angle B = 180^\\circ$<br>বা, $2\\angle B = 180^\\circ - 80^\\circ = 100^\\circ$<br>সুতরাং $\\angle B = \\frac{100^\\circ}{2} = 50^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের একটি সূক্ষ্মকোণ $30^\\circ$ হলে, অপর সূক্ষ্মকোণটি কত?",
+    "type": "MCQ",
+    "options": ["$45^\\circ$", "$90^\\circ$", "$60^\\circ$", "$30^\\circ$"],
+    "answer": [2],
+    "explain": "<b>অপর সূক্ষ্মকোণ নির্ণয়:</b> সমকোণী ত্রিভুজের দুইটি সূক্ষ্মকোণের যোগফল $90^\\circ$ হয়।<br>একটি সূক্ষ্মকোণ $30^\\circ$ হলে, অপর সূক্ষ্মকোণটি হবে $90^\\circ - 30^\\circ = 60^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের একটি $60^\\circ$ অপর সূক্ষ্মকোণের মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$30^\\circ$", "$35^\\circ$", "$40^\\circ$", "$45^\\circ$"],
+    "answer": [0],
+    "explain": "<b>সূক্ষ্মকোণের মান নির্ণয়:</b> সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের সমষ্টি $90^\\circ$।<br>একটি কোণ $60^\\circ$ হলে, অপর কোণটির মান হবে $90^\\circ - 60^\\circ = 30^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের সূক্ষ্মকোণের পার্থক্য $5^\\circ$ হলে বৃহত্তম কোণটির মান কত?",
+    "type": "MCQ",
+    "options": ["$42.5^\\circ$", "$43^\\circ$", "$47.5^\\circ$", "$48^\\circ$"],
+    "answer": [2],
+    "explain": "<b>বৃহত্তম সূক্ষ্মকোণ নির্ণয়:</b> সমকোণী ত্রিভুজের দুইটি সূক্ষ্মকোণের সমষ্টি $90^\\circ$।<br>ধরি, বৃহত্তম সূক্ষ্মকোণটি $x^\\circ$, তবে অপর কোণটি হবে $(x - 5)^\\circ$।<br>প্রশ্নমতে, $x + (x - 5) = 90$<br>বা, $2x - 5 = 90$<br>বা, $2x = 95$<br>বা, $x = \\frac{95}{2} = 47.5^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের পার্থক্য $15^\\circ$ হলে, ক্ষুদ্রতম কোণটির মান কত ডিগ্রি?",
+    "type": "MCQ",
+    "options": ["$65$", "$37.5$", "$32.5$", "$45$"],
+    "answer": [1],
+    "explain": "<b>সূক্ষ্মকোণ নির্ণয়:</b> সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয়ের সমষ্টি $90^\\circ$।<br>ধরি, সূক্ষ্মকোণ দুটি $x$ ও $y$, যেখানে $x > y$।<br>তাহলে, $x + y = 90^\\circ$ এবং $x - y = 15^\\circ$।<br>প্রথম সমীকরণ থেকে দ্বিতীয় সমীকরণ বিয়োগ করে পাই: $2y = 90^\\circ - 15^\\circ = 75^\\circ$<br>বা, $y = \\frac{75^\\circ}{2} = 37.5^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$-এ, $AB = AC$ এবং $\\angle A$ এর সমদ্বিখণ্ডক $AD$, $BC$ কে $D$ বিন্দুতে ছেদ করলে,",
+    "type": "MCQ",
+    "options": ["$AB > AC$", "$AB < AC$", "$AD \\parallel BC$", "$AD \\perp BC$"],
+    "answer": [3],
+    "explain": "<b>সমদ্বিবাহু ত্রিভুজের বৈশিষ্ট্য:</b> সমদ্বিবাহু ত্রিভুজের সমান সমান বাহু সংলগ্ন কোণ বা শীর্ষকোণের সমদ্বিখণ্ডক ভূমিকে সমদ্বিখণ্ডিত করে এবং ভূমির ওপর লম্ব হয়।<br>এখানে $AB = AC$ এবং $AD$, $\\angle A$ এর সমদ্বিখণ্ডক হওয়ায় $AD$, $BC$ ভূমির ওপর লম্ব হবে। অর্থাৎ, $AD \\perp BC$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABC$ ত্রিভুজের $BC$ অতিভুজ হলে—<ol type='i'><li>$\\angle A =$ সমকোণ</li><li>$\\angle B$ ও $\\angle C =$ সূক্ষ্মকোণ</li><li>$\\angle B + \\angle C = 90^\\circ$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b> $ABC$ সমকোণী ত্রিভুজের অতিভুজ $BC$ হওয়ায় এর বিপরীত কোণ $\\angle A$ হবে সমকোণ ($90^\\circ$)।<br>ত্রিভুজের তিন কোণের সমষ্টি $180^\\circ$ হওয়ায় অপর দুই কোণ $\\angle B + \\angle C = 180^\\circ - 90^\\circ = 90^\\circ$।<br>যেহেতু দুটি ধনাত্মক কোণের যোগফল $90^\\circ$, তাই $\\angle B$ ও $\\angle C$ প্রত্যেকেই $90^\\circ$ অপেক্ষা ছোট অর্থাৎ সূক্ষ্মকোণ। সুতরাং তিনটি তথ্যই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজ আঁকা যাবে যদি বাহুগুলোর অনুপাত—<ol type='i'><li>$3 : 4 : 5$</li><li>$1 : 1 : \\sqrt{2}$</li><li>$2 : 3 : 5$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>পিথাগোরাসের শর্ত যাচাই:</b><br>(i) $3^2 + 4^2 = 9 + 16 = 25 = 5^2$ (সমকোণী ত্রিভুজ গঠন করে)।<br>(ii) $1^2 + 1^2 = 1 + 1 = 2 = (\\sqrt{2})^2$ (সমকোণী ত্রিভুজ গঠন করে)।<br>(iii) $2 + 3 = 5$, এখানে দুই বাহুর যোগফল তৃতীয় বাহুর সমান হওয়ায় ত্রিভুজই গঠন করা সম্ভব নয়।<br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0026",
+    "group": true,
+    "stimulant": "<svg xmlns='http://www.w3.org/2000/svg' width='280' height='140'><path d='M30,20 30,112 h8 v-8 h-8 v8 M30,112 191,112 h-8 v-8 h8 v8 M191,112 191,43 M191,43 99,112 M99,112 30,20 M30,20 191,43' fill='none' stroke='black' stroke-width='1.5'/><text x=\"16\" y=\"22\" font-size=\"13\" font-family=\"sans-serif\">P</text><text x=\"16\" y=\"118\" font-size=\"13\" font-family=\"sans-serif\">Q</text><text x=\"96\" y=\"126\" font-size=\"13\" font-family=\"sans-serif\">R</text><text x=\"196\" y=\"118\" font-size=\"13\" font-family=\"sans-serif\">S</text><text x=\"196\" y=\"48\" font-size=\"13\" font-family=\"sans-serif\">T</text></svg><br>চিত্রে $PQ = RS = 4$ সে.মি., $QR = TS = 3$ সে.মি., $PR = RT = 5$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\triangle PQR$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$5$ বর্গ সে.মি.", "$6$ বর্গ সে.মি.", "$12$ বর্গ সে.মি.", "$25$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>$\\triangle PQR$ এর ক্ষেত্রফল নির্ণয়:</b> চিত্রে $\\triangle PQR$ একটি সমকোণী ত্রিভুজ, যার ভূমি $QR = 3$ সে.মি. এবং উচ্চতা $PQ = 4$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 3 \\times 4 = 6$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQST$ ট্রাপিজিয়ামের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$10.5$ বর্গ সে.মি.", "$14$ বর্গ সে.মি.", "$24.5$ বর্গ সে.মি.", "$98$ বর্গ সে.মি."],
+        "answer": [2],
+        "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> চিত্রে $PQST$ একটি ট্রাপিজিয়াম যার সমান্তরাল বাহু দুটি $PQ = 4$ সে.মি. ও $TS = 3$ সে.মি. এবং এদের মধ্যবর্তী দূরত্ব (উচ্চতা) $QS = QR + RS = 3 + 4 = 7$ সে.মি.।<br>ট্রাপিজিয়ামের ক্ষেত্রফল $= \\frac{1}{2} \\times (\\text{সমান্তরাল বাহুদ্বয়ের যোগফল}) \\times \\text{উচ্চতা}$<br>$= \\frac{1}{2} \\times (4 + 3) \\times 7 = \\frac{1}{2} \\times 7 \\times 7 = \\frac{49}{2} = 24.5$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0028",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"140\" viewBox=\"0 0 280 140\" style=\"max-width:100%;height:auto;\"><polygon points=\"140,20 80,120 200,120\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"70\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"136\" y=\"15\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"66\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"205\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"96\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">E</text><text x=\"175\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">F</text></svg><br>চিত্রে $E$ ও $F$ যথাক্রমে $AB$ ও $AC$ এর মধ্যবিন্দু।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle AEF = 50^\\circ$ হলে, $\\angle ABC =$ কত?",
+        "type": "MCQ",
+        "options": ["$25^\\circ$", "$40^\\circ$", "$50^\\circ$", "$100^\\circ$"],
+        "answer": [2],
+        "explain": "<b>অনুরূপ কোণের সম্পর্ক:</b> যেহেতু $E$ ও $F$ যথাক্রমে $AB$ ও $AC$ বাহুর মধ্যবিন্দু, তাই মধ্যবিন্দু উপপাদ্য অনুযায়ী $EF \\parallel BC$।<br>$EF \\parallel BC$ এবং $AB$ তাদের ছেদক হওয়ায় $\\angle AEF$ এবং $\\angle ABC$ পরস্পর অনুরূপ কোণ এবং সমান।<br>সুতরাং $\\angle ABC = \\angle AEF = 50^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "চিত্রে—<ol type='i'><li>$EF \\parallel BC$</li><li>$EF = 2BC$</li><li>$\\frac{AE}{AB} = \\frac{EF}{BC}$</li></ol><br>নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+        "answer": [1],
+        "explain": "<b>মধ্যবিন্দু উপপাদ্য ও সদৃশ ত্রিভুজের অনুপাত:</b><br>(i) ত্রিভুজের দুই বাহুর মধ্যবিন্দু সংযোজক রেখাংশ তৃতীয় বাহুর সমান্তরাল, অর্থাৎ $EF \\parallel BC$ (সঠিক)।<br>(ii) $EF$ এর দৈর্ঘ্য $BC$ এর অর্ধেক, অর্থাৎ $EF = \\frac{1}{2}BC$ বা $BC = 2EF$। তাই $EF = 2BC$ ভুল।<br>(iii) $\\triangle AEF$ ও $\\triangle ABC$ সদৃশকোণী হওয়ায় এদের অনুরূপ বাহুগুলোর অনুপাত সমান: $\\frac{AE}{AB} = \\frac{EF}{BC} = \\frac{1}{2}$ (সঠিক)।<br>সুতরাং i ও iii সঠিক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0030",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"140\" viewBox=\"0 0 280 140\" style=\"max-width:100%;height:auto;\"><polygon points=\"140,20 80,120 200,120\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"70\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"136\" y=\"15\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"66\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"205\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"96\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"175\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">E</text></svg><br>চিত্রে $AB$ ও $AC$ বাহুর মধ্যবিন্দু যথাক্রমে $D$ ও $E$ এবং $BC \\parallel DE$",
+    "q": "$BC = 6$ সে.মি. হলে, $DE =$ কত?",
+    "type": "MCQ",
+    "options": ["$3$ সে.মি.", "$6$ সে.মি.", "$9$ সে.মি.", "$36$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>মধ্যবিন্দু উপপাদ্য:</b> ত্রিভুজের যেকোনো দুই বাহুর মধ্যবিন্দুর সংযোজক রেখাংশ তৃতীয় বাহুর অর্ধেক হয়।<br>এখানে $D$ ও $E$ যথাক্রমে $AB$ ও $AC$ এর মধ্যবিন্দু হওয়ায়, $DE = \\frac{1}{2} BC = \\frac{1}{2} \\times 6 = 3$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0031",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"140\" viewBox=\"0 0 280 140\" style=\"max-width:100%;height:auto;\"><polygon points=\"140,20 80,120 200,120\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"70\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"136\" y=\"15\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"66\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"205\" y=\"125\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"96\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"175\" y=\"73\" font-size=\"13\" font-family=\"sans-serif\">E</text></svg><br>চিত্রে $AB$ ও $AC$ বাহুর মধ্যবিন্দু যথাক্রমে $D$ ও $E$ এবং $BC \\parallel DE$",
+    "q": "$\\angle ABC = 50^\\circ$ হলে, $\\angle ADE =$ কত?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$70^\\circ$", "$50^\\circ$", "$100^\\circ$"],
+    "answer": [2],
+    "explain": "<b>অনুরূপ কোণ নির্ণয়:</b> যেহেতু $BC \\parallel DE$ এবং $AB$ তাদের ছেদক, তাই $\\angle ADE$ এবং $\\angle ABC$ পরস্পর অনুরূপ কোণ।<br>অনুরূপ কোণদ্বয় সমান হওয়ায় $\\angle ADE = \\angle ABC = 50^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0032",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"140\" viewBox=\"0 0 280 140\" style=\"max-width:100%;height:auto;\"><polygon points=\"90,20 90,110 180,110\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"90,98 102,98 102,110\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"76\" y=\"22\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"76\" y=\"116\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"185\" y=\"116\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"46\" y=\"68\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text><text x=\"118\" y=\"128\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle A =$ কত?",
+        "type": "MCQ",
+        "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+        "answer": [1],
+        "explain": "<b>সমদ্বিবাহু সমকোণী ত্রিভুজের কোণ:</b> চিত্রে $\\angle B = 90^\\circ$ এবং $AB = BC = 4$ সে.মি.।<br>সমান বাহুর বিপরীত কোণ সমান হওয়ায় $\\angle A = \\angle C$।<br>সুতরাং $\\angle A + \\angle C = 180^\\circ - 90^\\circ = 90^\\circ \\implies 2\\angle A = 90^\\circ \\implies \\angle A = 45^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\triangle ABC$ এর ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$8$", "$16$", "$32$", "$64$"],
+        "answer": [0],
+        "explain": "<b>সমকোণী ত্রিভুজের ক্ষেত্রফল:</b> ত্রিভুজটির ভূমি $BC = 4$ সে.মি. এবং উচ্চতা $AB = 4$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 4 \\times 4 = 8$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0034",
+    "group": false,
+    "stimulant": "",
+    "q": "পিথাগোরাস কোন শতাব্দীর দার্শনিক ছিলেন?",
+    "type": "MCQ",
+    "options": ["$১০$ম", "$৮$ম", "$৭$ম", "$৬$ষ্ঠ"],
+    "answer": [3],
+    "explain": "<b>ঐতিহাসিক তথ্য:</b> গ্রিক দার্শনিক ও গণিতবিদ পিথাগোরাস খ্রিষ্টপূর্ব <b>৬ষ্ঠ</b> শতাব্দীর দার্শনিক ছিলেন।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0035",
+    "group": false,
+    "stimulant": "",
+    "q": "পিথাগোরাস তাঁর উপপাদ্যটি বর্ণনা করেন খ্রিষ্টের জন্মের প্রায়—",
+    "type": "MCQ",
+    "options": ["$600$ বছর পরে", "$600$ বছর পূর্বে", "$1000$ বছর পরে", "$1000$ বছর পূর্বে"],
+    "answer": [1],
+    "explain": "<b>ঐতিহাসিক তথ্য:</b> গ্রিক পণ্ডিত পিথাগোরাস খ্রিষ্টের জন্মের প্রায় <b>$600$ বছর পূর্বে</b> (খ্রিষ্টপূর্ব ৬ষ্ঠ শতাব্দীতে) সমকোণী ত্রিভুজের বাহুগুলোর মধ্যকার সম্পর্কবিষয়ক বিখ্যাত উপপাদ্যটি বর্ণনা করেন।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0036",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো সমকোণী ত্রিভুজের যদি অতিভুজ $a$, লম্ব $b$ ও ভূমি $c$ হয়, তবে পিথাগোরাসের উক্তিটি কী হবে?",
+    "type": "MCQ",
+    "options": ["$a^2 + b^2 = c^2$", "$a^2 + c^2 = b^2$", "$b^2 + c^2 = a^2$", "$a^2 - c^2 = b^2$"],
+    "answer": [2],
+    "explain": "<b>পিথাগোরাসের উপপাদ্য:</b> সমকোণী ত্রিভুজের অতিভুজের ওপর অঙ্কিত বর্গক্ষেত্র অপর দুই বাহুর ওপর অঙ্কিত বর্গক্ষেত্রদ্বয়ের সমষ্টির সমান।<br>এখানে অতিভুজ $= a$, লম্ব $= b$ এবং ভূমি $= c$ হওয়ায়, $(\\text{লম্ব})^2 + (\\text{ভূমি})^2 = (\\text{অতিভুজ})^2 \\implies b^2 + c^2 = a^2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0037",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের অতিভুজের উপর অঙ্কিত বর্গক্ষেত্র অপর দুই বাহুর উপর অঙ্কিত বর্গ ক্ষেত্রদ্বয়ের ক্ষেত্রফলের সমষ্টির সমান—উপপাদ্যটি কে বিবৃত করেছেন?",
+    "type": "MCQ",
+    "options": ["টলেমী", "দ্য মরগ্যান", "কন্টে", "পিথাগোরাস"],
+    "answer": [3],
+    "explain": "<b>উপপাদ্যের প্রবক্তা:</b> সমকোণী ত্রিভুজের বাহুগুলোর বর্গের সম্পর্কসংক্রান্ত এই বিখ্যাত উপপাদ্যটি গ্রিক গণিতবিদ <b>পিথাগোরাস</b> বিবৃত করেছেন, যা পিথাগোরাসের উপপাদ্য নামে পরিচিত।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0038",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের ভূমির দৈর্ঘ্য $a$ এবং লম্বের দৈর্ঘ্য $b$ হলে, ত্রিভুজটির অতিভুজ কত হবে?",
+    "type": "MCQ",
+    "options": ["$a^2 + b^2$", "$a + b$", "$(a + b)^2$", "$\\sqrt{a^2 + b^2}$"],
+    "answer": [3],
+    "explain": "<b>অতিভুজের দৈর্ঘ্য নির্ণয়:</b> পিথাগোরাসের উপপাদ্য অনুসারে,<br>$(\\text{অতিভুজ})^2 = (\\text{ভূমি})^2 + (\\text{লম্ব})^2 = a^2 + b^2$<br>সুতরাং, $\\text{অতিভুজ} = \\sqrt{a^2 + b^2}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0039",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"60,20 60,105 180,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"60,93 72,93 72,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"46\" y=\"24\" font-size=\"13\" font-family=\"sans-serif\">P</text><text x=\"46\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">Q</text><text x=\"185\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">R</text></svg>",
+    "q": "$\\triangle PQR$ এর ক্ষেত্রে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$PQ^2 = PR^2 + QR^2$", "$QR^2 = PR^2 + PQ^2$", "$QR^2 = PR^2 - PQ^2$", "$PR^2 = PQ^2 - QR^2$"],
+    "answer": [2],
+    "explain": "<b>পিথাগোরাসের সূত্রের রূপান্তর:</b> চিত্রে $\\angle Q = 90^\\circ$ এবং সমকোণের বিপরীত বাহু $PR$ হলো অতিভুজ।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $PR^2 = PQ^2 + QR^2$।<br>পক্ষান্তর করে পাই: $QR^2 = PR^2 - PQ^2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "পিথাগোরাসের উপপাদ্য কোন ত্রিভুজের জন্য প্রযোজ্য?",
+    "type": "MCQ",
+    "options": ["সমবাহু", "বিষমবাহু", "সমকোণী", "স্থূলকোণী"],
+    "answer": [2],
+    "explain": "<b>উপপাদ্যের ক্ষেত্র:</b> পিথাগোরাসের উপপাদ্য শুধুমাত্র <b>সমকোণী</b> ত্রিভুজের তিনটি বাহুর দৈর্ঘ্যের সম্পর্ক নির্ণয়ের জন্য প্রযোজ্য।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle PQR$ এর $\\angle R =$ এক সমকোণ হলে, নিচের কোন সম্পর্কটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$PR^2 = PQ^2 + PQ^2$", "$PQ^2 = PR^2 + QR^2$", "$PQ^2 + RQ^2 = PR^2$", "$PQ^2 = PR^2 - QR^2$"],
+    "answer": [1],
+    "explain": "<b>পিথাগোরাসের উপপাদ্য:</b> যেহেতু $\\angle R = 90^\\circ$ (সমকোণ), তাই এর বিপরীত বাহু $PQ$ হলো অতিভুজ।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $(\\text{অতিভুজ})^2 = (\\text{লম্ব})^2 + (\\text{ভূমি})^2$।<br>অর্থাৎ, $PQ^2 = PR^2 + RQ^2$ বা $PQ^2 - RQ^2 = PR^2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0042",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$-এর $AB^2 = AC^2 + BC^2$ হলে $\\angle C$ এর পরিমাপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$45^\\circ$", "$60^\\circ$", "$90^\\circ$", "$180^\\circ$"],
+    "answer": [2],
+    "explain": "<b>পিথাগোরাসের উপপাদ্যের বিপরীত:</b> কোনো ত্রিভুজের এক বাহুর বর্গ অপর দুই বাহুর বর্গের সমষ্টির সমান হলে, প্রথম বাহুর বিপরীত কোণটি সমকোণ হয়।<br>এখানে $AB^2 = AC^2 + BC^2$, যেখানে $AB$ এর বিপরীত কোণ হলো $\\angle C$।<br>সুতরাং $\\angle C = 90^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এ $\\angle B =$ এক সমকোণ। $AC = 10$ সে.মি.। ত্রিভুজটির বাহুগুলোর দৈর্ঘ্যের বর্গের সমষ্টি কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$24$", "$100$", "$200$", "$480$"],
+    "answer": [2],
+    "explain": "<b>বাহুগুলোর বর্গের সমষ্টি নির্ণয়:</b> $\\triangle ABC$ এ $\\angle B = 90^\\circ$, তাই অতিভুজ $AC = 10$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুসারে, $AB^2 + BC^2 = AC^2 = 10^2 = 100$।<br>সুতরাং তিনটি বাহুর দৈর্ঘ্যের বর্গের সমষ্টি $= AB^2 + BC^2 + AC^2 = 100 + 100 = 200$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0044",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের অতিভুজ $10$ মি. এবং অপর বাহুদ্বয়ের একটি $6$ মিটার হলে, অপরটি কত মিটার?",
+    "type": "MCQ",
+    "options": ["$136$", "$64$", "$60$", "$8$"],
+    "answer": [3],
+    "explain": "<b>অপর বাহুর দৈর্ঘ্য নির্ণয়:</b> সমকোণী ত্রিভুজের ক্ষেত্রে, $(\\text{অতিভুজ})^2 = (\\text{এক বাহু})^2 + (\\text{অপর বাহু})^2$।<br>অতএব, অপর বাহু $= \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8$ মিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের লম্ব $6$ সে.মি. ও অতিভুজ $9$ সে.মি. হলে, ভূমির দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$3\\sqrt{5}$ সে.মি.", "$\\sqrt{54}$ সে.মি.", "$4\\sqrt{5}$ সে.মি.", "$\\sqrt{117}$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>ভূমির দৈর্ঘ্য নির্ণয়:</b> পিথাগোরাসের উপপাদ্য অনুযায়ী,<br>$\\text{ভূমি} = \\sqrt{\\text{অতিভুজ}^2 - \\text{লম্ব}^2} = \\sqrt{9^2 - 6^2} = \\sqrt{81 - 36} = \\sqrt{45}$<br>এখন, $\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0046",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"60,15 60,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"60,88 72,88 72,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"46\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"46\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"125\" y=\"52\" font-size=\"12\" font-family=\"sans-serif\">30 ইঞ্চি</text><text x=\"95\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">18 ইঞ্চি</text></svg>",
+    "q": "$ABC$ সমকোণী ত্রিভুজের $\\angle B = 90^\\circ$; $BC = 18$ ইঞ্চি এবং $AC = 30$ ইঞ্চি হলে, ক্ষেত্রফল কত বর্গফুট?",
+    "type": "MCQ",
+    "options": ["$1.5$", "$3$", "$3.75$", "$6$"],
+    "answer": [0],
+    "explain": "<b>বর্গফুটে ক্ষেত্রফল নির্ণয়:</b> চিত্রে লম্ব $AB = \\sqrt{AC^2 - BC^2} = \\sqrt{30^2 - 18^2} = \\sqrt{900 - 324} = \\sqrt{576} = 24$ ইঞ্চি।<br>ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 18 \\times 24 = 216$ বর্গইঞ্চি।<br>আমরা জানি, $1$ ফুট $= 12$ ইঞ্চি, তাই $1$ বর্গফুট $= 12 \\times 12 = 144$ বর্গইঞ্চি।<br>সুতরাং ক্ষেত্রফল $= \\frac{216}{144} = 1.5$ বর্গফুট।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এ $\\angle C = 90^\\circ$, $AB = 13$ সে.মি., $AC = 12$ সে.মি. হলে $BC$ এর মান কত সেন্টিমিটার?",
+    "type": "MCQ",
+    "options": ["$1$", "$5$", "$17.69$", "$25$"],
+    "answer": [1],
+    "explain": "<b>$BC$ বাহুর দৈর্ঘ্য নির্ণয়:</b> $\\triangle ABC$ এ $\\angle C = 90^\\circ$ হওয়ায় সমকোণের বিপরীত বাহু $AB = 13$ সে.মি. হলো অতিভুজ।<br>অতএব, $BC = \\sqrt{AB^2 - AC^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0048",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"70,15 70,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"70,88 82,88 82,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"56\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"56\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"128\" y=\"52\" font-size=\"12\" font-family=\"sans-serif\">5 cm</text><text x=\"105\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">3 cm</text></svg>",
+    "q": "চিত্রে $AB =$ কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$2$", "$4$", "$8$", "$\\sqrt{34}$"],
+    "answer": [1],
+    "explain": "<b>$AB$ এর মান নির্ণয়:</b> চিত্রে সমকোণী ত্রিভুজ $ABC$ এর লম্ব $AB$ এর দৈর্ঘ্য সরাসরি $4\\text{ cm}$ বা $4$ সে.মি. দেওয়া আছে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0049",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$-এ $\\angle C = 90^\\circ$, $AB = 5$ সে.মি. $AC = 4$ সে.মি. হলে, $BC$-এর মান কত?",
+    "type": "MCQ",
+    "options": ["$3$ সে.মি.", "$4$ সে.মি.", "$5$ সে.মি.", "$\\sqrt{41}$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>$BC$ এর মান নির্ণয়:</b> যেহেতু $\\angle C = 90^\\circ$, তাই অতিভুজ $AB = 5$ সে.মি. এবং অপর বাহু $AC = 4$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $BC = \\sqrt{AB^2 - AC^2} = \\sqrt{5^2 - 4^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0050",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের অতিভুজ $13$ সে.মি. এবং উচ্চতা $12$ সে.মি. হলে, এর ভূমি কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$4$", "$5$", "$6$", "$8$"],
+    "answer": [1],
+    "explain": "<b>ভূমি নির্ণয়:</b> সমকোণী ত্রিভুজের অতিভুজ $= 13$ সে.মি. এবং উচ্চতা (লম্ব) $= 12$ সে.মি.।<br>অতএব, $\\text{ভূমি} = \\sqrt{\\text{অতিভুজ}^2 - \\text{উচ্চতা}^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0051",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের দুইটি বাহু যথাক্রমে $5$ সে.মি. এবং $12$ সে.মি.। ত্রিভুজের অপর বাহু নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$9$ সে.মি.", "$12$ সে.মি.", "$13$ সে.মি.", "$15$ সে.মি."],
+    "answer": [2],
+    "explain": "<b>অপর বাহু নির্ণয়:</b> সমকোণী ত্রিভুজের দুইটি বাহু $5$ সে.মি. ও $12$ সে.মি. হলে, এরা লম্ব ও ভূমি হিসেবে কাজ করলে অতিভুজ হবে:<br>$\\text{অতিভুজ} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$ সে.মি.।<br>সুতরাং অপর বাহুটি $13$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0052",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের ক্ষেত্রে ভূমি ও অতিভুজের অনুপাত $3 : 5$ হলে লম্ব কত হবে?",
+    "type": "MCQ",
+    "options": ["$3$", "$5$", "$4$", "$9$"],
+    "answer": [2],
+    "explain": "<b>লম্বের অনুপাত নির্ণয়:</b> ধরি, ভূমি $= 3x$ এবং অতিভুজ $= 5x$।<br>পিথাগোরাসের উপপাদ্য অনুসারে, $\\text{লম্ব} = \\sqrt{(5x)^2 - (3x)^2} = \\sqrt{25x^2 - 9x^2} = \\sqrt{16x^2} = 4x$।<br>সুতরাং লম্বের অনুপাতিক মান হলো $4$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0053",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের একটি বাহু ও অতিভুজের অনুপাত $5 : 13$ হলে অপর বাহু কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$12$", "$13$", "$18$"],
+    "answer": [1],
+    "explain": "<b>অপর বাহুর মান নির্ণয়:</b> ধরি, একটি বাহু $= 5x$ এবং অতিভুজ $= 13x$।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, অপর বাহু $= \\sqrt{(13x)^2 - (5x)^2} = \\sqrt{169x^2 - 25x^2} = \\sqrt{144x^2} = 12x$।<br>অতএব, অপর বাহুর অনুপাতিক মান হলো $12$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0054",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\"><polygon points=\"60,25 190,25 220,105 90,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"25\" x2=\"220\" y2=\"105\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"75\" y1=\"65\" x2=\"205\" y2=\"65\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"140\" cy=\"65\" r=\"2.5\" fill=\"black\"/><text x=\"46\" y=\"28\" font-size=\"13\" font-family=\"sans-serif\">E</text><text x=\"210\" y=\"70\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"225\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"76\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"60\" y=\"70\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"136\" y=\"58\" font-size=\"13\" font-family=\"sans-serif\">F</text></svg>",
+    "q": "$DE$ ও $CE$ বাহুদ্বয়ের মধ্যবিন্দু যথাক্রমে $A$ ও $F$। যদি $DC = 8$ সে.মি. হয় তবে $AF$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$4$ সে.মি.", "$8$ সে.মি.", "$12$ সে.মি.", "$16$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>মধ্যবিন্দু উপপাদ্যের প্রয়োগ:</b> $\\triangle DEC$ এর $DE$ ও $CE$ বাহুর মধ্যবিন্দু যথাক্রমে $A$ ও $F$।<br>মধ্যবিন্দু উপপাদ্য অনুযায়ী, দুই বাহুর মধ্যবিন্দু সংযোজক রেখাংশ তৃতীয় বাহুর অর্ধেক হয়।<br>এখানে $AF$ হলো $DC$ বাহুর মধ্যবিন্দু সংযোজক রেখাংশের অংশবিশেষ, যার দৈর্ঘ্য $DC$ এর অর্ধেক: $AF = \\frac{1}{2} DC = \\frac{1}{2} \\times 8 = 4$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0055",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি সমকোণী ত্রিভুজের অতিভুজের দৈর্ঘ্য $5$ সে.মি. হলে অপর দুইটি বাহুর দৈর্ঘ্য হবে—",
+    "type": "MCQ",
+    "options": ["$5$ সে.মি., $4$ সে.মি.", "$4$ সে.মি., $3$ সে.মি.", "$6$ সে.মি., $8$ সে.মি.", "$8$ সে.মি., $4$ সে.মি."],
+    "answer": [1],
+    "explain": "<b>অপর দুই বাহুর দৈর্ঘ্য যাচাই:</b> অতিভুজ $5$ সে.মি. হলে অপর দুই বাহুর বর্গের সমষ্টি $5^2 = 25$ হতে হবে।<br>$4$ সে.মি. ও $3$ সে.মি. এর ক্ষেত্রে: $4^2 + 3^2 = 16 + 9 = 25 = 5^2$।<br>সুতরাং অপর দুইটি বাহুর দৈর্ঘ্য $4$ সে.মি. ও $3$ সে.মি. হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0056",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এ $\\angle C = 90^\\circ$, $AC = 5$ একক, $BC = 4$ একক হলে, $AB =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{41}$ একক", "$5$ একক", "$4$ একক", "$4$ একক"],
+    "answer": [0],
+    "explain": "<b>অতিভুজ $AB$ নির্ণয়:</b> যেহেতু $\\angle C = 90^\\circ$, তাই অতিভুজ হলো $AB$।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $AB = \\sqrt{AC^2 + BC^2} = \\sqrt{5^2 + 4^2} = \\sqrt{25 + 16} = \\sqrt{41}$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0057",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"75,15 75,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"75,88 87,88 87,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"60\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"60\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"55\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">4</text><text x=\"122\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">5</text></svg>",
+    "q": "$\\triangle ABC$ এর—<ol type='i'><li>ক্ষেত্রফল $10$ বর্গএকক</li><li>$AC = \\sqrt{41}$ একক</li><li>$AB^2 = AC^2 + BC^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b> চিত্রে $\\angle B = 90^\\circ$, লম্ব $AB = 4$ এবং ভূমি $BC = 5$।<br>(i) ক্ষেত্রফল $= \\frac{1}{2} \\times 5 \\times 4 = 10$ বর্গএকক (সঠিক)।<br>(ii) অতিভুজ $AC = \\sqrt{4^2 + 5^2} = \\sqrt{16 + 25} = \\sqrt{41}$ একক (সঠিক)।<br>(iii) যেহেতু $AC$ অতিভুজ, তাই সঠিক সম্পর্ক হবে $AC^2 = AB^2 + BC^2$, কিন্তু এখানে $AB^2 = AC^2 + BC^2$ দেওয়া আছে যা ভুল।<br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0058",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"125\" viewBox=\"0 0 280 125\" style=\"max-width:100%;height:auto;\"><polygon points=\"80,15 80,98 175,98\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"80,86 92,86 92,98\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"65\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"65\" y=\"104\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"104\" font-size=\"13\" font-family=\"sans-serif\">C</text></svg>",
+    "q": "উপরের চিত্র অনুসারে—<ol type='i'><li>$\\angle BAC$ এর পূরক $\\angle ACB$</li><li>$AC$ বৃহত্তম বাহু</li><li>$BC^2 = AB^2 + AC^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>চিত্র অনুযায়ী যাচাই:</b> চিত্রে $\\angle B = 90^\\circ$, তাই $AC$ হলো অতিভুজ।<br>(i) $\\angle BAC + \\angle ACB = 90^\\circ$, তাই $\\angle BAC$ এর পূরক কোণ $\\angle ACB$ (সঠিক)।<br>(ii) সমকোণী ত্রিভুজের অতিভুজ $AC$ সবচেয়ে বড় বা বৃহত্তম বাহু (সঠিক)।<br>(iii) পিথাগোরাসের উপপাদ্য অনুযায়ী $AC^2 = AB^2 + BC^2$, কিন্তু এখানে $BC^2 = AB^2 + AC^2$ দেওয়া আছে যা ভুল।<br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0059",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"85,15 85,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"85,88 97,88 97,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"70\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">P</text><text x=\"70\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">R</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">Q</text><text x=\"42\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text><text x=\"115\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text></svg>",
+    "q": "উপরের চিত্রে—<ol type='i'><li>$\\angle PQR = 45^\\circ$</li><li>$PQ = 4\\sqrt{2}$ সে.মি.</li><li>$\\triangle PQR$ এর ক্ষেত্রফল $16$ বর্গ সে.মি.</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>চিত্র অনুযায়ী যাচাই:</b> চিত্রে $\\angle R = 90^\\circ$ এবং $PR = RQ = 4$ সে.মি.।<br>(i) যেহেতু $PR = RQ$, তাই $\\angle PQR = \\angle QPR = \\frac{180^\\circ - 90^\\circ}{2} = 45^\\circ$ (সঠিক)।<br>(ii) অতিভুজ $PQ = \\sqrt{4^2 + 4^2} = \\sqrt{16 + 16} = \\sqrt{32} = 4\\sqrt{2}$ সে.মি. (সঠিক)।<br>(iii) $\\triangle PQR$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times 4 \\times 4 = 8$ বর্গ সে.মি., $16$ নয় (ভুল)।<br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0060",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের ক্ষেত্রে—<ol type='i'><li>একটি কোণ সমকোণ</li><li>অতিভুজ$^2 =$ লম্ব$^2 +$ ভূমি$^2$</li><li>অতিভুজ $>$ লম্ব $+$ ভূমি</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>সমকোণী ত্রিভুজের বৈশিষ্ট্য:</b><br>(i) সমকোণী ত্রিভুজের একটি কোণ অবশ্যই এক সমকোণ বা $90^\\circ$ (সঠিক)।<br>(ii) পিথাগোরাসের উপপাদ্য অনুযায়ী, অতিভুজ$^2 =$ লম্ব$^2 +$ ভূমি$^2$ (সঠিক)।<br>(iii) ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বৃহত্তর হয়, তাই অতিভুজ $<$ লম্ব $+$ ভূমি; অর্থাৎ অতিভুজ $>$ লম্ব $+$ ভূমি ভুল।<br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0061",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের একটি কোণ $45^\\circ$ হলে—<ol type='i'><li>ত্রিভুজটি সমদ্বিবাহু সমকোণী</li><li>(অতিভুজ)$^2 = 2 \\times$ (লম্ব)$^2$</li><li>(ভূমি)$^2 = \\frac{1}{2}$ (অতিভুজ)$^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>$45^\\circ$ কোণবিশিষ্ট সমকোণী ত্রিভুজ:</b> একটি কোণ $90^\\circ$ ও একটি সূক্ষ্মকোণ $45^\\circ$ হলে অপর কোণটিও $45^\\circ$ হয়।<br>(i) দুটি কোণ সমান হওয়ায় লম্ব ও ভূমি সমান, তাই ত্রিভুজটি সমদ্বিবাহু সমকোণী (সঠিক)।<br>(ii) (অতিভুজ)$^2 =$ লম্ব$^2 +$ ভূমি$^2 =$ লম্ব$^2 +$ লম্ব$^2 $= 2 \\times$ (লম্ব)$^2$ (সঠিক)।<br>(iii) যেহেতু ভূমি $=$ লম্ব, তাই (অতিভুজ)$^2 = 2 \\times$ (ভূমি)$^2 \\implies$ (ভূমি)$^2 = \\frac{1}{2}$ (অতিভুজ)$^2$ (সঠিক)।<br>সুতরাং i, ii ও iii সবকটি সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0062",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABC$ সমকোণী ত্রিভুজের $\\angle B$ সমকোণ হলে—<ol type='i'><li>$\\angle B$ এর বিপরীত বাহু $AC$ অতিভুজ</li><li>$AC > AB + BC$</li><li>$AC^2 = AB^2 + BC^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b> $\\angle B = 90^\\circ$ হলে এর বিপরীত বাহু $AC$ হলো অতিভুজ।<br>(i) সমকোণের বিপরীত বাহু $AC$ অতিভুজ (সঠিক)।<br>(ii) ত্রিভুজের দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বড় হয়, অর্থাৎ $AB + BC > AC$; তাই $AC > AB + BC$ ভুল।<br>(iii) পিথাগোরাসের উপপাদ্য অনুযায়ী $AC^2 = AB^2 + BC^2$ (সঠিক)।<br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0063",
+    "group": false,
+    "stimulant": "",
+    "q": "সমকোণী ত্রিভুজের—<ol type='i'><li>একটি কোণ $90^\\circ$</li><li>অতিভুজ $<$ লম্ব $+$ ভূমি</li><li>অতিভুজ$^2 =$ লম্ব$^2 +$ ভূমি$^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>সমকোণী ত্রিভুজের ধর্ম যাচাই:</b><br>(i) সমকোণী ত্রিভুজের একটি কোণ $90^\\circ$ হয় (সঠিক)।<br>(ii) ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বড় হওয়ায় অতিভুজ $<$ লম্ব $+$ ভূমি (সঠিক)।<br>(iii) পিথাগোরাসের উপপাদ্য অনুযায়ী অতিভুজ$^2 =$ লম্ব$^2 +$ ভূমি$^2$ (সঠিক)।<br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0064",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এর $\\angle B =$ এক সমকোণ হলে—<ol type='i'><li>$AC^2 = AB^2 + BC^2$</li><li>$\\angle B$ এর বিপরীত বাহু $AC$</li><li>$\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} AB \\cdot BC$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b> $\\angle B = 90^\\circ$ হওয়ায় $AC$ অতিভুজ, এবং $AB$ ও $BC$ পরস্পর লম্ব ও ভূমি।<br>(i) পিথাগোরাসের উপপাদ্য অনুযায়ী $AC^2 = AB^2 + BC^2$ (সঠিক)।<br>(ii) $\\angle B$ এর বিপরীত বাহু হলো $AC$ (সঠিক)।<br>(iii) সমকোণী ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} AB \\cdot BC$ (সঠিক)।<br>সুতরাং i, ii ও iii সবকটি সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0065",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" ><polygon points=\"60,110 220,110 220,25\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"110\" x2=\"140\" y2=\"67.5\" stroke=\"black\" stroke-width=\"1.2\"/><polyline points=\"208,110 208,98 220,98\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><polyline points=\"140,98 152,98 152,110\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"46\" y=\"115\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"136\" y=\"126\" font-size=\"13\" font-family=\"sans-serif\">Q</text><text x=\"225\" y=\"115\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"225\" y=\"28\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"126\" y=\"65\" font-size=\"13\" font-family=\"sans-serif\">P</text></svg><br>চিত্রে AB ও AC বাহুদ্বয়ের মধ্যবিন্দুর সংযোজক রেখা PQ<br>$AB = 6$ সে.মি., $\\triangle APQ$ এর ক্ষেত্রফল $6$ বর্গ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$PQ$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$2$", "$4$", "$6$", "$8$"],
+        "answer": [1],
+        "explain": "<b>$PQ$ এর মান নির্ণয়:</b> চিত্রে $\\triangle APQ$ ও $\\triangle ABC$ সদৃশকোণী সমকোণী ত্রিভুজ, যেখানে $PQ \\parallel BC$।<br>ধরি, $AQ = x$। যেহেতু $\\triangle APQ$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times AQ \\times PQ = 6$, তাই $x \\cdot PQ = 12$।<br>আবার সদৃশ ত্রিভুজের ধর্ম অনুযায়ী, $\\frac{PQ}{BC} = \\frac{AQ}{AB}$। যেহেতু $BC = \\sqrt{AC^2 - AB^2}$ বা চিত্রে $AB = 6$ হলে $AQ = 3$ ও $PQ = 4$ হলে $\\frac{1}{2} \\times 3 \\times 4 = 6$ হয়।<br>সুতরাং $PQ$ এর মান $4$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AC$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$4$", "$6$", "$8$", "$10$"],
+        "answer": [3],
+        "explain": "<b>$AC$ এর মান নির্ণয়:</b> সমকোণী ত্রিভুজ $ABC$ এর ভূমি $AB = 6$ সে.মি. এবং লম্ব $BC = 8$ সে.মি. হলে,<br>পিথাগোরাসের উপপাদ্য অনুযায়ী অতিভুজ $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0067",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"120,15 75,105 225,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"105\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"120,93 132,93 132,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"115\" y=\"12\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"62\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"124\" y=\"118\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"230\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"86\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">5</text><text x=\"124\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">3</text></svg><br>এখানে, $CD = 2AB$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$BC$ এর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$34$", "$16$", "$8$", "$4$"],
+        "answer": [3],
+        "explain": "<b>$BC$ এর দৈর্ঘ্য নির্ণয়:</b> চিত্রে $\\triangle ABC$ একটি সমকোণী ত্রিভুজ যার $\\angle C = 90^\\circ$, অতিভুজ $AB = 5$ এবং লম্ব $AC = 3$।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $BC = \\sqrt{AB^2 - AC^2} = \\sqrt{5^2 - 3^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\triangle ACD$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$12$", "$15$", "$21$", "$24$"],
+        "answer": [1],
+        "explain": "<b>$\\triangle ACD$ এর ক্ষেত্রফল নির্ণয়:</b> দেওয়া আছে $CD = 2AB = 2 \\times 5 = 10$।<br>সমকোণী ত্রিভুজ $ACD$ এর উচ্চতা $AC = 3$ এবং ভূমি $CD = 10$।<br>অতএব, $\\triangle ACD$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times CD \\times AC = \\frac{1}{2} \\times 10 \\times 3 = 15$ বর্গ একক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0069",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"110,15 110,105 190,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"110,93 122,93 122,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"96\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"96\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"195\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"142\" y=\"122\" font-size=\"12\" font-family=\"sans-serif\">$\\sqrt{3}$</text></svg><br>চিত্রে $AB = 1$ এবং $BC = \\sqrt{3}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$AC$ এর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$1$", "$2$", "$3$", "$4$"],
+        "answer": [1],
+        "explain": "<b>$AC$ এর দৈর্ঘ্য নির্ণয়:</b> চিত্রে $\\triangle ABC$ সমকোণী ত্রিভুজের $\\angle B = 90^\\circ$ এবং ভূমি $BC = \\sqrt{3}$। লম্ব $AB = 1$ হলে অতিভুজ $AC = \\sqrt{AB^2 + BC^2}$<br>$ = \\sqrt{1^2 + (\\sqrt{3})^2}$<br>$ = \\sqrt{1 + 3}$<br>$ = \\sqrt{4}$<br>$ = 2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\triangle ABC$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$\\frac{1}{2\\sqrt{3}}$", "$\\frac{2}{\\sqrt{3}}$", "$\\frac{1}{\\sqrt{3}}$", "$\\frac{\\sqrt{3}}{2}$"],
+        "answer": [3],
+        "explain": "<b>$\\triangle ABC$ এর ক্ষেত্রফল নির্ণয়:</b> লম্ব $AB = 1$ এবং ভূমি $BC = \\sqrt{3}$ হলে,<br>$\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times \\sqrt{3} \\times 1 = \\frac{\\sqrt{3}}{2}$ বর্গ একক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0071",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"100,15 100,105 170,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"100,93 112,93 112,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"86\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"86\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"175\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"142\" y=\"58\" font-size=\"12\" font-family=\"sans-serif\">5 সে.মি.</text><text x=\"55\" y=\"58\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle ABC$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$45^\\circ$", "$60^\\circ$", "$90^\\circ$", "$120^\\circ$"],
+        "answer": [2],
+        "explain": "<b>$\\angle ABC$ এর মান নির্ণয়:</b> চিত্রে $AB = 4$ সে.মি., $AC = 5$ সে.মি. এবং ভূমি $BC = 3$ সে.মি. হলে দেখা যায় $3^2 + 4^2 = 9 + 16 = 25 = 5^2$ অর্থাৎ $BC^2 + AB^2 = AC^2$।<br>পিথাগোরাসের উপপাদ্যের বিপরীত অনুযায়ী $AC$ অতিভুজ হওয়ায় এর বিপরীত কোণ $\\angle ABC = 90^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABC$ ত্রিভুজের ক্ষেত্রফল কত বর্গ সেমি?",
+        "type": "MCQ",
+        "options": ["$6$", "$7.5$", "$12$", "$15$"],
+        "answer": [0],
+        "explain": "<b>ত্রিভুজের ক্ষেত্রফল নির্ণয়:</b> সমকোণী ত্রিভুজ $ABC$ এর ভূমি $BC = 3$ সে.মি. এবং উচ্চতা $AB = 4$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 3 \\times 4 = 6$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0073",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"100,15 100,105 170,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"100,93 112,93 112,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"86\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"86\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"175\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"142\" y=\"58\" font-size=\"12\" font-family=\"sans-serif\">13 সে.মি.</text><text x=\"115\" y=\"122\" font-size=\"12\" font-family=\"sans-serif\">5 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$AB$ বাহুর দৈর্ঘ্য কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$8$", "$12$", "$18$", "$144$"],
+        "answer": [1],
+        "explain": "<b>$AB$ বাহুর দৈর্ঘ্য নির্ণয়:</b> চিত্রে $\\angle B = 90^\\circ$, অতিভুজ $AC = 13$ সে.মি. এবং ভূমি $BC = 5$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $AB = \\sqrt{AC^2 - BC^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12$ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABC$ ত্রিভুজের ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$30$", "$32.5$", "$60$", "$65$"],
+        "answer": [0],
+        "explain": "<b>ত্রিভুজের ক্ষেত্রফল নির্ণয়:</b> সমকোণী ত্রিভুজ $ABC$ এর ভূমি $BC = 5$ সে.মি. এবং উচ্চতা $AB = 12$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 5 \\times 12 = 30$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0075",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"85,15 85,105 175,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"85,93 97,93 97,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"70\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"70\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"72\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">3</text><text x=\"125\" y=\"122\" font-size=\"12\" font-family=\"sans-serif\">3</text></svg><br>চিত্রে $AB = BC = 3$, $\\angle B = 90^\\circ$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle C = ?$",
+        "type": "MCQ",
+        "options": ["$90^\\circ$", "$45^\\circ$", "$60^\\circ$", "$50^\\circ$"],
+        "answer": [1],
+        "explain": "<b>$\\angle C$ এর মান নির্ণয়:</b> চিত্রে $\\angle B = 90^\\circ$ এবং $AB = BC = 3$।<br>সমান বাহুর বিপরীত কোণ সমান হওয়ায় $\\angle A = \\angle C$।<br>ত্রিভুজের তিন কোণের সমষ্টি $180^\\circ$ হওয়ায় $\\angle A + \\angle C = 180^\\circ - 90^\\circ = 90^\\circ \\implies 2\\angle C = 90^\\circ \\implies \\angle C = 45^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AB$ ও $AC$ যথাক্রমে কোনো আয়তক্ষেত্রের দৈর্ঘ্য ও প্রস্থ হলে এর পরিসীমা কত?",
+        "type": "MCQ",
+        "options": ["$2(2 + \\sqrt{3})$", "$3 + 2\\sqrt{3}$", "$6(1 + \\sqrt{2})$", "$3(1 + \\sqrt{2})$"],
+        "answer": [2],
+        "explain": "<b>আয়তক্ষেত্রের পরিসীমা নির্ণয়:</b> সমকোণী ত্রিভুজ $ABC$ এর অতিভুজ $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{3^2 + 3^2} = \\sqrt{18} = 3\\sqrt{2}$।<br>আয়তক্ষেত্রের প্রস্থ $= AB = 3$ এবং দৈর্ঘ্য $= AC = 3\\sqrt{2}$।<br>আমরা জানি, আয়তক্ষেত্রের পরিসীমা $= 2(\\text{দৈর্ঘ্য} + \\text{প্রস্থ}) = 2(3 + 3\\sqrt{2}) = 2 \\times 3(1 + \\sqrt{2}) = 6(1 + \\sqrt{2})$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0077",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"90,15 90,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"90,88 102,88 102,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"75\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"75\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text></svg><br>$\\triangle ABC$-এ $\\angle B = 90^\\circ$, $AC = 5$ সে.মি. এবং $BC = 3$ সে.মি.।",
+    "q": "$\\triangle ABC$ এর $AB$ এর দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$3$ সে.মি.", "$4$ সে.মি.", "$5$ সে.মি.", "$6$ সে.মি."],
+    "answer": [1],
+    "explain": "<b>$AB$ এর দৈর্ঘ্য নির্ণয়:</b> $\\triangle ABC$-এ $\\angle B = 90^\\circ$ হওয়ায় অতিভুজ $AC = 5$ সে.মি. এবং ভূমি $BC = 3$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $AB = \\sqrt{AC^2 - BC^2} = \\sqrt{5^2 - 3^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0078",
+    "group": false,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"90,15 90,100 175,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"90,88 102,88 102,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"75\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"75\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"180\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text></svg><br>$\\triangle ABC$-এ $\\angle B = 90^\\circ$, $AC = 5$ সে.মি. এবং $BC = 3$ সে.মি.।",
+    "q": "$AC$ বাহুর উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$10$ বর্গ সে. মি.", "$10$ সে. মি.", "$25$ বর্গ সে. মি.", "$25$ সে. মি."],
+    "answer": [2],
+    "explain": "<b>বর্গক্ষেত্রের ক্ষেত্রফল নির্ণয়:</b> পূর্বের উদ্দীপক অনুযায়ী $AC = 5$ সে.মি.।<br>কোনো বাহুর উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল $= (\\text{বাহুর দৈর্ঘ্য})^2$।<br>সুতরাং $AC$ বাহুর উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল $= AC^2 = 5^2 = 25$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0079",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"105,15 105,100 185,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"105,88 117,88 117,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"90\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">X</text><text x=\"90\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">Y</text><text x=\"190\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">Z</text><text x=\"86\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">3</text><text x=\"140\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">3</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle Z =$ কত?",
+        "type": "MCQ",
+        "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$75^\\circ$"],
+        "answer": [1],
+        "explain": "<b>$\\angle Z$ এর মান নির্ণয়:</b> চিত্রে $\\triangle XYZ$ সমকোণী ত্রিভুজের $\\angle Y = 90^\\circ$ এবং $XY = YZ = 3$।<br>সমান সমান বাহুর বিপরীত কোণদ্বয় পরস্পর সমান হওয়ায় $\\angle Z = \\angle X$।<br>ত্রিভুজের তিন কোণের সমষ্টি $180^\\circ$ হওয়ায়, $\\angle Z = \\frac{180^\\circ - 90^\\circ}{2} = \\frac{90^\\circ}{2} = 45^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$XZ =$ কত একক?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{9}$", "$2\\sqrt{3}$", "$3\\sqrt{2}$", "$3\\sqrt{3}$"],
+        "answer": [2],
+        "explain": "<b>অতিভুজ $XZ$ নির্ণয়:</b> $\\triangle XYZ$ সমকোণী ত্রিভুজে পিথাগোরাসের উপপাদ্য অনুযায়ী,<br>$XZ = \\sqrt{XY^2 + YZ^2} = \\sqrt{3^2 + 3^2} = \\sqrt{9 + 9} = \\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}$ একক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0081",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"130\" viewBox=\"0 0 280 130\" style=\"max-width:100%;height:auto;\"><polygon points=\"105,15 105,100 180,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"105,88 117,88 117,100\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"90\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"90\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"185\" y=\"106\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"55\" y=\"62\" font-size=\"12\" font-family=\"sans-serif\">4 সে.মি.</text><text x=\"118\" y=\"118\" font-size=\"12\" font-family=\"sans-serif\">3 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$AC$ এর দৈর্ঘ্য কত সে. মি.?",
+        "type": "MCQ",
+        "options": ["$7$", "$5$", "$4$", "$3$"],
+        "answer": [1],
+        "explain": "<b>অতিভুজ $AC$ নির্ণয়:</b> চিত্রে $\\angle B = 90^\\circ$, লম্ব $AB = 4$ সে.মি. এবং ভূমি $BC = 3$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5$ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "ত্রিভুজটির ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$6$", "$9$", "$12$", "$13$"],
+        "answer": [0],
+        "explain": "<b>ত্রিভুজের ক্ষেত্রফল নির্ণয়:</b> সমকোণী ত্রিভুজটির ভূমি $BC = 3$ সে.মি. এবং উচ্চতা $AB = 4$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 3 \\times 4 = 6$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0083",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"105,15 105,105 185,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"60\" x2=\"145\" y2=\"105\" stroke=\"black\" stroke-width=\"1.5\"/><polyline points=\"105,93 117,93 117,105\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"90\" y=\"18\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"90\" y=\"64\" font-size=\"13\" font-family=\"sans-serif\">E</text><text x=\"90\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"142\" y=\"122\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"190\" y=\"110\" font-size=\"13\" font-family=\"sans-serif\">B</text></svg><br>চিত্রে $\\angle A = 90^\\circ$ এবং $D, E$ যথাক্রমে $AB$ ও $AC$ এর মধ্যবিন্দু। $BD = 4$ সে. মি. ও $BC = 10$ সে. মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$BC^2$, $DE^2$ এর কত গুণ?",
+        "type": "MCQ",
+        "options": ["$2$", "$3$", "$4$", "$5$"],
+        "answer": [2],
+        "explain": "<b>$BC^2$ ও $DE^2$ এর সম্পর্ক:</b> যেহেতু $D$ ও $E$ যথাক্রমে $AB$ ও $AC$ এর মধ্যবিন্দু, তাই মধ্যবিন্দু উপপাদ্য অনুযায়ী $DE = \\frac{1}{2} BC$ বা $BC = 2DE$।<br>উভয় পক্ষকে বর্গ করে পাই: $BC^2 = (2DE)^2 = 4DE^2$।<br>সুতরাং $BC^2$, $DE^2$ এর <b>$4$</b> গুণ।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$BCDE$ ক্ষেত্রের ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$10$", "$12$", "$14$", "$18$"],
+        "answer": [3],
+        "explain": "<b>$BCDE$ ক্ষেত্রের ক্ষেত্রফল নির্ণয়:</b> সমকোণী $\\triangle ABD$ এ $\\angle A = 90^\\circ$, অতিভুজ $BD = 4$ সে.মি. এবং $AD = \\frac{1}{2}AB$।<br>আবার $\\triangle ABC$ সমকোণী ত্রিভুজে অতিভুজ $BC = 10$ সে.মি.।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $\\triangle ABC$ এ $AB^2 + AC^2 = BC^2 = 100$।<br>যেহেতু $D$ ও $E$ মধ্যবিন্দু, তাই $AD = \\frac{1}{2}AB$ ও $AE = \\frac{1}{2}AC$।<br>অতএব, $\\triangle ADE$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times AD \\times AE = \\frac{1}{2} \\times \\frac{1}{2}AB \\times \\frac{1}{2}AC = \\frac{1}{8} AB \\cdot AC$।<br>এখানে $AB = 6$ ও $AC = 8$ হলে ($6^2 + 8^2 = 36 + 64 = 100$), $\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 8 = 24$ বর্গ সে.মি. এবং $\\triangle ADE$ এর ক্ষেত্রফল $= \\frac{1}{4} \\times 24 = 6$ বর্গ সে.মি.।<br>সুতরাং $BCDE$ চতুর্ভুজের ক্ষেত্রফল $= \\triangle ABC$ এর ক্ষেত্রফল $-$ $\\triangle ADE$ এর ক্ষেত্রফল $= 24 - 6 = 18$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch9_q0085",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ এ $AB = 3$ সে.মি., $BC = 4$ সে.মি. এবং $CA = 5$ সে.মি. হলে $\\angle B =$ কত ডিগ্রি?",
+    "type": "MCQ",
+    "options": ["$45^\\circ$", "$0^\\circ$", "$90^\\circ$", "$180^\\circ$"],
+    "answer": [2],
+    "explain": "<b>পিথাগোরাসের উপপাদ্যের বিপরীত প্রয়োগ:</b> এখানে $AB = 3$ সে.মি., $BC = 4$ সে.মি. এবং $CA = 5$ সে.মি.।<br>দেখা যায়, $AB^2 + BC^2 = 3^2 + 4^2 = 9 + 16 = 25 = 5^2 = CA^2$।<br>যেহেতু এক বাহুর বর্গ অপর দুই বাহুর বর্গের সমষ্টির সমান, তাই ত্রিভুজটি সমকোণী এবং বৃহত্তম বাহু $CA$ এর বিপরীত কোণ $\\angle B = 90^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0086",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ত্রিভুজের তিনটি বাহুর দৈর্ঘ্য যথাক্রমে $6$ সেমি, $8$ সেমি ও $10$ সেমি হলে, $10$ সেমি এর বিপরীত কোণ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$120^\\circ$", "$90^\\circ$", "$60^\\circ$", "$30^\\circ$"],
+    "answer": [1],
+    "explain": "<b>বিপরীত কোণের মান নির্ণয়:</b> বাহুগুলোর দৈর্ঘ্য $6$, $8$ ও $10$ সেমি।<br>এখানে $6^2 + 8^2 = 36 + 64 = 100 = 10^2$।<br>পিথাগোরাসের উপপাদ্যের বিপরীত অনুযায়ী ত্রিভুজটি সমকোণী এবং $10$ সেমি বাহুর বিপরীত কোণটি হলো সমকোণ বা $90^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0087",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABC$ ত্রিভুজের $AB^2 = BC^2 + CA^2$ হলে, কোন কোণটি সমকোণ?",
+    "type": "MCQ",
+    "options": ["$A$", "$B$", "$C$", "কোনটিই নয়"],
+    "answer": [2],
+    "explain": "<b>সমকোণ শনাক্তকরণ:</b> পিথাগোরাসের উপপাদ্যের বিপরীত অনুযায়ী, কোনো ত্রিভুজের এক বাহুর বর্গ অপর দুই বাহুর বর্গের সমষ্টির সমান হলে, ঐ বাহুর বিপরীত কোণ সমকোণ হয়।<br>এখানে $AB^2 = BC^2 + CA^2$, যেখানে $AB$ বাহুর বিপরীত কোণ হলো $\\angle C$।<br>সুতরাং $\\angle C$ সমকোণ।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0088",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle ABC$ সমকোণী ত্রিভুজের $AB^2 + BC^2 = AC^2$ হলে—<ol type='i'><li>$\\angle B$ এক সমকোণ</li><li>$AB$ অতিভুজ</li><li>সমকোণ সংলগ্ন বাহু $AB$ ও $BC$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>তথ্য যাচাই:</b> যেহেতু $AB^2 + BC^2 = AC^2$, তাই $AC$ হলো অতিভুজ এবং এর বিপরীত কোণ $\\angle B = 90^\\circ$ (সমকোণ)।<br>(i) $\\angle B$ এক সমকোণ (সঠিক)।<br>(ii) অতিভুজ হলো $AC$, $AB$ নয় (ভুল)।<br>(iii) সমকোণ $\\angle B$ সংলগ্ন বাহু দুটি হলো $AB$ ও $BC$ (সঠিক)।<br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch9_q0089",
+    "group": true,
+    "stimulant": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"135\" viewBox=\"0 0 280 135\" style=\"max-width:100%;height:auto;\"><polygon points=\"140,15 215,67.5 140,120 65,67.5\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"67.5\" x2=\"215\" y2=\"67.5\" stroke=\"black\" stroke-width=\"1.2\"/><line x1=\"140\" y1=\"15\" x2=\"140\" y2=\"120\" stroke=\"black\" stroke-width=\"1.2\"/><circle cx=\"140\" cy=\"67.5\" r=\"2\" fill=\"black\"/><text x=\"136\" y=\"12\" font-size=\"13\" font-family=\"sans-serif\">D</text><text x=\"220\" y=\"72\" font-size=\"13\" font-family=\"sans-serif\">C</text><text x=\"136\" y=\"132\" font-size=\"13\" font-family=\"sans-serif\">B</text><text x=\"50\" y=\"72\" font-size=\"13\" font-family=\"sans-serif\">A</text><text x=\"126\" y=\"63\" font-size=\"13\" font-family=\"sans-serif\">O</text><text x=\"185\" y=\"105\" font-size=\"12\" font-family=\"sans-serif\">$a = 5$</text></svg><br>$ABCD$ রম্বসের $AC$ ও $BD$ কর্ণদ্বয় $O$ বিন্দুতে ছেদ করে। এখানে, $BC = 5$, $OB = 3$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$OC$ এর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$3$", "$4$", "$5$", "$9$"],
+        "answer": [1],
+        "explain": "<b>$OC$ এর দৈর্ঘ্য নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে।<br>সুতরাং $\\triangle OBC$ একটি সমকোণী ত্রিভুজ যার $\\angle BOC = 90^\\circ$, অতিভুজ $BC = 5$ এবং $OB = 3$।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, $OC = \\sqrt{BC^2 - OB^2} = \\sqrt{5^2 - 3^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\triangle OBC$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$6$ বর্গ একক", "$12$ বর্গ একক", "$10$ বর্গ একক", "$9$ বর্গ একক"],
+        "answer": [0],
+        "explain": "<b>$\\triangle OBC$ এর ক্ষেত্রফল নির্ণয়:</b> সমকোণী ত্রিভুজ $OBC$ এর ভূমি $OB = 3$ এবং উচ্চতা $OC = 4$।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{ভূমি} \\times \\text{উচ্চতা} = \\frac{1}{2} \\times 3 \\times 4 = 6$ বর্গ একক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$\\triangle ABC$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$6$ বর্গ একক", "$12$ বর্গ একক", "$15$ বর্গ একক", "$16$ বর্গ একক"],
+        "answer": [1],
+        "explain": "<b>$\\triangle ABC$ এর ক্ষেত্রফল নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করে, তাই $OB = OD = 3$ এবং কর্ণ $BD = OB + OD = 3 + 3 = 6$।<br>আবার উচ্চতা $OC = 4$ হওয়ায় $\\triangle ABC$ এর ভূমি $BD = 6$ এবং উচ্চতা $OC = 4$।<br>সুতরাং $\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times BD \\times OC = \\frac{1}{2} \\times 6 \\times 4 = 12$ বর্গ একক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
     "id": "class8_math_ch10p1_q0001",
     "group": false,
     "stimulant": "",
