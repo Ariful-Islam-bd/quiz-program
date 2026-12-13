@@ -89781,6 +89781,1905 @@ const MAIN_QUIZ_DATA_MAP = [
     ]
   },
   {
+    "id": "class8_math_ch8p1_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "চতুর্ভুজের চারটি কোণের সমষ্টি কত?",
+    "type": "MCQ",
+    "options": ["$360^\\circ$", "$300^\\circ$", "$270^\\circ$", "$180^\\circ$"],
+    "answer": [0],
+    "explain": "<b>চতুর্ভুজের কোণের সমষ্টি:</b> যেকোনো চতুর্ভুজের চারটি কোণের সমষ্টি $4$ সমকোণ বা $360^\\circ$।<br>যেহেতু $1$ সমকোণ $= 90^\\circ$, তাই $4 \\times 90^\\circ = 360^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "চতুর্ভুজের চার কোণের সমষ্টি কয় সমকোণ?",
+    "type": "MCQ",
+    "options": ["এক", "দুই", "তিন", "চার"],
+    "answer": [3],
+    "explain": "<b>সমকোণের হিসেবে কোণের সমষ্টি:</b> আমরা জানি, একটি চতুর্ভুজের চারটি অন্তঃকোণের সমষ্টি সর্বদা $4$ সমকোণ (বা $360^\\circ$) হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো চতুর্ভুজের দুইটি বিপরীত শীর্ষের সংযোজক রেখাংশকে কী বলে?",
+    "type": "MCQ",
+    "options": ["ভূমি", "লম্ব", "কর্ণ", "বাহু"],
+    "answer": [2],
+    "explain": "<b>কর্ণের সংজ্ঞা:</b> কোনো চতুর্ভুজের পরস্পর বিপরীত দুটি শীর্ষবিন্দুর সংযোজক রেখাংশকে ওই চতুর্ভুজের <b>কর্ণ</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "চতুর্ভুজের অন্তঃকোণের সমষ্টি কত হবে?",
+    "type": "MCQ",
+    "options": ["দুই সমকোণ", "তিন সমকোণ", "চার সমকোণ", "ছয় সমকোণ"],
+    "answer": [2],
+    "explain": "<b>অন্তঃকোণের সমষ্টি:</b> একটি চতুর্ভুজকে একটি কর্ণ বরাবর কাটলে $2$টি ত্রিভুজ পাওয়া যায়। প্রতিটি ত্রিভুজের কোণের সমষ্টি $2$ সমকোণ হলে, চতুর্ভুজের চারটি অন্তঃকোণের সমষ্টি $2 \\times 2 = 4$ সমকোণ।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের ক্ষেত্রে কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["বিপরীত বাহু সমান ও সমান্তরাল", "বাহুগুলো সমান", "কোণ সমকোণ", "কর্ণদ্বয় সমান"],
+    "answer": [0],
+    "explain": "<b>সামান্তরিকের বৈশিষ্ট্য:</b> যে চতুর্ভুজের বিপরীত বাহুগুলো পরস্পর সমান ও সমান্তরাল, তাকে সামান্তরিক বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের কর্ণ কয়টি?",
+    "type": "MCQ",
+    "options": ["দুইটি", "তিনটি", "চারটি", "পাঁচটি"],
+    "answer": [0],
+    "explain": "<b>সামান্তরিকের কর্ণের সংখ্যা:</b> সামান্তরিক একটি চতুর্ভুজ, যার $4$টি শীর্ষবিন্দু থাকে। পরস্পর বিপরীত শীর্ষবিন্দু যোগ করলে মোট $2$টি কর্ণ পাওয়া যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের একটি কর্ণ সমান কয়টি ত্রিভুজ উৎপন্ন করে?",
+    "type": "MCQ",
+    "options": ["একটি", "দুইটি", "তিনটি", "চারটি"],
+    "answer": [1],
+    "explain": "<b>কর্ণ দ্বারা বিভাজন:</b> সামান্তরিকের যেকোনো একটি কর্ণ সামান্তরিকটিকে সর্বসম দুইটি ত্রিভুজে বিভক্ত করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের একটি কোণ সমকোণ হলে কী উৎপন্ন করবে?",
+    "type": "MCQ",
+    "options": ["আয়ত", "রম্বস", "বর্গ", "ত্রিভুজ"],
+    "answer": [0],
+    "explain": "<b>আয়ত গঠনের শর্ত:</b> সামান্তরিকের একটি কোণ সমকোণ ($90^\\circ$) হলে, বিপরীত কোণটিও $90^\\circ$ হয় এবং সন্নিহিত কোণ দুটিও $90^\\circ$ হয়। ফলে চারটি কোণই সমকোণ হয়ে <b>আয়ত</b> উৎপন্ন করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের একটি কোণ $90^\\circ$ হলে তাকে কী বলা হয়?",
+    "type": "MCQ",
+    "options": ["আয়ত", "বর্গ", "রম্বস", "ট্রাপিজিয়াম"],
+    "answer": [0],
+    "explain": "<b>আয়তের ধারণা:</b> যে সামান্তরিকের একটি কোণ সমকোণ বা $90^\\circ$, তাকে <b>আয়ত</b> বলা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন ক্ষেত্রটির কর্ণদ্বয় পরস্পর সমান?",
+    "type": "MCQ",
+    "options": ["আয়ত", "রম্বস", "সামান্তরিক", "ট্রাপিজিয়াম"],
+    "answer": [0],
+    "explain": "<b>আয়তের কর্ণ:</b> আয়তের কর্ণদ্বয় পরস্পর সমান হয় এবং পরস্পরকে সমদ্বিখণ্ডিত করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABCD$ চতুর্ভুজের কর্ণ $AC =$ কর্ণ $BD$ হলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["রম্বস", "সামান্তরিক", "আয়ত", "ট্রাপিজিয়াম"],
+    "answer": [2],
+    "explain": "<b>কর্ণের সমতা:</b> আয়তের কর্ণদ্বয় পরস্পর সমান হয়। তাই $AC = BD$ হলে চতুর্ভুজটি একটি <b>আয়ত</b>।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো চতুর্ভুজের চারটি বাহু সমান এবং কর্ণদ্বয় অসমান হলে, চতুর্ভুজটির নাম কী?",
+    "type": "MCQ",
+    "options": ["বর্গ", "আয়ত", "রম্বস", "ট্রাপিজিয়াম"],
+    "answer": [2],
+    "explain": "<b>রম্বসের বৈশিষ্ট্য:</b> যে চতুর্ভুজের চারটি বাহুই পরস্পর সমান কিন্তু কোণগুলো সমকোণ নয় এবং কর্ণদ্বয় অসমান, তাকে <b>রম্বস</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি রম্বসের বৈশিষ্ট্য?",
+    "type": "MCQ",
+    "options": ["কর্ণদ্বয় পরস্পর সমান", "প্রত্যেক কোণই সমকোণ", "বিপরীত কোণদ্বয় সমান নয়", "প্রত্যেকটি বাহুই সমান"],
+    "answer": [3],
+    "explain": "<b>রম্বসের বাহুর ধর্ম:</b> রম্বসের চারটি বা প্রত্যেকটি বাহুর দৈর্ঘ্য পরস্পর সমান হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো চতুর্ভুজের সকল বাহু সমান কিন্তু কোণগুলো সমকোণ না হলে এটি কী হবে?",
+    "type": "MCQ",
+    "options": ["বর্গ", "আয়ত", "রম্বস", "সামান্তরিক"],
+    "answer": [2],
+    "explain": "<b>রম্বস নির্ণয়:</b> চারটি বাহু সমান হলে তা বর্গ বা রম্বস হতে পারে। যেহেতু কোণগুলো সমকোণ নয়, তাই এটি <b>রম্বস</b>।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের চারটি বাহু সমান হলে কী উৎপন্ন করে?",
+    "type": "MCQ",
+    "options": ["আয়তন", "রম্বস", "বর্গ", "ঘুড়ি"],
+    "answer": [1],
+    "explain": "<b>সামান্তরিক থেকে রম্বস:</b> একটি সামান্তরিকের চারটি বাহু সমান হলে সেটি <b>রম্বস</b> উৎপন্ন করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "বর্গের একটি বাহুর দৈর্ঘ্য $a$ একক হলে, কর্ণের দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$4a$", "$\\sqrt{2}a$", "$\\sqrt{2a}$", "$a^2$"],
+    "answer": [1],
+    "explain": "<b>বর্গের কর্ণের সূত্র:</b> বর্গের বাহুর দৈর্ঘ্য $a$ একক হলে, পিথাগোরাসের উপপাদ্য অনুযায়ী কর্ণের দৈর্ঘ্য $= \\sqrt{a^2 + a^2} = \\sqrt{2a^2} = \\sqrt{2}a$ একক।<br>(লক্ষ্য করো: $a$ রুট চিহ্নের বাইরে থাকে, তাই সঠিক রূপ $\\sqrt{2}a$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো বর্গক্ষেত্র তার কর্ণের উপর অঙ্কিত বর্গের কত গুণ?",
+    "type": "MCQ",
+    "options": ["অর্ধেক", "সমান", "দ্বিগুণ", "তিনগুণ"],
+    "answer": [0],
+    "explain": "<b>ক্ষেত্রফলের তুলনা:</b> ধরি, বর্গক্ষেত্রের বাহু $a$।<br>বর্গক্ষেত্রের ক্ষেত্রফল $= a^2$<br>কর্ণের দৈর্ঘ্য $= \\sqrt{2}a$, তাই কর্ণের উপর অঙ্কিত বর্গের ক্ষেত্রফল $= (\\sqrt{2}a)^2 = 2a^2$<br>অতএব, বর্গক্ষেত্রটির ক্ষেত্রফল কর্ণের উপর অঙ্কিত বর্গের ক্ষেত্রফলের $\\frac{a^2}{2a^2} = \\frac{1}{2}$ বা <b>অর্ধেক</b>।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "বর্গের পরিসীমা $=$ কী?",
+    "type": "MCQ",
+    "options": ["$4 \\times$ এক বাহু", "$4 \\times$ একটি কর্ণ", "$3 \\times$ এক বাহু", "$2 \\times$ একটি কর্ণ"],
+    "answer": [0],
+    "explain": "<b>বর্গের পরিসীমা:</b> বর্গের চারটি বাহুর দৈর্ঘ্য সমান হয়। তাই কোনো বর্গের এক বাহুর দৈর্ঘ্য জানা থাকলে তার পরিসীমা $= 4 \\times \\text{এক বাহুর দৈর্ঘ্য}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের বাহুর দৈর্ঘ্য এক একক হলে, কর্ণের দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$1$ একক", "$\\sqrt{2}$ একক", "$2$ একক", "$\\sqrt{3}$ একক"],
+    "answer": [1],
+    "explain": "<b>বর্গের কর্ণ নির্ণয়:</b> বর্গের বাহুর দৈর্ঘ্য $a = 1$ একক হলে, কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = \\sqrt{2} \\times 1 = \\sqrt{2}$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "ট্রাপিজিয়ামের চার কোণের সমষ্টি কত?",
+    "type": "MCQ",
+    "options": ["$90^\\circ$", "$120^\\circ$", "$180^\\circ$", "$360^\\circ$"],
+    "answer": [3],
+    "explain": "<b>চতুর্ভুজের কোণের সমষ্টি:</b> ট্রাপিজিয়াম একটি চতুর্ভুজ। যেকোনো চতুর্ভুজের চারটি কোণের সমষ্টি সর্বদা $360^\\circ$ বা $4$ সমকোণ।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "যে চতুর্ভুজের দুই জোড়া সন্নিহিত বাহু সমান তাকে কী বলে?",
+    "type": "MCQ",
+    "options": ["আয়ত", "বর্গ", "ঘুড়ি", "সামান্তরিক"],
+    "answer": [2],
+    "explain": "<b>ঘুড়ির সংজ্ঞা:</b> যে চতুর্ভুজের দুই জোড়া সন্নিহিত বাহু পরস্পর সমান, তাকে <b>ঘুড়ি</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "ঘুড়ির চার কোণের সমষ্টি কত?",
+    "type": "MCQ",
+    "options": ["$120^\\circ$", "$180^\\circ$", "$270^\\circ$", "$360^\\circ$"],
+    "answer": [3],
+    "explain": "<b>ঘুড়ির কোণের সমষ্টি:</b> ঘুড়ি একটি চতুর্ভুজ। যেকোনো চতুর্ভুজের চারটি কোণের সমষ্টি $360^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0023",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50,110 210,110 240,30 80,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"40\" y=\"122\" font-size=\"14\" fill=\"#000\">A</text><text x=\"212\" y=\"122\" font-size=\"14\" fill=\"#000\">B</text><text x=\"244\" y=\"28\" font-size=\"14\" fill=\"#000\">C</text><text x=\"70\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text></svg>",
+    "q": "চিত্রে $ABCD$ একটি সামান্তরিক। $\\angle ABC = 100^\\circ$ হলে, $\\angle BAD$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$80^\\circ$", "$90^\\circ$", "$100^\\circ$", "$180^\\circ$"],
+    "answer": [0],
+    "explain": "<b>সামান্তরিকের সন্নিহিত কোণ:</b> সামান্তরিকের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$।<br>এখানে, $\\angle ABC + \\angle BAD = 180^\\circ$<br>বা, $100^\\circ + \\angle BAD = 180^\\circ$<br>বা, $\\angle BAD = 180^\\circ - 100^\\circ = 80^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0024",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,100 155,100 185,35 75,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"155\" y1=\"100\" x2=\"240\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 172,100 A 18,18 0 0,0 163,83\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"35\" y=\"112\" font-size=\"14\" fill=\"#000\">B</text><text x=\"65\" y=\"30\" font-size=\"14\" fill=\"#000\">A</text><text x=\"188\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"152\" y=\"115\" font-size=\"14\" fill=\"#000\">C</text><text x=\"242\" y=\"112\" font-size=\"14\" fill=\"#000\">E</text><text x=\"176\" y=\"88\" font-size=\"13\" fill=\"#000\">65°</text></svg>",
+    "q": "$ABCD$ সামান্তরিকের $\\angle DCE = 65^\\circ$ হলে $\\angle BAD =$ কত?",
+    "type": "MCQ",
+    "options": ["$35^\\circ$", "$65^\\circ$", "$115^\\circ$", "$130^\\circ$"],
+    "answer": [1],
+    "explain": "<b>একান্তর ও বিপরীত কোণ:</b><br>যেহেতু $AD \\parallel BC$ এবং $CE$ সরলরেখাংশ $BC$ এর বর্ধিতাংশ। তাই $\\angle BCD$ ও $\\angle DCE$ পরস্পর সম্পূরক<br>$\\therefore$ $\\angle BCD = 180^\\circ - 65^\\circ = 115^\\circ$<br>আবার, সামান্তরিকের ধর্ম অনুযায়ী বিপরীত অন্তঃকোণ দুটি  পরস্পর সমান।<br>অর্থাৎ  $\\angle BCD = \\angle BAD = 115^\\circ$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0025",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,100 155,100 185,35 75,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"155\" y1=\"100\" x2=\"240\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 172,100 A 18,18 0 0,0 163,83\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"35\" y=\"112\" font-size=\"14\" fill=\"#000\">B</text><text x=\"65\" y=\"30\" font-size=\"14\" fill=\"#000\">A</text><text x=\"188\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"152\" y=\"115\" font-size=\"14\" fill=\"#000\">C</text><text x=\"242\" y=\"112\" font-size=\"14\" fill=\"#000\">E</text><text x=\"176\" y=\"88\" font-size=\"13\" fill=\"#000\">60°</text></svg>",
+    "q": "চিত্রে $ABCD$ একটি সামান্তরিক। $\\angle ABC + \\angle ADC =$ ?",
+    "type": "MCQ",
+    "options": ["$300^\\circ$", "$240^\\circ$", "$180^\\circ$", "$120^\\circ$"],
+    "answer": [3],
+    "explain": "<b>সামান্তরিকের সন্নিহিত কোণ:</b><br>যেহেতু $AD \\parallel BC$ এবং $CD$ তাদের ছেদক।<br>$\\therefore$ $\\angle DCE = \\angle ADC = 60^\\circ$<br>আবার, সামান্তরিকের ধর্ম অনুযায়ী বিপরীত অন্তঃকোণ দুটি  পরস্পর সমান।<br>অর্থাৎ  $\\angle ABC = \\angle ADC = 60^\\circ$<br>সুতরাং, $\\angle ABC + \\angle ADC = 60^\\circ + 60^\\circ$<br>$= 120^\\circ$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0026",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,105 205,105 235,35 75,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"105\" x2=\"235\" y2=\"35\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"75\" y1=\"35\" x2=\"205\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"32\" y=\"115\" font-size=\"14\" fill=\"#000\">A</text><text x=\"208\" y=\"115\" font-size=\"14\" fill=\"#000\">B</text><text x=\"238\" y=\"32\" font-size=\"14\" fill=\"#000\">C</text><text x=\"62\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text></svg>",
+    "q": "চিত্রে $\\angle BAD = 60^\\circ$ হলে $\\angle ADC =$ কত?",
+    "type": "MCQ",
+    "options": ["$90^\\circ$", "$100^\\circ$", "$120^\\circ$", "$180^\\circ$"],
+    "answer": [2],
+    "explain": "<b>সন্নিহিত কোণের মান নির্ণয়:</b> সামান্তরিকের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$।<br>$\\angle BAD + \\angle ADC = 180^\\circ$<br>বা, $60^\\circ + \\angle ADC = 180^\\circ$<br>বা, $\\angle ADC = 180^\\circ - 60^\\circ = 120^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0027",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 130\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"60,95 160,95 180,35 80,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"235\" y2=\"95\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 178,95 A 18,18 0 0,0 166,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"48\" y=\"108\" font-size=\"14\" fill=\"#000\">Q</text><text x=\"70\" y=\"30\" font-size=\"14\" fill=\"#000\">P</text><text x=\"184\" y=\"32\" font-size=\"14\" fill=\"#000\">S</text><text x=\"156\" y=\"110\" font-size=\"14\" fill=\"#000\">R</text><text x=\"238\" y=\"108\" font-size=\"14\" fill=\"#000\">T</text><text x=\"182\" y=\"85\" font-size=\"13\" fill=\"#000\">45°</text></svg>",
+    "q": "$PQRS$ সামান্তরিকের $\\angle P + \\angle R =$ কত?",
+    "type": "MCQ",
+    "options": ["$90^\\circ$", "$135^\\circ$", "$270^\\circ$", "$315^\\circ$"],
+    "answer": [2],
+    "explain": "<b>বিপরীত কোণের যোগফল:</b> চিত্রে বহিঃস্থ কোণ $\\angle SRT = 45^\\circ$ হলে, সামান্তরিকের কোণ $\\angle QRS = 180^\\circ - 45^\\circ = 135^\\circ$।<br>সামান্তরিকের বিপরীত কোণগুলো সমান, তাই $\\angle QPS = \\angle QRS = 135^\\circ$।<br>সুতরাং, $\\angle P + \\angle R = 135^\\circ + 135^\\circ = 270^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0028",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,105 205,105 235,35 85,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 80,105 A 25,25 0 0,0 65,82\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"42\" y=\"118\" font-size=\"14\" fill=\"#000\">A</text><text x=\"208\" y=\"118\" font-size=\"14\" fill=\"#000\">B</text><text x=\"238\" y=\"32\" font-size=\"14\" fill=\"#000\">C</text><text x=\"72\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"85\" y=\"95\" font-size=\"13\" fill=\"#000\">60°</text></svg>",
+    "q": "$ABCD$ সামান্তরিক হলে, $\\angle B + \\angle D =$ ?",
+    "type": "MCQ",
+    "options": ["$120^\\circ$", "$180^\\circ$", "$240^\\circ$", "$300^\\circ$"],
+    "answer": [2],
+    "explain": "<b>বিপরীত কোণের মান নির্ণয়:</b> চিত্রে $\\angle A = 60^\\circ$।<br>সামান্তরিকের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$, তাই $\\angle B = 180^\\circ - 60^\\circ = 120^\\circ$।<br>আবার সামান্তরিকের বিপরীত কোণদ্বয় পরস্পর সমান, তাই $\\angle D = \\angle B = 120^\\circ$।<br>অতএব, $\\angle B + \\angle D = 120^\\circ + 120^\\circ = 240^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABCD$ সামান্তরিকের $\\angle B = 60^\\circ$ হলে $\\angle C$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$90^\\circ$", "$120^\\circ$", "$240^\\circ$"],
+    "answer": [2],
+    "explain": "<b>সন্নিহিত কোণের মান:</b> $ABCD$ সামান্তরিকের $\\angle B$ ও $\\angle C$ পরস্পর সন্নিহিত কোণ।<br>সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$ হওয়ায়,<br>$\\angle C = 180^\\circ - \\angle B = 180^\\circ - 60^\\circ = 120^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো সামান্তরিকের একটি কোণ $80^\\circ$ হলে এর বিপরীত কোণটি কত?",
+    "type": "MCQ",
+    "options": ["$180^\\circ$", "$100^\\circ$", "$90^\\circ$", "$80^\\circ$"],
+    "answer": [3],
+    "explain": "<b>সামান্তরিকের বিপরীত কোণ:</b> সামান্তরিকের বিপরীত কোণগুলো পরস্পর সমান হয়। তাই একটি কোণ $80^\\circ$ হলে এর বিপরীত কোণটিও $80^\\circ$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0031",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের পরিসীমা $20$ সে.মি.। সন্নিহিত বাহুদ্বয়ের অনুপাত $3:2$ হলে, বৃহত্তর বাহুর দৈর্ঘ্য কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$2$", "$3$", "$4$", "$6$"],
+    "answer": [3],
+    "explain": "<b>বৃহত্তর বাহু নির্ণয়:</b> ধরি, সন্নিহিত বাহুদ্বয়ের দৈর্ঘ্য যথাক্রমে $3x$ সে.মি. ও $2x$ সে.মি.।<br>সামান্তরিকের পরিসীমা $= 2(3x + 2x) = 10x$ সে.মি.।<br>প্রশ্নমতে, $10x = 20 \\implies x = 2$।<br>সুতরাং, বৃহত্তর বাহুর দৈর্ঘ্য $= 3x = 3 \\times 2 = 6$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের পরিসীমা $20$ সে. মি., সন্নিহিত বাহুদ্বয়ের অনুপাত $3:2$ হলে বৃহত্তম বাহুর দৈর্ঘ্য কত সে. মি.?",
+    "type": "MCQ",
+    "options": ["$6$", "$4$", "$3$", "$2$"],
+    "answer": [0],
+    "explain": "<b>বৃহত্তম বাহু নির্ণয়:</b> সন্নিহিত বাহুদ্বয়ের অনুপাত $3:2$ হলে বাহু দুটি $3x$ ও $2x$ সে.মি.।<br>পরিসীমা $2(3x + 2x) = 20 \\implies 10x = 20 \\implies x = 2$।<br>অতএব, বৃহত্তম বাহুর দৈর্ঘ্য $= 3 \\times 2 = 6$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0033",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,105 205,105 235,35 85,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 185,105 A 20,20 0 0,1 213,87\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"42\" y=\"118\" font-size=\"14\" fill=\"#000\">A</text><text x=\"208\" y=\"118\" font-size=\"14\" fill=\"#000\">B</text><text x=\"238\" y=\"32\" font-size=\"14\" fill=\"#000\">C</text><text x=\"72\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"166\" y=\"88\" font-size=\"13\" fill=\"#000\">120°</text></svg>",
+    "q": "চিত্রে প্রদত্ত $ABCD$ সামান্তরিকের $\\angle B = 120^\\circ$ হলে, $\\angle D$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$80^\\circ$", "$90^\\circ$", "$120^\\circ$"],
+    "answer": [3],
+    "explain": "<b>বিপরীত কোণের সমতা:</b> $ABCD$ সামান্তরিকের $\\angle B$ ও $\\angle D$ পরস্পর বিপরীত কোণ।<br>সামান্তরিকের বিপরীত কোণদ্বয় পরস্পর সমান হওয়ায়, $\\angle D = \\angle B = 120^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0034",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তের সন্নিহিত বাহুর দৈর্ঘ্য $6$ সে.মি. এবং $8$ সে.মি. হলে, এর কর্ণের দৈর্ঘ্য কত সে.মি. হবে?",
+    "type": "MCQ",
+    "options": ["$56$", "$48$", "$28$", "$10$"],
+    "answer": [3],
+    "explain": "<b>আয়তের কর্ণ নির্ণয়:</b> আয়তের সন্নিহিত বাহুদ্বয় $a = 6$ সে.মি. এবং $b = 8$ সে.মি.।<br>কর্ণের দৈর্ঘ্য $= \\sqrt{a^2 + b^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0035",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন চতুর্ভুজের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে?",
+    "type": "MCQ",
+    "options": ["আয়ত", "রম্বস", "সামান্তরিক", "ট্রাপিজিয়াম"],
+    "answer": [1],
+    "explain": "<b>রম্বসের কর্ণের বৈশিষ্ট্য:</b>বর্গ ও রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$ কোণে) সমদ্বিখণ্ডিত করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0036",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের দুইটি কর্ণ ঐ রম্বসকে সমান কয়টি ত্রিভুজে বিভক্ত করে?",
+    "type": "MCQ",
+    "options": ["$2$টি", "$4$টি", "$5$টি", "$6$টি"],
+    "answer": [1],
+    "explain": "<b>রম্বসের কর্ণ দ্বারা ত্রিভুজ গঠন:</b> রম্বসের দুটি কর্ণ পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে এবং পুরো রম্বসটিকে সমান $4$টি সমকোণী ত্রিভুজে বিভক্ত করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0037",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের কর্ণদ্বয় $O$ বিন্দুতে ছেদ করেছে। কর্ণদ্বয়ের অন্তর্ভুক্ত কোণ—",
+    "type": "MCQ",
+    "options": ["সূক্ষ্মকোণ", "স্থূলকোণ", "সরলকোণ", "সমকোণ"],
+    "answer": [3],
+    "explain": "<b>কর্ণদ্বয়ের অন্তর্ভুক্ত কোণ:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে। তাই এদের অন্তর্ভুক্ত কোণ <b>সমকোণ</b> ($90^\\circ$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0038",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের দুইটি সন্নিহিত কোণের একটি $100^\\circ$ হলে অপরটি কত?",
+    "type": "MCQ",
+    "options": ["$100^\\circ$", "$80^\\circ$", "$70^\\circ$", "$75^\\circ$"],
+    "answer": [1],
+    "explain": "<b>রম্বসের সন্নিহিত কোণ:</b> রম্বস একটি বিশেষ ধরনের সামান্তরিক, যার সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$।<br>একটি কোণ $100^\\circ$ হলে অপর সন্নিহিত কোণটি $= 180^\\circ - 100^\\circ = 80^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0039",
+    "group": false,
+    "stimulant": "",
+    "q": "$ABCD$ রম্বসের $\\angle A = 70^\\circ$ হলে $\\angle D =$ কত?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$70^\\circ$", "$110^\\circ$", "$120^\\circ$"],
+    "answer": [2],
+    "explain": "<b>সন্নিহিত কোণের মান নির্ণয়:</b> $ABCD$ রম্বসের $\\angle A$ ও $\\angle D$ সন্নিহিত কোণ।<br>সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$ হওয়ায়,<br>$\\angle D = 180^\\circ - \\angle A = 180^\\circ - 70^\\circ = 110^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের কর্ণদ্বয় পরস্পরকে সমদ্বিখণ্ডিত করে—",
+    "type": "MCQ",
+    "options": ["সমকোণে", "সূক্ষ্মকোণে", "স্থূলকোণে", "সরলকোণে"],
+    "answer": [0],
+    "explain": "<b>রম্বসের কর্ণের ধর্ম:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের কর্ণদ্বয় $24$ সে.মি. এবং $10$ সে.মি. হলে এর বাহুর দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$26$", "$16$", "$15$", "$13$"],
+    "answer": [3],
+    "explain": "<b>রম্বসের বাহুর দৈর্ঘ্য নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে।<br>অর্ধকর্ণদ্বয়ের দৈর্ঘ্য যথাক্রমে $\\frac{24}{2} = 12$ সে.মি. এবং $\\frac{10}{2} = 5$ সে.মি.।<br>দুটি অর্ধকর্ণ ও একটি বাহু দ্বারা একেকটি সমকোণী ত্রিভূজ গঠিত। এবং ত্রিভূজের অতিভূজই রম্বসের বাহু।<br>পিথাগোরাসের উপপাদ্য অনুযায়ী, রম্বসের বাহুর দৈর্ঘ্য $= \\sqrt{12^2 + 5^2}$<br>$ = \\sqrt{144 + 25} = \\sqrt{169} = 13$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0042",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">P</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">Q</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">R</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">S</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg>",
+    "q": "$PQRS$ রম্বসের কর্ণ $PR$ ও $QS$ পরস্পর $O$ বিন্দুতে ছেদ করে। $\\angle SPQ = x^\\circ$ হলে $\\angle OQR$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(90 - x)^\\circ$", "$\\left(90 - \\frac{x}{2}\\right)^\\circ$", "$(90 - 2x)^\\circ$", "$(180^\\circ - x)^\\circ$"],
+    "answer": [1],
+    "explain": "<b>কোণের মান নির্ণয়:</b> রম্বসের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$।<br>তাই $\\angle PQR = 180^\\circ - \\angle SPQ = (180 - x)^\\circ$।<br>রম্বসের কর্ণ কোণকে সমদ্বিখণ্ডিত করে বলে $\\angle OQR = \\frac{1}{2}\\angle PQR = \\frac{1}{2}(180 - x)^\\circ = \\left(90 - \\frac{x}{2}\\right)^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো রম্বসের একটি কোণ $80^\\circ$ হলে তার বিপরীত কোণ কত?",
+    "type": "MCQ",
+    "options": ["$90^\\circ$", "$100^\\circ$", "$80^\\circ$", "$180^\\circ$"],
+    "answer": [2],
+    "explain": "<b>রম্বসের বিপরীত কোণ:</b> রম্বস একটি সামান্তরিক, যার বিপরীত কোণগুলো পরস্পর সমান। তাই একটি কোণ $80^\\circ$ হলে তার বিপরীত কোণটিও $80^\\circ$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0044",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"88\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"55\" y=\"125\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"134\" y=\"90\" font-size=\"14\" fill=\"#000\">O</text></svg>",
+    "q": "চিত্রে $ABCD$ একটি রম্বস। $AC = 6$ সে.মি. এবং $BD = 8$ সে.মি. হলে, $AB$ বাহুর দৈর্ঘ্য কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$5$ সে.মি.", "$7$ সে.মি.", "$14$ সে.মি.", "$25$ সে.মি."],
+    "answer": [0],
+    "explain": "<b>বাহুর দৈর্ঘ্য নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে।<br>$AO = \\frac{1}{2}AC = \\frac{1}{2} \\times 6 = 3$ সে.মি.<br>$BO = \\frac{1}{2}BD = \\frac{1}{2} \\times 8 = 4$ সে.মি.<br>সমকোণী $\\triangle AOB$ এ $\\angle AOB = 90^\\circ$ হওয়ায়,<br>$AB^2 = AO^2 + BO^2 = 3^2 + 4^2 = 9 + 16 = 25$<br>সুতরাং, $AB = \\sqrt{25} = 5$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের পরিসীমা $12$ সে. মি. হলে এর কর্ণের দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$12$ সে. মি.", "$12\\sqrt{3}$ সে. মি.", "$3$ সে. মি.", "$3\\sqrt{2}$ সে. মি."],
+    "answer": [3],
+    "explain": "<b>বর্গের কর্ণ নির্ণয়:</b> বর্গের পরিসীমা $= 4 \\times \\text{বাহুর দৈর্ঘ্য}$।<br>সুতরাং, এক বাহুর দৈর্ঘ্য $a = \\frac{12}{4} = 3$ সে. মি.।<br>বর্গের কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = 3\\sqrt{2}$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0046",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের পরিসীমা $16$ সে. মি. হলে, এর কর্ণের দৈর্ঘ্য কত সে. মি.?",
+    "type": "MCQ",
+    "options": ["$4\\sqrt{2}$", "$\\sqrt{8}$", "$3\\sqrt{2}$", "$\\sqrt{16}$"],
+    "answer": [0],
+    "explain": "<b>বর্গের কর্ণ নির্ণয়:</b> বর্গের পরিসীমা $16$ সে. মি. হলে, এক বাহুর দৈর্ঘ্য $a = \\frac{16}{4} = 4$ সে. মি.।<br>বর্গের কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = 4\\sqrt{2}$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "বর্গের একটি বাহুর দৈর্ঘ্য $\\sqrt{2}$ একক হলে, কর্ণের দৈর্ঘ্য কত একক?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{2}a$", "$2\\sqrt{2}$", "$2$", "$\\sqrt{2}$"],
+    "answer": [2],
+    "explain": "<b>কর্ণের দৈর্ঘ্য নির্ণয়:</b> আমরা জানি, বর্গের কর্ণের দৈর্ঘ্য $= \\sqrt{2} \\times \\text{এক বাহুর দৈর্ঘ্য}$।<br>এখানে বাহুর দৈর্ঘ্য $\\sqrt{2}$ একক হওয়ায়, কর্ণের দৈর্ঘ্য $= \\sqrt{2} \\times \\sqrt{2} = (\\sqrt{2})^2 = 2$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0048",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের এক বাহুর দৈর্ঘ্য $5$ একক হলে তার কর্ণের দৈর্ঘ্য কত?",
+    "type": "MCQ",
+    "options": ["$5$ একক", "$7.07$ একক", "$8.66$ একক", "$10$ একক"],
+    "answer": [1],
+    "explain": "<b>বর্গের কর্ণ নির্ণয়:</b> বর্গের বাহুর দৈর্ঘ্য $a = 5$ একক হলে, কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = 5 \\times \\sqrt{2} \\approx 5 \\times 1.4142 = 7.07$ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0049",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,105 225,105 185,35 95,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"105\" x2=\"185\" y2=\"35\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"35\" x2=\"225\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.5\"/><path d=\"M 65,105 A 20,20 0 0,0 62.5,95.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"82\" y=\"30\" font-size=\"14\" fill=\"#000\">A</text><text x=\"32\" y=\"115\" font-size=\"14\" fill=\"#000\">B</text><text x=\"228\" y=\"115\" font-size=\"14\" fill=\"#000\">C</text><text x=\"188\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"132\" y=\"75\" font-size=\"14\" fill=\"#000\">E</text><text x=\"75\" y=\"102\" font-size=\"13\" fill=\"#000\">30°</text></svg><br>চিত্রে $EA = ED$",
+    "q": "চিত্রে $ABCD$ একটি ট্রাপিজিয়াম হলে $\\angle AED$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$90^\\circ$", "$120^\\circ$", "$150^\\circ$"],
+    "answer": [0],
+    "explain": "<b>ট্রাপিজিয়ামের কোণের সম্পর্ক:</b> $ABCD$ ট্রাপিজিয়ামে সমান্তরাল বাহুদ্বয় $AD$ ও $BC$ এবং $BD$ ছেদক।<br>$\\therefore \\angle DBC = \\angle ABD$ (একান্তর কোণ)।<br>আবার, $EA = ED$ হওয়ায় সমদ্বিবাহু ত্রিভূজ $\\triangle AED$ এর $\\angle EAD = \\angle ADE = 30^\\circ$<br>তাহলে, $\\angle AED + \\angle EAD + \\angle ADE = 180^\\circ$<br>$\\Rightarrow \\angle AED + 30^\\circ + 30^\\circ = 180^\\circ$<br>$\\Rightarrow \\angle AED = 180^\\circ - 60^\\circ$<br>$\\Rightarrow \\angle AED = 120^\\circ$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0050",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘুড়ির পরিসীমা $18$ সে.মি. এবং অসমান বাহুদ্বয়ের অনুপাত $2:1$ হলে, এর বৃহত্তম বাহুর দৈর্ঘ্য কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$3$", "$6$", "$8$", "$12$"],
+    "answer": [1],
+    "explain": "<b>ঘুড়ির বৃহত্তম বাহু নির্ণয়:</b> ঘুড়ির দুই জোড়া সন্নিহিত বাহু সমান।<br>ধরি, অসমান বাহুদ্বয়ের দৈর্ঘ্য $2x$ সে.মি. ও $x$ সে.মি.।<br>পরিসীমা $= 2(2x + x) = 6x$ সে.মি.।<br>প্রশ্নমতে, $6x = 18 \\implies x = 3$।<br>সুতরাং, বৃহত্তম বাহুর দৈর্ঘ্য $= 2x = 2 \\times 3 = 6$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0051",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘুড়ির একটি শীর্ষ কোণ $120^\\circ$ হলে এর বিপরীত কোণ কত ডিগ্রি হবে?",
+    "type": "MCQ",
+    "options": ["$120^\\circ$", "$90^\\circ$", "$60^\\circ$", "$30^\\circ$"],
+    "answer": [0],
+    "explain": "<b>ঘুড়ির শীর্ষ কোণ:</b> ঘুড়ির অসমান বাহুদ্বয়ের মিলিত শীর্ষবিন্দুতে উৎপন্ন বিপরীত কোণদ্বয় পরস্পর সমান হয়। তাই একটি শীর্ষ কোণ $120^\\circ$ হলে এর বিপরীত শীর্ষ কোণটিও $120^\\circ$ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0052",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের—<ol type='i'><li>কর্ণদ্বয় পরস্পর সমান</li><li>বিপরীত কোণদ্বয় সমান</li><li>কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [2],
+    "explain": "<b>রম্বসের বৈশিষ্ট্য যাচাই:</b><br>i. রম্বসের কর্ণদ্বয় সাধারণত অসমান হয়, সমান নয় (ভুল)।<br>ii. রম্বসের বিপরীত কোণদ্বয় পরস্পর সমান (সঠিক)।<br>iii. রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে (সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0053",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,105 185,105 225,30 85,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M45,105 h66 v-6 h6 v6 h-6 v-53 l63,53 v6 h-6 v-6 h6  v53 l-63,-53 h129' fill='none' stroke='black' stroke-width='1.5' transform='rotate(-22.6 45 105)' /><text x=\"72\" y=\"25\" font-size=\"14\" fill=\"#000\">A</text><text x=\"32\" y=\"115\" font-size=\"14\" fill=\"#000\">B</text><text x=\"188\" y=\"118\" font-size=\"14\" fill=\"#000\">C</text><text x=\"228\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"100\" y=\"95\" font-size=\"13\" fill=\"#000\">M</text><text x=\"160\" y=\"50\" font-size=\"13\" fill=\"#000\">N</text></svg>",
+    "q": "চিত্রে, $ABCD$ একটি সামান্তরিক, $BM \\perp AC$ এবং $DN \\perp AC$ হলে—<ol type='i'><li>$AM \\parallel CN$</li><li>$AM = CN$</li><li>$AMCN$ একটি রম্বস</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>লম্ব ও সামান্তরিকের ধর্ম:</b> একই রেখাংশ $BD$ এর উপর $AM$ ও $CN$ লম্ব হওয়ায় $AM \\parallel CN$ (i সঠিক)।<br>$ABCD$ সামান্তরিকের বিপরীত বাহু সমান ও সমান্তরাল হওয়ায় $\\triangle ABM \\cong \\triangle CDN$ হয়, ফলে $AM = CN$ (ii সঠিক)।<br>কিন্তু $AM$ ও $CN$ সমান্তরাল ও সমান হলেও $AMCN$ এর চারটি বাহু সমান হওয়ার কোনো শর্ত নেই। ($AM$ ও $AN$ সমকোণী ত্রিভূজ $\\triangle AMN$ এর লম্ব ও অতিভূজ। লম্ব ও অতিভূজ কখনোই সমান হতে পারে না) তাই এটি রম্বস নয় (iii ভুল)।<br>অতএব, $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0054",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 125\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"60,95 170,95 200,30 90,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"46\" y=\"108\" font-size=\"14\" fill=\"#000\">P</text><text x=\"173\" y=\"108\" font-size=\"14\" fill=\"#000\">Q</text><text x=\"204\" y=\"28\" font-size=\"14\" fill=\"#000\">R</text><text x=\"78\" y=\"28\" font-size=\"14\" fill=\"#000\">S</text></svg>",
+    "q": "চিত্রে, $PQRS$ একটি সামান্তরিক হলে—<ol type='i'><li>$\\angle P + \\angle Q + \\angle R + \\angle S = 180^\\circ$</li><li>$PQ = QR$, $\\angle Q = 90^\\circ$, এটি একটি বর্গ</li><li>$RQ = RS$, এটি একটি রম্বস</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>সামান্তরিক থেকে বর্গ ও রম্বস:</b><br>i. চতুর্ভুজের চার কোণের সমষ্টি $360^\\circ$, $180^\\circ$ নয় (ভুল)।<br>ii. সামান্তরিকের সন্নিহিত বাহু $PQ = QR$ এবং একটি কোণ $\\angle Q = 90^\\circ$ হলে তা একটি বর্গ হয় (সঠিক)।<br>iii. সামান্তরিকের সন্নিহিত বাহু $RQ = RS$ হলে চারটি বাহুই সমান হয়, তাই এটি একটি রম্বস (সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0055",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\triangle PQR$ এ $PQ > PR$ হলে—<ol type='i'><li>$PQ + PR = QR$</li><li>$QR + PR > PQ$</li><li>$PQ - PR < RQ$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>ত্রিভুজের বাহুর বৈশিষ্ট্য:</b><br>i. ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বৃহত্তর, সমান নয় (ভুল)।<br>ii. $QR + PR > PQ$ ত্রিভুজের দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বৃহত্তর হওয়ার নিয়ম অনুযায়ী সঠিক (সঠিক)।<br>iii. ত্রিভুজের যেকোনো দুই বাহুর অন্তর তৃতীয় বাহু অপেক্ষা ক্ষুদ্রতর, তাই $PQ - PR < RQ$ সঠিক (সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0056",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 130\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,95 165,95 195,30 85,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"85\" y1=\"30\" x2=\"165\" y2=\"95\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"72\" y=\"25\" font-size=\"14\" fill=\"#000\">A</text><text x=\"42\" y=\"105\" font-size=\"14\" fill=\"#000\">B</text><text x=\"168\" y=\"108\" font-size=\"14\" fill=\"#000\">C</text><text x=\"198\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"85\" y=\"118\" font-size=\"13\" fill=\"#000\">সামান্তরিক</text></svg>",
+    "q": "চিত্রটির ক্ষেত্রে—<ol type='i'><li>$AD = BC = AD = CD$</li><li>$\\triangle ABC \\cong \\triangle ACD$</li><li>$\\angle BAD = \\angle BCD$</li></ol><br>উপরের তথ্যের ভিত্তিতে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>সামান্তরিকের ধর্ম যাচাই:</b><br>i. সামান্তরিকের বিপরীত বাহুগুলো পরস্পর সমান, কিন্তু চারটি বাহুই সমান নয় (ভুল)।<br>ii. সামান্তরিকের কর্ণ $AC$ সামান্তরিকটিকে দুটি সর্বসম ত্রিভুজে বিভক্ত করে, তাই $\\triangle ABC \\cong \\triangle ACD$ (সঠিক)।<br>iii. সামান্তরিকের বিপরীত কোণগুলো পরস্পর সমান, তাই $\\angle BAD = \\angle BCD$ (সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0057",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিকের—<ol type='i'><li>বিপরীত বাহুগুলো পরস্পর সমান</li><li>কর্ণ, সামান্তরিককে দুই সর্বসম ত্রিভুজে বিভক্ত করে</li><li>বিপরীত কোণগুলো সমান</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>সামান্তরিকের মৌলিক বৈশিষ্ট্য:</b><br>i. সামান্তরিকের বিপরীত বাহুগুলো সমান ও সমান্তরাল (সঠিক)।<br>ii. সামান্তরিকের যেকোনো কর্ণ এটিকে দুটি সর্বসম ত্রিভুজে বিভক্ত করে (সঠিক)।<br>iii. সামান্তরিকের বিপরীত কোণগুলো পরস্পর সমান হয় (সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0058",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"85\" y=\"20\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"85\" y1=\"20\" x2=\"185\" y2=\"120\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"20\" x2=\"85\" y2=\"120\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"70\" y=\"128\" font-size=\"14\" fill=\"#000\">A</text><text x=\"188\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"188\" y=\"20\" font-size=\"14\" fill=\"#000\">C</text><text x=\"70\" y=\"20\" font-size=\"14\" fill=\"#000\">D</text><text x=\"130\" y=\"60\" font-size=\"14\" fill=\"#000\">O</text></svg><br>$ABCD$ বর্গক্ষেত্রের কর্ণদ্বয় '$O$' বিন্দুতে মিলিত হয়েছে এবং $BC = 6$ cm.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle AOB =$ কত?",
+        "type": "MCQ",
+        "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+        "answer": [3],
+        "explain": "<b>বর্গের কর্ণের ছেদকোণ:</b> বর্গক্ষেত্রের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।<br>তাই $\\angle AOB = 90^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$AC$ এর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$6$ সে.মি.", "$6\\sqrt{2}$ সে.মি.", "$9\\sqrt{2}$ সে.মি.", "$12$ সে.মি."],
+        "answer": [1],
+        "explain": "<b>বর্গের কর্ণ নির্ণয়:</b> $ABCD$ বর্গক্ষেত্রের এক বাহুর দৈর্ঘ্য $a = BC = 6$ সে.মি.।<br>আমরা জানি, বর্গের কর্ণের দৈর্ঘ্য $= \\sqrt{2}a$।<br>সুতরাং, $AC = 6\\sqrt{2}$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0060",
+    "group": true,
+    "stimulant": "$ABCD$ রম্বসের $AC$ ও $BD$ কর্ণদ্বয় $O$ বিন্দুতে ছেদ করেছে। কর্ণ $AC = 8$ সে. মি. এবং $BD = 6$ সে. মি.।",
+    "q": "$\\angle DOC =$ কত?",
+    "type": "MCQ",
+    "options": ["$45^\\circ$", "$60^\\circ$", "$90^\\circ$", "$120^\\circ$"],
+    "answer": [2],
+    "explain": "<b>রম্বসের কর্ণের ছেদকোণ:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।<br>অতএব, $\\angle DOC = 90^\\circ$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0061",
+    "group": false,
+    "stimulant": "$ABCD$ রম্বসের $AC$ ও $BD$ কর্ণদ্বয় $O$ বিন্দুতে ছেদ করেছে। কর্ণ $AC = 8$ সে. মি. এবং $BD = 6$ সে. মি.।",
+    "q": "$BC$ বাহুর দৈর্ঘ্য কত সে. মি.?",
+    "type": "MCQ",
+    "options": ["$2$", "$3$", "$4$", "$5$"],
+    "answer": [3],
+    "explain": "<b>রম্বসের বাহু নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে।<br>$OC = \\frac{1}{2}AC = \\frac{1}{2} \\times 8 = 4$ সে. মি.<br>$OD = \\frac{1}{2}BD = \\frac{1}{2} \\times 6 = 3$ সে. মি.<br>সমকোণী $\\triangle DOC$ এ $\\angle DOC = 90^\\circ$ হওয়ায়,<br>$BC^2 = OC^2 + OD^2 = 4^2 + 3^2 = 16 + 9 = 25$<br>সুতরাং, $BC = \\sqrt{25} = 5$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0062",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"140,20 75,115 205,115\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"107.5\" y1=\"67.5\" x2=\"172.5\" y2=\"67.5\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"107.5\" y1=\"67.5\" x2=\"140\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"172.5\" y1=\"67.5\" x2=\"140\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"135\" y=\"15\" font-size=\"14\" fill=\"#000\">A</text><text x=\"62\" y=\"122\" font-size=\"14\" fill=\"#000\">B</text><text x=\"208\" y=\"122\" font-size=\"14\" fill=\"#000\">C</text><text x=\"176\" y=\"65\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"68\" font-size=\"14\" fill=\"#000\">E</text><text x=\"136\" y=\"128\" font-size=\"14\" fill=\"#000\">F</text></svg><br>চিত্রে $AB = BC = AC$ এবং বাহুগুলোর মধ্যবিন্দুগুলো যথাক্রমে $E$, $F$ ও $D$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$BCDE$ ক্ষেত্রটির নাম কী?",
+        "type": "MCQ",
+        "options": ["বর্গ", "রম্বস", "ট্রাপিজিয়াম", "সামান্তরিক"],
+        "answer": [2],
+        "explain": "<b>ক্ষেত্রের ধরন নির্ণয়:</b> $\\triangle ABC$ এ $E$ ও $D$ যথাক্রমে $AB$ ও $AC$ বাহুর মধ্যবিন্দু হওয়ায় $ED \\parallel BC$ এবং $ED = \\frac{1}{2}BC$।<br>যে চতুর্ভুজের একজোড়া বিপরীত বাহু সমান্তরাল, তাকে <b>ট্রাপিজিয়াম</b> বলে। সুতরাং $BCDE$ একটি ট্রাপিজিয়াম।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\angle BFD =$ কত ডিগ্রি?",
+        "type": "MCQ",
+        "options": ["$150^\\circ$", "$120^\\circ$", "$90^\\circ$", "$60^\\circ$"],
+        "answer": [1],
+        "explain": "<b>কোণের মান নির্ণয়:</b> যেহেতু $AB = BC = AC$, তাই $\\triangle ABC$ একটি সমবাহু ত্রিভুজ এবং এর প্রতিটি কোণ $60^\\circ$।<br>মধ্যবিন্দু সংযোজক রেখাংশগুলো দ্বারা গঠিত চতুর্ভুজ $BFDE$ একটি সামান্তরিক, যার একটি কোণ $\\angle EBF = 60^\\circ$।<br>সামান্তরিকের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$ হওয়ায়, $\\angle BFD = 180^\\circ - 60^\\circ = 120^\\circ$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0064",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 130\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50,105 220,105 185,30 95,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,2\"/><rect x=\"95\" y=\"95\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"82\" y=\"25\" font-size=\"14\" fill=\"#000\">A</text><text x=\"36\" y=\"115\" font-size=\"14\" fill=\"#000\">B</text><text x=\"223\" y=\"115\" font-size=\"14\" fill=\"#000\">C</text><text x=\"188\" y=\"25\" font-size=\"14\" fill=\"#000\">D</text><text x=\"100\" y=\"72\" font-size=\"13\" fill=\"#000\">h</text></svg>",
+    "q": "নিচের কোনটি ট্রাপিজিয়ামের ক্ষেত্রফল?",
+    "type": "MCQ",
+    "options": ["$\\frac{1}{2}(AD + BC)$ বর্গ একক", "$\\frac{1}{2}h(AD + BC)$ বর্গ একক", "$\\frac{1}{2}h(AB + CD)$ বর্গ একক", "$\\frac{1}{2} \\times AC \\times BD$ বর্গ একক"],
+    "answer": [1],
+    "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফলের সূত্র:</b> ট্রাপিজিয়ামের ক্ষেত্রফল $= \\frac{1}{2} \\times$ (সমান্তরাল বাহুদ্বয়ের সমষ্টি) $\\times$ উচ্চতা।<br>চিত্রে সমান্তরাল বাহুদ্বয় $AD$ ও $BC$ এবং উচ্চতা $h$ হলে, ক্ষেত্রফল $= \\frac{1}{2}h(AD + BC)$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0065",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় $a$ ও $b$ এবং উহাদের লম্ব দূরত্ব $h$ একক হলে, ক্ষেত্রফল কত বর্গ একক?",
+    "type": "MCQ",
+    "options": ["$abh$", "$(a + b + h)$", "$\\frac{1}{2}(a + b)h$", "$\\sqrt{a^2 + b^2 + h^2}$"],
+    "answer": [2],
+    "explain": "<b>ক্ষেত্রফলের সূত্র:</b> সমান্তরাল বাহুদ্বয়ের দৈর্ঘ্য $a$ ও $b$ এবং লম্ব দূরত্ব (উচ্চতা) $h$ হলে, ট্রাপিজিয়ামের ক্ষেত্রফল $= \\frac{1}{2}(a + b)h$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0066",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়ামের সমান্তরাল বাহু দুইটির দৈর্ঘ্য যথাক্রমে $13$ সে.মি. এবং $8$ সে.মি.। সমান্তরাল বাহুদ্বয়ের লম্ব দূরত্ব $4$ সে.মি. হলে ট্রাপিজিয়ামটির ক্ষেত্রফল কত বর্গ?",
+    "type": "MCQ",
+    "options": ["$42$ বর্গ সে.মি.", "$52$ বর্গ সে.মি.", "$84$ বর্গ সে.মি.", "$104$ বর্গ সে.মি."],
+    "answer": [0],
+    "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> এখানে সমান্তরাল বাহুদ্বয় $a = 13$ সে.মি. ও $b = 8$ সে.মি. এবং লম্ব দূরত্ব $h = 4$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times (13 + 8) \\times 4 = \\frac{1}{2} \\times 21 \\times 4 = 21 \\times 2 = 42$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0067",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয়ের মধ্যবর্তী দূরত্ব $5$ সে.মি. এবং ক্ষেত্রফল $40$ বর্গ সে.মি. এর সমান্তরাল বাহুদ্বয়ের সমষ্টি কত?",
+    "type": "MCQ",
+    "options": ["$8$ সে.মি.", "$13$ সে.মি.", "$16$ সে.মি.", "$21$ সে.মি."],
+    "answer": [2],
+    "explain": "<b>সমান্তরাল বাহুদ্বয়ের সমষ্টি নির্ণয়:</b> ধরি, সমান্তরাল বাহুদ্বয়ের সমষ্টি $= (a + b)$ সে.মি.।<br>দেওয়া আছে, দূরত্ব $h = 5$ সে.মি. এবং ক্ষেত্রফল $= 40$ বর্গ সে.মি.।<br>সূত্রানুসারে, $\\frac{1}{2} \\times (a + b) \\times 5 = 40$<br>বা, $(a + b) = \\frac{40 \\times 2}{5} = 8 \\times 2 = 16$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0068",
+    "group": false,
+    "stimulant": "",
+    "q": "ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় $8$ সে.মি. এবং $11$ সে.মি. এবং লম্ব দূরত্ব $6$ সে.মি. হলে ট্রাপিজিয়ামের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$114$ বর্গ সে.মি.", "$88$ বর্গ সে.মি.", "$57$ বর্গ সে.মি.", "$25$ বর্গ সে.মি."],
+    "answer": [2],
+    "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> সমান্তরাল বাহুদ্বয় $a = 8$ সে.মি. ও $b = 11$ সে.মি. এবং লম্ব দূরত্ব $h = 6$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times (8 + 11) \\times 6 = \\frac{1}{2} \\times 19 \\times 6 = 19 \\times 3 = 57$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0069",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><path d='M125,110 v-75 h-75 v75 h75 v-8 h-8 v8 h108 M225,110 125,35' fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"55\" y=\"78\" font-size=\"13\" fill=\"#000\">a সে.মি.</text><text x=\"70\" y=\"126\" font-size=\"13\" fill=\"#000\">a সে.মি.</text><text x=\"175\" y=\"126\" font-size=\"13\" fill=\"#000\">b সে.মি.</text></svg>",
+    "q": "চিত্রে বর্গের ক্ষেত্রফল $16$ বর্গ মি. এবং ত্রিভুজের ক্ষেত্রফল $16$ বর্গ মি. হলে $b =$ কত?",
+    "type": "MCQ",
+    "options": ["$1$ মিটার", "$2$ মিটার", "$4$ মিটার", "$8$ মিটার"],
+    "answer": [3],
+    "explain": "<b>$b$ এর মান নির্ণয়:</b> বর্গের ক্ষেত্রফল $= a^2 = 16$ বর্গ মি.<br>সুতরাং, $a = \\sqrt{16} = 4$ মিটার।<br>সমকোণী ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times a \\times b = 16$<br>বা, $\\frac{1}{2} \\times 4 \\times b = 16$<br>বা, $2b = 16$<br>$ \\implies b = 8$ মিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0070",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়ামের ক্ষেত্রফল $48$ বর্গ সে.মি. এবং সমান্তরাল বাহুদ্বয়ের মধ্যবর্তী দূরত্ব $6$ সে.মি. হলে সমান্তরাল বাহুদ্বয়ের যোগফল কত?",
+    "type": "MCQ",
+    "options": ["$12$", "$16$", "$18$", "$24$"],
+    "answer": [1],
+    "explain": "<b>সমান্তরাল বাহুদ্বয়ের যোগফল নির্ণয়:</b> ট্রাপিজিয়ামের ক্ষেত্রফল $= \\frac{1}{2} \\times$ (সমান্তরাল বাহুদ্বয়ের যোগফল) $\\times$ উচ্চতা।<br>প্রশ্নমতে, $\\frac{1}{2} \\times$ (সমান্তরাল বাহুদ্বয়ের যোগফল) $\\times 6 = 48$<br>বা, সমান্তরাল বাহুদ্বয়ের যোগফল $\\times 3 = 48$<br>সুতরাং, সমান্তরাল বাহুদ্বয়ের যোগফল $= \\frac{48}{3} = 16$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0071",
+    "group": false,
+    "stimulant": "",
+    "q": "ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় $6$ সে.মি. ও $8$ সে.মি. এবং সমান্তরাল বাহুদ্বয়ের মধ্যবর্তী দূরত্ব $4$ সে.মি. হলে, ট্রাপিজিয়ামটির ক্ষেত্রফল কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$28$", "$56$", "$96$", "$192$"],
+    "answer": [0],
+    "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times$ (সমান্তরাল বাহুদ্বয়ের যোগফল) $\\times$ মধ্যবর্তী দূরত্ব<br>$= \\frac{1}{2} \\times (6 + 8) \\times 4 = \\frac{1}{2} \\times 14 \\times 4 = 14 \\times 2 = 28$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0072",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়ামের দুটি সমান্তরাল বাহুর দৈর্ঘ্যের গড় $16$ সে. মি. এবং উচ্চতা $5$ সে. মি. হলে ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$80$", "$85$", "$95$", "$160$"],
+    "answer": [0],
+    "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> ট্রাপিজিয়ামের ক্ষেত্রফল $= \\text{সমান্তরাল বাহুর গড়} \\times \\text{উচ্চতা}$<br>$= 16 \\times 5 = 80$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0073",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের ক্ষেত্রফল নির্ণয়ের সূত্র কী?",
+    "type": "MCQ",
+    "options": ["$4 \\times$ এক বাহু", "এক বাহু $\\times$ এক বাহু", "$2 \\times$ কর্ণদ্বয়ের গুণফল", "$\\frac{1}{2} \\times$ কর্ণদ্বয়ের গুণফল"],
+    "answer": [3],
+    "explain": "<b>রম্বসের ক্ষেত্রফলের সূত্র:</b> কোনো রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য জানা থাকলে, এর ক্ষেত্রফল $= \\frac{1}{2} \\times \\text{কর্ণদ্বয়ের গুণফল}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0074",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের দুইটি কর্ণের দৈর্ঘ্য $8$ সে.মি. ও $9$ সে.মি. হলে, রম্বসের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$144$ বর্গ সে.মি.", "$72$ বর্গ সে.মি.", "$36$ বর্গ সে.মি.", "$34$ বর্গ সে.মি."],
+    "answer": [2],
+    "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times$ কর্ণদ্বয়ের গুণফল<br>$= \\frac{1}{2} \\times 8 \\times 9 = 4 \\times 9 = 36$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0075",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য যথাক্রমে $3$ সে. মি. ও $4$ সে. মি. হলে এর ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$6$", "$7$", "$12$", "$14$"],
+    "answer": [0],
+    "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times 3 \\times 4 = \\frac{12}{2} = 6$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0076",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য $8$ সে.মি. ও $6$ সে.মি. হলে, রম্বসটির ক্ষেত্রফল কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$24$", "$48$", "$72$", "$96$"],
+    "answer": [0],
+    "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times 8 \\times 6 = 4 \\times 6 = 24$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0077",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"65\" y=\"25\" width=\"135\" height=\"80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"65\" y1=\"25\" x2=\"200\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"52\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"52\" y=\"112\" font-size=\"14\" fill=\"#000\">B</text><text x=\"203\" y=\"112\" font-size=\"14\" fill=\"#000\">C</text><text x=\"203\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"115\" y=\"20\" font-size=\"13\" fill=\"#000\">15 সে.মি.</text><text x=\"205\" y=\"70\" font-size=\"13\" fill=\"#000\">9 সে.মি.</text></svg>",
+    "q": "$ABCD$ আয়তক্ষেত্রের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$108$ বর্গ সে.মি.", "$135$ বর্গ সে.মি.", "$180$ বর্গ সে.মি.", "$225$ বর্গ সে.মি."],
+    "answer": [0],
+    "explain": "<b>আয়তক্ষেত্রের ক্ষেত্রফল নির্ণয়:</b>কর্ণ $AC = 15$ ও প্রস্থ $CD = 9$<br>অপর বাহু $AD = \\sqrt{15^2 - 9^2} = \\sqrt{225 - 81} = \\sqrt{144} = 12$ সে.মি.।<br>$\\therefore$ ক্ষেত্রফল $12 \\times 9 = 108$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0078",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের একটি কর্ণ $10$ সে. মি.। অপর কর্ণের দৈর্ঘ্য কত হলে, তার ক্ষেত্রফল $60$ বর্গ সে. মি. হবে?",
+    "type": "MCQ",
+    "options": ["$8$ সে. মি.", "$7$ সে. মি.", "$12$ সে. মি.", "$9$ সে. মি."],
+    "answer": [2],
+    "explain": "<b>অপর কর্ণের দৈর্ঘ্য নির্ণয়:</b> ধরি, অপর কর্ণের দৈর্ঘ্য $d_2$ সে. মি.।<br>রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times 10 \\times d_2 = 60$<br>বা, $5d_2 = 60 \\implies d_2 = \\frac{60}{5} = 12$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0079",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের কর্ণের দৈর্ঘ্য যথাক্রমে $3$ সে.মি. ও $4$ সে.মি. হলে এর ক্ষেত্রফল কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$6$", "$7$", "$12$", "$14$"],
+    "answer": [0],
+    "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times 3 \\times 4 = 6$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0080",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের ক্ষেত্রফল $220$ বর্গ সে.মি. এর একটি কর্ণ $20$ সে.মি. হলে অপর কর্ণ কত সে.মি.?",
+    "type": "MCQ",
+    "options": ["$20$", "$21$", "$22$", "$110$"],
+    "answer": [2],
+    "explain": "<b>অপর কর্ণ নির্ণয়:</b> ধরি, অপর কর্ণের দৈর্ঘ্য $d_2$ সে.মি.।<br>$\\frac{1}{2} \\times 20 \\times d_2 = 220$<br>বা, $10d_2 = 220 \\implies d_2 = \\frac{220}{10} = 22$ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0081",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য $12$ সে. মি. ও $8$ সে. মি. হলে রম্বসটির ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$44$", "$46$", "$48$", "$96$"],
+    "answer": [2],
+    "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times 12 \\times 8 = 6 \\times 8 = 48$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0082",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের একবাহুর দৈর্ঘ্য $a$ হলে এর ক্ষেত্রফল কী হবে?",
+    "type": "MCQ",
+    "options": ["$4a$ একক", "$4a^2$ বর্গ একক", "$a^2$ বর্গ একক", "$2a^2$ বর্গ একক"],
+    "answer": [2],
+    "explain": "<b>বর্গের ক্ষেত্রফলের সূত্র:</b> বর্গের এক বাহুর দৈর্ঘ্য $a$ একক হলে, এর ক্ষেত্রফল $= (\\text{বাহুর দৈর্ঘ্য})^2 = a^2$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0083",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"85\" y=\"25\" width=\"95\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"85\" y1=\"100\" x2=\"180\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"72\" y=\"22\" font-size=\"14\" fill=\"#000\">A</text><text x=\"72\" y=\"110\" font-size=\"14\" fill=\"#000\">B</text><text x=\"184\" y=\"110\" font-size=\"14\" fill=\"#000\">C</text><text x=\"184\" y=\"22\" font-size=\"14\" fill=\"#000\">D</text><text x=\"122\" y=\"52\" font-size=\"13\" fill=\"#000\">5 সে.মি.</text><text x=\"115\" y=\"116\" font-size=\"13\" fill=\"#000\">4 সে.মি.</text></svg>",
+    "q": "চিত্রে—<ol type='i'><li>$AB = 3$ সে.মি.</li><li>$ABCD$ এর ক্ষেত্রফল $= 12$ বর্গ সে.মি.</li><li>$ABCD$ এর পরিসীমা $= 14$ সে.মি.</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>আয়তক্ষেত্রের হিসাব:</b> চিত্রে $ABCD$ একটি আয়তক্ষেত্র, যার ভূমি বা দৈর্ঘ্য $BC = 4$ সে.মি. এবং কর্ণ $AC = 5$ সে.মি.।<br>i. পিথাগোরাসের উপপাদ্য অনুযায়ী, $AB = \\sqrt{AC^2 - BC^2} = \\sqrt{5^2 - 4^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$ সে.মি. (সঠিক)।<br>ii. ক্ষেত্রফল $= 4 \\times 3 = 12$ বর্গ সে.মি. (সঠিক)।<br>iii. পরিসীমা $= 2(4 + 3) = 14$ সে.মি. (সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0084",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,100 155,100 185,35 75,35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"155\" y1=\"100\" x2=\"240\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M 172,100 A 18,18 0 0,0 163,83\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"35\" y=\"112\" font-size=\"14\" fill=\"#000\">B</text><text x=\"65\" y=\"30\" font-size=\"14\" fill=\"#000\">A</text><text x=\"188\" y=\"30\" font-size=\"14\" fill=\"#000\">D</text><text x=\"152\" y=\"115\" font-size=\"14\" fill=\"#000\">C</text><text x=\"242\" y=\"112\" font-size=\"14\" fill=\"#000\">E</text><text x=\"176\" y=\"88\" font-size=\"13\" fill=\"#000\">60°</text></svg>",
+    "q": "$ABCD$ একটি রম্বস। $AC = 4$ একক এবং $BD = 7$ একক হলে—<ol type='i'><li>রম্বসের ক্ষেত্রফল $= 14$ বর্গ একক</li><li>$\\angle A + \\angle C = 240^\\circ$</li><li>$\\triangle ABC$ এর ক্ষেত্রফল $= 8$ বর্গ একক</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>রম্বসের ক্ষেত্রফল ও কোণ:</b><br>i. রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times AC \\times BD = \\frac{1}{2} \\times 4 \\times 7 = 14$ বর্গ একক (সঠিক)।<br>ii. চিত্রে বহিঃস্থ কোণ $60^\\circ$ হলে অন্তঃস্থ কোণ $\\angle BCD = 180^\\circ - 60^\\circ = 120^\\circ$। রম্বসের বিপরীত কোণ সমান বলে $\\angle A = \\angle C = 120^\\circ$, তাই $\\angle A + \\angle C = 120^\\circ + 120^\\circ = 240^\\circ$ (সঠিক)।<br>iii. কর্ণ $AC$ রম্বসকে দুটি সমান ত্রিভুজে ভাগ করে, তাই $\\triangle ABC$ এর ক্ষেত্রফল $= \\frac{14}{2} = 7$ বর্গ একক, $8$ নয় (ভুল)।<br>সুতরাং, $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0085",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 130\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"85\" y=\"25\" width=\"115\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"142.5,25 85,100 200,100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"72\" y=\"22\" font-size=\"14\" fill=\"#000\">P</text><text x=\"138\" y=\"18\" font-size=\"14\" fill=\"#000\">E</text><text x=\"204\" y=\"22\" font-size=\"14\" fill=\"#000\">Q</text><text x=\"204\" y=\"108\" font-size=\"14\" fill=\"#000\">R</text><text x=\"72\" y=\"108\" font-size=\"14\" fill=\"#000\">S</text><text x=\"205\" y=\"68\" font-size=\"12\" fill=\"#000\">5 cm</text><text x=\"125\" y=\"116\" font-size=\"12\" fill=\"#000\">10 cm</text></svg>",
+    "q": "চিত্রে $PQRS$ একটি আয়তক্ষেত্র। $E$, $PQ$-এর মধ্যবিন্দু হলে—<ol type='i'><li>$\\triangle PES \\cong \\triangle QER$</li><li>$PQRS = 2 \\times \\triangle ESR$</li><li>$\\triangle ESR = 25$ বর্গমিটার</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>আয়তক্ষেত্র ও ত্রিভুজের ক্ষেত্রফল:</b> চিত্রে আয়তক্ষেত্রের দৈর্ঘ্য $SR = 10$ এবং প্রস্থ $QR = 5$।<br>i. $PE = EQ$, $PS = QR$ এবং $\\angle P = \\angle Q = 90^\\circ$ হওয়ায় $\\triangle PES \\cong \\triangle QER$ (সঠিক)।<br>ii. একই ভূমি $SR$ ও একই সমান্তরাল রেখাজোড়ের মধ্যে অবস্থিত হওয়ায় $\\triangle ESR$ এর ক্ষেত্রফল আয়তক্ষেত্র $PQRS$ এর ক্ষেত্রফলের অর্ধেক, অর্থাৎ $PQRS = 2 \\times \\triangle ESR$ (সঠিক)।<br>iii. আয়তক্ষেত্রের ক্ষেত্রফল $= 10 \\times 5 = 50$, তাই $\\triangle ESR$ এর ক্ষেত্রফল $= \\frac{50}{2} = 25$ (সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0086",
+    "group": false,
+    "stimulant": "",
+    "q": "আয়তক্ষেত্রের—<ol type='i'><li>দুইটি সন্নিহিত বাহু সমান হলে তা একটি বর্গ</li><li>কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে</li><li>দুইটি সন্নিহিত বাহুর দৈর্ঘ্য $5$ সে.মি. এবং $7$ সে.মি. হলে, ক্ষেত্রফল $35$ বর্গ সে.মি.</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>আয়তক্ষেত্রের ধর্ম যাচাই:</b><br>i. আয়তক্ষেত্রের কোণগুলো সমকোণ এবং দুইটি সন্নিহিত বাহু সমান হলে চারটি বাহুই সমান হয়, ফলে তা একটি বর্গ (i সঠিক)।<br>ii. আয়তক্ষেত্রের কর্ণদ্বয় পরস্পরকে সাধারণভাবে সমদ্বিখণ্ডিত করে, কিন্তু সমকোণে নয়। অপরদিকে, রম্বস ও বর্গের ক্ষেত্রে কর্ণসমূহ পরস্পরকে সমকোণে সমদ্বিখন্ডিত করে (ii ভুল)।<br>iii. সন্নিহিত বাহু $5$ সে.মি. ও $7$ সে.মি. হলে ক্ষেত্রফল $= 5 \\times 7 = 35$ বর্গ সে.মি. (iii সঠিক)।<br>সুতরাং, $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0087",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের বাহুর দৈর্ঘ্য $4$ মিটার হলে এর—<ol type='i'><li>ক্ষেত্রফল $16$ বর্গমিটার</li><li>কর্ণের দৈর্ঘ্য $4$ মিটার</li><li>পরিসীমা $16$ মিটার</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>বর্গের হিসাব:</b> বর্গের বাহুর দৈর্ঘ্য $a = 4$ মিটার।<br>i. ক্ষেত্রফল $= a^2 = 4^2 = 16$ বর্গমিটার (সঠিক)।<br>ii. কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = 4\\sqrt{2}$ মিটার, $4$ মিটার নয় (ভুল)।<br>iii. পরিসীমা $= 4a = 4 \\times 4 = 16$ মিটার (সঠিক)।<br>সুতরাং, $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0088",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg>",
+    "q": "চিত্রে $ABCD$ একটি রম্বস। $DO = 5$ এবং $AC = 6$ হলে—<ol type='i'><li>$AB = BC = CD = DC$</li><li>$\\angle BOC = 90^\\circ$</li><li>$ABCD$ এর ক্ষেত্রফল $30$ বর্গ একক</li></ol><br>উপরের তথ্যের ভিত্তিতে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>রম্বসের হিসাব:</b> <br><ol type='i'><li>রম্বসের চারটি বাহু সমান হওয়ায় $AB = BC = CD = DA$ (i সঠিক)</li><li>রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে। $\\therefore \\angle BOC = 90^\\circ$ (ii সঠিক)।</li><li>সংশ্লিষ্ট মান অনুযায়ী ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 10 = 30$ বর্গ একক (iii সঠিক)।</li></ol><br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0089",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের তথ্যগুলো লক্ষ করো :<ol type='i'><li>ট্রাপিজিয়ামের বিপরীত বাহুগুলো পরস্পর সমান্তরাল</li><li>ঘুড়ির দুই জোড়া সন্নিহিত বাহু সমান</li><li>রম্বসের ক্ষেত্রফল $=$ কর্ণদ্বয়ের গুণফলের অর্ধেক</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>জ্যামিতিক তথ্য যাচাই:</b><br>i. ট্রাপিজিয়ামের কেবল একজোড়া বিপরীত বাহু সমান্তরাল থাকে, উভয় জোড়া নয় (ভুল)।<br>ii. ঘুড়ির দুই জোড়া সন্নিহিত বাহু পরস্পর সমান হয় (সঠিক)।<br>iii. রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times$ কর্ণদ্বয়ের গুণফল (সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0090",
+    "group": false,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 150\" xmlns=\"http://www.w3.org/2000/svg\"><path d='M50,25 50,105 190,105 190,25 50,25 v8 h8 v-8 M50,105 v30 h140 v-30 h-30 v30 M160,135 l30,-30 l-70,-80 l-70,80' fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36\" y=\"20\" font-size=\"14\" fill=\"#000\">A</text><text x=\"193\" y=\"20\" font-size=\"14\" fill=\"#000\">D</text><text x=\"36\" y=\"150\" font-size=\"14\" fill=\"#000\">B</text><text x=\"155\" y=\"150\" font-size=\"14\" fill=\"#000\">Q</text><text x=\"155\" y=\"100\" font-size=\"14\" fill=\"#000\">R</text><text x=\"193\" y=\"150\" font-size=\"14\" fill=\"#000\">C</text><text x=\"36\" y=\"110\" font-size=\"13\" fill=\"#000\">E</text><text x=\"193\" y=\"110\" font-size=\"13\" fill=\"#000\">F</text><text x=\"115\" y=\"20\" font-size=\"13\" fill=\"#000\">P</text></svg>",
+    "q": "$ABCD$ এবং $AEFD$ উভয়েই আয়তক্ষেত্র। $BE \\parallel QR$, $AE = 8$ মি.মি., $AP = PD = 6$ মি.মি., $ER = 10$ মি.মি., $QR = 2$ মি.মি.।<ol type='i'><li>$ADEF$ চতুর্ভুজের ক্ষেত্রফল $96$ বর্গ মি.মি.</li><li>$EPF$ ত্রিভুজের ক্ষেত্রফল $60$ বর্গ মি.মি.</li><li>$FQ$ এর দৈর্ঘ্য $= 2\\sqrt{2}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "**দেওয়া আছে:**<br>$ABCD$ এবং $AEFD$ উভয়েই আয়তক্ষেত্র।<br>$AE = 8$ মি.মি.<br>$AP = PD = 6$ মি.মি.<br>$ER = 10$ মি.মি.<br>$QR = 2$ মি.মি.<br><br>**(i) নং তথ্য যাচাই:**<br>চিত্র অনুযায়ী, $AD = AP + PD$<br>$\\Rightarrow AD = 6 + 6$ মি.মি. [মান বসিয়ে]<br>$\\Rightarrow AD = 12$ মি.মি.<br><br>আমরা জানি, আয়তক্ষেত্রের ক্ষেত্রফল $= \\text{দৈর্ঘ্য} \\times \\text{প্রস্থ}$<br>$\\therefore ADEF$ আয়তক্ষেত্রের ক্ষেত্রফল $= AD \\times AE$<br>$= 12 \\times 8$ বর্গ মি.মি. [মান বসিয়ে]<br>$= 96$ বর্গ মি.মি.<br>সুতরাং, **(i) নং তথ্যটি সঠিক।**<br><br>**(ii) নং তথ্য যাচাই:**<br>$AEFD$ একটি আয়তক্ষেত্র হওয়ায় এর বিপরীত বাহুগুলো পরস্পর সমান।<br>$\\therefore EF = AD = 12$ মি.মি.<br><br>আবার, $\\triangle EPF$ এবং আয়তক্ষেত্র $AEFD$ একই ভূমি $EF$ এর ওপর এবং একই সমান্তরাল যুগল $AD$ ও $EF$ এর মধ্যে অবস্থিত।<br>আমরা জানি, একই ভূমি ও একই সমান্তরাল যুগলের মধ্যে অবস্থিত ত্রিভুজের ক্ষেত্রফল আয়তক্ষেত্রের ক্ষেত্রফলের অর্ধেক।<br>$\\therefore \\triangle EPF$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times (ADEF \\text{ এর ক্ষেত্রফল})$<br>$= \\frac{1}{2} \\times 96$ বর্গ মি.মি. [মান বসিয়ে]<br>$= 48$ বর্গ মি.মি.<br>কিন্তু প্রশ্নে দেওয়া আছে $60$ বর্গ মি.মি.।<br>সুতরাং, **(ii) নং তথ্যটি সঠিক নয়।**<br><br>**(iii) নং তথ্য যাচাই:**<br>যেহেতু $EF = 12$ মি.মি. এবং $ER = 10$ মি.মি.,<br>$\\therefore RF = EF - ER$<br>$\\Rightarrow RF = 12 - 10$ মি.মি. [মান বসিয়ে]<br>$\\Rightarrow RF = 2$ মি.মি.<br><br>আবার, $ABCD$ আয়তক্ষেত্রের $\\angle C = 90^\\circ$ এবং $BE \\parallel QR$ হওয়ায় $RFQC$ একটি আয়তক্ষেত্র (যার বিপরীত বাহু সমান ও কোণগুলো সমকোণ)।<br>$\\therefore \\angle QRF = 90^\\circ$<br>সুতরাং, $\\triangle QRF$ একটি সমকোণী ত্রিভুজ, যার অতিভুজ $FQ$।<br><br>পিথাগোরাসের উপপাদ্য অনুসারে পাই,<br>$FQ^2 = QR^2 + RF^2$<br>$\\Rightarrow FQ^2 = 2^2 + 2^2$ [মান বসিয়ে]<br>$\\Rightarrow FQ^2 = 4 + 4$<br>$\\Rightarrow FQ^2 = 8$<br>$\\Rightarrow FQ = \\sqrt{8}$ [উভয়পক্ষকে বর্গমূল করে]<br>$\\Rightarrow FQ = \\sqrt{4 \\times 2}$<br>$\\Rightarrow FQ = 2\\sqrt{2}$ মি.মি.<br>সুতরাং, **(iii) নং তথ্যটি সঠিক।**<br><br>সঠিক উত্তর ($i$ ও $iii$)।",
+  "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0091",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বর্গের এক বাহুর দৈর্ঘ্য $4$ সে.মি. হলে—<ol type='i'><li>ক্ষেত্রফল $16$ বর্গ সে.মি.</li><li>অর্ধ-পরিসীমা $4$ সে.মি.</li><li>কর্ণের দৈর্ঘ্য $4\\sqrt{2}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>বর্গের পরিমাপ:</b> বাহুর দৈর্ঘ্য $a = 4$ সে.মি.।<br>i. ক্ষেত্রফল $= 4^2 = 16$ বর্গ সে.মি. (সঠিক)।<br>ii. পূর্ণ পরিসীমা $= 4 \\times 4 = 16$ সে.মি., তাই অর্ধ-পরিসীমা $= \\frac{16}{2} = 8$ সে.মি., $4$ সে.মি. নয় (ভুল)।<br>iii. কর্ণের দৈর্ঘ্য $= \\sqrt{2}a = 4\\sqrt{2}$ সে.মি. (সঠিক)।<br>সুতরাং, $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0092",
+    "group": true,
+    "stimulant": "$PQRS$ রম্বসের কর্ণ $PR = 6$ সে.মি. এবং কর্ণ $QS = 8$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$PQRS$ রম্বসের ক্ষেত্রফল নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$7$ বর্গ সে.মি.", "$24$ বর্গ সে.মি.", "$28$ বর্গ সে.মি.", "$48$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times PR \\times QS = \\frac{1}{2} \\times 6 \\times 8 = 3 \\times 8 = 24$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQRS$ রম্বসের পরিসীমা নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$12$ বর্গ সে.মি.", "$12$ সে.মি.", "$20$ বর্গ সে.মি.", "$20$ সে.মি."],
+        "answer": [3],
+        "explain": "<b>রম্বসের পরিসীমা নির্ণয়:</b> অর্ধকর্ণদ্বয় যথাক্রমে $\\frac{6}{2} = 3$ সে.মি. এবং $\\frac{8}{2} = 4$ সে.মি.।<br>এক বাহুর দৈর্ঘ্য $= \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ সে.মি.।<br>সুতরাং, রম্বসের পরিসীমা $= 4 \\times 5 = 20$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0094",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 120\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"65,90 195,90 220,30 90,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"52\" y=\"100\" font-size=\"14\" fill=\"#000\">A</text><text x=\"198\" y=\"100\" font-size=\"14\" fill=\"#000\">B</text><text x=\"224\" y=\"28\" font-size=\"14\" fill=\"#000\">C</text><text x=\"76\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text></svg><br>$ABCD$ একটি সামান্তরিক",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle BAD = 60^\\circ$ হলে, $\\angle ABC =$ কত?",
+        "type": "MCQ",
+        "options": ["$90^\\circ$", "$120^\\circ$", "$150^\\circ$", "$180^\\circ$"],
+        "answer": [1],
+        "explain": "<b>সন্নিহিত কোণের মান:</b> সামান্তরিকের সন্নিহিত কোণদ্বয়ের সমষ্টি $180^\\circ$।<br>$\\angle BAD + \\angle ABC = 180^\\circ$<br>বা, $60^\\circ + \\angle ABC = 180^\\circ \\implies \\angle ABC = 180^\\circ - 60^\\circ = 120^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "যদি $ABCD$ আয়ত হতো তবে নিচের কোনটি সঠিক হতো?",
+        "type": "MCQ",
+        "options": ["$AC > BD$", "$BD > AC$", "$AC < BD$", "$AC = BD$"],
+        "answer": [3],
+        "explain": "<b>আয়তের কর্ণের ধর্ম:</b> আয়তক্ষেত্রের কর্ণদ্বয় পরস্পর সমান হয়। তাই $ABCD$ আয়ত হলে $AC = BD$ সঠিক হতো।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0096",
+    "group": true,
+    "stimulant": "একটি আয়তক্ষেত্রের দৈর্ঘ্য $4$ মিটার, প্রস্থ $2$ মিটার। একটি বর্গক্ষেত্রের ক্ষেত্রফল উক্ত আয়তক্ষেত্রের ক্ষেত্রফলের সমান।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "আয়তক্ষেত্রের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$8$ বর্গমিটার", "$16$ বর্গমিটার", "$16$ বর্গ সেন্টিমিটার", "$32$ বর্গমিটার"],
+        "answer": [0],
+        "explain": "<b>আয়তক্ষেত্রের ক্ষেত্রফল নির্ণয়:</b> আয়তক্ষেত্রের ক্ষেত্রফল $= \\text{দৈর্ঘ্য} \\times \\text{প্রস্থ} = 4 \\times 2 = 8$ বর্গমিটার।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "বর্গক্ষেত্রের এক বাহুর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$2\\sqrt{2}$ মিটার", "$4\\sqrt{2}$ মিটার", "$8\\sqrt{2}$ মিটার", "$6\\sqrt{2}$ মিটার"],
+        "answer": [0],
+        "explain": "<b>বর্গক্ষেত্রের বাহু নির্ণয়:</b> প্রশ্নমতে, বর্গক্ষেত্রের ক্ষেত্রফল $= 8$ বর্গমিটার।<br>বর্গক্ষেত্রের বাহু $a$ ধরে $a^2 = 8$ হয় তবে $a = \\sqrt{8} = 2\\sqrt{2}$ মিটার।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0098",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 125\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"25\" width=\"75\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"130,25 225,100 130,100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"42\" y=\"22\" font-size=\"14\" fill=\"#000\">A</text><text x=\"132\" y=\"22\" font-size=\"14\" fill=\"#000\">D</text><text x=\"42\" y=\"108\" font-size=\"14\" fill=\"#000\">B</text><text x=\"122\" y=\"114\" font-size=\"14\" fill=\"#000\">C</text><text x=\"228\" y=\"108\" font-size=\"14\" fill=\"#000\">O</text><text x=\"82\" y=\"18\" font-size=\"12\" fill=\"#000\">8 মি.</text></svg><br>চিত্রে $ABCD$ একটি বর্গ। $BO = 14$ মিটার।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$OD$ বাহুর দৈর্ঘ্য কত মিটার?",
+        "type": "MCQ",
+        "options": ["$6$ মিটার", "$8$ মিটার", "$10$ মিটার", "$14$ মিটার"],
+        "answer": [2],
+        "explain": "<b>$OD$ বাহুর দৈর্ঘ্য নির্ণয়:</b> $ABCD$ বর্গ হওয়ায় $AB = BC = CD = 8$ মিটার।<br>চিত্র অনুযায়ী $BO = 14$ মিটার হলে, $OC = BO - BC = 14 - 8 = 6$ মিটার।<br>সমকোণী $\\triangle OCD$ এ $\\angle OCD = 90^\\circ$ হওয়ায়,<br>$OD = \\sqrt{OC^2 + CD^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ মিটার।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABOD$ এর ক্ষেত্রফল কত বর্গমিটার?",
+        "type": "MCQ",
+        "options": ["$56$ বর্গমিটার", "$88$ বর্গমিটার", "$112$ বর্গমিটার", "$176$ বর্গমিটার"],
+        "answer": [1],
+        "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> $ABOD$ একটি ট্রাপিজিয়াম, যার সমান্তরাল বাহুদ্বয় $AD = 8$ মিটার ও $BO = 14$ মিটার এবং উচ্চতা $CD = 8$ মিটার।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times (AD + BO) \\times CD = \\frac{1}{2} \\times (8 + 14) \\times 8 = \\frac{1}{2} \\times 22 \\times 8 = 11 \\times 8 = 88$ বর্গমিটার।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0100",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><path d='M69,115 189,115 225,30 105,30 69,115 M189,115 261,115 M261,115 225,30 M225,30 225,115 h-8 v-8 h8' fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">A</text><text x=\"188\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"224\" y=\"28\" font-size=\"14\" fill=\"#000\">C</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"220\" y=\"128\" font-size=\"14\" fill=\"#000\">E</text><text x=\"257\" y=\"128\" font-size=\"14\" fill=\"#000\">F</text></svg><br>চিত্রে $AB = 6$ একক, $AD = 5$ একক, $CE = 4$ একক, $BE = EF$, $AD \\parallel BC$ এবং $AD = BC$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\triangle BCF$ এর ক্ষেত্রফল কত বর্গ একক?",
+        "type": "MCQ",
+        "options": ["$12$ বর্গ একক", "$20$ বর্গ একক", "$24$ বর্গ একক", "$30$ বর্গ একক"],
+        "answer": [0],
+        "explain": "<b>ক্ষেত্রফল নির্ণয়:</b> $AD = BC = 5$ একক এবং $CE = 4$।<br>প্রদত্ত মান অনুযায়ী $\\triangle BCE$ এর ভূমি $BE = \\sqrt{5^2 - 4^2} = 3$ একক।<br>$\\triangle BCF$ এর ভূমি $BF = 6$ এবং উচ্চতা $CE = 4$ একক।<br>$\\therefore \\triangle BCF$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 4 = 12$ বর্গ একক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ADCF$ ট্রাপিজিয়ামের ক্ষেত্রফল কত বর্গ একক?",
+        "type": "MCQ",
+        "options": ["$20$ বর্গ একক", "$24$ বর্গ একক", "$30$ বর্গ একক", "$36$ বর্গ একক"],
+        "answer": [3],
+        "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> $ADCF$ ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় $DC = 6$ একক এবং<br>$AF = AB + BF = 6 + 6 = 12$ একক ও উচ্চতা $4$ একক হলে,<br>ক্ষেত্রফল $= \\frac{1}{2} \\times (6 + 12) \\times 4 = \\frac{1}{2} \\times 18 \\times 4 = 36$ বর্গ একক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0102",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg><br>চিত্রে $ABCD$ একটি রম্বস।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি সঠিক?",
+        "type": "MCQ",
+        "options": ["$OC = BC$", "$OC = BO$", "$\\angle AOB = 90^\\circ$", "$\\angle AOB = \\angle OCD$"],
+        "answer": [2],
+        "explain": "<b>রম্বসের কর্ণের ছেদকোণ:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।<br>সুতরাং, $\\angle AOB = 90^\\circ$ সঠিক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABCD$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$AB \\times BC$", "$AC \\times BD$", "$\\frac{1}{2} \\times AC \\times BD$", "$\\frac{1}{2} \\times AO \\times BO$"],
+        "answer": [2],
+        "explain": "<b>রম্বসের ক্ষেত্রফল:</b> রম্বসের ক্ষেত্রফল কর্ণদ্বয়ের গুণফলের অর্ধেক।<br>তাই $ABCD$ রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times AC \\times BD$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0104",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg><br>চিত্রে $ABCD$ একটি রম্বস, $AB = 5$ সে.মি., $BO = 4$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "রম্বসের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$20$ বর্গ সে.মি.", "$24$ বর্গ সে.মি.", "$30$ বর্গ সে.মি.", "$48$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> রম্বসের বাহু $AB = 5$ সে.মি. এবং অর্ধকর্ণ $BO = 4$ সে.মি.।<br>সমকোণী $\\triangle AOB$ এ $AO = \\sqrt{AB^2 - BO^2}$<br>$ = \\sqrt{5^2 - 4^2}$<br>$= \\sqrt{25 - 16}$<br>$= \\sqrt{9}$<br>$= 3$ সে.মি.।<br>কর্ণদ্বয় $AC = 2 \\times 3 = 6$ সে.মি. ও<br>$BD = 2 \\times 4 = 8$ সে.মি.।<br>$\\therefore$ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times 8 = 24$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\angle ABO + \\angle OAB + \\angle OAD + \\angle ADO =$ কত?",
+        "type": "MCQ",
+        "options": ["$90^\\circ$", "$180^\\circ$", "$225^\\circ$", "$360^\\circ$"],
+        "answer": [1],
+        "explain": "<b>কোণের সমষ্টি নির্ণয়:</b> সমকোণী $\\triangle AOB$ এ $\\angle AOB = 90^\\circ$ হওয়ায় $\\angle ABO + \\angle OAB = 90^\\circ$।<br>অনুরূপভাবে সমকোণী $\\triangle AOD$ এ $\\angle OAD + \\angle ADO = 90^\\circ$।<br>সুতরাং, মোট যোগফল $= 90^\\circ + 90^\\circ = 180^\\circ$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0106",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 120\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,25 145,25 145,85 55,85\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M145,85 225,85 145,25 145,85 h8 v-8 h-8' fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M120,109 55,109 l5,-3 l-5,3 l5,3 l-5,-3 M160,109 225,109 l-5,-3 l5,3 l-5,3 l5,-3' stroke=\"#000\" stroke-width=\"1\"/><text x=\"42\" y=\"22\" font-size=\"14\" fill=\"#000\">M</text><text x=\"145\" y=\"20\" font-size=\"14\" fill=\"#000\">N</text><text x=\"42\" y=\"92\" font-size=\"14\" fill=\"#000\">P</text><text x=\"136\" y=\"98\" font-size=\"14\" fill=\"#000\">R</text><text x=\"228\" y=\"92\" font-size=\"14\" fill=\"#000\">O</text><text x=\"85\" y=\"18\" font-size=\"12\" fill=\"#000\">15 মি.</text><text x=\"60\" y=\"60\" font-size=\"12\" fill=\"#000\">6 মি.</text><text x=\"125\" y=\"114\" font-size=\"12\" fill=\"#000\">23 মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$ON$ বাহুর দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$9$ মিটার", "$10$ মিটার", "$14$ মিটার", "$17$ মিটার"],
+        "answer": [1],
+        "explain": "<b>$ON$ বাহুর দৈর্ঘ্য নির্ণয়:</b> চিত্র অনুযায়ী $OR = 23 - 15 = 8$ মিটার এবং উচ্চতা $NR = 6$ মিটার।<br>সমকোণী $\\triangle NRO$ এ পিথাগোরাসের উপপাদ্য অনুযায়ী,<br>$ON = \\sqrt{OR^2 + NR^2} = \\sqrt{8^2 + 6^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10$ মিটার।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$MNOP$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$44$ ব.মি.", "$76$ ব.মি.", "$114$ ব.মি.", "$228$ ব.মি."],
+        "answer": [2],
+        "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> $MNOP$ ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় $MN = 15$ মিটার ও $PO = 23$ মিটার এবং লম্ব দূরত্ব $NR = 6$ মিটার।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times 6 \\times (15 + 23) = 3 \\times 38 = 114$ বর্গমিটার।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0108",
+    "group": true,
+    "stimulant": "$PQRS$ রম্বসের কর্ণ $PR = 6$ সে.মি. এবং কর্ণ $QS = 8$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$PQRS$ রম্বসের ক্ষেত্রফল নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$7$ বর্গ সে.মি.", "$24$ বর্গ সে.মি.", "$12$ বর্গ সে.মি.", "$48$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> ক্ষেত্রফল $= \\frac{1}{2} \\times PR \\times QS = \\frac{1}{2} \\times 6 \\times 8 = 24$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQRS$ রম্বসের পরিসীমা নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$12$ বর্গ সে.মি.", "$14.42$ সে.মি.", "$20$ বর্গ সে.মি.", "$20$ সে.মি."],
+        "answer": [3],
+        "explain": "<b>রম্বসের পরিসীমা নির্ণয়:</b> অর্ধকর্ণদ্বয় $\\frac{6}{2} = 3$ সে.মি. এবং $\\frac{8}{2} = 4$ সে.মি.।<br>এক বাহুর দৈর্ঘ্য $= \\sqrt{3^2 + 4^2} = 5$ সে.মি.।<br>সুতরাং, পরিসীমা $= 4 \\times 5 = 20$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0110",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 120\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,25 145,25 145,85 55,85\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M145,85 225,85 145,25 145,85 h8 v-8 h-8' fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M120,109 55,109 l5,-3 l-5,3 l5,3 l-5,-3 M160,109 225,109 l-5,-3 l5,3 l-5,3 l5,-3' stroke=\"#000\" stroke-width=\"1\"/><text x=\"42\" y=\"22\" font-size=\"14\" fill=\"#000\">A</text><text x=\"145\" y=\"20\" font-size=\"14\" fill=\"#000\">D</text><text x=\"42\" y=\"92\" font-size=\"14\" fill=\"#000\">B</text><text x=\"136\" y=\"98\" font-size=\"14\" fill=\"#000\">E</text><text x=\"228\" y=\"92\" font-size=\"14\" fill=\"#000\">C</text><text x=\"85\" y=\"18\" font-size=\"12\" fill=\"#000\">10 মি.</text><text x=\"60\" y=\"60\" font-size=\"12\" fill=\"#000\">12 মি.</text><text x=\"125\" y=\"114\" font-size=\"12\" fill=\"#000\">20 মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\triangle DEC$ এর ক্ষেত্রফল কত বর্গমিটার?",
+        "type": "MCQ",
+        "options": ["$30$", "$60$", "$120$", "$240$"],
+        "answer": [1],
+        "explain": "<b>ত্রিভুজের ক্ষেত্রফল নির্ণয়:</b> চিত্রে $BC = 20$ মিটার এবং $AD = BE = 10$ মিটার হলে, $EC = 20 - 10 = 10$ মিটার।<br>উচ্চতা $DE = 12$ মিটার।<br>অতএব, $\\triangle DEC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times EC \\times DE = \\frac{1}{2} \\times 10 \\times 12 = 60$ বর্গমিটার।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABCD$ ক্ষেত্রের ক্ষেত্রফল কত বর্গমিটার?",
+        "type": "MCQ",
+        "options": ["$60$", "$100$", "$180$", "$360$"],
+        "answer": [2],
+        "explain": "<b>ট্রাপিজিয়ামের ক্ষেত্রফল নির্ণয়:</b> $ABCD$ একটি ট্রাপিজিয়াম, যার সমান্তরাল বাহুদ্বয় $AD = 10$ মিটার ও $BC = 20$ মিটার এবং উচ্চতা $12$ মিটার।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times (10 + 20) \\times 12 = \\frac{1}{2} \\times 30 \\times 12 = 15 \\times 12 = 180$ বর্গমিটার।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0112",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 125\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,100 175,100 155,25 85,25\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"85\" y1=\"25\" x2=\"175\" y2=\"100\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"72\" y=\"20\" font-size=\"14\" fill=\"#000\">A</text><text x=\"42\" y=\"108\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"108\" font-size=\"14\" fill=\"#000\">C</text><text x=\"158\" y=\"22\" font-size=\"14\" fill=\"#000\">D</text><text x=\"20\" y=\"65\" font-size=\"11\" fill=\"#000\">2.5 সে.মি.</text><text x=\"112\" y=\"62\" font-size=\"11\" fill=\"#000\">3 সে.মি.</text><text x=\"105\" y=\"114\" font-size=\"11\" fill=\"#000\">3.5 সে.মি.</text><text x=\"172\" y=\"65\" font-size=\"11\" fill=\"#000\">2.8 সে.মি.</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$AC$ দৈর্ঘ্যের সমান বাহুবিশিষ্ট বর্গের ক্ষেত্রফল কত বর্গ সে.মি.?",
+        "type": "MCQ",
+        "options": ["$6$", "$9$", "$9.5$", "$18.5$"],
+        "answer": [1],
+        "explain": "<b>বর্গের ক্ষেত্রফল নির্ণয়:</b> চিত্রে $AC$ এর দৈর্ঘ্য $3$ সে.মি.।<br>$AC$ দৈর্ঘ্যের সমান বাহুবিশিষ্ট বর্গের এক বাহুর দৈর্ঘ্য $a = 3$ সে.মি.।<br>সুতরাং, বর্গটির ক্ষেত্রফল $= a^2 = 3^2 = 9$ বর্গ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\triangle ADC$ এর পরিসীমা $8$ সে.মি হলে $AD =$ কত সে.মি.?",
+        "type": "MCQ",
+        "options": ["$1.2$", "$2.1$", "$2.2$", "$2.8$"],
+        "answer": [2],
+        "explain": "<b>$AD$ এর দৈর্ঘ্য নির্ণয়:</b> $\\triangle ADC$ এর পরিসীমা $= AD + DC + AC = 8$ সে.মি.।<br>চিত্র অনুযায়ী $DC = 2.8$ সে.মি. এবং $AC = 3$ সে.মি.।<br>তাই $AD + 2.8 + 3 = 8$<br>বা, $AD + 5.8 = 8$<br>বা, $AD = 8 - 5.8 = 2.2$ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0114",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg><br>চিত্রে $ABCD$ একটি রম্বস যার $AB = 5$ সে.মি. এবং $AC = 6$ সে.মি.।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle AOB =$ কত?",
+        "type": "MCQ",
+        "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+        "answer": [3],
+        "explain": "<b>রম্বসের কর্ণের ছেদকোণ:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।<br>সুতরাং, $\\angle AOB = 90^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ABCD$ রম্বসের $BD$ কর্ণের দৈর্ঘ্য কত?",
+        "type": "MCQ",
+        "options": ["$6$ সে.মি.", "$8$ সে.মি.", "$10$ সে.মি.", "$15$ সে.মি."],
+        "answer": [1],
+        "explain": "<b>$BD$ কর্ণের দৈর্ঘ্য নির্ণয়:</b> রম্বসের বাহু $AB = 5$ সে.মি. এবং কর্ণ $AC = 6$ সে.মি. হলে অর্ধকর্ণ $AO = \\frac{6}{2} = 3$ সে.মি.।<br>সমকোণী $\\triangle AOB$ এ পিথাগোরাসের উপপাদ্য অনুযায়ী,<br>$BO = \\sqrt{AB^2 - AO^2} = \\sqrt{5^2 - 3^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4$ সে.মি.।<br>অতএব, পূর্ণ কর্ণ $BD = 2 \\times AO = 2 \\times 4 = 8$ সে.মি.।",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$ABCD$ রম্বসের ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$20$ বর্গ সে.মি.", "$24$ বর্গ সে.মি.", "$48$ বর্গ সে.মি.", "$44$ বর্গ সে.মি."],
+        "answer": [1],
+        "explain": "<b>রম্বসের ক্ষেত্রফল নির্ণয়:</b> রম্বসের কর্ণদ্বয় $AC = 6$ সে.মি. এবং $BD = 8$ সে.মি.।<br>ক্ষেত্রফল $= \\frac{1}{2} \\times AC \\times BD = \\frac{1}{2} \\times 6 \\times 8 = 3 \\times 8 = 24$ বর্গ সে.মি.।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p1_q0117",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তাকার ঘন বস্তুর তল কতটি?",
+    "type": "MCQ",
+    "options": ["$2$টি", "$4$টি", "$6$টি", "$8$টি"],
+    "answer": [2],
+    "explain": "<b>ঘনবস্তুর তল:</b> একটি আয়তাকার ঘনবস্তুর (যেমন: ইট বা বাক্স) মোট $6$টি সমতল পৃষ্ঠ বা তল থাকে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0118",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তাকার ঘনবস্তুর ধার কয়টি?",
+    "type": "MCQ",
+    "options": ["$12$টি", "$8$টি", "$6$টি", "$4$টি"],
+    "answer": [0],
+    "explain": "<b>ঘনবস্তুর ধার:</b> একটি আয়তাকার ঘনবস্তুর মোট $12$টি ধার (কিনারা) ও $8$টি শীর্ষবিন্দু থাকে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0119",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘনকের সমগ্রপৃষ্ঠে কয়টি বর্গক্ষেত্র থাকে?",
+    "type": "MCQ",
+    "options": ["একটি", "দুইটি", "চারটি", "ছয়টি"],
+    "answer": [3],
+    "explain": "<b>ঘনকের পৃষ্ঠতল:</b> ঘনকের প্রতিটি তল একটি করে বর্গক্ষেত্র এবং এর মোট $6$টি তল থাকে। তাই ঘনকের সমগ্রপৃষ্ঠে <b>ছয়টি</b> বর্গক্ষেত্র থাকে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0120",
+    "group": false,
+    "stimulant": "",
+    "q": "যার দৈর্ঘ্য, প্রস্থ ও উচ্চতা আছে তাকে কী বলে?",
+    "type": "MCQ",
+    "options": ["ঘনবস্তু", "চতুর্ভুজ", "বর্গ", "ঘুড়ি"],
+    "answer": [0],
+    "explain": "<b>ঘনবস্তুর ধারণা:</b> যে বস্তুর দৈর্ঘ্য, প্রস্থ ও উচ্চতা—এই তিনটি মাত্রা বা জ্যামিতিক পরিমাপ রয়েছে, তাকে <b>ঘনবস্তু</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0121",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘনকের দৈর্ঘ্য $2$ সে. মি. হলে আয়তন কত?",
+    "type": "MCQ",
+    "options": ["$8$ ঘন সে. মি.", "$4$ ঘন সে. মি.", "$4$ বর্গমিটার", "$8$ বর্গ সে. মি."],
+    "answer": [0],
+    "explain": "<b>ঘনকের আয়তন নির্ণয়:</b> ঘনকের এক ধারের দৈর্ঘ্য $a = 2$ সে. মি. হলে, আয়তন $= a^3 = 2^3 = 2 \\times 2 \\times 2 = 8$ ঘন সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0122",
+    "group": false,
+    "stimulant": "",
+    "q": "$6$ সে. মি. দৈর্ঘ্যবিশিষ্ট ঘনকের সমগ্রপৃষ্ঠের ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$64$", "$128$", "$36$", "$216$"],
+    "answer": [3],
+    "explain": "<b>ঘনকের সমগ্রপৃষ্ঠের ক্ষেত্রফল:</b> ধারের দৈর্ঘ্য $a = 6$ সে. মি. হলে, সমগ্রপৃষ্ঠের ক্ষেত্রফল $= 6a^2 = 6 \\times 6^2 = 6 \\times 36 = 216$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0123",
+    "group": false,
+    "stimulant": "",
+    "q": "$4$ সে. মি. বাহুবিশিষ্ট একটি ঘনকের প্রতিটি পৃষ্ঠের ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$4\\sqrt{2}$", "$16$", "$24$", "$96$"],
+    "answer": [1],
+    "explain": "<b>একটি পৃষ্ঠের ক্ষেত্রফল:</b> ঘনকের প্রতিটি পৃষ্ঠ একটি বর্গক্ষেত্র। বাহুর দৈর্ঘ্য $4$ সে. মি. হলে, প্রতিটি পৃষ্ঠের ক্ষেত্রফল $= 4^2 = 16$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0124",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘনকের ধার $6$ সে. মি. হলে এর সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল কত বর্গ সে. মি.?",
+    "type": "MCQ",
+    "options": ["$48$", "$64$", "$96$", "$216$"],
+    "answer": [3],
+    "explain": "<b>সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> ঘনকের ধার $a = 6$ সে. মি. হলে, সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল $= 6a^2 = 6 \\times 6^2 = 216$ বর্গ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0125",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তাকার ঘনবস্তুর দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথাক্রমে $10$ সে. মি., $8$ সে. মি. এবং $5$ সে. মি.। ঘনবস্তুটির সমগ্র পৃষ্ঠের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$340$ বর্গ সে.মি.", "$340$ সে. মি.", "$46$ বর্গ সে. মি.", "$46$ সে. মি."],
+    "answer": [0],
+    "explain": "<b>আয়তাকার ঘনবস্তুর সমগ্র পৃষ্ঠের ক্ষেত্রফল:</b> দৈর্ঘ্য $a = 10$ সে. মি., প্রস্থ $b = 8$ সে. মি. এবং উচ্চতা $c = 5$ সে. মি.।<br>সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 2(ab + bc + ca)$<br>$= 2(10 \\times 8 + 8 \\times 5 + 5 \\times 10)$<br>$= 2(80 + 40 + 50) = 2 \\times 170 = 340$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0126",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘনকের ধার $3.5$ সে.মি. হলে এর সমগ্রতলের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$60$ বর্গ সে.মি.", "$65.5$ বর্গ সে.মি.", "$70$ বর্গ সে.মি.", "$73.5$ বর্গ সে.মি."],
+    "answer": [3],
+    "explain": "<b>ঘনকের সমগ্রতলের ক্ষেত্রফল:</b> ধার $a = 3.5$ সে.মি. হলে,<br>সমগ্রতলের ক্ষেত্রফল $= 6a^2 = 6 \\times (3.5)^2 = 6 \\times 12.25 = 73.5$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0127",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তাকার ঘনবস্তুর দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথাক্রমে $6$, $5$ এবং $4$ সে.মি.। এর সমগ্র পৃষ্ঠতলের ক্ষেত্রফল কত বর্গ সে.মি.?",
+    "type": "MCQ",
+    "options": ["$148$", "$120$", "$74$", "$15$"],
+    "answer": [0],
+    "explain": "<b>সমগ্র পৃষ্ঠতলের ক্ষেত্রফল নির্ণয়:</b> এখানে $a = 6$, $b = 5$, $c = 4$ সে.মি.।<br>সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 2(ab + bc + ca)$<br>$= 2(6 \\times 5 + 5 \\times 4 + 4 \\times 6)$<br>$= 2(30 + 20 + 24) = 2 \\times 74 = 148$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0128",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\sqrt{5}$ মিটার ধারবিশিষ্ট ঘনকের সমগ্র পৃষ্ঠের ক্ষেত্রফল কত বর্গমিটার?",
+    "type": "MCQ",
+    "options": ["$5$ বর্গমিটার", "$20$ বর্গমিটার", "$30$ বর্গমিটার", "$150$ বর্গমিটার"],
+    "answer": [2],
+    "explain": "<b>ঘনকের সমগ্র পৃষ্ঠের ক্ষেত্রফল:</b> ধার $a = \\sqrt{5}$ মিটার হলে,<br>সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 6a^2 = 6 \\times (\\sqrt{5})^2 = 6 \\times 5 = 30$ বর্গমিটার।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0129",
+    "group": false,
+    "stimulant": "",
+    "q": "$3$ সে.মি. বাহুবিশিষ্ট ঘনকের সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল কত?",
+    "type": "MCQ",
+    "options": ["$9$ বর্গ সে.মি.", "$18$ বর্গ সে.মি.", "$27$ বর্গ সে.মি.", "$54$ বর্গ সে.মি."],
+    "answer": [3],
+    "explain": "<b>সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> বাহুর দৈর্ঘ্য $a = 3$ সে.মি. হলে,<br>সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল $= 6a^2 = 6 \\times 3^2 = 6 \\times 9 = 54$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0130",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ঘনকের ধার $5$ একক হলে, ঘনকের সমগ্র পৃষ্ঠের ক্ষেত্রফল কত বর্গ একক?",
+    "type": "MCQ",
+    "options": ["$30$", "$125$", "$150$", "$750$"],
+    "answer": [2],
+    "explain": "<b>ঘনকের সমগ্র পৃষ্ঠের ক্ষেত্রফল:</b> ধার $a = 5$ একক হলে,<br>সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 6a^2 = 6 \\times 5^2 = 6 \\times 25 = 150$ বর্গ একক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p1_q0131",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি আয়তাকার ঘনবস্তুর দৈর্ঘ্য $5$ সে.মি., প্রস্থ $3$ সে.মি. এবং উচ্চতা $2$ সে.মি.। ঘনবস্তুটির সমগ্র পৃষ্ঠের ক্ষেত্রফল কোনটি?",
+    "type": "MCQ",
+    "options": ["$30$ বর্গ সে.মি.", "$31$ বর্গ সে.মি.", "$62$ বর্গ সে.মি.", "$76$ বর্গ সে.মি."],
+    "answer": [2],
+    "explain": "<b>সমগ্র পৃষ্ঠের ক্ষেত্রফল নির্ণয়:</b> এখানে দৈর্ঘ্য $a = 5$ সে.মি., প্রস্থ $b = 3$ সে.মি. এবং উচ্চতা $c = 2$ সে.মি.।<br>সমগ্র পৃষ্ঠের ক্ষেত্রফল $= 2(ab + bc + ca)$<br>$= 2(5 \\times 3 + 3 \\times 2 + 2 \\times 5)$<br>$= 2(15 + 6 + 10) = 2 \\times 31 = 62$ বর্গ সে.মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি রম্বস অঙ্কনের জন্য কয়টি উপাত্তের প্রয়োজন?",
+    "type": "MCQ",
+    "options": ["$1$টি", "$2$টি", "$3$টি", "$4$টি"],
+    "answer": [1],
+    "explain": "<b>রম্বস অঙ্কনের উপাত্ত:</b> রম্বসের চারটি বাহু পরস্পর সমান। তাই একটি বাহু ও একটি কোণ অথবা দুটি কর্ণসহ মোট <b>$2$টি</b> স্বাধীন উপাত্ত জানা থাকলেই একটি নির্দিষ্ট রম্বস আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি নির্দিষ্ট চতুর্ভুজ অঙ্কনের জন্য কয়টি উপাত্তের প্রয়োজন?",
+    "type": "MCQ",
+    "options": ["$2$", "$3$", "$4$", "$5$"],
+    "answer": [3],
+    "explain": "<b>চতুর্ভুজ অঙ্কনের উপাত্ত:</b> একটি নির্দিষ্ট চতুর্ভুজ অঙ্কনের জন্য অন্তত <b>$5$টি</b> স্বাধীন উপাত্তের প্রয়োজন হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "দুইটি কর্ণের দৈর্ঘ্য দেওয়া থাকলে নিচের কোনটি অঙ্কন করা যায়?",
+    "type": "MCQ",
+    "options": ["রম্বস", "আয়ত", "সামান্তরিক", "ট্রাপিজিয়াম"],
+    "answer": [0],
+    "explain": "<b>রম্বস অঙ্কন:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে। তাই শুধু দুইটি কর্ণের দৈর্ঘ্য দেওয়া থাকলে একটি <b>রম্বস</b> অঙ্কন করা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি জানা থাকলে একটি নির্দিষ্ট চতুর্ভুজ অঙ্কন করা সম্ভব?",
+    "type": "MCQ",
+    "options": ["তিনটি বাহু ও দুইটি কোণ", "তিনটি বাহু ও একটি কোণ", "তিনটি বাহু ও একটি কর্ণ", "একটি বাহু ও দুইটি কোণ"],
+    "answer": [0],
+    "explain": "<b>চতুর্ভুজ অঙ্কনের শর্ত:</b> একটি নির্দিষ্ট চতুর্ভুজ আঁকতে মোট $5$টি স্বাধীন উপাত্ত লাগে। <b>তিনটি বাহু ও দুইটি কোণ</b> মিলে মোট $3 + 2 = 5$টি উপাত্ত হয়, যা দিয়ে চতুর্ভুজ অঙ্কন সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি ট্রাপিজিয়াম আঁকতে অনন্য কয়টি উপাত্তের প্রয়োজন?",
+    "type": "MCQ",
+    "options": ["$5$", "$4$", "$3$", "$2$"],
+    "answer": [1],
+    "explain": "<b>ট্রাপিজিয়াম অঙ্কনের উপাত্ত:</b> ট্রাপিজিয়ামের একজোড়া বিপরীত বাহু সমান্তরাল হওয়ায় একটি শর্ত আগে থেকেই জানা থাকে। ফলে বাকি <b>$4$টি</b> স্বাধীন উপাত্ত জানা থাকলেই একটি নির্দিষ্ট ট্রাপিজিয়াম আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "দুইটি সন্নিহিত বাহু দেওয়া থাকলে নিচের কোনটি আঁকা যায়?",
+    "type": "MCQ",
+    "options": ["বর্গ", "সামান্তরিক", "রম্বস", "আয়ত"],
+    "answer": [3],
+    "explain": "<b>আয়ত অঙ্কন:</b> আয়তক্ষেত্রের প্রতিটি কোণ সমকোণ ($90^\\circ$) হওয়ায় শুধু দুইটি সন্নিহিত বাহুর দৈর্ঘ্য (দৈর্ঘ্য ও প্রস্থ) দেওয়া থাকলেই একটি <b>আয়ত</b> আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বাহু দেওয়া থাকলে কোনটি আঁকা যাবে?",
+    "type": "MCQ",
+    "options": ["সামান্তরিক", "রম্বস", "আয়ত", "বর্গ"],
+    "answer": [3],
+    "explain": "<b>বর্গ অঙ্কন:</b> বর্গের চারটি বাহুর দৈর্ঘ্য সমান এবং চারটি কোণই সমকোণ ($90^\\circ$)। তাই শুধুমাত্র একটি বাহুর দৈর্ঘ্য দেওয়া থাকলে একটি <b>বর্গ</b> আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি কর্ণ ও দুইটি সন্নিহিত বাহু দেওয়া থাকলে নিচের কোনটি আঁকা যাবে?",
+    "type": "MCQ",
+    "options": ["ট্রাপিজিয়াম", "রম্বস", "সামান্তরিক", "বর্গ"],
+    "answer": [2],
+    "explain": "<b>সামান্তরিক অঙ্কন:</b> একটি কর্ণ সামান্তরিককে দুটি সর্বসম ত্রিভুজে বিভক্ত করে। দুইটি সন্নিহিত বাহু ও একটি কর্ণের দৈর্ঘ্য দেওয়া থাকলে ত্রিভুজ দুটি এঁকে <b>সামান্তরিক</b> অঙ্কন করা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "চারটি বাহু ও একটি কোণ দেওয়া থাকলে কী আঁকা যায়?",
+    "type": "MCQ",
+    "options": ["ত্রিভুজ", "চতুর্ভুজ", "বৃত্ত", "ঘনবস্তু"],
+    "answer": [1],
+    "explain": "<b>চতুর্ভুজ অঙ্কন:</b> চারটি বাহু এবং একটি কোণ মিলে মোট $4 + 1 = 5$টি স্বাধীন উপাত্ত হয়। তাই এগুলো দিয়ে একটি নির্দিষ্ট <b>চতুর্ভুজ</b> আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি বাহু ও কর্ণ দেওয়া থাকলে নিচের কোনটি আঁকা সম্ভব নয়?",
+    "type": "MCQ",
+    "options": ["রম্বস", "আয়তক্ষেত্র", "ঘুড়ি", "বর্গক্ষেত্র"],
+    "answer": [2],
+    "explain": "<b>ঘুড়ি অঙ্কনের শর্ত:</b> ঘুড়ির দুই জোড়া সন্নিহিত বাহু ভিন্ন দৈর্ঘ্যের হতে পারে। শুধুমাত্র একটি বাহু ও একটি কর্ণ জানা থাকলে একটি নির্দিষ্ট <b>ঘুড়ি</b> আঁকা সম্ভব নয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$6$ সে. মি. ও $7$ সে. মি. বাহু বিশিষ্ট আয়তক্ষেত্রের পরিসীমা কত হবে?",
+    "type": "MCQ",
+    "options": ["$13$ সে. মি.", "$6.5$ সে. মি.", "$42$ সে. মি.", "$26$ সে. মি."],
+    "answer": [3],
+    "explain": "<b>আয়তক্ষেত্রের পরিসীমা নির্ণয়:</b> আয়তক্ষেত্রের দৈর্ঘ্য $a = 7$ সে. মি. (বা $6$ সে. মি.) এবং প্রস্থ $b = 6$ সে. মি. (বা $7$ সে. মি.)।<br>পরিসীমা $= 2(\\text{দৈর্ঘ্য} + \\text{প্রস্থ}) = 2(6 + 7) = 2 \\times 13 = 26$ সে. মি.।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$5$ সে. মি. বাহুবিশিষ্ট বর্গক্ষেত্রের একটি কোণের পরিমাপ কত?",
+    "type": "MCQ",
+    "options": ["$60^\\circ$", "$80^\\circ$", "$90^\\circ$", "$180^\\circ$"],
+    "answer": [2],
+    "explain": "<b>বর্গক্ষেত্রের কোণ:</b> বর্গক্ষেত্রের বাহুর দৈর্ঘ্য যাই হোক না কেন, এর প্রতিটি অন্তঃস্থ কোণের পরিমাপ সর্বদা এক সমকোণ বা <b>$90^\\circ$</b> হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি কর্ণ দেওয়া থাকলে নিচের কোনটি অঙ্কন করা যায়?",
+    "type": "MCQ",
+    "options": ["রম্বস", "আয়তক্ষেত্র", "সামান্তরিক", "বর্গ"],
+    "answer": [3],
+    "explain": "<b>বর্গ অঙ্কন:</b> বর্গের কর্ণের দৈর্ঘ্য দেওয়া থাকলে কর্ণের অর্ধেককে ব্যাসার্ধ ধরে এবং কর্ণদ্বয় পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে এমনভাবে লম্ব সমদ্বিখণ্ডক এঁকে সহজেই <b>বর্গ</b> অঙ্কন করা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনটি দ্বারা চতুর্ভুজ আঁকা যায় না?",
+    "type": "MCQ",
+    "options": ["চারটি বাহু ও একটি কোণ", "চারটি বাহু", "তিনটি বাহু ও এদের অন্তর্ভুক্ত কোণ", "দুই বাহু ও তিন কোণ"],
+    "answer": [1],
+    "explain": "<b>চতুর্ভুজ আঁকার শর্ত:</b> চতুর্ভুজের চারটি বাহুর দৈর্ঘ্য নির্দিষ্ট থাকলেও কোণের মান নির্দিষ্ট না থাকায় আকৃতি পরিবর্তন করা যায়। তাই শুধুমাত্র <b>চারটি বাহু</b> দিয়ে নির্দিষ্ট চতুর্ভুজ আঁকা যায় না।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "দুইটি সন্নিহিত বাহু দেওয়া থাকলে নিচের কোনটি আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["রম্বস", "সামান্তরিক", "আয়তক্ষেত্র", "বর্গ"],
+    "answer": [2],
+    "explain": "<b>আয়তক্ষেত্র অঙ্কন:</b> আয়তক্ষেত্রের কোণগুলো সমকোণ হওয়ায় দুইটি সন্নিহিত বাহু দেওয়া থাকলেই একটি নির্দিষ্ট <b>আয়তক্ষেত্র</b> আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "দুইটি সন্নিহিত বাহু এবং এদের অন্তর্ভুক্ত কোণ ব্যবহার করে নিচের কোন চতুর্ভুজটি আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["রম্বস", "ট্রাপিজিয়াম", "আয়তক্ষেত্র", "সামান্তরিক"],
+    "answer": [3],
+    "explain": "<b>সামান্তরিক অঙ্কন:</b> দুইটি সন্নিহিত বাহু ও তাদের অন্তর্ভুক্ত কোণ দেওয়া থাকলে ত্রিভুজের নিয়মে শীর্ষবিন্দু নির্ণয় করে বিপরীত বাহুগুলো সমান্তরালভাবে এঁকে একটি <b>সামান্তরিক</b> আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি কর্ণ ও দুইজোড়া সমান সন্নিহিত বাহু দেওয়া থাকলে, কোনটি আঁকা যাবে?",
+    "type": "MCQ",
+    "options": ["সামান্তরিক", "আয়তক্ষেত্র", "রম্বস", "ঘুড়ি"],
+    "answer": [3],
+    "explain": "<b>ঘুড়ি অঙ্কন:</b> দুইজোড়া সন্নিহিত বাহু সমান এমন চতুর্ভুজকে ঘুড়ি বলে। একটি কর্ণ ও দুইজোড়া সমান সন্নিহিত বাহু দেওয়া থাকলে একটি <b>ঘুড়ি</b> আঁকা যায়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "শুধুমাত্র $5\\text{ cm}$ দৈর্ঘ্যের বাহু দিয়ে নিচের কোনটি আঁকা সম্ভব—",
+    "type": "MCQ",
+    "options": ["বর্গ", "আয়ত", "রম্বস", "সামান্তরিক"],
+    "answer": [0],
+    "explain": "<b>বর্গ অঙ্কন:</b> বর্গের চারটি বাহু সমান ও প্রতিটি কোণ $90^\\circ$ হওয়ায় শুধুমাত্র একটি বাহুর দৈর্ঘ্য $5\\text{ cm}$ দেওয়া থাকলেই একটি নির্দিষ্ট <b>বর্গ</b> আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো চতুর্ভুজের পরিসীমা ও একটি কোণ দেওয়া আছে নিচের কোনটি আঁকা সম্ভব?",
+    "type": "MCQ",
+    "options": ["সামান্তরিক", "ট্রাপিজিয়াম", "রম্বস", "আয়ত"],
+    "answer": [2],
+    "explain": "<b>রম্বস অঙ্কন:</b> রম্বসের চারটি বাহু সমান হওয়ায় পরিসীমা থেকে এক বাহুর দৈর্ঘ্য ($\\frac{\\text{পরিসীমা}}{4}$) পাওয়া যায় এবং একটি কোণ দেওয়া থাকলে একটি নির্দিষ্ট <b>রম্বস</b> আঁকা সম্ভব।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "রম্বসের একটি কর্ণ $4$ সে.মি.। অপর কর্ণের দৈর্ঘ্য কত হলে, এর ক্ষেত্রফল $56$ বর্গ সে.মি. হবে?",
+    "type": "MCQ",
+    "options": ["$7$ সে.মি.", "$8$ সে.মি.", "$28$ সে.মি.", "$14$ সে.মি."],
+    "answer": [2],
+    "explain": "<b>অপর কর্ণের দৈর্ঘ্য নির্ণয়:</b> ধরি, অপর কর্ণের দৈর্ঘ্য $x$ সে.মি.।<br>রম্বসের ক্ষেত্রফল $= \\frac{1}{2} \\times 4 \\times x = 2x$ বর্গ সে.মি.।<br>প্রশ্নমতে, $2x = 56 \\implies x = \\frac{56}{2} = 28$।<br>সুতরাং, অপর কর্ণের দৈর্ঘ্য <b>$28$ সে.মি.</b>।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "একটি চতুর্ভুজ অঙ্কন করা সম্ভব যদি—<ol type='i'><li>তিনটি বাহু ও যেকোনো দুইটি কোণ জানা থাকে</li><li>চারটি বাহু ও একটি কর্ণের দৈর্ঘ্য জানা থাকে</li><li>তিনটি বাহু ও দুইটি কর্ণের দৈর্ঘ্য জানা থাকে</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>চতুর্ভুজ অঙ্কনের ক্ষেত্রসমূহ:</b><br>i. তিনটি বাহু ও দুইটি কোণ ($3 + 2 = 5$টি উপাত্ত) জানা থাকলে চতুর্ভুজ আঁকা যায় (সঠিক)।<br>ii. চারটি বাহু ও একটি কর্ণের দৈর্ঘ্য জানা থাকলে দুটি ত্রিভুজ এঁকে চতুর্ভুজ আঁকা যায় (সঠিক)।<br>iii. তিনটি বাহু ও দুইটি কর্ণের দৈর্ঘ্য জানা থাকলে চতুর্ভুজ আঁকা যায় (সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "শুধুমাত্র একটি বাহুর দৈর্ঘ্য দেওয়া থাকলে আঁকা যায়—<ol type='i'><li>রম্বস</li><li>বর্গ</li><li>সমবাহু ত্রিভুজ</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [2],
+    "explain": "<b>এক বাহু দিয়ে জ্যামিতিক চিত্র অঙ্কন:</b><br>i. রম্বসের চারটি বাহু সমান হলেও কোণ নির্দিষ্ট নয়, তাই রম্বস অঙ্কন করা সম্ভব হবে না। ($i$ ভুল)<br>ii. বর্গের চারটি বাহু সমান ও প্রতিটি কোণ $90^\\circ$ হওয়ায় এক বাহু দিয়ে বর্গ আঁকা যায়। ($ii$ সঠিক)<br>iii. সমবাহু ত্রিভুজের তিনটি বাহু সমান ও প্রতিটি কোণ $60^\\circ$ হওয়ায় এক বাহু দিয়ে সমবাহু ত্রিভুজ আঁকা যায়। ($iii$ সঠিক)<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "চতুর্ভুজ আঁকা যায়—<ol type='i'><li>তিনটি বাহু ও দুইটি কর্ণ দেওয়া থাকলে</li><li>তিনটি বাহু ও তিনটি কর্ণ দেওয়া থাকলে</li><li>তিনটি বাহু ও তাদের অন্তর্ভুক্ত দুইটি কোণ দেওয়া থাকলে</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>চতুর্ভুজ অঙ্কনের শর্ত যাচাই:</b><br>i. তিনটি বাহু ও দুইটি কর্ণ দেওয়া থাকলে চতুর্ভুজ আঁকা যায় ($i$ সঠিক)।<br>ii. একটি চতুর্ভুজের মাত্র $2$টি কর্ণ থাকে, $3$টি কর্ণ থাকে না ($ii$ ভুল)।<br>iii. তিনটি বাহু ও তাদের অন্তর্ভুক্ত দুইটি কোণ দেওয়া থাকলে চতুর্ভুজ আঁকা যায় ($iii$ সঠিক)।<br>সুতরাং, $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "সামান্তরিক আঁকা যাবে—<ol type='i'><li>সন্নিহিত বাহু দেওয়া থাকলে</li><li>সন্নিহিত বাহু ও অন্তর্ভুক্ত একটি কোণ দেওয়া থাকলে</li><li>দুইটি কর্ণ ও একটি বাহু দেওয়া থাকলে</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [2],
+    "explain": "<b>সামান্তরিক অঙ্কনের শর্ত যাচাই:</b><br>i. শুধু সন্নিহিত বাহু দেওয়া থাকলে নির্দিষ্ট সামান্তরিক আঁকা যায় না কারণ কোণ অজানা থাকে ($i$ ভুল)।<br>ii. দুইটি সন্নিহিত বাহু ও তাদের অন্তর্ভুক্ত একটি কোণ দেওয়া থাকলে সামান্তরিক আঁকা যায় ($ii$ সঠিক)।<br>iii. দুইটি কর্ণ ও একটি বাহু দেওয়া থাকলে কর্ণের অর্ধেক ও বাহু দিয়ে ত্রিভুজ এঁকে সামান্তরিক আঁকা যায় ($iii$ সঠিক)।<br>সুতরাং, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "বর্গের —<ol type='i'><li>চারটি বাহু সমান</li><li>কোণ সমকোণ</li><li>কর্ণ দুইটি সমান</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>বর্গের বৈশিষ্ট্য:</b><br>i. বর্গের চারটি বাহুর দৈর্ঘ্য পরস্পর সমান ($i$ সঠিক)।<br>ii. বর্গের প্রতিটি অন্তঃস্থ কোণ সমকোণ বা $90^\\circ$ ($ii$ সঠিক)।<br>iii. বর্গের কর্ণদ্বয় পরস্পর সমান এবং পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে ($iii$ সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "বর্গ আঁকা যায়—<ol type='i'><li>একটি বাহু দেওয়া থাকলে</li><li>একটি কর্ণ দেওয়া থাকলে</li><li>একটি কোণ দেওয়া থাকলে</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>বর্গ অঙ্কনের উপাত্ত:</b><br>i. বর্গের চারটি বাহু সমান ও প্রতিটি কোণ $90^\\circ$ হওয়ায় একটি বাহুর দৈর্ঘ্য দেওয়া থাকলে বর্গ আঁকা যায় ($i$ সঠিক)।<br>ii. একটি কর্ণের দৈর্ঘ্য দেওয়া থাকলেও কর্ণদ্বয়ের সমতা ও সমকোণে ছেদের ধর্ম ব্যবহার করে বর্গ আঁকা যায় ($ii$ সঠিক)।<br>iii. শুধু একটি কোণ দেওয়া থাকলেও বাহুর মাপ অজানা থাকায় নির্দিষ্ট বর্গ আঁকা যায় না ($iii$ ভুল)।<br>সুতরাং, $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের তথ্যগুলো লক্ষ করো—<ol type='i'><li>দুইটি সন্নিহিত বাহু ব্যবহার করে একটি আয়ত আঁকা যায়</li><li>একটি বাহু এবং একটি কোণ ব্যবহার করে রম্বস আঁকা যায়</li><li>পরিসীমা ব্যবহার করে বর্গক্ষেত্র আঁকা যায়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>আয়ত, রম্বস ও বর্গ অঙ্কন:</b><br>i. আয়তের কোণ সমকোণ হওয়ায় দুইটি সন্নিহিত বাহু দিয়ে আয়ত আঁকা যায় ($i$ সঠিক)।<br>ii. রম্বসের চার বাহু সমান হওয়ায় একটি বাহু ও একটি কোণ দিয়ে রম্বস আঁকা যায় ($ii$ সঠিক)।<br>iii. বর্গের পরিসীমা থেকে এক বাহুর দৈর্ঘ্য ($\\frac{\\text{পরিসীমা}}{4}$) নির্ণয় করে বর্গক্ষেত্র আঁকা যায় ($iii$ সঠিক)।<br>সুতরাং, $i$, $ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের তথ্যগুলো লক্ষ করো—<ol type='i'><li>দুটি সন্নিহিত বাহু দেওয়া থাকলে আয়ত আঁকা যায়</li><li>চারটি কোণ থাকলে চতুর্ভুজ আঁকা যায়</li><li>বর্গের একটি বাহু থাকলে বর্গ আঁকা যায়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i$, $ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>চতুর্ভুজ অঙ্কনের শর্ত যাচাই:</b><br>i. দুটি সন্নিহিত বাহু দেওয়া থাকলে আয়ত আঁকা যায় ($i$ সঠিক)।<br>ii. শুধুমাত্র চারটি কোণ জানা থাকলে বাহুর দৈর্ঘ্য অনির্দিষ্ট থাকায় নির্দিষ্ট চতুর্ভুজ আঁকা যায় না ($ii$ ভুল)।<br>iii. বর্গের একটি বাহুর দৈর্ঘ্য থাকলে বর্গ আঁকা যায় ($iii$ সঠিক)।<br>সুতরাং, $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch8p2_q0029",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,115 175,115 210,30 105,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"210\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"30\" x2=\"175\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"56\" y=\"128\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"128\" font-size=\"14\" fill=\"#000\">C</text><text x=\"214\" y=\"28\" font-size=\"14\" fill=\"#000\">D</text><text x=\"92\" y=\"28\" font-size=\"14\" fill=\"#000\">A</text><text x=\"138\" y=\"66\" font-size=\"14\" fill=\"#000\">O</text></svg><br>$ABCD$ একটি রম্বস।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\angle COD =$ কত?",
+        "type": "MCQ",
+        "options": ["$45^\\circ$", "$60^\\circ$", "$90^\\circ$", "$120^\\circ$"],
+        "answer": [2],
+        "explain": "<b>রম্বসের কর্ণের ছেদকোণ:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ($90^\\circ$) সমদ্বিখণ্ডিত করে।<br>সুতরাং, $\\angle COD = 90^\\circ$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\angle ABO = 30^\\circ$ হলে, $\\angle BCD =$ কত?",
+        "type": "MCQ",
+        "options": ["$60^\\circ$", "$90^\\circ$", "$120^\\circ$", "$150^\\circ$"],
+        "answer": [2],
+        "explain": "<b>কোণের মান নির্ণয়:</b> রম্বসের কর্ণদ্বয় পরস্পরকে সমকোণে ছেদ করে, তাই $\\angle AOB = 90^\\circ$।<br>সমকোণী $\\triangle AOB$ এ $\\angle ABO = 30^\\circ$ হলে, $\\angle BAO = 90^\\circ - 30^\\circ = 60^\\circ$।<br>রম্বসের কর্ণ শীর্ষকোণকে সমদ্বিখণ্ডিত করে বলে $\\angle BAD = 2 \\times 60^\\circ = 120^\\circ$।<br>রম্বসের বিপরীত কোণ সমান হওয়ায়, $\\angle BCD = \\angle BAD = 120^\\circ$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p2_q0031",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 125\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"85\" y=\"20\" width=\"110\" height=\"80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"140,20 195,60 140,100 85,60\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"72\" y=\"18\" font-size=\"14\" fill=\"#000\">A</text><text x=\"198\" y=\"18\" font-size=\"14\" fill=\"#000\">B</text><text x=\"198\" y=\"108\" font-size=\"14\" fill=\"#000\">C</text><text x=\"72\" y=\"108\" font-size=\"14\" fill=\"#000\">D</text><text x=\"136\" y=\"34\" font-size=\"12\" fill=\"#000\">Q</text><text x=\"182\" y=\"64\" font-size=\"12\" fill=\"#000\">R</text><text x=\"136\" y=\"94\" font-size=\"12\" fill=\"#000\">S</text><text x=\"92\" y=\"64\" font-size=\"12\" fill=\"#000\">P</text></svg><br>চিত্রে $AB = 10$, $BC = 6$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$ABCD$ এর ক্ষেত্রফল কত?",
+        "type": "MCQ",
+        "options": ["$30$ বর্গ একক", "$60$ বর্গ একক", "$100$ বর্গ একক", "$36$ বর্গ একক"],
+        "answer": [1],
+        "explain": "<b>আয়তক্ষেত্রের ক্ষেত্রফল নির্ণয়:</b> $ABCD$ আয়তক্ষেত্রের দৈর্ঘ্য $AB = 10$ একক এবং প্রস্থ $BC = 6$ একক।<br>সুতরাং, ক্ষেত্রফল $= 10 \\times 6 = 60$ বর্গ একক।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$PQRS$ দ্বারা কী নির্দেশ করে?",
+        "type": "MCQ",
+        "options": ["রম্বস", "আয়ত", "সামান্তরিক", "বর্গ"],
+        "answer": [0],
+        "explain": "<b>অভ্যন্তরীণ চতুর্ভুজের ধরন:</b> একটি আয়তক্ষেত্রের বাহুগুলোর মধ্যবিন্দু পরপর যুক্ত করলে যে চতুর্ভুজ উৎপন্ন হয়, সেটি একটি <b>রম্বস</b>। তাই $PQRS$ একটি রম্বস নির্দেশ করে।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch8p2_q0033",
+    "group": true,
+    "stimulant": "<svg width=\"280px\" viewBox=\"0 0 280 120\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,95 215,95 175,30 95,30\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d='M175,30 135,95 M175,30 175,95' stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"42\" y=\"102\" font-size=\"14\" fill=\"#000\">A</text><text x=\"218\" y=\"102\" font-size=\"14\" fill=\"#000\">B</text><text x=\"178\" y=\"26\" font-size=\"14\" fill=\"#000\">C</text><text x=\"82\" y=\"26\" font-size=\"14\" fill=\"#000\">D</text><text x=\"130\" y=\"110\" font-size=\"14\" fill=\"#000\">E</text><text x=\"172\" y=\"110\" font-size=\"14\" fill=\"#000\">F</text><text x=\"128\" y=\"24\" font-size=\"12\" fill=\"#000\">4</text><text x=\"92\" y=\"90\" font-size=\"12\" fill=\"#000\">6</text><text x=\"166\" y=\"74\" font-size=\"12\" fill=\"#000\">3</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$ABCD$ কোন ধরনের চতুর্ভুজ?",
+        "type": "MCQ",
+        "options": ["আয়তক্ষেত্র", "ট্রাপিজিয়াম", "সামান্তরিক", "রম্বস"],
+        "answer": [1],
+        "explain": "<b>চতুর্ভুজের ধরন নির্ণয়:</b> চিত্রে $ABCD$ চতুর্ভুজের একজোড়া বিপরীত বাহু সমান্তরাল (যেমন $AB \\parallel DC$) কিন্তু অপর জোড়া সমান্তরাল নয়।<br>যে চতুর্ভুজের একজোড়া বিপরীত বাহু সমান্তরাল, তাকে <b>ট্রাপিজিয়াম</b> বলে।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "চিত্রে কোন ক্ষেত্রটি সামান্তরিক?",
+        "type": "MCQ",
+        "options": ["$ABCD$", "$AECD$", "$AFCD$", "$EBFC$"],
+        "answer": [1],
+        "explain": "<b>সামান্তরিক শনাক্তকরণ:</b> চিত্রে $AECD$ চতুর্ভুজের বিপরীত বাহুগুলো পরস্পর সমান্তরাল ও সমান হওয়ায় <b>$AECD$</b> একটি সামান্তরিক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
     "id": "class8_math_ch9_q0001",
     "group": false,
     "stimulant": "",
