@@ -89781,6 +89781,1131 @@ const MAIN_QUIZ_DATA_MAP = [
     ]
   },
   {
+    "id": "class8_math_ch7_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "সেট তত্ত্বের জনক কে?",
+    "type": "MCQ",
+    "options": ["জন ভেন", "গ্যালিলিও", "পিথাগোরাস", "জর্জ ক্যান্টর"],
+    "answer": [3],
+    "explain": "<b>সেট তত্ত্বের জনক:</b> জার্মান গণিতবিদ <b>জর্জ ক্যান্টর</b> সেট সম্পর্কে প্রথম ধারণা দেন এবং সেট তত্ত্বের ভিত্তি স্থাপন করেন। তাই তাঁকে সেট তত্ত্বের জনক বলা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "বাস্তব জগতের সু-সংজ্ঞায়িত বস্তুর সমাবেশকে কি বলে?",
+    "type": "MCQ",
+    "options": ["রেখা", "সেট", "সেটের উপাদান", "ভেনচিত্র"],
+    "answer": [1],
+    "explain": "<b>সেটের সংজ্ঞা:</b> বাস্তব বা চিন্তা জগতের বস্তুর যেকোনো সু-সংজ্ঞায়িত সংগ্রহ বা সমাবেশকে <b>সেট</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "প্রথম চারটি ধনাত্মক জোড় সংখ্যার সেট নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 3, 4\\}$", "$\\{2, 4, 6, 10\\}$", "$\\{2, 4, 6, 8\\}$", "$\\{4, 6, 8, 10\\}$"],
+    "answer": [2],
+    "explain": "<b>ধনাত্মক জোড় সংখ্যার সেট:</b> যেসব সংখ্যা $2$ দ্বারা বিভাজ্য এবং শূন্য থেকে বড়, সেগুলো ধনাত্মক জোড় সংখ্যা।<br>প্রথম চারটি ধনাত্মক জোড় সংখ্যা হলো $2, 4, 6, 8$।<br>সুতরাং নির্ণেয় সেটটি হলো $\\{2, 4, 6, 8\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$1$ থেকে $10$ পর্যন্ত মৌলিক সংখ্যার সেট নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{2, 3, 5, 7\\}$", "$\\{1, 2, 5, 7\\}$", "$\\{2, 3, 5, 7, 9\\}$", "$\\{1, 2, 3, 5, 7\\}$"],
+    "answer": [0],
+    "explain": "<b>মৌলিক সংখ্যা নির্ণয়:</b> যে সংখ্যার $1$ এবং ওই সংখ্যা ছাড়া অন্য কোনো গুণনীয়ক নেই, তা মৌলিক সংখ্যা ($1$ মৌলিক সংখ্যা নয়)।<br>$1$ থেকে $10$ এর মধ্যে মৌলিক সংখ্যাগুলো হলো $2, 3, 5, 7$।<br>সুতরাং নির্ণেয় সেটটি হলো $\\{2, 3, 5, 7\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন সেটটির উপাদানগুলো $4$ দ্বারা বিভাজ্য?",
+    "type": "MCQ",
+    "options": ["$\\{16, 18, 20, 22\\}$", "$\\{20, 24, 26, 30\\}$", "$\\{32, 36, 40, 44\\}$", "$\\{4, 8, 12, 18\\}$"],
+    "answer": [2],
+    "explain": "<b>$4$ দ্বারা বিভাজ্যতা যাচাই:</b> কোনো সংখ্যাকে $4$ দিয়ে ভাগ করলে ভাগশেষ শূন্য হলে তা $4$ দ্বারা বিভাজ্য।<br>$32, 36, 40, 44$ — এই প্রতিটি সংখ্যাই $4$ দ্বারা নিঃশেষে বিভাজ্য ($32 \\div 4 = 8$, $36 \\div 4 = 9$, $40 \\div 4 = 10$, $44 \\div 4 = 11$)।<br>অন্য সেটগুলোতে এমন সংখ্যা আছে যা $4$ দ্বারা বিভাজ্য নয় (যেমন: $18, 26, 30$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচে কতকগুলো সেট গঠন করা হলো—<ol type='i'><li>$A = [a, b, c]$</li><li>$B = \\{1, 2, 3\\}$</li><li>$C = \\{\\text{গোলাপ}, \\text{শাপলা}\\}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$iii$", "$i$"],
+    "answer": [1],
+    "explain": "<b>সেট লেখার নিয়ম:</b> সেটের উপাদানগুলোকে সাধারণত দ্বিতীয় বন্ধনী $\\{\\ \\}$ এর মধ্যে কমা দিয়ে লেখা হয়।<br>এখানে $B = \\{1, 2, 3\\}$ এবং $C = \\{\\text{গোলাপ}, \\text{শাপলা}\\}$ সঠিক সেট গঠন নির্দেশ করে। কিন্তু $A = [a, b, c]$ এ দ্বিতীয় বন্ধনীর পরিবর্তে তৃতীয় বন্ধনী দিয়ে লেখা হয়েছে।<br>সুতরাং $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{x \\in N : x \\text{ মৌলিক সংখ্যা}, x \\le 11\\}$ হলে $A$ সেটটির উপাদান কয়টি?",
+    "type": "MCQ",
+    "options": ["$4$", "$5$", "$6$", "$7$"],
+    "answer": [1],
+    "explain": "<b>সেটের উপাদান সংখ্যা নির্ণয়:</b> এখানে $N$ হলো স্বাভাবিক সংখ্যার সেট এবং $x$ হলো $11$ বা তার চেয়ে ছোট মৌলিক সংখ্যা।<br>$11$ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: $2, 3, 5, 7, 11$।<br>অতএব, $A = \\{2, 3, 5, 7, 11\\}$, যার উপাদান সংখ্যা $5$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\{x : x \\text{ হলো } 20 \\text{ এর মৌলিক উৎপাদক}\\}$ সেটটির রোস্টার পদ্ধতির প্রকাশ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 4, 5\\}$", "$\\{1, 2, 4\\}$", "$\\{2, 4, 5\\}$", "$\\{2, 5\\}$"],
+    "answer": [3],
+    "explain": "<b>মৌলিক উৎপাদক ও রোস্টার পদ্ধতি:</b> প্রথমে $20$ এর সকল গুণনীয়ক বা উৎপাদক নির্ণয় করি:<br>$20 = 1 \\times 20 = 2 \\times 10 = 4 \\times 5$<br>সুতরাং $20$ এর উৎপাদকগুলো হলো $1, 2, 4, 5, 10, 20$।<br>এগুলোর মধ্যে মৌলিক সংখ্যা হলো $2$ ও $5$ ($1$ মৌলিক নয়, এবং $4, 10, 20$ যৌগিক সংখ্যা)।<br>অতএব, রোস্টার পদ্ধতিতে নির্ণেয় সেটটি হলো $\\{2, 5\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{x : x \\in N, \\text{ যেখানে } 1 < x \\le 4\\}$ কে তালিকা পদ্ধতিতে প্রকাশ করলে কোনটি হবে?",
+    "type": "MCQ",
+    "options": ["$\\{2, 3, 4\\}$", "$\\{1, 2, 3\\}$", "$\\{2, 3\\}$", "$\\{1, 2, 3, 4\\}$"],
+    "answer": [0],
+    "explain": "<b>তালিকা পদ্ধতিতে প্রকাশ:</b> এখানে $N$ হলো স্বাভাবিক সংখ্যার সেট ($1, 2, 3, 4, \\dots$) এবং শর্ত হলো $1 < x \\le 4$।<br>$1$ এর চেয়ে বড় এবং $4$ এর সমান বা ছোট স্বাভাবিক সংখ্যাগুলো হলো $2, 3, 4$।<br>অতএব, নির্ণেয় সেটটি হলো $\\{2, 3, 4\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$R = \\{x : x \\text{ বিজোড় সংখ্যা এবং } 1 \\le x \\le 6\\}$, $R$ এর জন্য নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$\\{2, 4, 6\\}$", "$\\{1, 3, 5\\}$", "$\\{1, 3, 6\\}$", "$\\{2, 3, 5\\}$"],
+    "answer": [1],
+    "explain": "<b>সেটের উপাদান নির্ণয়:</b> শর্তানুসারে $x$ হলো $1$ এর সমান বা বড় এবং $6$ এর সমান বা ছোট বিজোড় সংখ্যা।<br>$1$ থেকে $6$ এর মধ্যে বিজোড় সংখ্যাগুলো হলো $1, 3, 5$।<br>সুতরাং $R = \\{1, 3, 5\\}$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$B = \\{x : x \\in N \\text{ এবং } x^2 < 25\\}$ হলে $B =$ ?",
+    "type": "MCQ",
+    "options": ["$\\{\\}$", "$\\{1, 2, 3, 4\\}$", "$\\{1, 2, 3, 4, 5\\}$", "$\\{\\dots, 2, 3, 4\\}$"],
+    "answer": [1],
+    "explain": "<b>শর্ত যাচাই ও সেট গঠন:</b> এখানে $x$ স্বাভাবিক সংখ্যা ($N$) এবং $x^2 < 25$।<br>$x = 1$ হলে $1^2 = 1 < 25$<br>$x = 2$ হলে $2^2 = 4 < 25$<br>$x = 3$ হলে $3^2 = 9 < 25$<br>$x = 4$ হলে $4^2 = 16 < 25$<br>$x = 5$ হলে $5^2 = 25$, যা $25$ এর চেয়ে ছোট নয়।<br>সুতরাং নির্ণেয় সেট $B = \\{1, 2, 3, 4\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$S = \\{x : x, 12 \\text{ এর মৌলিক গুণনীয়ক}\\}$ এর তালিকা পদ্ধতির প্রকাশ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 3\\}$", "$\\{2, 3\\}$", "$\\{2, 3, 6\\}$", "$\\{1, 2, 3, 6\\}$"],
+    "answer": [1],
+    "explain": "<b>মৌলিক গুণনীয়ক নির্ণয়:</b> $12$ এর গুণনীয়কগুলো হলো $1, 2, 3, 4, 6, 12$।<br>এগুলোর মধ্যে মৌলিক সংখ্যা হলো কেবল $2$ ও $3$ ($1$ মৌলিক নয় এবং $4, 6, 12$ যৌগিক সংখ্যা)।<br>অতএব, তালিকা পদ্ধতিতে $S = \\{2, 3\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{x : x, 6 \\text{ এর মৌলিক গুণনীয়ক}\\}$ সেটটির তালিকা রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{2, 3\\}$", "$\\{1, 3, 6\\}$", "$\\{1, 2, 3, 6\\}$", "$\\{2, 3, 6\\}$"],
+    "answer": [0],
+    "explain": "<b>মৌলিক গুণনীয়ক নির্ণয়:</b> $6$ এর গুণনীয়কগুলো হলো $1, 2, 3, 6$।<br>এর মধ্যে মৌলিক গুণনীয়ক হলো $2$ ও $3$ ($1$ মৌলিক সংখ্যা নয় এবং $6$ যৌগিক সংখ্যা)।<br>সুতরাং তালিকা রূপটি হলো $\\{2, 3\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{x : x, \\text{ বিজোড় স্বাভাবিক সংখ্যা এবং } 1 < x < 7\\}$ এর তালিকা পদ্ধতি কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1\\}$", "$\\{7\\}$", "$\\{1, 7\\}$", "$\\{3, 5\\}$"],
+    "answer": [3],
+    "explain": "<b>বিজোড় স্বাভাবিক সংখ্যার সেট:</b> শর্তানুসারে $x$ হলো $1$ এর চেয়ে বড় এবং $7$ এর চেয়ে ছোট বিজোড় স্বাভাবিক সংখ্যা।<br>$1$ ও $7$ এর মাঝে বিজোড় সংখ্যা হলো $3$ এবং $5$।<br>অতএব, নির্ণেয় সেটটি হলো $\\{3, 5\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$Q = \\{x : x, 8 \\text{ এর গুণনীয়কসমূহ}\\}$ এর তালিকা পদ্ধতি—",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 4, 8\\}$", "$\\{1, 2, 4\\}$", "$\\{2, 4, 8\\}$", "$\\{2, 4\\}$"],
+    "answer": [0],
+    "explain": "<b>গুণনীয়ক নির্ণয়:</b> যেসব সংখ্যা দ্বারা $8$ কে নিঃশেষে ভাগ করা যায়, সেগুলোই $8$ এর গুণনীয়ক।<br>$8 = 1 \\times 8 = 2 \\times 4$, তাই $8$ এর গুণনীয়কগুলো হলো $1, 2, 4, 8$।<br>সুতরাং তালিকা পদ্ধতিতে $Q = \\{1, 2, 4, 8\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "$R = \\{x : x, 4 \\text{ এর গুণিতক এবং } x \\le 16\\}$ সেটটির তালিকায় প্রকাশিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 4\\}$", "$\\{4, 8, 12\\}$", "$\\{4, 8, 12, 16\\}$", "$\\{0, 4, 8, 12, 16\\}$"],
+    "answer": [2],
+    "explain": "<b>গুণিতক নির্ণয়:</b> $4$ এর গুণিতক হলো $4$ এর নামতার ফল ($4 \\times 1 = 4, 4 \\times 2 = 8, 4 \\times 3 = 12, 4 \\times 4 = 16, \\dots$)।<br>শর্তানুসারে $x \\le 16$ হওয়ায় নির্ণেয় সেটটি হলো $\\{4, 8, 12, 16\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "$S = \\{x : x \\text{ জোড় সংখ্যা এবং } 1 \\le x \\le 7\\}$ সেটটি তালিকা পদ্ধতিতে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$\\{2, 3, 4\\}$", "$\\{2, 4, 6\\}$", "$\\{2, 4, 6, 7\\}$", "$\\{1, 2, 3, 4, 5, 6, 7\\}$"],
+    "answer": [1],
+    "explain": "<b>জোড় সংখ্যার সেট:</b> এখানে $x$ এর মান $1$ এর সমান বা বড় এবং $7$ এর সমান বা ছোট জোড় সংখ্যা হতে হবে।<br>$1$ থেকে $7$ এর মধ্যে জোড় সংখ্যাগুলো হলো $2, 4, 6$।<br>অতএব, তালিকা পদ্ধতিতে $S = \\{2, 4, 6\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$S = \\{x : x \\text{ জোড় সংখ্যা এবং } 1 \\le x < 8\\}$ সেটটি তালিকা পদ্ধতিতে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$\\{2, 5, 6\\}$", "$\\{2, 4, 6\\}$", "$\\{2, 4, 5, 8\\}$", "$\\{1, 2, 3, 4, 5, 6, 7\\}$"],
+    "answer": [1],
+    "explain": "<b>জোড় সংখ্যার সেট:</b> শর্তানুসারে $x$ হলো $1$ এর সমান বা বড় এবং $8$ এর চেয়ে ছোট জোড় সংখ্যা।<br>$1$ থেকে $8$ এর ছোট জোড় সংখ্যাগুলো হলো $2, 4, 6$।<br>সুতরাং নির্ণেয় সেট $S = \\{2, 4, 6\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{x : x \\text{ পূর্ণসংখ্যা এবং } x^2 < 9\\}$ তালিকা পদ্ধতিতে প্রকাশ করলে কোনটি হবে?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 3\\}$", "$\\{-2, -1, 1, 2\\}$", "$\\{-2, -1, 0, 1, 2\\}$", "$\\{0, 1, 2, 3\\}$"],
+    "answer": [2],
+    "explain": "<b>পূর্ণসংখ্যার বর্গের শর্ত:</b> পূর্ণসংখ্যার সেটে ধনাত্মক, ঋণাত্মক সংখ্যা ও শূন্য থাকে ($\\dots, -3, -2, -1, 0, 1, 2, 3, \\dots$)।<br>এখানে $x^2 < 9$ শর্ত যাচাই করি:<br>$x = 0 \\Rightarrow 0^2 = 0 < 9$<br>$x = \\pm 1 \\Rightarrow (\\pm 1)^2 = 1 < 9$<br>$x = \\pm 2 \\Rightarrow (\\pm 2)^2 = 4 < 9$<br>$x = \\pm 3 \\Rightarrow (\\pm 3)^2 = 9$ (যা $9$ এর চেয়ে ছোট নয়)।<br>সুতরাং নির্ণেয় সেট $P = \\{-2, -1, 0, 1, 2\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{x : x, 15 \\text{ এর মৌলিক গুণনীয়ক}\\}$ এর তালিকা পদ্ধতির প্রকাশ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 3, 5\\}$", "$\\{3, 5, 15\\}$", "$\\{1, 5\\}$", "$\\{3, 5\\}$"],
+    "answer": [3],
+    "explain": "<b>মৌলিক গুণনীয়ক নির্ণয়:</b> $15$ এর গুণনীয়কগুলো হলো $1, 3, 5, 15$।<br>এর মধ্যে মৌলিক সংখ্যা হলো $3$ এবং $5$ ($1$ মৌলিক সংখ্যা নয় এবং $15$ যৌগিক সংখ্যা)।<br>অতএব, নির্ণেয় সেট $A = \\{3, 5\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "$S = \\{2, 3, 5, 7\\}$ হলে—<ol type='i'><li>$S = \\{x \\in N : 1 \\le x < 7 \\text{ এবং } x \\text{ মৌলিক সংখ্যা}\\}$</li><li>$S = \\{x \\in N : 1 < x \\le 7 \\text{ এবং } x \\text{ মৌলিক সংখ্যা}\\}$</li><li>$S = \\{x \\in N : 2 \\le x \\le 7 \\text{ এবং } x \\text{ মৌলিক সংখ্যা}\\}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [2],
+    "explain": "<b>সেট গঠন রূপ যাচাই:</b> প্রদত্ত সেট $S = \\{2, 3, 5, 7\\}$ হলো $1$ থেকে $7$ এর মধ্যবর্তী মৌলিক সংখ্যার সেট।<br><b>i.</b> $1 \\le x < 7$ এর মৌলিক সংখ্যাগুলো হলো $2, 3, 5$ (ভুল)।<br><b>ii.</b> $1 < x \\le 7$ এর মৌলিক সংখ্যাগুলো হলো $2, 3, 5, 7$ (সঠিক)।<br><b>iii.</b> $2 \\le x \\le 7$ এর মৌলিক সংখ্যাগুলো হলো $2, 3, 5, 7$ (সঠিক)।<br>সুতরাং $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0022",
+    "group": true,
+    "stimulant": "$P = \\{x : x, 4 \\text{ এর গুণনীয়ক এবং } 1 < x < 8\\}$<br>$Q = \\{x : x, \\text{ জোড় সংখ্যা এবং } 1 < x < 6\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$P$ সেট কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{2, 4\\}$", "$\\{1, 4\\}$", "$\\{1, 2\\}$", "$\\{1, 2, 4\\}$"],
+        "answer": [0],
+        "explain": "<b>$P$ সেটের উপাদান নির্ণয়:</b> $4$ এর গুণনীয়কগুলো হলো $1, 2, 4$।<br>শর্তানুসারে $1 < x < 8$, অর্থাৎ $x$ এর মান $1$ এর চেয়ে বড় হতে হবে। তাই $1$ বাদ যাবে।<br>সুতরাং $P = \\{2, 4\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$Q \\setminus P$ সেট নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{\\}$", "$\\{\\varnothing\\}$", "$\\{4\\}$", "$\\{6\\}$"],
+        "answer": [0],
+        "explain": "<b>সেটের অন্তর ($Q \\setminus P$) নির্ণয়:</b> প্রথমে $Q$ সেটের উপাদান নির্ণয় করি:<br>$1 < x < 6$ এর মধ্যে জোড় সংখ্যা হলো $2$ এবং $4$, তাই $Q = \\{2, 4\\}$।<br>আবার, $P = \\{2, 4\\}$।<br>$Q \\setminus P$ বা $Q$ বাদ $P$ বলতে বুঝায় $P$ তে আছে এমন উপাদান $Q$ থেকে সরিয়ে দিতে হবে। তাহলে $P$ তে থাকা 2, 4 কে $Q$ হতে সরিয়ে দিতে হবে। ফলে $Q$ তে আর কোনও উপাদান অবশিষ্ট না থাকায় $Q = \\{ \\}$<br>$Q \\setminus P = \\{ \\}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0024",
+    "group": true,
+    "stimulant": "$A = \\{5, 10, 15, 20, 25\\}$ একটি সেট।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A$ সেটটিকে কোন পদ্ধতিতে প্রকাশ করা হয়েছে?",
+        "type": "MCQ",
+        "options": ["সেট গঠন পদ্ধতি", "তালিকা পদ্ধতি", "ফাঁকা সেট পদ্ধতি", "পূরক সেট পদ্ধতি"],
+        "answer": [1],
+        "explain": "<b>সেট প্রকাশের পদ্ধতি:</b> যে পদ্ধতিতে সেটের সব উপাদান সুনির্দিষ্টভাবে উল্লেখ করে দ্বিতীয় বন্ধনীর মধ্যে কমা দিয়ে লেখা হয়, তাকে <b>তালিকা পদ্ধতি</b> (Roster Method) বলে।<br>এখানে $A$ সেটের উপাদানগুলো সরাসরি তালিকা আকারে লেখা হয়েছে, তাই এটি তালিকা পদ্ধতি।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A$ সেটে কয়টি উপাদান রয়েছে?",
+        "type": "MCQ",
+        "options": ["$25$টি", "$5$টি", "$4$টি", "$10$টি"],
+        "answer": [1],
+        "explain": "<b>উপাদান সংখ্যা গণনা:</b> প্রদত্ত সেট $A = \\{5, 10, 15, 20, 25\\}$ এর উপাদানগুলো গুনে দেখা যায়:<br>$1$ম উপাদান: $5$, $2$য় উপাদান: $10$, $3$য় উপাদান: $15$, $4$র্থ উপাদান: $20$, $5$ম উপাদান: $25$।<br>সুতরাং $A$ সেটে মোট $5$টি উপাদান রয়েছে।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন সেটের কোনো উপাদান নেই?",
+    "type": "MCQ",
+    "options": ["ফাঁকা সেট", "সসীম সেট", "সার্বিক সেট", "পূরক সেট"],
+    "answer": [0],
+    "explain": "<b>ফাঁকা সেটের সংজ্ঞা:</b> যে সেটের কোনো উপাদান নেই, তাকে <b>ফাঁকা সেট</b> বলে। ফাঁকা সেটকে $\\{\\}$ বা $\\varnothing$ চিহ্ন দ্বারা প্রকাশ করা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন সেটটি সসীম সেট?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 3, 4, \\dots\\}$", "$\\{3, 5, 7, \\dots\\}$", "$\\{2, 4, 6, \\dots\\}$", "$\\{1, 2, 3, 4\\}$"],
+    "answer": [3],
+    "explain": "<b>সসীম সেট নির্ণয়:</b> যে সেটের উপাদান সংখ্যা গণনা করে নির্ধারণ করা যায়, তাকে <b>সসীম সেট</b> বলে।<br>$\\{1, 2, 3, 4\\}$ সেটে মোট $4$টি উপাদান রয়েছে যা গণনাযোগ্য।<br>অন্য সেটগুলোর শেষে $\\dots$ থাকায় সেগুলো অসীম সেট।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "দুইটি সেটের ছেদ সেট কি হলে সেটদ্বয় পরস্পর নিচ্ছেদ সেট হবে?",
+    "type": "MCQ",
+    "options": ["ফাঁকা সেট", "সংযোগ সেট", "ছেদ সেট", "সার্বিক সেট"],
+    "answer": [0],
+    "explain": "<b>নিচ্ছেদ সেট:</b> দুইটি সেটের মধ্যে কোনো সাধারণ উপাদান না থাকলে, অর্থাৎ তাদের ছেদ সেট <b>ফাঁকা সেট</b> ($A \\cap B = \\varnothing$) হলে সেটদ্বয়কে পরস্পর নিচ্ছেদ সেট বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "অসীম সেট সম্পর্কে তথ্যগুলো লক্ষ করো—<ol type='i'><li>উপাদান সংখ্যা গণনা করা যায় না</li><li>$N = \\{1, 2, 3, 4, \\dots\\}$ একটি সসীম সেট</li><li>$B = \\{1, 3, 5, 7, \\dots\\}$ একটি অসীম সেট</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$ii$ ও $iii$", "$i$ ও $iii$", "$ii$"],
+    "answer": [2],
+    "explain": "<b>অসীম সেটের বৈশিষ্ট্য:</b> যে সেটের উপাদান সংখ্যা গণনা করে শেষ করা যায় না, তাকে অসীম সেট বলে।<br><b>i.</b> অসীম সেটের উপাদান সংখ্যা গণনা করা যায় না (সঠিক)।<br><b>ii.</b> $N = \\{1, 2, 3, 4, \\dots\\}$ অসীম পর্যন্ত বিস্তৃত, তাই এটি অসীম সেট; সসীম সেট নয় (ভুল)।<br><b>iii.</b> $B = \\{1, 3, 5, 7, \\dots\\}$ অসীম পর্যন্ত বিস্তৃত, তাই এটি অসীম সেট (সঠিক)।<br>সুতরাং $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের তথ্যগুলো লক্ষ করো :<ol type='i'><li>ফাঁকা সেটে একটি মাত্র সদস্য থাকে</li><li>ফাঁকা সেট সকল সেটের উপসেট</li><li>ফাঁকা সেটকে $\\varnothing$ চিহ্ন দ্বারা প্রকাশ করা হয়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [2],
+    "explain": "<b>ফাঁকা সেটের বৈশিষ্ট্য:</b><br><b>i.</b> ফাঁকা সেটে কোনো সদস্য বা উপাদানই থাকে না, তাই একটি মাত্র সদস্য থাকার তথ্যটি ভুল।<br><b>ii.</b> ফাঁকা সেট যেকোনো সেটের উপসেট (সঠিক)।<br><b>iii.</b> ফাঁকা সেটকে $\\varnothing$ বা $\\{\\}$ দ্বারা প্রকাশ করা হয় (সঠিক)।<br>অতএব, $ii$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0031",
+    "group": false,
+    "stimulant": "<svg width='280' viewBox='0 0 280 180' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='150' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='242' y='32' font-size='14' fill='currentColor'>U</text><circle cx='125' cy='72' r='36' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='75' y='48' font-size='14' fill='currentColor'>A</text><circle cx='160' cy='72' r='36' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='202' y='62' font-size='14' fill='currentColor'>B</text><circle cx='142' cy='104' r='36' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='92' y='132' font-size='14' fill='currentColor'>C</text><defs><clipPath id='clipA'><circle cx='125' cy='72' r='36'/></clipPath><clipPath id='clipB'><circle cx='160' cy='72' r='36'/></clipPath><pattern id='hatch31' width='5' height='5' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'><line x1='0' y1='0' x2='0' y2='5' stroke='currentColor' stroke-width='1.5'/></pattern></defs><g clip-path='url(#clipA)'><g clip-path='url(#clipB)'><circle cx='142' cy='104' r='36' fill='url(#hatch31)'/></g></g></svg>",
+    "q": "চিত্রে দাগাঙ্কিত অংশ হচ্ছে—",
+    "type": "MCQ",
+    "options": ["$A \\cap B \\cap C$", "$A \\cup B \\cup C$", "$A \\cap (B \\cup C)$", "$A \\cup (B \\cap C)$"],
+    "answer": [0],
+    "explain": "<b>ভেনচিত্র বিশ্লেষণ:</b> চিত্রে তিনটি বৃত্ত $A$, $B$ ও $C$ পরস্পরকে ছেদ করেছে। দাগাঙ্কিত অংশটি হলো এমন অঞ্চল যা একইসঙ্গে $A$, $B$ এবং $C$—তিনটি বৃত্তেরই ভেতরে অবস্থিত। অর্থাৎ যে অংশটি $A$-এরও অন্তর্ভুক্ত, $B$-এরও অন্তর্ভুক্ত এবং $C$-এরও অন্তর্ভুক্ত, সেটিই দাগাঙ্কিত। তাই দাগাঙ্কিত অংশটি নির্দেশ করে $A \\cap B \\cap C$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "জন ভেন যে চিত্রের সাহায্যে সেট প্রকাশ করেছেন তার নাম কী?",
+    "type": "MCQ",
+    "options": ["রেখাচিত্র", "সেটচিত্র", "ভেনচিত্র", "উপচিত্র"],
+    "answer": [2],
+    "explain": "<b>ভেনচিত্র:</b> ব্রিটিশ যুক্তিবিদ ও গণিতবিদ <b>জন ভেন</b> সেটের বিভিন্ন প্রক্রিয়া সহজে বোঝানোর জন্য জ্যামিতিক চিত্রের (আয়তক্ষেত্র ও বৃত্ত) ব্যবহার করেন। তাঁর নামানুসারে এই চিত্রকে <b>ভেনচিত্র</b> বলা হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0033",
+    "group": false,
+    "stimulant": "<svg width='280' viewBox='0 0 280 150' xmlns='http://www.w3.org/2000/svg'><defs><mask id='maskBminusA'><rect width='280' height='150' fill='white'/><circle cx='115' cy='70' r='42' fill='black'/></mask></defs><circle cx='165' cy='70' r='42' fill='currentColor' fill-opacity='0.65' mask='url(#maskBminusA)'/><circle cx='115' cy='70' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='165' cy='70' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='102' y='128' font-size='14' fill='currentColor'>A</text><text x='168' y='128' font-size='14' fill='currentColor'>B</text></svg>",
+    "q": "উপরের গাঢ় চিহ্নিত অংশ কোন সেটকে প্রকাশ করে?",
+    "type": "MCQ",
+    "options": ["$A \\cap B$", "$A \\cup B$", "$A - B$", "$B - A$"],
+    "answer": [3],
+    "explain": "<b>অন্তর সেট নির্ণয়:</b> চিত্রে $B$ সেটের অংশ থেকে $A$ সেটের অংশটুকু বাদ দিয়ে বাকি অংশ গাঢ় করা হয়েছে।<br>কোনো সেট থেকে অপর একটি সেটের উপাদান বাদ দেওয়ার প্রক্রিয়াকে অন্তর সেট বলে। এখানে $B$ থেকে $A$ বাদ দেওয়া হয়েছে, তাই গাঢ় অংশটি $B - A$ প্রকাশ করে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0034",
+    "group": false,
+    "stimulant": "<svg width='280' viewBox='0 0 280 175' xmlns='http://www.w3.org/2000/svg'><rect width='250' height='140' x='20' y='15' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='122' cy='68' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='72' y='42' font-size='14' fill='currentColor'>A</text><circle cx='166' cy='68' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='212' y='45' font-size='14' fill='currentColor'>B</text><circle cx='144' cy='106' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='92' y='142' font-size='14' fill='currentColor'>C</text><text x='98' y='62' font-size='13' fill='currentColor'>3</text><text x='138' y='52' font-size='13' fill='currentColor'>4</text><text x='180' y='62' font-size='13' fill='currentColor'>2</text><text x='116' y='92' font-size='13' fill='currentColor'>6</text><text x='139' y='82' font-size='13' fill='currentColor'>5</text><text x='164' y='95' font-size='13' fill='currentColor'>7</text><text x='200' y='128' font-size='13' fill='currentColor'>8</text><text x='140' y='128' font-size='13' fill='currentColor'>1</text></svg>",
+    "q": "$B' \\cap C'$ কত?",
+    "type": "MCQ",
+    "options": ["$\\{3, 8\\}$", "$\\{2, 4\\}$", "$\\{3, 6\\}$", "$\\{3, 4\\}$"],
+    "answer": [0],
+    "explain": "<b>পূরক সেটের ছেদ নির্ণয়:</b> চিত্রে সার্বিক সেট $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$।<br>$B = \\{2, 4, 5, 7\\}$ এবং $C = \\{1, 5, 6, 7\\}$।<br><b>ধাপ 1:</b> $B' = U - B = \\{1, 3, 6, 8\\}$<br><b>ধাপ 2:</b> $C' = U - C = \\{2, 3, 4, 8\\}$<br><b>ধাপ 3:</b> $B' \\cap C' = \\{1, 3, 6, 8\\} \\cap \\{2, 3, 4, 8\\} = \\{3, 8\\}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0035",
+    "group": false,
+    "stimulant": "<svg width='280' viewBox='0 0 280 145' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='125' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='265' y='28' font-size='14' fill='currentColor'>U</text><text x='67' y='40' font-size='14' fill='currentColor'>A</text><text x='205' y='40' font-size='14' fill='currentColor'>B</text><circle cx='110' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='168' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='88' y='82' font-size='14' fill='currentColor'>2</text><text x='136' y='82' font-size='14' fill='currentColor'>3</text><text x='184' y='82' font-size='14' fill='currentColor'>4</text><text x='236' y='128' font-size='14' fill='currentColor'>1</text></svg>",
+    "q": "উপরের ভেনচিত্র অনুযায়ী—<ol type='i'><li>$A^c = \\{1, 4\\}$</li><li>$A \\cap B = \\{3\\}$</li><li>$A \\cup B = \\{1, 2, 3, 4\\}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>ভেনচিত্র থেকে সেট নির্ণয়:</b> চিত্রে $U = \\{1, 2, 3, 4\\}$, $A = \\{2, 3\\}$ এবং $B = \\{3, 4\\}$।<br><b>i.</b> $A^c = U - A = \\{1, 2, 3, 4\\} - \\{2, 3\\} = \\{1, 4\\}$ (সঠিক)।<br><b>ii.</b> $A \\cap B = \\{2, 3\\} \\cap \\{3, 4\\} = \\{3\\}$ (সঠিক)।<br><b>iii.</b> $A \\cup B = \\{2, 3\\} \\cup \\{3, 4\\} = \\{2, 3, 4\\}$, এখানে $1$ নেই (ভুল)।<br>সুতরাং $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0036",
+    "group": true,
+    "stimulant": "<svg width='280' viewBox='0 0 280 185' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='155' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='265' y='28' font-size='14' fill='currentColor'>U</text><circle cx='124' cy='72' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='72' y='38' font-size='14' fill='currentColor'>A</text><circle cx='124' cy='112' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='68' y='135' font-size='14' fill='currentColor'>B</text><circle cx='164' cy='92' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='212' y='105' font-size='14' fill='currentColor'>C</text><text x='118' y='52' font-size='12' fill='currentColor'>9</text><text x='148' y='72' font-size='12' fill='currentColor'>13</text><text x='102' y='95' font-size='12' fill='currentColor'>14</text><text x='126' y='88' font-size='12' fill='currentColor'>15</text><text x='134' y='104' font-size='12' fill='currentColor'>12</text><text x='182' y='88' font-size='12' fill='currentColor'>10</text><text x='118' y='138' font-size='12' fill='currentColor'>11</text><text x='218' y='152' font-size='12' fill='currentColor'>16</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A \\cap B =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{14, 15\\}$", "$\\{13, 14\\}$", "$\\{12, 15\\}$", "$\\{12, 14, 15\\}$"],
+        "answer": [3],
+        "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> চিত্রে $A$ বৃত্তের উপাদানসমূহ $\\{9, 13, 14, 15, 12\\}$ এবং $B$ বৃত্তের উপাদানসমূহ $\\{11, 14, 15, 12\\}$।<br>উভয় বৃত্তের সাধারণ অংশে থাকা উপাদানগুলো হলো $12, 14, 15$।<br>অতএব, $A \\cap B = \\{12, 14, 15\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "কোনটি $A^c$ সেট?",
+        "type": "MCQ",
+        "options": ["$\\{10, 11, 16\\}$", "$\\{10, 11, 12, 16\\}$", "$\\{9, 13, 16\\}$", "$\\{9, 10, 13, 16\\}$"],
+        "answer": [0],
+        "explain": "<b>পূরক সেট ($A^c$) নির্ণয়:</b> $A^c$ বলতে সার্বিক সেট $U$ এর যে উপাদানগুলো $A$ সেটের বাইরে আছে সেগুলোকে বোঝায়।<br>চিত্রে $A$ বৃত্তের বাইরের উপাদানগুলো হলো $10, 11, 16$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0038",
+    "group": true,
+    "stimulant": "<svg width='280' viewBox='0 0 280 155' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='125' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='265' y='28' font-size='14' fill='currentColor'>U</text><text x='32' y='33' font-size='14' fill='currentColor'>A</text><text x='235' y='33' font-size='14' fill='currentColor'>B</text><circle cx='110' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='168' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='88' y='82' font-size='14' fill='currentColor'>2</text><text x='136' y='82' font-size='14' fill='currentColor'>3</text><text x='184' y='82' font-size='14' fill='currentColor'>1</text><text x='236' y='128' font-size='14' fill='currentColor'>4</text></svg><br>একটি ভেনচিত্র",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$(A \\cap B)'$ সেট কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{3\\}$", "$\\{1, 2\\}$", "$\\{1, 2, 4\\}$", "$\\{1, 2, 3, 4\\}$"],
+        "answer": [2],
+        "explain": "<b>$(A \\cap B)'$ নির্ণয়:</b> চিত্রে $U = \\{1, 2, 3, 4\\}$ এবং $A$ ও $B$ এর সাধারণ অংশ $A \\cap B = \\{3\\}$।<br>অতএব, $(A \\cap B)' = U - (A \\cap B) = \\{1, 2, 3, 4\\} - \\{3\\} = \\{1, 2, 4\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$(A' \\cup B)$ সেট কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{2, 3\\}$", "$\\{1, 3\\}$", "$\\{1, 4\\}$", "$\\{1, 3, 4\\}$"],
+        "answer": [3],
+        "explain": "<b>$(A' \\cup B)$ নির্ণয়:</b> চিত্রে $U = \\{1, 2, 3, 4\\}$, $A = \\{2, 3\\}$ এবং $B = \\{1, 3\\}$।<br>প্রথমে $A'$ বের করি: $A' = U - A = \\{1, 4\\}$।<br>এখন সংযোগ সেট নির্ণয় করি: $A' \\cup B = \\{1, 4\\} \\cup \\{1, 3\\} = \\{1, 3, 4\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0040",
+    "group": true,
+    "stimulant": "<svg width='280' viewBox='0 0 280 155' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='125' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='265' y='28' font-size='14' fill='currentColor'>U</text><text x='32' y='33' font-size='14' fill='currentColor'>A</text><text x='235' y='33' font-size='14' fill='currentColor'>B</text><circle cx='110' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='168' cy='78' r='46' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='88' y='82' font-size='14' fill='currentColor'>1</text><text x='136' y='82' font-size='14' fill='currentColor'>2</text><text x='184' y='82' font-size='14' fill='currentColor'>3</text><text x='236' y='128' font-size='14' fill='currentColor'>4</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A \\cup B$ এর উপসেটের সংখ্যা কত?",
+        "type": "MCQ",
+        "options": ["$9$", "$8$", "$6$", "$3$"],
+        "answer": [1],
+        "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> চিত্রে $A = \\{1, 2\\}$ এবং $B = \\{2, 3\\}$।<br>সুতরাং $A \\cup B = \\{1, 2\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\}$, যার উপাদান সংখ্যা $n = 3$।<br>আমরা জানি, কোনো সেটের উপাদান সংখ্যা $n$ হলে উপসেটের সংখ্যা $= 2^n$।<br>অতএব, উপসেটের সংখ্যা $= 2^3 = 8$টি।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A^c \\cup B =$ ?",
+        "type": "MCQ",
+        "options": ["$\\{1, 2, 3\\}$", "$\\{1, 3, 4\\}$", "$\\{2, 3, 4\\}$", "$\\{3, 4\\}$"],
+        "answer": [2],
+        "explain": "<b>$A^c \\cup B$ নির্ণয়:</b> চিত্রে $U = \\{1, 2, 3, 4\\}$, $A = \\{1, 2\\}$ এবং $B = \\{2, 3\\}$।<br>প্রথমে $A^c = U - A = \\{3, 4\\}$।<br>এখন, $A^c \\cup B = \\{3, 4\\} \\cup \\{2, 3\\} = \\{2, 3, 4\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0042",
+    "group": true,
+    "stimulant": "<svg width='280' viewBox='0 0 280 155' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='125' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='265' y='28' font-size='14' fill='currentColor'>U</text><circle cx='112' cy='78' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='156' cy='78' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='74' y='128' font-size='14' fill='currentColor'>A</text><text x='184' y='128' font-size='14' fill='currentColor'>B</text><text x='92' y='82' font-size='14' fill='currentColor'>1</text><text x='132' y='82' font-size='14' fill='currentColor'>2</text><text x='172' y='82' font-size='14' fill='currentColor'>3</text><text x='212' y='82' font-size='14' fill='currentColor'>4</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$(A \\cup B)$ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{2\\}$", "$\\{1, 3\\}$", "$\\{1, 2, 3\\}$", "$\\{1, 2, 3, 4\\}$"],
+        "answer": [2],
+        "explain": "<b>সংযোগ সেট ($A \\cup B$) নির্ণয়:</b> চিত্রে $A = \\{1, 2\\}$ এবং $B = \\{2, 3\\}$।<br>দুইটি সেটের সকল উপাদান নিয়ে গঠিত সেটকে সংযোগ সেট বলে।<br>সুতরাং $A \\cup B = \\{1, 2\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$B'$ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{3, 4\\}$", "$\\{1, 4\\}$", "$\\{1, 3\\}$", "$\\{1, 2\\}$"],
+        "answer": [1],
+        "explain": "<b>পূরক সেট ($B'$) নির্ণয়:</b> চিত্রে সার্বিক সেট $U = \\{1, 2, 3, 4\\}$ এবং $B = \\{2, 3\\}$।<br>আমরা জানি, $B' = U - B = \\{1, 2, 3, 4\\} - \\{2, 3\\} = \\{1, 4\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0044",
+    "group": true,
+    "stimulant": "<svg width='280' viewBox='0 0 280 185' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='240' height='155' fill='none' stroke='currentColor' stroke-width='1.5'/><circle cx='124' cy='72' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='72' y='42' font-size='14' fill='currentColor'>P</text><circle cx='164' cy='72' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='212' y='42' font-size='14' fill='currentColor'>Q</text><circle cx='144' cy='108' r='42' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='190' y='148' font-size='14' fill='currentColor'>R</text><text x='102' y='62' font-size='12' fill='currentColor'>1</text><text x='140' y='52' font-size='12' fill='currentColor'>2</text><text x='178' y='62' font-size='12' fill='currentColor'>3</text><text x='110' y='97' font-size='12' fill='currentColor'>4</text><text x='140' y='82' font-size='12' fill='currentColor'>5</text><text x='166' y='98' font-size='12' fill='currentColor'>6</text><text x='140' y='132' font-size='12' fill='currentColor'>7</text><text x='72' y='148' font-size='12' fill='currentColor'>8</text></svg>",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি $R^c$ সেট?",
+        "type": "MCQ",
+        "options": ["$\\{3, 6, 7, 8\\}$", "$\\{1, 4, 7, 8\\}$", "$\\{1, 2, 3, 8\\}$", "$\\{1, 2, 3\\}$"],
+        "answer": [2],
+        "explain": "<b>$R^c$ নির্ণয়:</b> চিত্রে সার্বিক সেট $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$ এবং $R$ বৃত্তের ভেতরের উপাদানগুলো হলো $\\{4, 5, 6, 7\\}$।<br>$R^c$ হলো $R$ বৃত্তের বাইরের সকল উপাদানের সেট।<br>সুতরাং $R^c = U - R = \\{1, 2, 3, 8\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "কোনটি $P \\cap Q \\cap R$ সেট?",
+        "type": "MCQ",
+        "options": ["$\\{2\\}$", "$\\{5\\}$", "$\\{4\\}$", "$\\{6\\}$"],
+        "answer": [1],
+        "explain": "<b>তিনটি সেটের ছেদ সেট ($P \\cap Q \\cap R$):</b> $P \\cap Q \\cap R$ বলতে $P, Q$ এবং $R$ তিনটি বৃত্তেরই সাধারণ (কমন) অংশের উপাদানকে বোঝায়।<br>চিত্রে তিনটি বৃত্তের ঠিক মাঝখানের সাধারণ অঞ্চলে কেবল $5$ অবস্থিত।<br>অতএব, $P \\cap Q \\cap R = \\{5\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0046",
+    "group": false,
+    "stimulant": "",
+    "q": "সকল সেট কোন সেটের উপসেট?",
+    "type": "MCQ",
+    "options": ["ফাঁকা সেট", "সার্বিক সেট", "ছেদ সেট", "পূরক সেট"],
+    "answer": [1],
+    "explain": "<b>সার্বিক সেট:</b> আলোচনায় সংশ্লিষ্ট সকল সেট যদি একটি নির্দিষ্ট সেটের উপসেট হয়, তবে ঐ নির্দিষ্ট সেটটিকে <b>সার্বিক সেট</b> বলে। তাই আলোচ্য সকল সেটই সার্বিক সেটের উপসেট।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "$U = \\{1, 2, 3, 4, 5, 6, 7\\}, A = \\{3, 5, 6, 7\\}$ হলে, $A^c$ সমান কত হবে?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 4\\}$", "$\\{2, 4, 5\\}$", "$\\{2, 4, 6\\}$", "$\\{3, 5, 6, 7\\}$"],
+    "answer": [0],
+    "explain": "<b>পূরক সেট ($A^c$) নির্ণয়:</b> $A^c$ হলো $A$ এর পূরক সেট, অর্থাৎ সার্বিক সেট $U$ থেকে $A$ এর উপাদানগুলো বাদ দিলে যা থাকে।<br>$A^c = U - A = \\{1, 2, 3, 4, 5, 6, 7\\} - \\{3, 5, 6, 7\\} = \\{1, 2, 4\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0048",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{3, 5, 7, 9\\}, B = \\{x \\in N : x, 3 \\text{ এর গুণিতক}\\}$ হলে, $(A - B)$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{5, 7\\}$", "$\\{5, 9\\}$", "$\\{7, 9\\}$", "$\\{3, 9\\}$"],
+    "answer": [0],
+    "explain": "<b>অন্তর সেট ($A - B$) নির্ণয়:</b> এখানে $A = \\{3, 5, 7, 9\\}$।<br>$B$ হলো $3$ এর স্বাভাবিক গুণিতকের সেট, অর্থাৎ $B = \\{3, 6, 9, 12, \\dots\\}$।<br>$A - B$ নির্ণয় করতে $A$ সেট থেকে $B$ সেটের উপাদানগুলো ($3$ এবং $9$) বাদ দিতে হবে।<br>সুতরাং $A - B = \\{3, 5, 7, 9\\} - \\{3, 6, 9, 12, \\dots\\} = \\{5, 7\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0049",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{1, 2, 3, 4\\}$ এর উপসেট কতটি?",
+    "type": "MCQ",
+    "options": ["$4$", "$8$", "$15$", "$16$"],
+    "answer": [3],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> প্রদত্ত সেট $P = \\{1, 2, 3, 4\\}$ এর উপাদান সংখ্যা $n = 4$।<br>আমরা জানি, কোনো সেটের উপাদান সংখ্যা $n$ হলে তার মোট উপসেটের সংখ্যা $= 2^n$।<br>অতএব, $P$ এর উপসেটের সংখ্যা $= 2^4 = 2 \\times 2 \\times 2 \\times 2 = 16$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0050",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{a, b, c\\}$ এর উপসেট কয়টি?",
+    "type": "MCQ",
+    "options": ["$3$", "$6$", "$7$", "$8$"],
+    "answer": [3],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> প্রদত্ত সেট $P = \\{a, b, c\\}$ এর উপাদান সংখ্যা $n = 3$।<br>আমরা জানি, কোনো সেটের উপাদান সংখ্যা $n$ হলে তার উপসেটের সংখ্যা $= 2^n$।<br>অতএব, উপসেটের সংখ্যা $= 2^3 = 2 \\times 2 \\times 2 = 8$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0051",
+    "group": false,
+    "stimulant": "",
+    "q": "$B = \\{a, b, c, d\\}$ হলে $B$ এর উপসেট কয়টি?",
+    "type": "MCQ",
+    "options": ["$4$", "$8$", "$15$", "$16$"],
+    "answer": [3],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> প্রদত্ত সেট $B = \\{a, b, c, d\\}$ এর উপাদান সংখ্যা $n = 4$।<br>সূত্রানুসারে উপসেটের সংখ্যা $= 2^n = 2^4 = 16$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0052",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{x \\in N : 2 < x < 7\\}$ হলে, $A$ সেটের প্রকৃত উপসেট কতটি?",
+    "type": "MCQ",
+    "options": ["$3$", "$4$", "$15$", "$16$"],
+    "answer": [2],
+    "explain": "<b>প্রকৃত উপসেটের সংখ্যা নির্ণয়:</b> $2 < x < 7$ শর্তানুসারে স্বাভাবিক সংখ্যার সেট $A = \\{3, 4, 5, 6\\}$।<br>এখানে $A$ এর উপাদান সংখ্যা $n = 4$।<br>মোট উপসেটের সংখ্যা $= 2^4 = 16$।<br>প্রকৃত উপসেটের সংখ্যা $= 2^n - 1 = 16 - 1 = 15$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0053",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\{a, m, n, p, q\\}$ সেটটির উপসেটের সংখ্যা কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$10$", "$16$", "$32$"],
+    "answer": [3],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> প্রদত্ত সেটে উপাদান সংখ্যা $n = 5$।<br>আমরা জানি, উপসেটের সংখ্যা $= 2^n = 2^5 = 32$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0054",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $U = \\{a, b, c, d\\}$ এবং $X = \\{b, d\\}$ হয় তবে $X' =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\{a, b, c, d\\}$", "$\\{a, b, c\\}$", "$\\{a, c\\}$", "$\\{b, d\\}$"],
+    "answer": [2],
+    "explain": "<b>পূরক সেট ($X'$) নির্ণয়:</b> $X'$ হলো সার্বিক সেট $U$ এর সাপেক্ষে $X$ এর পূরক সেট।<br>$X' = U - X = \\{a, b, c, d\\} - \\{b, d\\} = \\{a, c\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0055",
+    "group": false,
+    "stimulant": "",
+    "q": "$U = \\{x \\in N : 1 \\le x \\le 6\\}$ এবং $A = \\{x \\in N : 0 < x^2 < 25\\}$ হলে, $A' =$ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\varnothing$", "$\\{5\\}$", "$\\{6\\}$", "$\\{5, 6\\}$"],
+    "answer": [3],
+    "explain": "<b>পূরক সেট ($A'$) নির্ণয়:</b><br>$U = \\{1, 2, 3, 4, 5, 6\\}$।<br>$0 < x^2 < 25$ শর্তানুসারে $x = 1, 2, 3, 4$ হলে $x^2$ এর মান যথাক্রমে $1, 4, 9, 16$ হয়, যা $0$ ও $25$ এর মাঝে থাকে। তাই $A = \\{1, 2, 3, 4\\}$।<br>সুতরাং $A' = U - A$<br>$ = \\{1, 2, 3, 4, 5, 6\\} - \\{1, 2, 3, 4\\}$<br>$ = \\{5, 6\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0056",
+    "group": false,
+    "stimulant": "",
+    "q": "$A$ সেটের উপসেট আটটি হলে $A$ সেটের উপাদান সংখ্যা কত?",
+    "type": "MCQ",
+    "options": ["$2$", "$3$", "$4$", "$8$"],
+    "answer": [1],
+    "explain": "<b>উপাদান সংখ্যা নির্ণয়:</b> মনে করি, $A$ সেটের উপাদান সংখ্যা $n$।<br>প্রশ্নমতে, উপসেটের সংখ্যা $= 2^n = 8 = 2^3$<br>সুতরাং $n = 3$। অর্থাৎ $A$ সেটের উপাদান সংখ্যা $3$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0057",
+    "group": false,
+    "stimulant": "",
+    "q": "$B$ সেটের উপসেট সংখ্যা $32$টি হলে, $B$ সেটের উপাদান সংখ্যা কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$4$", "$3$", "$2$"],
+    "answer": [0],
+    "explain": "<b>উপাদান সংখ্যা নির্ণয়:</b> মনে করি, $B$ সেটের উপাদান সংখ্যা $n$।<br>আমরা জানি, উপসেটের সংখ্যা $= 2^n$।<br>এখানে $2^n = 32 = 2^5$<br>অতএব, $n = 5$। অর্থাৎ $B$ সেটের উপাদান সংখ্যা $5$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0058",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{2, 3, 4\\}$ সেটটির উপসেট কয়টি?",
+    "type": "MCQ",
+    "options": ["$8$টি", "$6$টি", "$7$টি", "$10$টি"],
+    "answer": [0],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> প্রদত্ত সেট $A = \\{2, 3, 4\\}$ এর উপাদান সংখ্যা $n = 3$।<br>সূত্রানুসারে উপসেটের সংখ্যা $= 2^3 = 8$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0059",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{a, b, c\\}$ এবং $B = \\{a, b, c, d\\}$ হলে $A$ সেটকে $B$ সেটের সাপেক্ষে কী বলা হয়?",
+    "type": "MCQ",
+    "options": ["সার্বিক সেট", "উপসেট", "পূরক সেট", "নিচ্ছেদ সেট"],
+    "answer": [1],
+    "explain": "<b>উপসেটের ধারণা:</b> কোনো সেটের উপাদানগুলো থেকে যতগুলো সেট গঠন করা যায়, তাদের প্রত্যেকটি প্রদত্ত সেটের <b>উপসেট</b>।<br>এখানে $B$ সেটের উপাদান $a, b, c$ নিয়ে $A$ সেট গঠিত হয়েছে এবং $A$ এর সব উপাদান $B$ তে বিদ্যমান। তাই $A$ সেটটি $B$ সেটের একটি উপসেট।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0060",
+    "group": false,
+    "stimulant": "",
+    "q": "$U = \\{1, 2, 3, 4, 5, 6\\}, A = \\{2, 4, 6\\}, B = \\{1, 3, 5\\}$<ol type='i'><li>$A^c = \\{1, 3, 5\\}$</li><li>$A^c \\cup B = \\{1, 3\\}$</li><li>$B^c \\cap A^c = \\{\\}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [1],
+    "explain": "<b>তথ্য যাচাই:</b> এখানে $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{2, 4, 6\\}$, $B = \\{1, 3, 5\\}$।<br><b>i.</b> $A^c = U - A = \\{1, 3, 5\\}$ (সঠিক)।<br><b>ii.</b> $A^c \\cup B = \\{1, 3, 5\\} \\cup \\{1, 3, 5\\} = \\{1, 3, 5\\}$ (ভুল)।<br><b>iii.</b> $B^c = U - B = \\{2, 4, 6\\}$ এবং $A^c = \\{1, 3, 5\\}$। এদের সাধারণ উপাদান নেই, তাই $B^c \\cap A^c = \\{\\}$ (সঠিক)।<br>সুতরাং $i$ ও $iii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0061",
+    "group": true,
+    "stimulant": "$U = \\{1, 2, 3, 4, 5, 6, 8\\}$, $A = \\{2, 4, 6, 8\\}$ এবং $B = \\{1, 3, 5\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A$ সেটের উপাদান সংখ্যা কত?",
+        "type": "MCQ",
+        "options": ["$6$টি", "$4$টি", "$3$টি", "$13$টি"],
+        "answer": [1],
+        "explain": "<b>উপাদান সংখ্যা গণনা:</b> প্রদত্ত সেট $A = \\{2, 4, 6, 8\\}$ এ মোট $4$টি উপাদান রয়েছে।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A^c$ এর মান কত হবে?",
+        "type": "MCQ",
+        "options": ["$\\{2, 4, 6, 8\\}$", "$\\{1, 3, 5\\}$", "$\\{1, 3\\}$", "$\\{1, 2, 3, 4, 6\\}$"],
+        "answer": [1],
+        "explain": "<b>পূরক সেট ($A^c$) নির্ণয়:</b> $A^c = U - A = \\{1, 2, 3, 4, 5, 6, 8\\} - \\{2, 4, 6, 8\\} = \\{1, 3, 5\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0063",
+    "group": false,
+    "stimulant": "",
+    "q": "দুই বা ততোধিক সেটের সকল উপাদান নিয়ে গঠিত সেটকে কোন সেট বলা হয়?",
+    "type": "MCQ",
+    "options": ["ছেদ সেট", "সংযোগ সেট", "পূরক সেট", "ফাঁকা সেট"],
+    "answer": [1],
+    "explain": "<b>সংযোগ সেটের সংজ্ঞা:</b> দুই বা ততোধিক সেটের সকল উপাদান নিয়ে গঠিত সেটকে <b>সংযোগ সেট</b> বলে। একে $\\cup$ চিহ্ন দ্বারা প্রকাশ করা হয়।<br>যেমন: $A$ ও $B$ সেটের সংযোগ সেটকে লিখা হয় $A\\cup B$ এবং পড়া হয় $A$ ইউনিয়ন $B$, আবার কখনও $A$ কাপ $B$ ও পড়া হয়।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0064",
+    "group": false,
+    "stimulant": "",
+    "q": "$U = \\{1, 2, 3, 4\\}, A = \\{2, 3\\}$ ও $B = \\{3, 4\\}$ হলে, $(A \\cap B)'$ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2, 4\\}$", "$\\{1, 4\\}$", "$\\{1, 2\\}$", "$\\{1\\}$"],
+    "answer": [0],
+    "explain": "<b>$(A \\cap B)'$ নির্ণয়:</b><br>প্রথমে $A \\cap B = \\{2, 3\\} \\cap \\{3, 4\\} = \\{3\\}$।<br>এখন পূরক সেট নির্ণয় করি:<br>$(A \\cap B)' = U - (A \\cap B)$<br>$ = \\{1, 2, 3, 4\\} - \\{3\\}$<br>$ = \\{1, 2, 4\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0065",
+    "group": false,
+    "stimulant": "",
+    "q": "কোনো ক্লাসে $70\\%$ ছাত্র বাংলা পছন্দ করে, $57\\%$ ছাত্র ইংরেজি পছন্দ করে এবং $50\\%$ ছাত্র উভয় বিষয় পছন্দ করে। কতজন ছাত্র উভয় বিষয় পছন্দ করে না?",
+    "type": "MCQ",
+    "options": ["$20\\%$", "$23\\%$", "$77\\%$", "$177\\%$"],
+    "answer": [1],
+    "explain": "<b>শতকরা হিসাব:</b><br>মোট ছাত্র $= 100\\%$<br>বাংলা পছন্দ করে $= 70\\%$,<br>ইংরেজি পছন্দ করে $= 57\\%$,<br>উভয় বিষয় পছন্দ করে $= 50\\%$।<br>অন্তত একটি বিষয় পছন্দ করে $= (70 + 57 - 50)\\%$<br>$ = (127 - 50)\\% = 77\\%$।<br>সুতরাং উভয় বিষয় পছন্দ করে না $= (100 - 77)\\% = 23\\%$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0066",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{1, 2\\}, B = \\{2, 3\\}, C = \\{1, 5, 6\\}$ হলে, $C \\cap (A \\cup B) =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\{1\\}$", "$\\{1, 2, 3, 5, 6\\}$", "$\\{1, 2, 3\\}$", "$\\{\\}$"],
+    "answer": [0],
+    "explain": "<b>সেট প্রক্রিয়া সমাধান:</b><br>প্রথমে $A \\cup B = \\{1, 2\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\}$।<br>এখন, $C \\cap (A \\cup B) = \\{1, 5, 6\\} \\cap \\{1, 2, 3\\} = \\{1\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0067",
+    "group": false,
+    "stimulant": "",
+    "q": "সার্বিক সেট, $U = \\{1, 4, 6, 7, 9\\}, A = \\{1, 6\\}, B = \\{4, 6, 7\\}$ হলে $(A^c \\cap B)$ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{1\\}$", "$\\{6\\}$", "$\\{4, 7\\}$", "$\\{4, 7, 9\\}$"],
+    "answer": [2],
+    "explain": "<b>$(A^c \\cap B)$ নির্ণয়:</b><br>প্রথমে $A^c = U - A = \\{1, 4, 6, 7, 9\\} - \\{1, 6\\} = \\{4, 7, 9\\}$।<br>এখন, $A^c \\cap B = \\{4, 7, 9\\} \\cap \\{4, 6, 7\\} = \\{4, 7\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0068",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{x, y\\}, Q = \\{y, z\\}$ হলে $P \\cap Q =$ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\{x, y, z\\}$", "$\\{x\\}$", "$\\{y\\}$", "$\\{\\}$"],
+    "answer": [2],
+    "explain": "<b>ছেদ সেট ($P \\cap Q$) নির্ণয়:</b> দুইটি সেটের সাধারণ উপাদান নিয়ে গঠিত সেটকে ছেদ সেট বলে।<br>$P = \\{x, y\\}$ এবং $Q = \\{y, z\\}$ এর মধ্যে সাধারণ উপাদান হলো কেবল $y$।<br>সুতরাং $P \\cap Q = \\{y\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0069",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{2, 3, 5\\}, B = \\{2, 5, 6\\}$ হলে, $A \\cap B =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\{2, 3\\}$", "$\\{2, 5\\}$", "$\\{3, 5\\}$", "$\\{2, 3, 5, 6\\}$"],
+    "answer": [1],
+    "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> $A$ ও $B$ সেটের সাধারণ উপাদানগুলো হলো $2$ এবং $5$।<br>সুতরাং $A \\cap B = \\{2, 3, 5\\} \\cap \\{2, 5, 6\\} = \\{2, 5\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0070",
+    "group": false,
+    "stimulant": "",
+    "q": "$A$ ও $B$ দুইটি সেট এবং $A \\cap B = \\varnothing$ হয়, তবে সেট দুইটি হবে নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["ফাঁকা সেট", "নিচ্ছেদ সেট", "সার্বিক সেট", "পূরক সেট"],
+    "answer": [1],
+    "explain": "<b>নিচ্ছেদ সেট:</b> দুইটি সেটের মধ্যে কোনো সাধারণ উপাদান না থাকলে অর্থাৎ তাদের ছেদ সেট ফাঁকা সেট ($A \\cap B = \\varnothing$) হলে, সেটদ্বয়কে পরস্পর <b>নিচ্ছেদ সেট</b> বলে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0071",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{2, 4, 6, 7, 8\\}, Q = \\{2, 4, 6\\}$ হলে $P \\cap Q$ এর উপসেট সংখ্যা কত?",
+    "type": "MCQ",
+    "options": ["$4$", "$8$", "$16$", "$32$"],
+    "answer": [1],
+    "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b><br>প্রথমে $P \\cap Q = \\{2, 4, 6, 7, 8\\} \\cap \\{2, 4, 6\\} = \\{2, 4, 6\\}$।<br>এখানে $P \\cap Q$ সেটের উপাদান সংখ্যা $n = 3$।<br>অতএব, উপসেটের সংখ্যা $= 2^3 = 8$টি।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0072",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $A = \\{1, 2, 3\\}, B = \\{2, 3, 4\\}$ হয়, তবে $(A \\cap B)$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$\\{1, 2\\}$", "$\\{1, 3\\}$", "$\\{2, 3\\}$", "$\\{1, 2, 3, 4\\}$"],
+    "answer": [2],
+    "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> $A$ এবং $B$ সেটের সাধারণ উপাদান হলো $2$ ও $3$।<br>সুতরাং $A \\cap B = \\{1, 2, 3\\} \\cap \\{2, 3, 4\\} = \\{2, 3\\}$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0073",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{1, 3, 5\\}$ এবং $B = \\{2, 4, 6\\}$ হলে $A \\cap B =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\{3, 4, 6\\}$", "$\\{4, 5\\}$", "$\\{2\\}$", "$\\{\\}$"],
+    "answer": [3],
+    "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> $A = \\{1, 3, 5\\}$ এবং $B = \\{2, 4, 6\\}$ সেট দুইটির মধ্যে কোনো সাধারণ উপাদান নেই।<br>সুতরাং $A \\cap B = \\{\\}$ (ফাঁকা সেট)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0074",
+    "group": false,
+    "stimulant": "",
+    "q": "$P = \\{x \\in N : x < 7 \\text{ এবং } x \\text{ মৌলিক সংখ্যা}\\}$, $Q = \\{x \\in N : x < 5 \\text{ এবং } x \\text{ জোড় সংখ্যা}\\}$ এবং $R = \\{1, 3, 5, 7\\}$ হলে—<ol type='i'><li>$P \\cap Q = \\{2\\}$</li><li>$P$ এর উপাদান সংখ্যা $4$</li><li>$R = \\{x \\in N : x < 7 \\text{ এবং } x \\text{ বিজোড় সংখ্যা}\\}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$", "$iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b> এখানে $P = \\{2, 3, 5\\}$ এবং $Q = \\{2, 4\\}$।<br><b>i.</b> $P \\cap Q = \\{2, 3, 5\\} \\cap \\{2, 4\\} = \\{2\\}$ (সঠিক)।<br><b>ii.</b> $P$ এর উপাদান সংখ্যা $3$, $4$ নয় (ভুল)।<br><b>iii.</b> $x < 7$ বিজোড় স্বাভাবিক সংখ্যার সেট $\\{1, 3, 5\\}$, কিন্তু $R = \\{1, 3, 5, 7\\}$ এ $7$ রয়েছে (ভুল)।<br>সুতরাং কেবল $i$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0075",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{3, 4, 5\\}$ এবং $B = \\{4, 5, 7\\}$ হলে—<ol type='i'><li>$A \\cup B = \\{3, 4, 5, 7\\}$</li><li>$A \\cap B = \\{4, 5\\}$</li><li>$A \\subset B$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i.</b> $A \\cup B = \\{3, 4, 5\\} \\cup \\{4, 5, 7\\} = \\{3, 4, 5, 7\\}$ (সঠিক)।<br><b>ii.</b> $A \\cap B = \\{3, 4, 5\\} \\cap \\{4, 5, 7\\} = \\{4, 5\\}$ (সঠিক)।<br><b>iii.</b> $A$ এর উপাদান $3$, যা $B$ সেটে নেই; তাই $A, B$ এর উপসেট নয় (ভুল)।<br>সুতরাং $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0076",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{5, 6, 7\\}$ এবং $B = \\{4, 6, 7\\}$ হলে—<ol type='i'><li>$A \\cap B = \\{6, 7\\}$</li><li>$A \\cup B = \\{4, 5, 6, 7\\}$</li><li>$A$ এর উপসেট সংখ্যা $6$টি</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i.</b> $A \\cap B = \\{5, 6, 7\\} \\cap \\{4, 6, 7\\} = \\{6, 7\\}$ (সঠিক)।<br><b>ii.</b> $A \\cup B = \\{5, 6, 7\\} \\cup \\{4, 6, 7\\} = \\{4, 5, 6, 7\\}$ (সঠিক)।<br><b>iii.</b> $A$ এর উপাদান সংখ্যা $3$, তাই উপসেট সংখ্যা $= 2^3 = 8$টি, $6$টি নয় (ভুল)।<br>সুতরাং $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0077",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{p, q\\}, B = \\{q, r\\}$ হলে—<ol type='i'><li>$A \\cap B = \\{q\\}$</li><li>$A \\cup B = \\{p, q, r\\}$</li><li>$A$ সেটের উপসেট সংখ্যা $4$টি</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i.</b> $A \\cap B = \\{p, q\\} \\cap \\{q, r\\} = \\{q\\}$ (সঠিক)।<br><b>ii.</b> $A \\cup B = \\{p, q\\} \\cup \\{q, r\\} = \\{p, q, r\\}$ (সঠিক)।<br><b>iii.</b> $A$ এর উপাদান সংখ্যা $2$, তাই উপসেট সংখ্যা $= 2^2 = 4$টি (সঠিক)।<br>সুতরাং $i, ii$ ও $iii$ তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0078",
+    "group": false,
+    "stimulant": "",
+    "q": "$A = \\{1, 2\\}, B = \\{2, 3\\}$ হলে—<ol type='i'><li>$A \\cap B = \\{2\\}$</li><li>$A \\cup B = \\{1, 2, 3\\}$</li><li>$3 \\in A$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i.</b> $A \\cap B = \\{1, 2\\} \\cap \\{2, 3\\} = \\{2\\}$ (সঠিক)।<br><b>ii.</b> $A \\cup B = \\{1, 2\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\}$ (সঠিক)।<br><b>iii.</b> $3$ উপাদানটি $A$ সেটে নেই, তাই $3 \\in A$ ভুল।<br>সুতরাং $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0079",
+    "group": false,
+    "stimulant": "",
+    "q": "$A$ ও $B$ পরস্পর নিচ্ছেদ সেট হলে—<ol type='i'><li>$A \\cap B = \\varnothing$</li><li>$A - B = A$</li><li>$A \\cup B = B$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$i$ ও $ii$", "$i$ ও $iii$", "$ii$ ও $iii$", "$i, ii$ ও $iii$"],
+    "answer": [0],
+    "explain": "<b>নিচ্ছেদ সেটের বৈশিষ্ট্য:</b> দুইটি সেট পরস্পর নিচ্ছেদ হলে তাদের কোনো সাধারণ উপাদান থাকে না।<br><b>i.</b> সাধারণ উপাদান না থাকায় $A \\cap B = \\varnothing$ (সঠিক)।<br><b>ii.</b> $B$ এর কোনো উপাদান $A$ তে না থাকায় $A$ থেকে $B$ বাদ দিলে $A$ ই থাকে, অর্থাৎ $A - B = A$ (সঠিক)।<br><b>iii.</b> সাধারণভাবে $A \\cup B = B$ সত্য নয় (ভুল)।<br>সুতরাং $i$ ও $ii$ সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch7_q0080",
+    "group": true,
+    "stimulant": "$A = \\{x \\in N : 1 \\le x < 7 \\text{ এবং } x \\text{ মৌলিক সংখ্যা}\\}$<br>$B = \\{3, 4, 5\\}$ এবং $C = \\{x \\in N : 6 < x \\le 12 \\text{ এবং } x \\text{ জোড় সংখ্যা}\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$C$ সেটের উপসেট সংখ্যা কত?",
+        "type": "MCQ",
+        "options": ["$32$", "$16$", "$8$", "$6$"],
+        "answer": [2],
+        "explain": "<b>উপসেটের সংখ্যা নির্ণয়:</b> শর্তানুসারে $6 < x \\le 12$ এর মধ্যে জোড় স্বাভাবিক সংখ্যাগুলো হলো $8, 10, 12$।<br>অতএব, $C = \\{8, 10, 12\\}$, যার উপাদান সংখ্যা $n = 3$।<br>সুতরাং $C$ সেটের উপসেট সংখ্যা $= 2^3 = 8$টি।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A \\cap B =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{2, 3, 4, 5\\}$", "$\\{3, 5\\}$", "$\\{2\\}$", "$\\{4\\}$"],
+        "answer": [1],
+        "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b><br>$1 \\le x < 7$ এর মধ্যে মৌলিক সংখ্যাগুলো হলো $2, 3, 5$, তাই $A = \\{2, 3, 5\\}$।<br>দেওয়া আছে $B = \\{3, 4, 5\\}$।<br>সুতরাং $A \\cap B = \\{2, 3, 5\\} \\cap \\{3, 4, 5\\} = \\{3, 5\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0082",
+    "group": true,
+    "stimulant": "$U = \\{a, b, c, p, q, r, s\\}$;<br>$A = \\{b, c, q\\}$, $B = \\{a, p, r\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A \\cap B =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{\\varphi\\}$", "$\\{0\\}$", "$\\{\\}$", "$0$"],
+        "answer": [2],
+        "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> এখানে $A = \\{b, c, q\\}$ এবং $B = \\{a, p, r\\}$ সেট দুইটির মধ্যে কোনো সাধারণ উপাদান নেই।<br>তাই এদের ছেদ সেট একটি ফাঁকা সেট, যা $\\{\\}$ দ্বারা প্রকাশ করা হয়।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A^c =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{a, p, r\\}$", "$\\{b, c, q\\}$", "$\\{a, c, q, r\\}$", "$\\{a, p, r, s\\}$"],
+        "answer": [3],
+        "explain": "<b>পূরক সেট ($A^c$) নির্ণয়:</b> $A^c = U - A$।<br>সার্বিক সেট $U = \\{a, b, c, p, q, r, s\\}$ থেকে $A = \\{b, c, q\\}$ এর উপাদানগুলো বাদ দিলে থাকে $\\{a, p, r, s\\}$।<br>সুতরাং $A^c = \\{a, p, r, s\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0084",
+    "group": true,
+    "stimulant": "$U = \\{1, 2, 3, 4, 5, 6\\}$; $A = \\{1, 3, 4, 5\\}$; $B = \\{2, 4, 6\\}$।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$B' =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{4\\}$", "$\\{1, 3, 5\\}$", "$\\{1, 3, 4, 5\\}$", "$\\{1, 2, 3, 4, 5, 6\\}$"],
+        "answer": [1],
+        "explain": "<b>পূরক সেট ($B'$) নির্ণয়:</b> $B' = U - B$।<br>$U = \\{1, 2, 3, 4, 5, 6\\}$ থেকে $B = \\{2, 4, 6\\}$ বাদ দিলে থাকে $\\{1, 3, 5\\}$।<br>সুতরাং $B' = \\{1, 3, 5\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$(A \\cap B)' =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{1, 2, 3, 5, 6\\}$", "$\\{4\\}$", "$\\{1, 2, 3, 4, 5, 6\\}$", "$\\varnothing$"],
+        "answer": [0],
+        "explain": "<b>$(A \\cap B)'$ নির্ণয়:</b><br>প্রথমে $A \\cap B = \\{1, 3, 4, 5\\} \\cap \\{2, 4, 6\\} = \\{4\\}$।<br>এখন, $(A \\cap B)' = U - (A \\cap B) = \\{1, 2, 3, 4, 5, 6\\} - \\{4\\} = \\{1, 2, 3, 5, 6\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0086",
+    "group": true,
+    "stimulant": "$A = \\{x : x, 6 \\text{ এর গুণনীয়কসমূহ}\\}$, $B = \\{x : x \\text{ মৌলিক সংখ্যা } < 7\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি $A \\cup B$?",
+        "type": "MCQ",
+        "options": ["$\\{2, 3, 5\\}$", "$\\{1, 2, 3, 6\\}$", "$\\{2, 3\\}$", "$\\{1, 2, 3, 5, 6\\}$"],
+        "answer": [3],
+        "explain": "<b>সংযোগ সেট ($A \\cup B$) নির্ণয়:</b><br>$6$ এর গুণনীয়কসমূহ হলো $1, 2, 3, 6$, তাই $A = \\{1, 2, 3, 6\\}$।<br>$7$ এর চেয়ে ছোট মৌলিক সংখ্যাগুলো হলো $2, 3, 5$, তাই $B = \\{2, 3, 5\\}$।<br>সুতরাং $A \\cup B = \\{1, 2, 3, 6\\} \\cup \\{2, 3, 5\\} = \\{1, 2, 3, 5, 6\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "নিচের কোনটি $B$ সেটের একটি উপসেট?",
+        "type": "MCQ",
+        "options": ["$\\{1, 2\\}$", "$\\{2, 6\\}$", "$\\{2, 3\\}$", "$\\{1, 3, 5\\}$"],
+        "answer": [2],
+        "explain": "<b>উপসেট যাচাই:</b> এখানে $B = \\{2, 3, 5\\}$।<br>যে সেটের সব উপাদান $B$ সেটে থাকে, তা $B$ এর উপসেট।<br>$\\{2, 3\\}$ সেটের উপাদান $2$ ও $3$ উভয়ই $B$ সেটে বিদ্যমান। তাই $\\{2, 3\\}$ হলো $B$ এর একটি উপসেট।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0088",
+    "group": true,
+    "stimulant": "$U = \\{1, 2, 3, 4, 5\\}$, $A = \\{1, 2, 5\\}$ এবং $B = \\{2, 3, 5\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোন সেটটি $A$ এর উপসেট?",
+        "type": "MCQ",
+        "options": ["$\\{2, 5\\}$", "$\\{1, 4\\}$", "$\\{2, 3, 5\\}$", "$\\{1, 2, 4\\}$"],
+        "answer": [0],
+        "explain": "<b>উপসেট যাচাই:</b> দেওয়া আছে $A = \\{1, 2, 5\\}$।<br>$\\{2, 5\\}$ সেটের উপাদান $2$ ও $5$ উভয়ই $A$ সেটে আছে।<br>সুতরাং $\\{2, 5\\}$ সেটটি $A$ এর একটি উপসেট।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A' \\cap B' =$ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{4\\}$", "$\\{1, 4\\}$", "$\\{3, 4\\}$", "$\\{\\}$"],
+        "answer": [0],
+        "explain": "<b>$A' \\cap B'$ নির্ণয়:</b><br>$A' = U - A = \\{1, 2, 3, 4, 5\\} - \\{1, 2, 5\\} = \\{3, 4\\}$।<br>$B' = U - B = \\{1, 2, 3, 4, 5\\} - \\{2, 3, 5\\} = \\{1, 4\\}$।<br>এখন, $A' \\cap B' = \\{3, 4\\} \\cap \\{1, 4\\} = \\{4\\}$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0090",
+    "group": true,
+    "stimulant": "$A = \\{x : x \\text{ বিজোড় স্বাভাবিক সংখ্যা এবং } 1 < x < 7\\}$<br>এবং $B = \\{x : x \\text{ মৌলিক সংখ্যা এবং } 1 < x < 9\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A$ সেট নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{2, 3, 5, 7\\}$", "$\\{2, 7\\}$", "$\\{3, 5\\}$", "$\\{\\}$"],
+        "answer": [2],
+        "explain": "<b>$A$ সেট নির্ণয়:</b> শর্তানুসারে $x$ হলো $1$ এর চেয়ে বড় এবং $7$ এর চেয়ে ছোট বিজোড় স্বাভাবিক সংখ্যা।<br>$1$ ও $7$ এর মধ্যবর্তী বিজোড় সংখ্যা হলো $3$ এবং $5$।<br>সুতরাং $A = \\{3, 5\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A \\setminus B$ সেট কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\{2, 3, 5, 7\\}$", "$\\{2, 7\\}$", "$\\{3, 5\\}$", "$\\{\\}$"],
+        "answer": [3],
+        "explain": "<b>অন্তর সেট ($A \\setminus B$) নির্ণয়:</b><br>$A = \\{3, 5\\}$।<br>$1 < x < 9$ এর মধ্যে মৌলিক সংখ্যাগুলো হলো $2, 3, 5, 7$, তাই $B = \\{2, 3, 5, 7\\}$।<br>এখন $A \\setminus B$ নির্ণয় করতে $A$ সেট থেকে $B$ এর উপাদানগুলো ($3$ ও $5$) বাদ দিলে কোনো উপাদান অবশিষ্ট থাকে না।<br>সুতরাং $A \\setminus B = \\{\\}$ (ফাঁকা সেট)।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0092",
+    "group": true,
+    "stimulant": "$U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{1, 3, 5\\}$, $B = \\{2, 4, 6\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$A^c =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\{1, 2\\}$", "$\\{2, 4\\}$", "$\\{2, 4, 6\\}$", "$\\{1, 2, 3, 4\\}$"],
+        "answer": [2],
+        "explain": "<b>পূরক সেট ($A^c$) নির্ণয়:</b> $A^c = U - A$।<br>$U = \\{1, 2, 3, 4, 5, 6\\}$ থেকে $A = \\{1, 3, 5\\}$ বাদ দিলে থাকে $\\{2, 4, 6\\}$।<br>সুতরাং $A^c = \\{2, 4, 6\\}$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A \\cap B =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\varnothing$", "$\\{1, 2\\}$", "$\\{5, 6\\}$", "$\\{1, 2, 3, 4, 5, 6\\}$"],
+        "answer": [0],
+        "explain": "<b>ছেদ সেট ($A \\cap B$) নির্ণয়:</b> $A = \\{1, 3, 5\\}$ এবং $B = \\{2, 4, 6\\}$ সেট দুইটিতে কোনো সাধারণ উপাদান নেই।<br>সুতরাং $A \\cap B = \\varnothing$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch7_q0094",
+    "group": true,
+    "stimulant": "$U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{1, 3, 5\\}$ ও $B = \\{2, 4, 6\\}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$(A \\cup B)^c$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$\\{1, 2, 3, 4, 5, 6\\}$", "$\\{1, 2, 5, 6\\}$", "$\\{1, 3, 4\\}$", "$\\{\\}$"],
+        "answer": [3],
+        "explain": "<b>সংযোগ সেট $(A \\cup B)$ নির্ণয়:</b><br>$U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{1, 3, 5\\}$ ও $B = \\{2, 4, 6\\}$<br>$A \\cup B = \\{1, 3, 5\\} \\cup \\{2, 4, 6\\}$<br>$= \\{1, 2, 3, 4, 5, 6\\} = U$<br><br><b>পূরক সেট $(A \\cup B)^c$ নির্ণয়:</b><br>$(A \\cup B)^c = U \\setminus (A \\cup B)$<br>$= \\{1, 2, 3, 4, 5, 6\\} \\setminus \\{1, 2, 3, 4, 5, 6\\}$<br>$= \\{\\}$ (ফাঁকা সেট)<br><br>যেহেতু $A \\cup B = U$, তাই এর পূরক সেট হলো ফাঁকা সেট।<br>সুতরাং $(A \\cup B)^c = \\{\\}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$A$ ও $B$ সেট দুইটি পরস্পর—",
+        "type": "MCQ",
+        "options": ["ছেদ সেট", "সার্বিক সেট", "নিচ্ছেদ সেট", "সংযোগ সেট"],
+        "answer": [2],
+        "explain": "<b>নিচ্ছেদ সেট:</b> এখানে $A = \\{1, 3, 5\\}$ এবং $B = \\{2, 4, 6\\}$ এর মধ্যে কোনো সাধারণ উপাদান নেই ($A \\cap B = \\varnothing$)।<br>তাই $A$ ও $B$ সেট দুইটি পরস্পর <b>নিচ্ছেদ সেট</b>।",
+        "marks": 1
+      }
+    ]
+  },
+  {
     "id": "class8_math_ch8p1_q0001",
     "group": false,
     "stimulant": "",
