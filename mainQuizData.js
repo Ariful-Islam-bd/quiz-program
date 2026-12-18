@@ -89781,6 +89781,2732 @@ const MAIN_QUIZ_DATA_MAP = [
     ]
   },
   {
+    "id": "class8_math_ch4p1_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "$m^2 - 6m - 1 = 0$ হলে, $m^2 + \\frac{1}{m^2} =$ কত?",
+    "type": "MCQ",
+    "options": ["$32$", "$34$", "$36$", "$38$"],
+    "answer": [3],
+    "explain": "<b>প্রদত্ত সমীকরণ থেকে মান নির্ণয়:</b><br>$m^2 - 6m - 1 = 0$<br>বা, $m^2 - 1 = 6m$<br>উভয় পক্ষকে $m$ দ্বারা ভাগ করে পাই,<br>$\\frac{m^2}{m} - \\frac{1}{m} = \\frac{6m}{m}$<br>বা, $m - \\frac{1}{m} = 6$<br><br><b>নির্ণেয় রাশির মান:</b><br>$m^2 + \\frac{1}{m^2} = \\left(m - \\frac{1}{m}\\right)^2 + 2 \\cdot m \\cdot \\frac{1}{m}$<br>$= 6^2 + 2$<br>$= 36 + 2 = 38$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - \\sqrt{5}x + 1 = 0$ হলে, $x + \\frac{1}{x} =$ কত?",
+    "type": "MCQ",
+    "options": ["$-2\\sqrt{5}$", "$-\\sqrt{5}$", "$\\sqrt{5}$", "$5\\sqrt{5}$"],
+    "answer": [2],
+    "explain": "<b>প্রদত্ত সমীকরণ থেকে মান নির্ণয়:</b><br>$x^2 - \\sqrt{5}x + 1 = 0$<br>$\\Rightarrow x^2 + 1 = \\sqrt{5}x$<br>উভয় পক্ষকে $x$ দ্বারা ভাগ করে পাই,<br>$\\Rightarrow \\frac{x^2}{x} + \\frac{1}{x} = \\frac{\\sqrt{5}x}{x}$<br>$\\Rightarrow x + \\frac{1}{x} = \\sqrt{5}$<br>সুতরাং, $x + \\frac{1}{x} = \\sqrt{5}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 7$ হলে $\\sqrt{a} + \\frac{1}{\\sqrt{a}} =$ কত? যখন $a > 0$.",
+    "type": "MCQ",
+    "options": ["$\\frac{1}{3}$", "$\\sqrt{7}$", "$3$", "$9$"],
+    "answer": [2],
+    "explain": "<b>প্রদত্ত রাশি:</b><br>$a + \\frac{1}{a} = 7$<br>যেহেতু $a > 0$, তাই এটিকে বর্গমূল আকারে লেখা যায়:<br>$(\\sqrt{a})^2 + \\left(\\frac{1}{\\sqrt{a}}\\right)^2 = 7$<br><br>অনুসিদ্ধান্ত $x^2 + y^2 = (x + y)^2 - 2xy$ প্রয়োগ করে পাই,<br>$\\left(\\sqrt{a} + \\frac{1}{\\sqrt{a}}\\right)^2 - 2 \\cdot \\sqrt{a} \\cdot \\frac{1}{\\sqrt{a}} = 7$<br>বা, $\\left(\\sqrt{a} + \\frac{1}{\\sqrt{a}}\\right)^2 - 2 = 7$<br>বা, $\\left(\\sqrt{a} + \\frac{1}{\\sqrt{a}}\\right)^2 = 7 + 2 = 9 = 3^2$<br>সুতরাং, $\\sqrt{a} + \\frac{1}{\\sqrt{a}} = 3$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 6$ এবং $x - y = 4$ হলে, $5xy$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$16$", "$24$", "$25$", "$36$"],
+    "answer": [2],
+    "explain": "<b>সূত্র প্রয়োগ করে মান নির্ণয়:</b><br>আমরা জানি, $xy = \\left(\\frac{x+y}{2}\\right)^2 - \\left(\\frac{x-y}{2}\\right)^2$<br><br>সুতরাং,<br>$5xy = 5 \\left\\{ \\left(\\frac{x+y}{2}\\right)^2 - \\left(\\frac{x-y}{2}\\right)^2 \\right\\}$<br>প্রদত্ত মান $x + y = 6$ এবং $x - y = 4$ বসিয়ে পাই,<br>$5xy = 5 \\left\\{ \\left(\\frac{6}{2}\\right)^2 - \\left(\\frac{4}{2}\\right)^2 \\right\\}$<br>$= 5 \\left\\{ 3^2 - 2^2 \\right\\}$<br>$= 5 (9 - 4)$<br>$= 5 \\times 5 = 25$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + \\frac{1}{x^2} = 10$ হলে, $x + \\frac{1}{x}$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{6}$", "$2\\sqrt{2}$", "$2\\sqrt{3}$", "$\\sqrt{14}$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x^2 + \\frac{1}{x^2} = 10$<br>অনুসিদ্ধান্ত অনুযায়ী,<br>$\\left(x + \\frac{1}{x}\\right)^2 - 2 \\cdot x \\cdot \\frac{1}{x} = 10$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 - 2 = 10$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 = 10 + 2 = 12$<br>উভয় পক্ষে বর্গমূল করে পাই,<br>$x + \\frac{1}{x} = \\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - \\frac{1}{x} = 5$ হলে, $\\left(x + \\frac{1}{x}\\right)$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{21}$", "$\\sqrt{23}$", "$\\sqrt{27}$", "$\\sqrt{29}$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x - \\frac{1}{x} = 5$<br>অনুসিদ্ধান্ত $(a + b)^2 = (a - b)^2 + 4ab$ প্রয়োগ করে পাই,<br>$\\left(x + \\frac{1}{x}\\right)^2 = \\left(x - \\frac{1}{x}\\right)^2 + 4 \\cdot x \\cdot \\frac{1}{x}$<br>$= 5^2 + 4$<br>$= 25 + 4 = 29$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "$a = x + \\frac{1}{x}$ এবং $b = \\frac{1}{x} - x$ হলে, $(a - b)^2 =$ কত?",
+    "type": "MCQ",
+    "options": ["$2x$", "$4x$", "$4x^2$", "$0$"],
+    "answer": [2],
+    "explain": "<b>বিয়োগফল ও বর্গ নির্ণয়:</b><br>দেওয়া আছে, $a = x + \\frac{1}{x}$ এবং $b = \\frac{1}{x} - x$<br><br>প্রথমে $(a - b)$ এর মান নির্ণয় করি:<br>$a - b = \\left(x + \\frac{1}{x}\\right) - \\left(\\frac{1}{x} - x\\right)$<br>$= x + \\frac{1}{x} - \\frac{1}{x} + x$<br>$= 2x$<br><br>এখন উভয় পক্ষে বর্গ করে পাই,<br>$(a - b)^2 = (2x)^2 = 4x^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - y = 2p$ এবং $px + qy = p^2 + q^2$ হলে, $(x, y) =$ কত?",
+    "type": "MCQ",
+    "options": ["$(p - q, p + q)$", "$(q - p, p + q)$", "$(p + q, p - q)$", "$(p + q, q - p)$"],
+    "answer": [3],
+    "explain": "<b>সমাধান:</b><br>দেওয়া আছে,<br>$x - y = 2p$ .......... (i)<br>$px + qy = p^2 + q^2$ .......... (ii)<br><br>(i) নং সমীকরণকে $q$ দ্বারা গুণ করে (ii) নং সমীকরণের সাথে যোগ করি:<br>$qx - qy = 2pq$<br>$px + qy = p^2 + q^2$<br>-----------------------<br>$px + qx = p^2 + q^2 + 2pq$<br>বা, $x(p + q) = (p + q)^2$<br>বা, $x = \\frac{(p + q)^2}{p + q} = p + q$<br><br>$x$ এর মান (i) নং সমীকরণে বসিয়ে পাই,<br>$p + q - y = 2p$<br>বা, $-y = 2p - p - q$<br>বা, $-y = p - q$<br>বা, $y = q - p$<br>সুতরাং, $(x, y) = (p + q, q - p)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "$p + q = 7$ এবং $pq = 9$ হলে, $p^2 + q^2$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$67$", "$40$", "$31$", "$13$"],
+    "answer": [2],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $p^2 + q^2 = (p + q)^2 - 2pq$<br>দেওয়া আছে, $p + q = 7$ এবং $pq = 9$<br>মান বসিয়ে পাই,<br>$p^2 + q^2 = 7^2 - 2 \\times 9$<br>$= 49 - 18 = 31$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$m - \\frac{1}{m} = 4$ হলে, $\\left(m + \\frac{1}{m}\\right)^2$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$20$", "$18$", "$14$", "$12$"],
+    "answer": [0],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $m - \\frac{1}{m} = 4$<br>অনুসিদ্ধান্ত $(a + b)^2 = (a - b)^2 + 4ab$ ব্যবহার করে পাই,<br>$\\left(m + \\frac{1}{m}\\right)^2 = \\left(m - \\frac{1}{m}\\right)^2 + 4 \\cdot m \\cdot \\frac{1}{m}$<br>$= 4^2 + 4$<br>$= 16 + 4 = 20$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + b = 5$ এবং $a - b = 2$ হলে $a^2 + b^2$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$\\frac{21}{2}$", "$\\frac{29}{2}$", "$21$", "$29$"],
+    "answer": [1],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $2(a^2 + b^2) = (a + b)^2 + (a - b)^2$<br>বা, $a^2 + b^2 = \\frac{(a + b)^2 + (a - b)^2}{2}$<br><br>মান বসিয়ে পাই,<br>$a^2 + b^2 = \\frac{5^2 + 2^2}{2}$<br>$= \\frac{25 + 4}{2} = \\frac{29}{2}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 4x - 1 = 0$ হলে $\\left(x - \\frac{1}{x}\\right)^2$ এর মান কত, যখন $x \\neq 0$?",
+    "type": "MCQ",
+    "options": ["$-4$", "$-1$", "$4$", "$16$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x^2 - 4x - 1 = 0$<br>বা, $x^2 - 1 = 4x$<br>উভয় পক্ষকে $x$ দ্বারা ভাগ করে পাই ($x \\neq 0$),<br>$\\frac{x^2}{x} - \\frac{1}{x} = \\frac{4x}{x}$<br>বা, $x - \\frac{1}{x} = 4$<br><br>উভয় পক্ষে বর্গ করে পাই,<br>$\\left(x - \\frac{1}{x}\\right)^2 = 4^2 = 16$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "$-x + y$ এর বর্গ কত?",
+    "type": "MCQ",
+    "options": ["$x^2 + y^2$", "$x^2 + y^2 - 2xy$", "$-x^2 - 2xy - y^2$", "$x^2 + 2xy + y^2$"],
+    "answer": [1],
+    "explain": "<b>বর্গ নির্ণয়:</b><br>$-x + y$ এর বর্গ $= (-x + y)^2$<br>$= (-x)^2 + 2 \\cdot (-x) \\cdot y + (y)^2$<br>$= x^2 - 2xy + y^2$<br>$= x^2 + y^2 - 2xy$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 - 3a - 1 = 0$ হলে, $a^2 + \\frac{1}{a^2}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$7$", "$11$", "$13$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $a^2 - 3a - 1 = 0$<br>বা, $a^2 - 1 = 3a$<br>উভয় পক্ষকে $a$ দ্বারা ভাগ করে পাই,<br>$\\frac{a^2}{a} - \\frac{1}{a} = \\frac{3a}{a}$<br>বা, $a - \\frac{1}{a} = 3$<br><br>এখন,<br>$a^2 + \\frac{1}{a^2} = \\left(a - \\frac{1}{a}\\right)^2 + 2 \\cdot a \\cdot \\frac{1}{a}$<br>$= 3^2 + 2$<br>$= 9 + 2 = 11$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 7$ এবং $xy = 12$ হলে, $2(x - y)^2$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$2$", "$25$", "$75$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x + y = 7$ এবং $xy = 12$<br>আমরা জানি, $(x - y)^2 = (x + y)^2 - 4xy$<br><br>সুতরাং,<br>$2(x - y)^2 = 2 \\{(x + y)^2 - 4xy\\}$<br>$= 2 \\{(7)^2 - 4 \\times 12\\}$<br>$= 2 (49 - 48)$<br>$= 2 \\times 1 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = \\sqrt{6}$ হলে, $\\left(x - \\frac{1}{x}\\right)^2$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$2$", "$4$", "$32$", "$40$"],
+    "answer": [0],
+    "explain": "<b>অনুসিদ্ধান্ত প্রয়োগ:</b><br>আমরা জানি, $(a - b)^2 = (a + b)^2 - 4ab$<br>সুতরাং,<br>$\\left(x - \\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x}$<br>$= (\\sqrt{6})^2 - 4$<br>$= 6 - 4 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "$(3x - 7)(7 + 3x)$ কে দুইটি বর্গের বিয়োগফলরূপে প্রকাশ করলে নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["$3x^2 - 49$", "$(3x)^2 - (49)^2$", "$9x^2 - 7$", "$9x^2 - 49$"],
+    "answer": [3],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>$(3x - 7)(7 + 3x)$<br>$= (3x - 7)(3x + 7)$<br>সূত্র $(a - b)(a + b) = a^2 - b^2$ প্রয়োগ করে পাই,<br>$= (3x)^2 - 7^2$<br>$= 9x^2 - 49$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + \\frac{1}{x^2} = 2$ হলে $x - \\frac{1}{x}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$-2$", "$0$", "$2$", "$4$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(x - \\frac{1}{x}\\right)^2 = x^2 + \\frac{1}{x^2} - 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= 2 - 2 = 0$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$x - \\frac{1}{x} = \\sqrt{0} = 0$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 4$ হলে $\\left(a - \\frac{1}{a}\\right)^2$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$8$", "$12$", "$16$", "$20$"],
+    "answer": [1],
+    "explain": "<b>অনুসিদ্ধান্ত প্রয়োগ:</b><br>$\\left(a - \\frac{1}{a}\\right)^2 = \\left(a + \\frac{1}{a}\\right)^2 - 4 \\cdot a \\cdot \\frac{1}{a}$<br>$= 4^2 - 4$<br>$= 16 - 4 = 12$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = 2$ হলে, $x - \\frac{1}{x}$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$2$", "$3$"],
+    "answer": [0],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(x - \\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x}$<br>$= 2^2 - 4$<br>$= 4 - 4 = 0$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$x - \\frac{1}{x} = \\sqrt{0} = 0$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + 2y$ এর বর্গ কোনটি?",
+    "type": "MCQ",
+    "options": ["$x^2 + 2xy + y^2$", "$x^2 + 4xy + 4y^2$", "$x^2 + 2xy + 4y^2$", "$x^2 + xy + y^2$"],
+    "answer": [1],
+    "explain": "<b>বর্গ নির্ণয়:</b><br>$(x + 2y)^2 = (x)^2 + 2 \\cdot x \\cdot (2y) + (2y)^2$<br>$= x^2 + 4xy + 4y^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $a + b = 5, a - b = 4$ হয়, তাহলে $a^2 - b^2 =$ কত?",
+    "type": "MCQ",
+    "options": ["$9$", "$10$", "$15$", "$20$"],
+    "answer": [3],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $a^2 - b^2 = (a + b)(a - b)$<br>মান বসিয়ে পাই,<br>$a^2 - b^2 = 5 \\times 4 = 20$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 3$ হলে, $a^2 + \\frac{1}{a^2}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$7$", "$11$", "$13$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>$a^2 + \\frac{1}{a^2} = \\left(a + \\frac{1}{a}\\right)^2 - 2 \\cdot a \\cdot \\frac{1}{a}$<br>$= 3^2 - 2$<br>$= 9 - 2 = 7$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 - 1 = 5a$ হলে $a^2 + \\frac{1}{a^2}$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$21$", "$23$", "$25$", "$27$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $a^2 - 1 = 5a$<br>উভয় পক্ষকে $a$ দ্বারা ভাগ করে পাই,<br>$\\frac{a^2}{a} - \\frac{1}{a} = \\frac{5a}{a}$<br>বা, $a - \\frac{1}{a} = 5$<br><br>এখন,<br>$a^2 + \\frac{1}{a^2} = \\left(a - \\frac{1}{a}\\right)^2 + 2 \\cdot a \\cdot \\frac{1}{a}$<br>$= 5^2 + 2$<br>$= 25 + 2 = 27$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a + 13)$ ও $(a - 11)$ এর গুণফল নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$a^2 - 2a + 143$", "$a^2 + 2a - 143$", "$a^2 - 24a + 143$", "$a^2 + 24a - 143$"],
+    "answer": [1],
+    "explain": "<b>গুণফল নির্ণয়:</b><br>সূত্র $(x + a)(x + b) = x^2 + (a + b)x + ab$ প্রয়োগ করে পাই,<br>$(a + 13)(a - 11) = (a + 13) \\left\\{a + (-11) \\right\\}$<br><br>সূত্র $(x + a)(x + b) = x^2 + (a + b)x + ab$ প্রয়োগ করে পাই,<br>$ a^2 + \\left\\{13 + (-11) \\right\\}a + \\left\\{13 \\times (-11) \\right\\}$<br>$= a^2 + (13 - 11) a - (13 \\times 11)$<br>$= a^2 + 2a - 143$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি $a^2 + b^2$ এর মান নির্দেশ করে?",
+    "type": "MCQ",
+    "options": ["$(a + b)^2 + 2ab$", "$(a - b)^2 - 2ab$", "$(a + b)^2 - 2ab$", "$a^2 + 2ab + b^2$"],
+    "answer": [2],
+    "explain": "<b>বীজগণিতীয় অনুসিদ্ধান্ত:</b><br>আমরা জানি, $(a + b)^2 = a^2 + 2ab + b^2$<br>পক্ষান্তর করে পাই,<br>$\\Rightarrow a^2 + 2ab + b^2 = (a + b)^2$<br>$\\Rightarrow a^2 + b^2 = (a + b)^2 - 2ab$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a - b)^2 + 2ab =$ কত?",
+    "type": "MCQ",
+    "options": ["$(a - b)^2$", "$(a + b)^2$", "$a^2 - b^2$", "$a^2 + b^2$"],
+    "answer": [3],
+    "explain": "<b>সূত্র বিশ্লেষণ:</b><br>$(a - b)^2 + 2ab$<br>$= (a^2 - 2ab + b^2) + 2ab$<br>$= a^2 + b^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + b = 3$ ও $a - b = 4$ হলে, $a^2 - b^2 =$ কত?",
+    "type": "MCQ",
+    "options": ["$6$", "$7$", "$12$", "$1$"],
+    "answer": [2],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>$a^2 - b^2 = (a + b)(a - b)$<br>$= 3 \\times 4 = 12$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "$(2p + 4)$ কে $(2p - 4)$ দ্বারা গুণ করলে নিচের কোনটি পাওয়া যাবে?",
+    "type": "MCQ",
+    "options": ["$4p^2 - 16$", "$2p^2 - 16$", "$4p^2 - 4$", "$4p^2 + 16$"],
+    "answer": [0],
+    "explain": "<b>গুণফল নির্ণয়:</b><br>$(2p + 4)(2p - 4)$<br>সূত্র $(a + b)(a - b) = a^2 - b^2$ ব্যবহার করে পাই,<br>$= (2p)^2 - (4)^2$<br>$= 4p^2 - 16$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "$a = 2, b = 3, c = 4$ হলে, $(a + b + c)^2 =$ কত?",
+    "type": "MCQ",
+    "options": ["$64$", "$49$", "$81$", "$65$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $a = 2, b = 3, c = 4$<br>মান বসিয়ে পাই,<br>$(a + b + c)^2 = (2 + 3 + 4)^2 = 9^2 = 81$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0031",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 5$ হলে, $\\frac{a}{a^2 + a + 1} =$ কত?",
+    "type": "MCQ",
+    "options": ["$\\frac{1}{5}$", "$\\frac{1}{6}$", "$\\frac{1}{7}$", "$2$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br><b>প্রথম পদ্ধতি,</b><br>দেওয়া আছে, $a + \\frac{1}{a} = 5$<br>$\\Rightarrow \\frac {a^2 + 1}{a}  = 5$<br>$\\Rightarrow a^2 + 1 = 5a$<br>$\\Rightarrow a^2 + a +1 = 5a + a$ উভয় পক্ষে $a$ যোগ করে<br>$\\Rightarrow a^2 + a +1 = 6a$<br>প্রদত্ত রাশি $= \\frac{a}{a^2 + a + 1}$<br>$= \\frac{a}{6a}$ হরে মান বসিয়ে<br>$= \\frac{1}{6}$ লব-হর থেকে $a$ কাটাকাটি করে<br><br><b>দ্বিতীয় পদ্ধতি,</b><br>দেওয়া আছে, $a + \\frac{1}{a} = 5$<br>$\\Rightarrow \\frac {a^2 + 1}{a}  = 5$<br>$\\Rightarrow a^2 + 1 = 5a$<br><br>প্রদত্ত রাশি $= \\frac{a}{a^2 + a + 1}$<br>হরকে সাজিয়ে পাই,<br>$= \\frac{a}{(a^2 + 1) + a}$<br>$= \\frac{a}{(5a) + a}$ মান বসিয়ে<br>$= \\frac{a}{6a}$<br>$ = \\frac{1}{6}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\left(2x - \\frac{2}{x}\\right)^2 = 12$ হলে, $x^2 + \\frac{1}{x^2}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$34$", "$32$", "$7$", "$5$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br><b>প্রথম পদ্ধতি,</b><br>দেওয়া আছে, $\\left(2x - \\frac{2}{x}\\right)^2 = 12$<br>$\\Rightarrow \\left\\{2(x - \\frac{1}{x}) \\right\\}^2 = 12$<br>$\\Rightarrow 2^2\\left(x - \\frac{1}{x}\\right)^2 = 12$<br>$\\Rightarrow \\left(x - \\frac{1}{x}\\right)^2 = \\frac{12}{4} = 3$<br>এখন,<br>$x^2 + \\frac{1}{x^2} = \\left(x - \\frac{1}{x}\\right)^2 + 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= 3 + 2$<br>$= 5$<br><br><b>দ্বিতীয় পদ্ধতি,</b>দেওয়া আছে, $\\left(2x - \\frac{2}{x}\\right)^2 = 12$<br>উভয় পক্ষে বর্গমূল করে পাই,<br>$2x - \\frac{2}{x} = \\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$<br>বা, $2\\left(x - \\frac{1}{x}\\right) = 2\\sqrt{3}$<br>সুতরাং, $x - \\frac{1}{x} = \\sqrt{3}$<br><br>এখন,<br>$x^2 + \\frac{1}{x^2} = \\left(x - \\frac{1}{x}\\right)^2 + 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= (\\sqrt{3})^2 + 2$<br>$= 3 + 2 = 5$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0033",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 2$ এর সাথে কত যোগ করলে ঐ যোগফল পূর্ণবর্গ হবে?",
+    "type": "MCQ",
+    "options": ["$y^2$", "$4$", "$2x$", "$\\frac{1}{x^2}$"],
+    "answer": [3],
+    "explain": "<b>পূর্ণবর্গ রাশি গঠন:</b><br>প্রদত্ত রাশি $= x^2 + 2$<br>এটিকে $(a + b)^2 = a^2 + 2ab + b^2$ আকারে সাজানোর জন্য লেখা যায়:<br>$x^2 + 2 \\cdot x \\cdot \\frac{1}{x} + \\left(\\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2$<br>সুতরাং, এর সাথে $\\frac{1}{x^2}$ যোগ করলে যোগফল পূর্ণবর্গ হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0034",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + \\frac{1}{x^2} = 1$ হলে, $x + \\frac{1}{x}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{2}$", "$\\sqrt{3}$", "$2$", "$3$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x^2 + \\frac{1}{x^2} = 1$<br>বামপক্ষে অনুসিদ্ধান্ত প্রয়োগ করে পাই,<br>$\\left(x + \\frac{1}{x}\\right)^2 - 2 \\cdot x \\cdot \\frac{1}{x} = 1$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 - 2 = 1$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 = 1 + 2 = 3$<br>সুতরাং, $x + \\frac{1}{x} = \\sqrt{3}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0035",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $x + y = 3$ এবং $x - y = 1$ হয় তবে $x^2 + y^2 =$ কত?",
+    "type": "MCQ",
+    "options": ["$5$", "$3$", "$2$", "$1$"],
+    "answer": [0],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $x^2 + y^2 = \\frac{1}{2} \\{(x + y)^2 + (x - y)^2\\}$<br>মান বসিয়ে পাই,<br>$= \\frac{1}{2} \\{(3)^2 + (1)^2\\}$<br>$= \\frac{1}{2} (9 + 1)$<br>$= \\frac{1}{2} \\times 10 = 5$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0036",
+    "group": false,
+    "stimulant": "",
+    "q": "$k - \\frac{1}{k} = 6$ হলে $k + \\frac{1}{k}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$40$", "$20$", "$4\\sqrt{5}$", "$2\\sqrt{10}$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(k + \\frac{1}{k}\\right)^2 = \\left(k - \\frac{1}{k}\\right)^2 + 4 \\cdot k \\cdot \\frac{1}{k}$<br>$= 6^2 + 4$<br>$= 36 + 4 = 40$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$k + \\frac{1}{k} = \\sqrt{40} = \\sqrt{4 \\times 10} = 2\\sqrt{10}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0037",
+    "group": false,
+    "stimulant": "",
+    "q": "$m - n = 4$ এবং $mn = 3$ হলে, $(m + n)^2$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$4$", "$16$", "$28$", "$82$"],
+    "answer": [2],
+    "explain": "<b>অনুসিদ্ধান্ত প্রয়োগ:</b><br>$(m + n)^2 = (m - n)^2 + 4mn$<br>$= 4^2 + 4 \\times 3$<br>$= 16 + 12 = 28$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0038",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a + 6)(a + 4)$ এর দুইটি রাশির বর্গের অন্তররূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$a^2 - 6^2$", "$a^2 - 4^2$", "$a^2 - 10^2$", "$(a + 5)^2 - 1$"],
+    "answer": [3],
+    "explain": "<b>দুইটি বর্গের অন্তররূপে প্রকাশ:</b><br>আমরা জানি, $ab = \\left(\\frac{a + b}{2}\\right)^2 - \\left(\\frac{a - b}{2}\\right)^2$<br><br>সুতরাং,<br>$(a + 6)(a + 4) = \\left(\\frac{a + 6 + a + 4}{2}\\right)^2 - \\left(\\frac{a + 6 - a - 4}{2}\\right)^2$<br>$= \\left(\\frac{2a + 10}{2}\\right)^2 - \\left(\\frac{2}{2}\\right)^2$<br>$= \\left\\{\\frac{2(a + 5)}{2}\\right\\}^2 - 1^2$<br>$= (a + 5)^2 - 1$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0039",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + \\frac{1}{x^2} = 10$ হলে, $\\left(x - \\frac{1}{x}\\right)$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$4\\sqrt{2}$", "$3\\sqrt{2}$", "$2\\sqrt{2}$", "$\\sqrt{2}$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(x - \\frac{1}{x}\\right)^2 = x^2 + \\frac{1}{x^2} - 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= 10 - 2 = 8$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$x - \\frac{1}{x} = \\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 8x - 3$ এর সাথে কত যোগ করলে, যোগফল পূর্ণবর্গ হবে?",
+    "type": "MCQ",
+    "options": ["$19$", "$13$", "$7$", "$3$"],
+    "answer": [0],
+    "explain": "<b>পূর্ণবর্গ রাশি গঠন:</b><br>প্রদত্ত রাশি $= x^2 - 8x - 3$<br>$= x^2 - 2 \\cdot x \\cdot 4 + (4)^2 - (4)^2 - 3$<br>$= (x - 4)^2 - 16 - 3$<br>$= (x - 4)^2 - 19$<br><br>রাশিটিকে $(x - 4)^2$ আকারে পূর্ণবর্গ করতে হলে $-19$ বাদ দিতে হবে।<br>অর্থাৎ, $(x - 4)^2 - 19 + 19 = (x - 4)^2$, যা একটি পূর্ণবর্গ রাশি।<br>সুতরাং, প্রদত্ত রাশির সাথে $19$ যোগ করতে হবে।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "$-a - b$ এর বর্গ কোনটি?",
+    "type": "MCQ",
+    "options": ["$-a^2 - 2ab - b^2$", "$a^2 - 2ab + b^2$", "$a^2 + 2ab + b^2$", "$a^2 - 2ab - b^2$"],
+    "answer": [2],
+    "explain": "<b>বর্গ নির্ণয়:</b><br>$-a - b$ এর বর্গ $= (-a - b)^2$<br>$= \\{-(a + b)\\}^2$<br>$= (a + b)^2$<br>$= a^2 + 2ab + b^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0042",
+    "group": false,
+    "stimulant": "",
+    "q": "$2x + \\frac{2}{x} = 4$ হলে $x^2 + \\frac{1}{x^2}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$2$", "$8$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $2x + \\frac{2}{x} = 4$<br>বা, $2\\left(x + \\frac{1}{x}\\right) = 4$<br>বা, $x + \\frac{1}{x} = \\frac{4}{2} = 2$<br><br>এখন,<br>$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= 2^2 - 2$<br>$= 4 - 2 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 2\\sqrt{3}$ এবং $x - y = 2\\sqrt{2}$ হলে, $4xy$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$4$", "$8$", "$12$"],
+    "answer": [1],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $4xy = (x + y)^2 - (x - y)^2$<br>মান বসিয়ে পাই,<br>$4xy = (2\\sqrt{3})^2 - (2\\sqrt{2})^2$<br>$= (4 \\times 3) - (4 \\times 2)$<br>$= 12 - 8 = 4$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0044",
+    "group": false,
+    "stimulant": "",
+    "q": "$a - \\frac{1}{a} = 5$ হলে $\\left(a + \\frac{1}{a}\\right)^2$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$29$", "$27$", "$25$", "$23$"],
+    "answer": [0],
+    "explain": "<b>অনুসিদ্ধান্ত প্রয়োগ:</b><br>$\\left(a + \\frac{1}{a}\\right)^2 = \\left(a - \\frac{1}{a}\\right)^2 + 4 \\cdot a \\cdot \\frac{1}{a}$<br>$= 5^2 + 4$<br>$= 25 + 4 = 29$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = \\sqrt{7}$ হলে $x - \\frac{1}{x} =$ কোনটি?",
+    "type": "MCQ",
+    "options": ["$\\sqrt{7}$", "$\\sqrt{5}$", "$\\sqrt{3}$", "$\\sqrt{2}$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(x - \\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x}$<br>$= (\\sqrt{7})^2 - 4$<br>$= 7 - 4 = 3$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$x - \\frac{1}{x} = \\sqrt{3}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0046",
+    "group": false,
+    "stimulant": "",
+    "q": "$(x + 11)$ ও $(x - 8)$ এর গুণফল নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$x^2 - 19x + 88$", "$x^2 - 3x + 88$", "$x^2 + 3x - 88$", "$x^2 + 19x - 88$"],
+    "answer": [2],
+    "explain": "<b>গুণফল নির্ণয়:</b><br>সূত্র $(x + a)(x - b) = x^2 + (a - b)x - ab$ ব্যবহার করে পাই,<br>$(x + 11)(x - 8) = x^2 + (11 - 8)x - (11 \\times 8)$<br>$= x^2 + 3x - 88$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = 2$ হলে—<ol type='i'><li>$x^2 - 2x + 1 = 0$</li><li>$x^3 + \\frac{1}{x^3} = 2$</li><li>$x^4 - \\frac{1}{x^4} = 0$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $x + \\frac{1}{x} = 2$<br>বা, $\\frac{x^2 + 1}{x} = 2$<br>বা, $x^2 + 1 = 2x$<br>বা, $x^2 - 2x + 1 = 0$ (অর্থাৎ, <b>i সঠিক</b>)<br><br>আবার, $(x - 1)^2 = 0 \\Rightarrow x = 1$<br><br><b>ii নং যাচাই:</b><br>$x^3 + \\frac{1}{x^3} = 1^3 + \\frac{1}{1^3} = 1 + 1 = 2$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$x^4 - \\frac{1}{x^4} = 1^4 - \\frac{1}{1^4} = 1 - 1 = 0$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং i, ii ও iii তিনটিই সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0048",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\left(3a + \\frac{3}{a}\\right)^2 = 9$ হলে—<ol type='i'><li>$\\left(a + \\frac{1}{a}\\right)^2 = 3$</li><li>$a + \\frac{1}{a} = 1$</li><li>$a^2 + \\frac{1}{a^2} = -1$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $\\left(3a + \\frac{3}{a}\\right)^2 = 9$<br>বা, $\\left\\{3\\left(a + \\frac{1}{a}\\right)\\right\\}^2 = 9$<br>বা, $9\\left(a + \\frac{1}{a}\\right)^2 = 9$<br>বা, $\\left(a + \\frac{1}{a}\\right)^2 = 1$<br>সুতরাং, $a + \\frac{1}{a} = 1$ (অর্থাৎ, <b>ii সঠিক</b>, কিন্তু <b>i ভুল</b> কারণ $\\left(a + \\frac{1}{a}\\right)^2 = 1$)<br><br><b>iii নং যাচাই:</b><br>$a^2 + \\frac{1}{a^2} = \\left(a + \\frac{1}{a}\\right)^2 - 2 \\cdot a \\cdot \\frac{1}{a} = 1^2 - 2 = 1 - 2 = -1$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0049",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 2$ হলে—<ol type='i'><li>$a^2 + \\frac{1}{a^2} = 2$</li><li>$a^3 + \\frac{1}{a^3} = 2$</li><li>$a^4 + \\frac{1}{a^4} = 5$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $a + \\frac{1}{a} = 2$<br>$\\Rightarrow \\frac{a^2 + 1}{a} = 2$<br>$\\Rightarrow a^2 + 1 = 2a$<br>$\\Rightarrow a^2 - 2a + 1 = 0$<br>$\\Rightarrow(a - 1)^2 = 0$<br>$\\Rightarrow a - 1 = 0$<br>$\\Rightarrow a = 1$<br><br><b>i নং যাচাই:</b><br>$a^2 + \\frac{1}{a^2} = 1^2 + \\frac{1}{1^2} = 1 + 1 = 2$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$a^3 + \\frac{1}{a^3} = 1^3 + \\frac{1}{1^3} = 1 + 1 = 2$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$a^4 + \\frac{1}{a^4} = 1^4 + \\frac{1}{1^4} = 1 + 1 = 2 \\neq 5$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0050",
+    "group": false,
+    "stimulant": "",
+    "q": "$y^2 - 2y + 1 = 0$ হলে—<ol type='i'><li>$\\left(y - \\frac{1}{y}\\right)^2 = 0$</li><li>$y^2 + \\frac{1}{y^2} = 2$</li><li>$y^3 - \\frac{1}{y^3} = 3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $y^2 - 2y + 1 = 0$<br>বা, $(y - 1)^2 = 0 \\Rightarrow y - 1 = 0 \\Rightarrow y = 1$<br><br><b>i নং যাচাই:</b><br>$\\left(y - \\frac{1}{y}\\right)^2 = \\left(1 - \\frac{1}{1}\\right)^2 = (1 - 1)^2 = 0$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$y^2 + \\frac{1}{y^2} = 1^2 + \\frac{1}{1^2} = 1 + 1 = 2$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$y^3 - \\frac{1}{y^3} = 1^3 - \\frac{1}{1^3} = 1 - 1 = 0 \\neq 3$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0051",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের তথ্যগুলো লক্ষ্য করো :<ol type='i'><li>$4ab = (a + b)^2 - (a - b)^2$</li><li>$a^2 + b^2 = (a + b)^2 - 2ab$</li><li>$(x + a)(x + b) = x^2 + (a + b)x$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>বীজগণিতীয় সূত্র ও অনুসিদ্ধান্ত যাচাই:</b><br><b>i নং:</b> $4ab = (a + b)^2 - (a - b)^2$ একটি সঠিক অনুসিদ্ধান্ত (<b>i সঠিক</b>)।<br><b>ii নং:</b> $a^2 + b^2 = (a + b)^2 - 2ab$ একটি সঠিক অনুসিদ্ধান্ত (<b>ii সঠিক</b>)।<br><b>iii নং:</b> $(x + a)(x + b) = x^2 + (a + b)x + ab$ হয়, কিন্তু এখানে $+ab$ নেই (<b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0052",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + y^2 = 4$ এবং $x + y = 2$ হলে—<ol type='i'><li>$xy = 2$</li><li>$xy = 0$</li><li>$(x - y)^2 = 4$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $x + y = 2$ এবং $x^2 + y^2 = 4$<br>আমরা জানি, $(x + y)^2 = x^2 + 2xy + y^2$<br>বা, $x^2 + y^2 + 2xy = (x + y)^2$ পক্ষান্তর করে,<br>বা, $4 + 2xy = 2^2$<br>বা, $2xy = 4 - 4  \\Rightarrow 2xy = 0 \\Rightarrow xy = 0$ (অর্থাৎ, <b>i ভুল</b>, কিন্তু <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$(x - y)^2 = (x + y)^2 - 4xy$<br>$ = 2^2 - 4(0)$ মান বসিয়ে<br>$ = 4 - 0$<br>$ = 4$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p1_q0053",
+    "group": true,
+    "stimulant": "$x + \\frac{1}{x} = 2$; যখন $x > 0$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\sqrt{x^3} - \\frac{1}{\\sqrt{x^3}} =$ কত?",
+        "type": "MCQ",
+        "options": ["$-2$", "$-\\frac{5}{4}$", "$-1$", "$0$"],
+        "answer": [3],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x + \\frac{1}{x} = 2$<br>বা, $\\frac{x^2 + 1}{x} = 2$<br>বা, $x^2 + 1 = 2x$<br>বা, $x^2 - 2x + 1 = 0$<br>বা, $(x - 1)^2 = 0$<br>বা, $x - 1 = 0 \\Rightarrow x = 1$<br><br>এখন, প্রদত্ত রাশি $= \\sqrt{x^3} - \\frac{1}{\\sqrt{x^3}}$<br>$= \\sqrt{1^3} - \\frac{1}{\\sqrt{1^3}}$<br>$= 1 - 1 = 0$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^4 + \\frac{1}{x^4} =$ কত?",
+        "type": "MCQ",
+        "options": ["$0$", "$2$", "$8$", "$16$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>উদ্দীপক থেকে আমরা পেয়েছি, $x = 1$<br>সুতরাং,<br>$x^4 + \\frac{1}{x^4} = 1^4 + \\frac{1}{1^4} = 1 + 1 = 2$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0055",
+    "group": true,
+    "stimulant": "$x + y = 5$ এবং $x - y = 3$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$x^2 - y^2$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$2$", "$8$", "$9$", "$15$"],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $x^2 - y^2 = (x + y)(x - y)$<br>মান বসিয়ে পাই,<br>$x^2 - y^2 = 5 \\times 3 = 15$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^2 + y^2$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$1$", "$4$", "$8$", "$17$"],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $x^2 + y^2 = \\frac{(x + y)^2 + (x - y)^2}{2}$<br>মান বসিয়ে পাই,<br>$x^2 + y^2 = \\frac{5^2 + 3^2}{2} = \\frac{25 + 9}{2} = \\frac{34}{2} = 17$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0057",
+    "group": true,
+    "stimulant": "$x^2 - 3x + 1 = 0$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\left(x - \\frac{1}{x}\\right)$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{5}$", "$\\sqrt{7}$", "$5$", "$7$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x^2 - 3x + 1 = 0$<br>বা, $x^2 + 1 = 3x$<br>উভয় পক্ষকে $x$ দ্বারা ভাগ করে পাই,<br>$x + \\frac{1}{x} = 3$<br><br>এখন,<br>$\\left(x - \\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x}$<br>$= 3^2 - 4 = 9 - 4 = 5$<br>সুতরাং, $x - \\frac{1}{x} = \\sqrt{5}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^2 + \\frac{1}{x^2}$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$3$", "$5$", "$7$", "$9$"],
+        "answer": [2],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা পেয়েছি, $x + \\frac{1}{x} = 3$<br>সুতরাং,<br>$x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2 \\cdot x \\cdot \\frac{1}{x}$<br>$= 3^2 - 2 = 9 - 2 = 7$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0059",
+    "group": true,
+    "stimulant": "$a^2 - 5a + 1 = 0$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a + \\frac{1}{a}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$5$", "$1$", "$-1$", "$-5$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $a^2 - 5a + 1 = 0$<br>বা, $a^2 + 1 = 5a$<br>উভয় পক্ষকে $a$ দ্বারা ভাগ করে পাই,<br>$a + \\frac{1}{a} = 5$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a - \\frac{1}{a}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{29}$", "$\\sqrt{27}$", "$\\sqrt{23}$", "$\\sqrt{21}$"],
+        "answer": [3],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা পেয়েছি, $a + \\frac{1}{a} = 5$<br>সুতরাং,<br>$\\left(a - \\frac{1}{a}\\right)^2 = \\left(a + \\frac{1}{a}\\right)^2 - 4 \\cdot a \\cdot \\frac{1}{a}$<br>$= 5^2 - 4 = 25 - 4 = 21$<br>সুতরাং, $a - \\frac{1}{a} = \\sqrt{21}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0061",
+    "group": true,
+    "stimulant": "$3x + 2y = 8, 3x - 2y = 4$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$9x^2 + 4y^2$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$16$", "$24$", "$40$", "$100$"],
+        "answer": [2],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $2(A^2 + B^2) = (A + B)^2 + (A - B)^2$<br>এখানে $A = 3x$ এবং $B = 2y$ ধরলে পাই,<br>$2(9x^2 + 4y^2) = (3x + 2y)^2 + (3x - 2y)^2$<br>$= 8^2 + 4^2 = 64 + 16 = 80$<br>সুতরাং, $9x^2 + 4y^2 = \\frac{80}{2} = 40$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$xy$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$2$", "$6$", "$12$", "$24$"],
+        "answer": [0],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $4AB = (A + B)^2 - (A - B)^2$<br>এখানে $A = 3x$ এবং $B = 2y$ ধরলে পাই,<br>$4(3x)(2y) = (3x + 2y)^2 - (3x - 2y)^2$<br>বা, $24xy = 8^2 - 4^2 = 64 - 16 = 48$<br>বা, $xy = \\frac{48}{24} = 2$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0063",
+    "group": true,
+    "stimulant": "$x + y = 10$ এবং $x - y = 6$ হলে—",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$2x^2 + 2y^2$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$64$", "$128$", "$136$", "$272$"],
+        "answer": [2],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $2x^2 + 2y^2 = 2(x^2 + y^2) = (x + y)^2 + (x - y)^2$<br>মান বসিয়ে পাই,<br>$2x^2 + 2y^2 = (10)^2 + (6)^2 = 100 + 36 = 136$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$xy$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$136$", "$64$", "$36$", "$16$"],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $xy = \\left(\\frac{x + y}{2}\\right)^2 - \\left(\\frac{x - y}{2}\\right)^2$<br>মান বসিয়ে পাই,<br>$xy = \\left(\\frac{10}{2}\\right)^2 - \\left(\\frac{6}{2}\\right)^2 = 5^2 - 3^2 = 25 - 9 = 16$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0065",
+    "group": true,
+    "stimulant": "$a + b = 12, a - b = 2$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a^2 + b^2$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$74$", "$100$", "$146$", "$196$"],
+        "answer": [0],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $a^2 + b^2 = \\frac{(a + b)^2 + (a - b)^2}{2}$<br>মান বসিয়ে পাই,<br>$a^2 + b^2 = \\frac{12^2 + 2^2}{2}$<br>$= \\frac{144 + 4}{2}$<br>$= \\frac{148}{2} = 74$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$ab$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$37$", "$35$", "$30$", "$24$"],
+        "answer": [1],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $ab = \\left(\\frac{a + b}{2}\\right)^2 - \\left(\\frac{a - b}{2}\\right)^2$<br>মান বসিয়ে পাই,<br>$ab = \\left(\\frac{12}{2}\\right)^2 - \\left(\\frac{2}{2}\\right)^2$<br>$= 6^2 - 1^2$<br>$= 36 - 1 = 35$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0067",
+    "group": true,
+    "stimulant": "$a = 6x + 7y$ এবং $b = x - 2y$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a$ এর বর্গ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": [
+          "$36x^2 + 49y^2$",
+          "$6x^2 + 9y^2$",
+          "$36x^2 + 84xy + 49y^2$",
+          "$36x^2 + 42xy + 49y^2$"
+        ],
+        "answer": [2],
+        "explain": "<b>বর্গ নির্ণয়:</b><br>দেওয়া আছে, $a = 6x + 7y$<br>সুতরাং, $a$ এর বর্গ $= (6x + 7y)^2$<br>সূত্র $(m + n)^2 = m^2 + 2mn + n^2$ প্রয়োগ করে পাই,<br>$(6x + 7y)^2 = (6x)^2 + 2 \\cdot (6x) \\cdot (7y) + (7y)^2$<br>$= 36x^2 + 84xy + 49y^2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a + b$ এর বর্গ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": [
+          "$7x^2 + 5y^2$",
+          "$49x^2 + 70xy + 25y^2$",
+          "$7x^2 + 9y^2$",
+          "$49x^2 + 126xy + 81y^2$"
+        ],
+        "answer": [1],
+        "explain": "<b>যোগফল ও বর্গ নির্ণয়:</b><br>প্রথমে $a + b$ এর মান নির্ণয় করি:<br>$a + b = (6x + 7y) + (x - 2y)$<br>$= (6x + x) + (7y - 2y)$<br>$= 7x + 5y$<br><br>এখন, $(a + b)$ এর বর্গ $= (7x + 5y)^2$<br>$= (7x)^2 + 2 \\cdot (7x) \\cdot (5y) + (5y)^2$<br>$= 49x^2 + 70xy + 25y^2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$a^2 - b^2$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": [
+          "$6x^2 - 9y^2$",
+          "$(6x^2 + 7y^2)(x^2 - 2y^2)$",
+          "$(6x - 2y)^2$",
+          "$(7x + 5y)(5x + 9y)$"
+        ],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ করে মান নির্ণয়:</b><br>আমরা জানি, $a^2 - b^2 = (a + b)(a - b)$<br><br>উদ্দীপক থেকে পাই:<br>$a + b = (6x + 7y) + (x - 2y) = 7x + 5y$<br>$a - b = (6x + 7y) - (x - 2y) = 6x + 7y - x + 2y = 5x + 9y$<br><br>সুতরাং,<br>$a^2 - b^2 = (7x + 5y)(5x + 9y)$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p1_q0070",
+    "group": true,
+    "stimulant": "$a + \\frac{1}{a} = 3$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a - \\frac{1}{a} =$ কত?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{5}$", "$\\sqrt{7}$", "$5$", "$7$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি,<br>$\\left(a - \\frac{1}{a}\\right)^2 = \\left(a + \\frac{1}{a}\\right)^2 - 4 \\cdot a \\cdot \\frac{1}{a}$<br>মান বসিয়ে পাই,<br>$\\left(a - \\frac{1}{a}\\right)^2 = 3^2 - 4$<br>$= 9 - 4 = 5$<br><br>উভয় পক্ষে বর্গমূল করে পাই,<br>$a - \\frac{1}{a} = \\sqrt{5}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a^4 - \\frac{1}{a^4}$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$51\\sqrt{5}$", "$51$", "$47$", "$21\\sqrt{5}$"],
+        "answer": [3],
+        "explain": "<b>ধাপে ধাপে মান নির্ণয়:</b><br>প্রদত্ত রাশি $= a^4 - \\frac{1}{a^4}$<br>$= \\left(a^2\\right)^2 - \\left(\\frac{1}{a^2}\\right)^2$<br>$= \\left(a^2 + \\frac{1}{a^2}\\right)\\left(a^2 - \\frac{1}{a^2}\\right)$<br>$= \\left(a^2 + \\frac{1}{a^2}\\right)\\left(a + \\frac{1}{a}\\right)\\left(a - \\frac{1}{a}\\right)$<br><br>এখন,<br>$a^2 + \\frac{1}{a^2} = \\left(a + \\frac{1}{a}\\right)^2 - 2 \\cdot a \\cdot \\frac{1}{a} = 3^2 - 2 = 9 - 2 = 7$<br>এবং আমরা পেয়েছি, $a + \\frac{1}{a} = 3$ ও $a - \\frac{1}{a} = \\sqrt{5}$<br><br>সুতরাং,<br>$a^4 - \\frac{1}{a^4} = 7 \\times 3 \\times \\sqrt{5} = 21\\sqrt{5}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = 4$ হলে, $x^3 + \\frac{1}{x^3}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$52$", "$56$", "$72$", "$76$"],
+    "answer": [0],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$<br>সুতরাং,<br>$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3 \\cdot x \\cdot \\frac{1}{x} \\left(x + \\frac{1}{x}\\right)$<br>মান বসিয়ে পাই,<br>$= (4)^3 - 3 \\times 4$<br>$= 64 - 12 = 52$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "$4x - 3 = 5$ হলে, $64x^3 - 27 - 180x =$ কত?",
+    "type": "MCQ",
+    "options": ["$25$", "$125$", "$140$", "$305$"],
+    "answer": [1],
+    "explain": "<b>ঘনের সূত্র প্রয়োগ:</b><br>দেওয়া আছে, $4x - 3 = 5$<br>উভয় পক্ষে ঘন করে পাই,<br>$(4x - 3)^3 = 5^3$<br>$(a - b)^3 = a^3 - b^3 - 3ab(a - b)$ সূত্র প্রয়োগ করে পাই,<br>বা, $(4x)^3 - 3^3 - 3 \\cdot 4x \\cdot 3 (4x - 3) = 125$<br>বা, $64x^3 - 27 - 36x \\cdot 5  = 125$<br>বা, $64x^3 - 27 - 180x = 125$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + b = 4$ এবং $a - b = 2$ হলে $a^3 - b^3 =$ কত?",
+    "type": "MCQ",
+    "options": ["$27$", "$26$", "$8$", "$1$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>প্রথমে $ab$ এর মান নির্ণয় করি:<br>$ab = \\left(\\frac{a + b}{2}\\right)^2 - \\left(\\frac{a - b}{2}\\right)^2$<br>$= \\left(\\frac{4}{2}\\right)^2 - \\left(\\frac{2}{2}\\right)^2$<br>$= 2^2 - 1^2 = 4 - 1 = 3$<br><br>এখন,<br>$a^3 - b^3 = (a - b)^3 + 3ab(a - b)$<br>$= 2^3 + 3 \\times 3 \\times 2$<br>$= 8 + 18 = 26$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$p^3 - q^3 = 45, p - q = 3$ হলে, $pq =$ কত?",
+    "type": "MCQ",
+    "options": ["$-2$", "$2$", "$4$", "$6$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি, $p^3 - q^3 = (p - q)^3 + 3pq(p - q)$<br>মান বসিয়ে পাই,<br>$45 = 3^3 + 3pq \\cdot 3$<br>বা, $45 = 27 + 9pq$<br>বা, $45 - 27 = 9pq$<br>বা, $18 = 9pq$<br>বা, $9pq = 18$<br>বা, $pq = \\frac{18}{9}$<br>$\\therefore pq = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "$\\sqrt{2}$ এর ঘন কত?",
+    "type": "MCQ",
+    "options": ["$2^{\\frac{1}{3}}$", "$2\\sqrt{2}$", "$3\\sqrt{2}$", "$8$"],
+    "answer": [1],
+    "explain": "<b>ঘন নির্ণয়:</b><br>$\\sqrt{2}$ এর ঘন $= (\\sqrt{2})^3$<br>$= \\sqrt{2} \\times \\sqrt{2} \\times \\sqrt{2}$<br>$= 2 \\times \\sqrt{2}$<br>$ = 2\\sqrt{2}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $x + \\frac{1}{x} = 2$ হয় তাহলে $x^3 + \\frac{1}{x^3}$-এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$0$", "$2$", "$12$", "$14$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3 \\cdot x \\cdot \\frac{1}{x} \\left(x + \\frac{1}{x}\\right)$<br>$= 2^3 - 3 \\times 2$<br>$= 8 - 6$<br>$ = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - b^3 = 36, a - b = 3$ হলে, $ab =$ কত?",
+    "type": "MCQ",
+    "options": ["$-1$", "$0$", "$1$", "$3$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি, $a^3 - b^3 = (a - b)^3 + 3ab(a - b)$<br>মান বসিয়ে পাই,<br>$36 = 3^3 + 3ab \\times 3$<br>বা, $36 = 27 + 9ab$<br>বা, $36 - 27 = 9ab$<br>বা, $9 = 9ab$<br>বা, $9ab = 9$<br>বা, $ab = \\frac{9}{9}$<br>বা, $ab = 1$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $x + y = 2$ হয়, তাহলে $x^3 + y^3 + 6xy =$ কত?",
+    "type": "MCQ",
+    "options": ["$-8$", "$0$", "$8$", "$10$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x + y = 2$<br>আমরা জানি, $(a + b)^3 = a^3 + b^3 + 3ab(a + b)$<br>সুতরাং,<br>$(x + y)^3 = 2^3$<br>$x^3 + y^3 + 3xy(x + y) = 8$<br>$x + y = 2$ বসিয়ে পাই,<br>$x^3 + y^3 + 3xy \\cdot 2 = 8$<br>$x^3 + y^3 + 6xy = 8$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = 2$ হলে, $x^3 + \\frac{1}{x^3}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$2$", "$12$", "$14$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3 \\cdot x \\cdot \\frac{1}{x} \\left(x + \\frac{1}{x}\\right)$<br>$= 2^3 - 3 \\times 2$<br>$= 8 - 6 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$p + q = 3, pq = 2$ হলে $p^3 + q^3$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$9$", "$18$", "$27$", "$45$"],
+    "answer": [0],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $p^3 + q^3 = (p + q)^3 - 3pq(p + q)$<br>মান বসিয়ে পাই,<br>$p^3 + q^3 = 3^3 - 3 \\times 2 \\times 3$<br>$= 27 - 18 = 9$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$3p + 2q = 13$ এবং $pq = 6$ হলে, $27p^3 + 8q^3$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$793$", "$2089$", "$2305$", "$2521$"],
+    "answer": [0],
+    "explain": "<br><b>প্রথম পদ্ধতি -</b><br>দেওয়া আছে,<br>$\\qquad 3p + 2q = 13$<br>$\\Rightarrow (3p + 2q)^3 = 13^3$ ঘন করে<br>$\\Rightarrow (3p)^3 + (2q)^3 + 3 \\cdot 3p \\cdot 2q (3p + 2q) = 2197$<br>$\\Rightarrow 27p^3 + 8q^3 + 18pq \\cdot (3p + 2q) = 2197$<br>$\\Rightarrow 27p^3 + 8q^3 + 18 \\cdot 6 \\cdot 13 = 2197$<br>$\\Rightarrow 27p^3 + 8q^3 + 1404 = 2197$<br>$\\Rightarrow 27p^3 + 8q^3 = 2197 - 1404$<br>$\\Rightarrow 27p^3 + 8q^3 = 793$<br><br><b>দ্বিতীয় পদ্ধতি -</b><b>সূত্র প্রয়োগ:</b><br>প্রদত্ত রাশি $= 27p^3 + 8q^3 = (3p)^3 + (2q)^3$<br>সূত্র $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$ প্রয়োগ করে পাই,<br>$= (3p + 2q)^3 - 3 \\cdot (3p) \\cdot (2q) (3p + 2q)$<br>$= (3p + 2q)^3 - 18pq(3p + 2q)$<br>মান বসিয়ে পাই,<br>$= (13)^3 - 18 \\times 6 \\times 13$<br>$= 2197 - 1404 = 793$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = -z$ হলে, $x^3 + y^3 + z^3 - 3xyz =$ কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$0$", "$x^2 + z^2$", "$6xyz + 2z^3$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x + y = -z$<br>উভয় পক্ষে ঘন করে পাই,<br>$(x + y)^3 = (-z)^3$<br>বা, $x^3 + y^3 + 3xy(x + y) = -z^3$<br>$x + y = -z$ বসিয়ে পাই,<br>বা, $x^3 + y^3 + 3xy(-z) = -z^3$<br>বা, $x^3 + y^3 - 3xyz = -z^3$<br>সুতরাং, $x^3 + y^3 + z^3 - 3xyz = 0$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 3$ হলে $a^3 + \\frac{1}{a^3} =$ কত?",
+    "type": "MCQ",
+    "options": ["$18$", "$20$", "$34$", "$36$"],
+    "answer": [0],
+    "explain": "<b>মান নির্ণয়:</b><br>$a^3 + \\frac{1}{a^3} = \\left(a + \\frac{1}{a}\\right)^3 - 3 \\cdot a \\cdot \\frac{1}{a} \\left(a + \\frac{1}{a}\\right)$<br>$= 3^3 - 3 \\times 3$<br>$= 27 - 9 = 18$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "$(2a + b)^3 - 3(2a + b)^2 (2a - b) + 3(2a + b)(2a - b)^2 - (2a - b)^3 =$ কত?",
+    "type": "MCQ",
+    "options": ["$6b^3$", "$b^3$", "$8b^3$", "$8a^3$"],
+    "answer": [2],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>ধরি, $2a + b = x$ এবং $2a - b = y$<br>তাহলে প্রদত্ত রাশি $= x^3 - 3x^2y + 3xy^2 - y^3 = (x - y)^3$<br><br>$x$ ও $y$ এর মান বসিয়ে পাই,<br>$= \\{(2a + b) - (2a - b)\\}^3$<br>$= (2a + b - 2a + b)^3$<br>$= (2b)^3 = 8b^3$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - \\frac{1}{x} = \\sqrt{3}$ হলে, $x^3 - \\frac{1}{x^3} =$ কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$\\sqrt{3}$", "$5\\sqrt{3}$", "$6\\sqrt{3}$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3 \\cdot x \\cdot \\frac{1}{x} \\left(x - \\frac{1}{x}\\right)$<br>$= (\\sqrt{3})^3 + 3 \\cdot \\sqrt{3}$<br>$= 3\\sqrt{3} + 3\\sqrt{3} = 6\\sqrt{3}$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - y = 10, xy = 5$ হলে, $x^3 - y^3 =$ কত?",
+    "type": "MCQ",
+    "options": ["$1100$", "$1900$", "$1150$", "$1000$"],
+    "answer": [2],
+    "explain": "<b>সূত্র প্রয়োগ:</b><br>$x^3 - y^3 = (x - y)^3 + 3xy(x - y)$<br>$= 10^3 + 3 \\times 5 \\times 10$<br>$= 1000 + 150 = 1150$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "$a = \\frac{1}{2}$ হলে $(2a + 1)(4a^2 - 2a + 1)$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$2$", "$3$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>প্রদত্ত রাশি $= (2a + 1)(4a^2 - 2a + 1)$<br>$= (2a + 1)\\{(2a)^2 - 2a \\cdot 1 + 1^2\\}$<br>সূত্র $(x + y)(x^2 - xy + y^2) = x^3 + y^3$ প্রয়োগ করে পাই,<br>$= (2a)^3 + 1^3 = 8a^3 + 1$<br><br>$a = \\frac{1}{2}$ বসিয়ে পাই,<br>$= 8 \\times \\left(\\frac{1}{2}\\right)^3 + 1 = 8 \\times \\frac{1}{8} + 1 = 1 + 1 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 2$ হলে, $x^3 + y^3 + 6xy =$ কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$-8$", "$8$", "$6$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 + y^3 + 6xy = (x + y)^3 - 3xy(x + y) + 6xy$<br>$x + y = 2$ বসিয়ে পাই,<br>$= 2^3 - 3xy \\cdot 2 + 6xy$<br>$= 8 - 6xy + 6xy = 8$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + \\frac{1}{a} = 2$ হলে $a^4 - \\frac{1}{a^4}$ এর মান কত হবে?",
+    "type": "MCQ",
+    "options": ["$16$", "$14$", "$2$", "$0$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $a + \\frac{1}{a} = 2$<br>বা, $\\frac{a^2 + 1}{a} = 2$<br>বা, $a^2 - 2a + 1 = 0$<br>বা, $(a - 1)^2 = 0 \\Rightarrow a = 1$<br><br>সুতরাং,<br>$a^4 - \\frac{1}{a^4} = 1^4 - \\frac{1}{1^4} = 1 - 1 = 0$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$p - \\frac{1}{p} = 3$ হলে, $p^3 - \\frac{1}{p^3}$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$18$", "$33$", "$36$", "$63$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>$p^3 - \\frac{1}{p^3} = \\left(p - \\frac{1}{p}\\right)^3 + 3 \\cdot p \\cdot \\frac{1}{p} \\left(p - \\frac{1}{p}\\right)$<br>$= 3^3 + 3 \\cdot 3$<br>$= 27 + 9 = 36$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - \\frac{1}{x} = 1$ হলে, $x^3 - \\frac{1}{x^3} =$ কত?",
+    "type": "MCQ",
+    "options": ["$8$", "$7$", "$5$", "$4$"],
+    "answer": [3],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3 \\cdot x \\cdot \\frac{1}{x} \\left(x - \\frac{1}{x}\\right)$<br>$= 1^3 + 3 \\cdot 1$<br>$= 1 + 3 = 4$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 2, xy = 1$ হলে $x^3 + y^3 =$ কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$2$", "$3$", "$4$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 + y^3 = (x + y)^3 - 3xy(x + y)$<br>$= 2^3 - 3 \\times 1 \\times 2$<br>$= 8 - 6 = 2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "$x = -2$ হলে, $(x + 2)(x^2 - 2x + 4) =$ কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$12$", "$4$", "$6$"],
+    "answer": [0],
+    "explain": "<b>মান নির্ণয়:</b><br><b>প্রথম পদ্ধতি</b><br>দেওয়া আছে, $x = -2$<br>$\\Rightarrow x +2 = 0$<br>প্রদত্ত রাশি $=  (x + 2)(x^2 - 2x + 4)$<br>$\\qquad = 0 \\cdot (x^2 - 2x + 4)$<br>$\\qquad = 0$<br><br><b>দ্বিতীয় পদ্ধতি</b><br>$ (x + 2)(x^2 - 2x + 4) = x^3 + 2^3 = x^3 + 8$<br>$x = -2$ বসিয়ে পাই,<br>$= (-2)^3 + 8 = -8 + 8 = 0$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 4, x - y = 3$ হলে $(x + y)^3 + (x - y)^3$ এর মান কত?",
+    "type": "MCQ",
+    "options": ["$81$", "$90$", "$91$", "$92$"],
+    "answer": [2],
+    "explain": "<b>মান নির্ণয়:</b><br>প্রদত্ত রাশি $= (x + y)^3 + (x - y)^3$<br>$x + y = 4$ এবং $x - y = 3$ বসিয়ে পাই,<br>$= 4^3 + 3^3$<br>$= 64 + 27 = 91$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 8, xy = 10$ হলে, $x^3 + y^3 =$ কত?",
+    "type": "MCQ",
+    "options": ["$372$", "$272$", "$172$", "$470$"],
+    "answer": [1],
+    "explain": "<b>মান নির্ণয়:</b><br>$x^3 + y^3 = (x + y)^3 - 3xy(x + y)$<br>$= 8^3 - 3 \\times 10 \\times 8$<br>$= 512 - 240 = 272$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "$x = 5$ হলে $x^3 - 12x^2 + 48x - 64$ এর মান কোনটি?",
+    "type": "MCQ",
+    "options": ["$4$", "$3$", "$1$", "$0$"],
+    "answer": [2],
+    "explain": "<b>ঘনের সূত্র প্রয়োগ:</b><br>$x^3 - 12x^2 + 48x - 64$<br>$= x^3 - 3 \\cdot x^2 \\cdot 4 + 3 \\cdot x \\cdot 4^2 - 4^3$<br>$= (x - 4)^3$<br><br>$x = 5$ বসিয়ে পাই,<br>$= (5 - 4)^3 = 1^3 = 1$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "$p + q = 7$ এবং $pq = 2$ হলে—<ol type='i'><li>$p^2 - q^2 = 7\\sqrt{41}$</li><li>$p^2 + q^2 = 45$</li><li>$p^3 - q^3 = 45\\sqrt{41}$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথমে $(p - q)$ এর মান নির্ণয় করি:<br>$(p - q)^2 = (p + q)^2 - 4pq = 7^2 - 4 \\times 2 = 49 - 8 = 41 \\Rightarrow p - q = \\sqrt{41}$<br><br><b>i নং যাচাই:</b><br>$p^2 - q^2 = (p + q)(p - q) = 7\\sqrt{41}$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$p^2 + q^2 = (p + q)^2 - 2pq = 7^2 - 2 \\times 2 = 49 - 4 = 45$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$p^3 - q^3 = (p - q)^3 + 3pq(p - q) = (\\sqrt{41})^3 + 3 \\times 2 \\times \\sqrt{41} = 41\\sqrt{41} + 6\\sqrt{41} = 47\\sqrt{41} \\neq 45\\sqrt{41}$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "$p + \\frac{1}{p} = 2$ হলে—<ol type='i'><li>$p - \\frac{1}{p} = 0$</li><li>$p^3 + \\frac{1}{p^3} = 2$</li><li>$p^4 + \\frac{1}{p^4} = 4$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>$p + \\frac{1}{p} = 2$ হলে, $p = 1$ পাওয়া যায়।<br><br><b>i নং যাচাই:</b><br>$p - \\frac{1}{p} = 1 - \\frac{1}{1} = 0$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$p^3 + \\frac{1}{p^3} = 1^3 + \\frac{1}{1^3} = 1 + 1 = 2$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$p^4 + \\frac{1}{p^4} = 1^4 + \\frac{1}{1^4} = 1 + 1 = 2 \\neq 4$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + \\frac{1}{x} = 2$ হলে —<ol type='i'><li>$x^2 + \\frac{1}{x^2} = 2$</li><li>$x^3 - \\frac{1}{x^3} = 0$</li><li>$x^4 + \\frac{1}{x^4} = 4$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>$x + \\frac{1}{x} = 2$ হলে, $x = 1$ হয়।<br><br><b>i নং যাচাই:</b><br>$x^2 + \\frac{1}{x^2} = 1^2 + \\frac{1}{1^2} = 2$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$x^3 - \\frac{1}{x^3} = 1^3 - \\frac{1}{1^3} = 1 - 1 = 0$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$x^4 + \\frac{1}{x^4} = 1^4 + \\frac{1}{1^4} = 1 + 1 = 2 \\neq 4$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + y = 6$ এবং $xy = 5$ হলে—<ol type='i'><li>$x - y = 4$</li><li>$x^3 - y^3 = 124$</li><li>$x^3 + y^3 = 130$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং যাচাই:</b><br>$(x - y)^2 = (x + y)^2 - 4xy = 6^2 - 4 \\times 5 = 36 - 20 = 16 \\Rightarrow x - y = 4$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$x^3 - y^3 = (x - y)^3 + 3xy(x - y) = 4^3 + 3 \\times 5 \\times 4 = 64 + 60 = 124$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 6^3 - 3 \\times 5 \\times 6 = 216 - 90 = 126 \\neq 130$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0031",
+    "group": false,
+    "stimulant": "",
+    "q": "যদি $m = 4$ হয়, তবে—<ol type='i'><li>$m^3 + 6m^2 + 12m + 8$ এর মান $214$</li><li>$m^3 + 3m^2 + 3m + 1$ এর মান $125$</li><li>$m^3 + 9m^2 + 27m + 27$ এর মান $343$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $m = 4$<br><br><b>i নং যাচাই:</b><br>$m^3 + 6m^2 + 12m + 8 = (m + 2)^3 = (4 + 2)^3 = 6^3 = 216 \\neq 214$ (অর্থাৎ, <b>i ভুল</b>)<br><br><b>ii নং যাচাই:</b><br>$m^3 + 3m^2 + 3m + 1 = (m + 1)^3 = (4 + 1)^3 = 5^3 = 125$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$m^3 + 9m^2 + 27m + 27 = (m + 3)^3 = (4 + 3)^3 = 7^3 = 343$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "$y^2 - 2y + 1 = 0$ হলে,<ol type='i'><li>$\\left(y - \\frac{1}{y}\\right)^2 = 0$</li><li>$y^2 + \\frac{1}{y^2} = 2$</li><li>$y^3 + \\frac{1}{y^3} = 3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>দেওয়া আছে, $y^2 - 2y + 1 = 0$<br>বা, $(y - 1)^2 = 0 \\Rightarrow y - 1 = 0 \\Rightarrow y = 1$<br><br><b>i নং যাচাই:</b><br>$\\left(y - \\frac{1}{y}\\right)^2 = \\left(1 - \\frac{1}{1}\\right)^2 = (1 - 1)^2 = 0$ (অর্থাৎ, <b>i সঠিক</b>)<br><br><b>ii নং যাচাই:</b><br>$y^2 + \\frac{1}{y^2} = 1^2 + \\frac{1}{1^2} = 1 + 1 = 2$ (অর্থাৎ, <b>ii সঠিক</b>)<br><br><b>iii নং যাচাই:</b><br>$y^3 + \\frac{1}{y^3} = 1^3 + \\frac{1}{1^3} = 1 + 1 = 2 \\neq 3$ (অর্থাৎ, <b>iii ভুল</b>)<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0033",
+    "group": true,
+    "stimulant": "$x - y = 5$ এবং $xy = 6$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$x^3 - y^3$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$35$", "$65$", "$185$", "$215$"],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $x^3 - y^3 = (x - y)^3 + 3xy(x - y)$<br>মান বসিয়ে পাই,<br>$x^3 - y^3 = 5^3 + 3 \\times 6 \\times 5$<br>$= 125 + 90 = 215$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^2 - y^2$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$37$", "$35$", "$25$", "$5$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>প্রথমে $(x + y)$ এর মান নির্ণয় করি:<br>$(x + y)^2 = (x - y)^2 + 4xy = 5^2 + 4 \\times 6 = 25 + 24 = 49$<br>সুতরাং, $x + y = \\sqrt{49} = 7$<br><br>এখন,<br>$x^2 - y^2 = (x + y)(x - y) = 7 \\times 5 = 35$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0035",
+    "group": true,
+    "stimulant": "$m^2 + 1 = 2m$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$2m + \\frac{3}{m}$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$2$", "$3$", "$5$", "$7$"],
+        "answer": [2],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $m^2 + 1 = 2m$<br>বা, $m^2 - 2m + 1 = 0$<br>বা, $(m - 1)^2 = 0 \\Rightarrow m = 1$<br><br>সুতরাং,<br>$2m + \\frac{3}{m} = 2(1) + \\frac{3}{1} = 2 + 3 = 5$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$m^3 - \\frac{1}{m^3}$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$0$", "$2$", "$5$", "$6$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>উদ্দীপক থেকে আমরা পেয়েছি, $m = 1$<br>সুতরাং,<br>$m^3 - \\frac{1}{m^3} = 1^3 - \\frac{1}{1^3} = 1 - 1 = 0$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0037",
+    "group": true,
+    "stimulant": "$a + \\frac{1}{a} = 3$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a^2 + \\frac{1}{a^2} =$ কত?",
+        "type": "MCQ",
+        "options": ["$5$", "$7$", "$11$", "$13$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>$a^2 + \\frac{1}{a^2} = \\left(a + \\frac{1}{a}\\right)^2 - 2 \\cdot a \\cdot \\frac{1}{a}$<br>$= 3^2 - 2 = 9 - 2 = 7$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a^3 + \\frac{1}{a^3}$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$18$", "$36$", "$24$", "$0$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>$a^3 + \\frac{1}{a^3} = \\left(a + \\frac{1}{a}\\right)^3 - 3 \\cdot a \\cdot \\frac{1}{a} \\left(a + \\frac{1}{a}\\right)$<br>$= 3^3 - 3 \\times 3 = 27 - 9 = 18$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0039",
+    "group": true,
+    "stimulant": "$a + b = 8$ এবং $ab = 12$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a^2 - b^2$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$32$", "$40$", "$88$", "$128$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>প্রথমে $(a - b)$ এর মান নির্ণয় করি:<br>$(a - b)^2 = (a + b)^2 - 4ab = 8^2 - 4 \\times 12 = 64 - 48 = 16$<br>সুতরাং, $a - b = \\sqrt{16} = 4$<br><br>এখন,<br>$a^2 - b^2 = (a + b)(a - b) = 8 \\times 4 = 32$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a^3 + b^3$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$224$", "$320$", "$352$", "$476$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>$a^3 + b^3 = (a + b)^3 - 3ab(a + b)$<br>$= 8^3 - 3 \\times 12 \\times 8$<br>$= 512 - 288 = 224$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0041",
+    "group": true,
+    "stimulant": "$x + y = 5$ এবং $x - y = 1$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$2(x^2 + y^2)$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$12$", "$13$", "$24$", "$26$"],
+        "answer": [3],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $2(x^2 + y^2) = (x + y)^2 + (x - y)^2$<br>মান বসিয়ে পাই,<br>$= 5^2 + 1^2 = 25 + 1 = 26$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^3 - y^3$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$-35$", "$-17$", "$19$", "$35$"],
+        "answer": [2],
+        "explain": "<b>মান নির্ণয়:</b><br>প্রথমে $xy$ এর মান নির্ণয় করি:<br>$xy = \\frac{(x + y)^2 - (x - y)^2}{4} = \\frac{5^2 - 1^2}{4} = \\frac{25 - 1}{4} = \\frac{24}{4} = 6$<br><br>এখন,<br>$x^3 - y^3 = (x - y)^3 + 3xy(x - y)$<br>$= 1^3 + 3 \\times 6 \\times 1 = 1 + 18 = 19$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0043",
+    "group": true,
+    "stimulant": "$a + \\frac{1}{a} = 4, a - \\frac{1}{a} = 3$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$\\left(a + \\frac{1}{a}\\right)$ এর ঘনের মান কত?",
+        "type": "MCQ",
+        "options": ["$36$", "$16$", "$64$", "$48$"],
+        "answer": [2],
+        "explain": "<b>ঘন নির্ণয়:</b><br>$\\left(a + \\frac{1}{a}\\right)^3 = 4^3 = 4 \\times 4 \\times 4 = 64$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$\\left(a - \\frac{1}{a}\\right)$ এর ঘনের মান কত?",
+        "type": "MCQ",
+        "options": ["$36$", "$54$", "$9$", "$27$"],
+        "answer": [3],
+        "explain": "<b>ঘন নির্ণয়:</b><br>$\\left(a - \\frac{1}{a}\\right)^3 = 3^3 = 3 \\times 3 \\times 3 = 27$",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$a^3 + \\frac{1}{a^3}$ এর মান নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$66$", "$52$", "$56$", "$54$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>$a^3 + \\frac{1}{a^3} = \\left(a + \\frac{1}{a}\\right)^3 - 3 \\cdot a \\cdot \\frac{1}{a} \\left(a + \\frac{1}{a}\\right)$<br>$= 4^3 - 3 \\times 4 = 64 - 12 = 52$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0046",
+    "group": true,
+    "stimulant": "$x + \\frac{1}{x} = \\sqrt{5}$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$x^3 + \\frac{1}{x^3}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$3\\sqrt{5}$", "$2\\sqrt{5}$", "$5\\sqrt{5}$", "$10\\sqrt{5}$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3 \\cdot x \\cdot \\frac{1}{x} \\left(x + \\frac{1}{x}\\right)$<br>$= (\\sqrt{5})^3 - 3\\sqrt{5}$<br>$= 5\\sqrt{5} - 3\\sqrt{5} = 2\\sqrt{5}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^2 - \\frac{1}{x^2}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{10}$", "$2\\sqrt{5}$", "$\\sqrt{5}$", "$0$"],
+        "answer": [2],
+        "explain": "<b>মান নির্ণয়:</b><br>প্রথমে $\\left(x - \\frac{1}{x}\\right)$ এর মান নির্ণয় করি:<br>$\\left(x - \\frac{1}{x}\\right)^2 = \\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x} = (\\sqrt{5})^2 - 4 = 5 - 4 = 1$<br>সুতরাং, $x - \\frac{1}{x} = 1$<br><br>এখন,<br>$x^2 - \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)\\left(x - \\frac{1}{x}\\right) = \\sqrt{5} \\times 1 = \\sqrt{5}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0048",
+    "group": true,
+    "stimulant": "$y^2 - 2y - 1 = 0$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$y^2 - \\frac{1}{y^2}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$2$", "$2\\sqrt{2}$", "$\\sqrt{2}$", "$4\\sqrt{2}$"],
+        "answer": [3],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $y^2 - 2y - 1 = 0$<br>বা, $y^2 - 1 = 2y$<br>উভয় পক্ষকে $y$ দ্বারা ভাগ করে পাই,<br>$y - \\frac{1}{y} = 2$<br><br>এখন,<br>$y + \\frac{1}{y} = \\sqrt{\\left(y - \\frac{1}{y}\\right)^2 + 4 \\cdot y \\cdot \\frac{1}{y}} = \\sqrt{2^2 + 4} = \\sqrt{8} = 2\\sqrt{2}$<br><br>সুতরাং,<br>$y^2 - \\frac{1}{y^2} = \\left(y + \\frac{1}{y}\\right)\\left(y - \\frac{1}{y}\\right) = 2\\sqrt{2} \\times 2 = 4\\sqrt{2}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$y^6 - \\frac{1}{y^6}$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$120\\sqrt{2}$", "$32$", "$8\\sqrt{2}$", "$140\\sqrt{2}$"],
+        "answer": [3],
+        "explain": "<b>মান নির্ণয়:</b> অপর প্রশ্ন থেকে জেনেছি, <br>$\\qquad \\quad y^2 - \\frac{1}{y^2} = 4\\sqrt{2}$<br>$ \\Rightarrow \\left( y^2 - \\frac{1}{y^2} \\right)^3 = \\left( 4\\sqrt{2} \\right)^3$ [ঘন করে]<br>$\\Rightarrow \\left(y^2\\right)^3 - \\left(\\frac{1}{y^2}\\right)^3 - 3\\cdot y^2\\cdot\\frac{1}{y^2} \\left( y^2 - \\frac{1}{y^2} \\right) = 64\\cdot2\\sqrt{2}$<br>$\\Rightarrow y^6 - \\frac{1}{y^6} - 3\\cdot 4\\sqrt{2} = 128\\sqrt{2}$<br>$\\Rightarrow y^6 - \\frac{1}{y^6} - 12\\sqrt{2} = 128\\sqrt{2}$<br>$\\Rightarrow y^6 - \\frac{1}{y^6} = 128\\sqrt{2} + 3\\cdot 4\\sqrt{2}$<br>$\\Rightarrow y^6 - \\frac{1}{y^6} = 140\\sqrt{2}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0050",
+    "group": true,
+    "stimulant": "$a + b = 8, ab = 15$ হলে—",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$a - b$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$2$", "$4$", "$64$", "$124$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা জানি, $(a - b)^2 = (a + b)^2 - 4ab$<br>মান বসিয়ে পাই,<br>$(a - b)^2 = 8^2 - 4 \\times 15 = 64 - 60 = 4$<br>উভয় পক্ষে বর্গমূল করে পাই,<br>$a - b = \\sqrt{4} = 2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$a^3 + b^3$ এর মান কোনটি?",
+        "type": "MCQ",
+        "options": ["$800$", "$152$", "$150$", "$872$"],
+        "answer": [1],
+        "explain": "<b>সূত্র প্রয়োগ:</b><br>আমরা জানি, $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$<br>মান বসিয়ে পাই,<br>$a^3 + b^3 = 8^3 - 3 \\times 15 \\times 8$<br>$= 512 - 360 = 152$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0052",
+    "group": true,
+    "stimulant": "$x - \\frac{1}{x} = \\sqrt{3}$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$x + \\frac{1}{x}$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$\\sqrt{5}$", "$\\sqrt{7}$", "$7$", "$9$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x - \\frac{1}{x} = \\sqrt{3}$<br>উভয় পক্ষে বর্গ করে পাই,<br>$\\left(x - \\frac{1}{x}\\right)^2 = (\\sqrt{3})^2$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 - 4 \\cdot x \\cdot \\frac{1}{x} = 3$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 - 4 = 3$<br>বা, $\\left(x + \\frac{1}{x}\\right)^2 = 3 + 4 = 7$<br>সুতরাং, $x + \\frac{1}{x} = \\sqrt{7}$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^2 + \\frac{1}{x^2}$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$-1$", "$1$", "$5$", "$7$"],
+        "answer": [2],
+        "explain": "<b>মান নির্ণয়:</b><br>$x^2 + \\frac{1}{x^2} = \\left(x - \\frac{1}{x}\\right)^2 + 2 \\cdot x \\cdot \\frac{1}{x}$<br>$\\qquad = (\\sqrt{3})^2 + 2$<br>$\\qquad = 3 + 2 = 5$",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$x^3 + \\frac{1}{x^3}$ এর মান কত?",
+        "type": "MCQ",
+        "options": ["$0$", "$4\\sqrt{7}$", "$5\\sqrt{5}$", "$6\\sqrt{3}$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা পেয়েছি, $x + \\frac{1}{x} = \\sqrt{7}$<br>সুতরাং,<br>$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3 \\cdot x \\cdot \\frac{1}{x} \\left(x + \\frac{1}{x}\\right)$<br>$\\qquad = (\\sqrt{7})^3 - 3\\sqrt{7}$<br>$\\qquad = 7\\sqrt{7} - 3\\sqrt{7}$<br>$\\qquad  = 4\\sqrt{7}$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0055",
+    "group": true,
+    "stimulant": "$x + \\frac{1}{x} = 2$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$x^4 + \\frac{1}{x^4} =$ কোনটি?",
+        "type": "MCQ",
+        "options": ["$1$", "$2$", "$3$", "$4$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>$x^4 + \\frac{1}{x^4} = (x^2)^2 + \\left(\\frac{1}{x^2}\\right)^2$<br>$= \\left(x^2 + \\frac{1}{x^2}\\right)^2 - 2 \\cdot x^2 \\cdot \\frac{1}{x^2}$<br>$= \\left\\{\\left(x + \\frac{1}{x}\\right)^2 - 2 \\cdot x \\cdot \\frac{1}{x}\\right\\}^2 - 2$<br>$= (2^2 - 2)^2 - 2 = (4 - 2)^2 - 2 = 2^2 - 2 = 4 - 2 = 2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$x^5 - \\frac{1}{x^5} =$ কোনটি?",
+        "type": "MCQ",
+        "options": ["$0$", "$1$", "$2$", "$3$"],
+        "answer": [0],
+        "explain": "<b>মান নির্ণয়:</b><br>দেওয়া আছে, $x + \\frac{1}{x} = 2$<br>$\\Rightarrow \\frac{x^2 + 1}{x} = 2$<br>$\\Rightarrow x^2 + 1 = 2x$<br>$\\Rightarrow x^2 - 2x + 1^2 = 0$<br>$\\Rightarrow (x - 1)^2 = 0$<br>$\\Rightarrow x - 1 = 0$<br>$\\Rightarrow x = 1$<br><br>এখন,<br>$x^5 - \\frac{1}{x^5} = 1 - 1$<br>$\\qquad = 0$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p2_q0057",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a + b)(a^2 - ab + b^2) =$ কত?",
+    "type": "MCQ",
+    "options": ["$a^3 - b^3$", "$a^3 + b^3$", "$(a + b)^3$", "$(a - b)^3$"],
+    "answer": [1],
+    "explain": "<b>ঘনের সূত্র:</b><br>বীজগণিতের সূত্র অনুযায়ী, $(a + b)(a^2 - ab + b^2) = a^3 + b^3$.",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0058",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a - b)(a^2 + ab + b^2) =$ কত?",
+    "type": "MCQ",
+    "options": ["$(a + b)^3$", "$a^3 + b^3$", "$(a - b)^3$", "$a^3 - b^3$"],
+    "answer": [3],
+    "explain": "<b>ঘনের সূত্র:</b><br>বীজগণিতের সূত্র অনুযায়ী, $(a - b)(a^2 + ab + b^2) = a^3 - b^3$.",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0059",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a^2 + 2)(a^4 - 2a^2 + 4)$ এর গুণফল নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$a^6 + 8$", "$a^6 - 8$", "$(a^2 - 2)^3$", "$(a^2 + 2)^3$"],
+    "answer": [0],
+    "explain": "<b>সূত্র প্রয়োগ করে গুণফল নির্ণয়:</b><br>$(a^2 + 2)(a^4 - 2a^2 + 4)$<br>$= (a^2 + 2)\\{(a^2)^2 - a^2 \\times 2 + 2^2\\}$<br>সূত্র $(x + y)(x^2 - xy + y^2) = x^3 + y^3$ ব্যবহার করে পাই,<br>$= (a^2)^3 + 2^3$<br>$= a^6 + 8$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0060",
+    "group": false,
+    "stimulant": "",
+    "q": "$(4a - 5b)$ ও $(16a^2 + 20ab + 25b^2)$ এর গুণফল নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$4a^3 + 125b^3$", "$64a^3 - 125b^3$", "$(4a - 5b)^3$", "$(4a + 5b)^3$"],
+    "answer": [1],
+    "explain": "<b>সূত্র প্রয়োগ করে গুণফল নির্ণয়:</b><br>$(4a - 5b)(16a^2 + 20ab + 25b^2)$<br>$= (4a - 5b)\\{(4a)^2 + (4a)(5b) + (5b)^2\\}$<br>সূত্র $(x - y)(x^2 + xy + y^2) = x^3 - y^3$ প্রয়োগ করে পাই,<br>$= (4a)^3 - (5b)^3$<br>$= 64a^3 - 125b^3$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0061",
+    "group": false,
+    "stimulant": "",
+    "q": "$8b^3 - c^3 = (2b - c) \\times A$ হলে, $A$ এর মান কত হবে?",
+    "type": "MCQ",
+    "options": ["$8b^2 - 4b + c^2$", "$8b^2 + 4b + c^2$", "$4b^2 + 2bc + c^2$", "$4b^2 - 2bc + c^2$"],
+    "answer": [2],
+    "explain": "<b>$A$ এর মান নির্ণয়:</b><br>$8b^3 - c^3 = (2b)^3 - c^3$<br>সূত্র $x^3 - y^3 = (x - y)(x^2 + xy + y^2)$ প্রয়োগ করে পাই,<br>$= (2b - c)\\{(2b)^2 + (2b)(c) + c^2\\}$<br>$= (2b - c)(4b^2 + 2bc + c^2)$<br><br>প্রদত্ত সমীকরণ $(2b - c) \\times A$ এর সাথে তুলনা করে পাই,<br>$A = 4b^2 + 2bc + c^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0062",
+    "group": false,
+    "stimulant": "",
+    "q": "$(2x - 2)(4x^2 + 4x + 4)$ এর মান নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$8x^3 - 8$", "$9x^3 + 8$", "$8x^3 - 64$", "$8x^3 + 64$"],
+    "answer": [0],
+    "explain": "<b>মান নির্ণয়:</b><br>$(2x - 2)(4x^2 + 4x + 4)$<br>$= (2x - 2)\\{(2x)^2 + (2x)(2) + 2^2\\}$<br>সূত্র $(a - b)(a^2 + ab + b^2) = a^3 - b^3$ প্রয়োগ করে পাই,<br>$= (2x)^3 - 2^3$<br>$= 8x^3 - 8$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0063",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - b^3$ কে প্রকাশ করা যায়—<ol type='i'><li>$(a - b)(a^2 + ab + b^2)$</li><li>$(a - b)^3 + 3ab(a - b)$</li><li>$a^3 + 3a^2b + 3ab^2 + b^3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং:</b> $(a - b)(a^2 + ab + b^2) = a^3 - b^3$ একটি সঠিক সূত্র (<b>i সঠিক</b>)।<br><b>ii নং:</b> $(a - b)^3 + 3ab(a - b) = a^3 - b^3$ একটি সঠিক অনুসিদ্ধান্ত (<b>ii সঠিক</b>)।<br><b>iii নং:</b> $a^3 + 3a^2b + 3ab^2 + b^3 = (a + b)^3$, যা $a^3 - b^3$ এর সমান নয় (<b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0064",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^6 - y^6$ এর একটি উৎপাদক—<ol type='i'><li>$x^2 - xy + y^2$</li><li>$x^2 + xy + y^2$</li><li>$x^2 + y^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>উৎপাদক নির্ণয়:</b><br>$x^6 - y^6 = (x^3)^2 - (y^3)^2$<br>$= (x^3 + y^3)(x^3 - y^3)$<br>$= (x + y)(x^2 - xy + y^2)(x - y)(x^2 + xy + y^2)$<br><br>এখানে দেখা যাচ্ছে $(x^2 - xy + y^2)$ এবং $(x^2 + xy + y^2)$ উভয়ই রাশিটির উৎপাদক (অর্থাৎ, <b>i ও ii সঠিক</b>, কিন্তু <b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p2_q0065",
+    "group": true,
+    "stimulant": "$P = x^2 - 1$ এবং $Q = x^4 + x^2 + 1$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "$P$ এর ঘন নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$x^6 + 3x^4 + 3x^2 + 1$", "$x^6 - 3x^4 + 3x^2 - 1$", "$x^5 - 3x^4 + 3x^2 + 1$", "$x^6 + 3x^4 - 3x^2 - 1$"],
+        "answer": [1],
+        "explain": "<b>ঘন নির্ণয়:</b><br>দেওয়া আছে, $P = x^2 - 1$<br>সুতরাং, $P$ এর ঘন $= (x^2 - 1)^3$<br>সূত্র $(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$ প্রয়োগ করে পাই,<br>$(x^2 - 1)^3 = (x^2)^3 - 3(x^2)^2(1) + 3(x^2)(1)^2 - 1^3$<br>$= x^6 - 3x^4 + 3x^2 - 1$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$P$ এবং $Q$ এর গুণফল কোনটি?",
+        "type": "MCQ",
+        "options": ["$x^6 - 1$", "$x^6 + 1$", "$x^5 - 1$", "$x^5 + 1$"],
+        "answer": [0],
+        "explain": "<b>গুণফল নির্ণয়:</b><br>$P \\times Q = (x^2 - 1)(x^4 + x^2 + 1)$<br>$= (x^2 - 1)\\{(x^2)^2 + (x^2)(1) + 1^2\\}$<br>সূত্র $(a - b)(a^2 + ab + b^2) = a^3 - b^3$ প্রয়োগ করে পাই,<br>$= (x^2)^3 - 1^3$<br>$= x^6 - 1$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p3_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "$2x^2 - 7xy + 6y^2$ এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x - 2y)(2x - 3y)$", "$(x + 2y)(2x - 3y)$", "$(x - 2y)(2x + 3y)$", "$(x + 2y)(2x + 3y)$"],
+    "answer": [0],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$2x^2 - 7xy + 6y^2$<br>মধ্যপদ বিভক্ত করে পাই,<br>$= 2x^2 - 4xy - 3xy + 6y^2$<br>$= 2x(x - 2y) - 3y(x - 2y)$<br>$= (x - 2y)(2x - 3y)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 - 2ab + 2b - 1$ এর একটি উৎপাদক—",
+    "type": "MCQ",
+    "options": ["$a + 1$", "$a - 1$", "$a - 2b$", "$a + 2b$"],
+    "answer": [1],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$a^2 - 2ab + 2b - 1$<br>$= (a^2 - 1) - 2ab + 2b$<br>$= (a + 1)(a - 1) - 2b(a - 1)$<br>$= (a - 1)(a + 1 - 2b)$<br>সুতরাং, রাশিটির একটি উৎপাদক $(a - 1)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - 1$ এর একটি উৎপাদক $a - 1$ হলে অপরটি কত?",
+    "type": "MCQ",
+    "options": ["$a + 1$", "$a^2 - a - 1$", "$1 + a + a^2$", "$1 - a - a^2$"],
+    "answer": [2],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$a^3 - 1 = a^3 - 1^3$<br>সূত্র $x^3 - y^3 = (x - y)(x^2 + xy + y^2)$ প্রয়োগ করে পাই,<br>$= (a - 1)(a^2 + a \\cdot 1 + 1^2)$<br>$= (a - 1)(a^2 + a + 1)$<br>সুতরাং, অপর উৎপাদকটি হলো $1 + a + a^2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$27a^3 - 8$ এর উৎপাদক বিশ্লেষণ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(3a + 2)(9a^2 - 6a + 4)$", "$(3a + 2)(9a^2 + 6a + 4)$", "$(3a - 2)(9a^2 - 6a + 4)$", "$(3a - 2)(9a^2 + 6a + 4)$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$27a^3 - 8 = (3a)^3 - 2^3$<br>সূত্র $x^3 - y^3 = (x - y)(x^2 + xy + y^2)$ প্রয়োগ করে পাই,<br>$= (3a - 2)\\{(3a)^2 + (3a)(2) + 2^2\\}$<br>$= (3a - 2)(9a^2 + 6a + 4)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "$m^3 + 3m^2 + 3m + 1$ রাশিটির একটি উৎপাদক হবে—",
+    "type": "MCQ",
+    "options": ["$m - 1$", "$m + 1$", "$m + 2$", "$m - 2$"],
+    "answer": [1],
+    "explain": "<b>ঘনের সূত্র প্রয়োগ:</b><br>$m^3 + 3m^2 + 3m + 1$<br>$= m^3 + 3 \\cdot m^2 \\cdot 1 + 3 \\cdot m \\cdot 1^2 + 1^3$<br>$= (m + 1)^3$<br>$= (m + 1)(m + 1)(m + 1)$<br>সুতরাং, রাশিটির একটি উৎপাদক $(m + 1)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "কোন রাশিকে একই সংখ্যা দ্বারা একবার যোগ ও একবার বিয়োগ করলে রাশিটির মান—",
+    "type": "MCQ",
+    "options": ["পরিবর্তন হবে", "পরিবর্তন হবে না", "২ বেড়ে যাবে", "২ কমে যাবে"],
+    "answer": [1],
+    "explain": "<b>গাণিতিক যুক্তি:</b><br>ধরি, একটি রাশি $x$ এবং একই সংখ্যা $k$ দ্বারা একবার যোগ ও একবার বিয়োগ করা হলো।<br>তাহলে নতুন রাশি $= x + k - k = x + 0 = x$<br>অর্থাৎ, রাশিটির মানের কোনো পরিবর্তন হয় না।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "$m^3 - n^3$ এর উৎপাদক নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$m + n$", "$m - 2n$", "$m^2 + mn + n^2$", "$m^2 + n^2$"],
+    "answer": [2],
+    "explain": "<b>ঘনের বিয়োগফলের সূত্র:</b><br>আমরা জানি, $m^3 - n^3 = (m - n)(m^2 + mn + n^2)$<br>সুতরাং, $(m^2 + mn + n^2)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "$3\\sqrt{3}x^3 + 125$ উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(\\sqrt{3}x + 5)(3x^2 - 5x + 25)$", "$(\\sqrt{3}x + 5)(3x^2 + 13\\sqrt{3}x + 25)$", "$(\\sqrt{3}x - 5)(3x^2 + 15\\sqrt{3}x + 25)$", "$(\\sqrt{3}x + 5)(3x^2 - 5\\sqrt{3}x + 25)$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$3\\sqrt{3}x^3 + 125 = (\\sqrt{3}x)^3 + 5^3$<br>সূত্র $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ প্রয়োগ করে পাই,<br>$= (\\sqrt{3}x + 5)\\{(\\sqrt{3}x)^2 - (\\sqrt{3}x)(5) + 5^2\\}$<br>$= (\\sqrt{3}x + 5)(3x^2 - 5\\sqrt{3}x + 25)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন জোড়াটি $12$ এর উৎপাদক?",
+    "type": "MCQ",
+    "options": ["$(2, 5)$", "$(3, 5)$", "$(4, 5)$", "$(3, 4)$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদক যাচাই:</b><br>$12$ এর উৎপাদকগুলো হলো $1, 2, 3, 4, 6, 12$।<br>প্রদত্ত জোড়াগুলোর মধ্যে $3$ এবং $4$ উভয়ই $12$ এর উৎপাদক (কারণ $3 \\times 4 = 12$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - y^2 - 2x + 1$ এর একটি উৎপাদক—",
+    "type": "MCQ",
+    "options": ["$x + y + 1$", "$x - 1 + y$", "$2y + x - 1$", "$y - 1 - x$"],
+    "answer": [1],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$x^2 - y^2 - 2x + 1$<br>$= (x^2 - 2x + 1) - y^2$<br>$= (x - 1)^2 - y^2$<br>সূত্র $a^2 - b^2 = (a + b)(a - b)$ প্রয়োগ করে পাই,<br>$= (x - 1 + y)(x - 1 - y)$<br>সুতরাং, $(x - 1 + y)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 + 2ab - 2b - 1$ উৎপাদকে বিশ্লেষণ করলে হয়—",
+    "type": "MCQ",
+    "options": ["$(a - 1)(a + b)$", "$(a - 1)(a + 2b + 1)$", "$(a + 1)(a + 2b)$", "$(a + 1)(a + 2b + 1)$"],
+    "answer": [1],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$a^2 + 2ab - 2b - 1$<br>$= (a^2 - 1) + 2ab - 2b$<br>$= (a + 1)(a - 1) + 2b(a - 1)$<br>$= (a - 1)(a + 1 + 2b)$<br>$= (a - 1)(a + 2b + 1)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^6 + b^6$ এর একটি উৎপাদক কোনটি?",
+    "type": "MCQ",
+    "options": ["$(a^2 + b^2)^3$", "$(a^2 - b^2)^2$", "$a^4 + a^2b^2 + b^4$", "$a^4 - a^2b^2 + b^4$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$a^6 + b^6 = (a^2)^3 + (b^2)^3$<br>সূত্র $x^3 + y^3 = (x + y)(x^2 - xy + y^2)$ প্রয়োগ করে পাই,<br>$= (a^2 + b^2)\\{(a^2)^2 - a^2b^2 + (b^2)^2\\}$<br>$= (a^2 + b^2)(a^4 - a^2b^2 + b^4)$<br>সুতরাং, $(a^4 - a^2b^2 + b^4)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + y^2 - 2xy - 1$ এর একটি উৎপাদক—",
+    "type": "MCQ",
+    "options": ["$x - y$", "$x - y + 1$", "$x + y$", "$x + y - 1$"],
+    "answer": [1],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$x^2 + y^2 - 2xy - 1$<br>$= (x^2 - 2xy + y^2) - 1^2$<br>$= (x - y)^2 - 1^2$<br>সূত্র $a^2 - b^2 = (a + b)(a - b)$ প্রয়োগ করে পাই,<br>$= (x - y + 1)(x - y - 1)$<br>সুতরাং, $(x - y + 1)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "$1 + a + b + ab$ এর সঠিক উৎপাদকে বিশ্লেষণ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(a - b)(b - 1)$", "$(a + b)(ab + 1)$", "$(a + b)(b - 1)$", "$(a + 1)(b + 1)$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$1 + a + b + ab$<br>$= (1 + a) + b(1 + a)$<br>$= (1 + a)(1 + b)$<br>$= (a + 1)(b + 1)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$p^2 + 2pq - 2q - 1$ রাশিটির একটি উৎপাদক নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$p - q$", "$p + 1$", "$p + q$", "$p + 2q + 1$"],
+    "answer": [3],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$p^2 + 2pq - 2q - 1$<br>$= (p^2 - 1) + 2pq - 2q$<br>$= (p + 1)(p - 1) + 2q(p - 1)$<br>$= (p - 1)(p + 1 + 2q)$<br>$= (p - 1)(p + 2q + 1)$<br>সুতরাং, $(p + 2q + 1)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "$6xy^2 - 24x$ এর উৎপাদকে বিশ্লেষণ কোনটি?",
+    "type": "MCQ",
+    "options": ["$3(y + 2)(y - 2)$", "$6x(y + 2)(y - 2)$", "$6(y + 2)(y - 2)$", "$6x(y + 4)(y - 4)$"],
+    "answer": [1],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$6xy^2 - 24x$<br>$= 6x(y^2 - 4)$<br>$= 6x(y^2 - 2^2)$<br>$= 6x(y + 2)(y - 2)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "$(x - 1)^2 - 25$ এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x + 4)(x - 6)$", "$(x + 6)(x - 4)$", "$(x - 4)(x - 6)$", "$(x + 4)(x + 6)$"],
+    "answer": [0],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$(x - 1)^2 - 25 = (x - 1)^2 - 5^2$<br>সূত্র $a^2 - b^2 = (a + b)(a - b)$ প্রয়োগ করে পাই,<br>$= (x - 1 + 5)(x - 1 - 5)$<br>$= (x + 4)(x - 6)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$15x^2 - 11xy - 12y^2 = 15x^2 - Axy + Bxy - 12y^2$ উৎপাদকে বিশ্লেষণের ধাপ হলে $(A, B)$ সমান কোনটি?",
+    "type": "MCQ",
+    "options": ["$(14, 3)$", "$(17, 6)$", "$(13, 2)$", "$(20, 9)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ ও তুলনা:</b><br>$15x^2 - 11xy - 12y^2$<br>এখানে $15 \times (-12) = -180$। $-180$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-180$ এবং যোগফল $-11$; সংখ্যা দুটি হলো $-20$ এবং $+9$।<br>সুতরাং,<br>$15x^2 - 11xy - 12y^2 = 15x^2 - 20xy + 9xy - 12y^2$<br><br>প্রদত্ত রূপ $15x^2 - Axy + Bxy - 12y^2$ এর সাথে তুলনা করে পাই,<br>$A = 20$ এবং $B = 9$<br>সুতরাং, $(A, B) = (20, 9)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^6 - y^6$ এর একটি উৎপাদক—<ol type='i'><li>$x^2 - xy + y^2$</li><li>$x^2 + xy + y^2$</li><li>$x^2 + y^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>উৎপাদক যাচাই:</b><br>$x^6 - y^6 = (x^3)^2 - (y^3)^2$<br>$= (x^3 + y^3)(x^3 - y^3)$<br>$= (x + y)(x^2 - xy + y^2)(x - y)(x^2 + xy + y^2)$<br><br>এখানে দেখা যাচ্ছে $(x^2 - xy + y^2)$ এবং $(x^2 + xy + y^2)$ উভয়ই রাশিটির উৎপাদক (অর্থাৎ, <b>i ও ii সঠিক</b>, কিন্তু <b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + \\left(a + \\frac{1}{a}\\right)x + 1$ এর উৎপাদক—<ol type='i'><li>$x + a$</li><li>$x + \\frac{1}{a}$</li><li>$\\frac{1}{x} + a$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>উৎপাদক যাচাই:</b><br>$x^2 + \\left(a + \\frac{1}{a}\\right)x + 1$<br>$= x^2 + ax + \\frac{x}{a} + 1$<br>$= x(x + a) + \\frac{1}{a}(x + a)$<br>$= (x + a)\\left(x + \\frac{1}{a}\\right)$<br><br>সুতরাং রাশিটির উৎপাদক হলো $(x + a)$ এবং $\\left(x + \\frac{1}{a}\\right)$ (অর্থাৎ, <b>i ও ii সঠিক</b>)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0021",
+    "group": true,
+    "stimulant": "$a^2 + 4ab + 4b^2$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "রাশিটিতে একবার $b^2$ যোগ ও একবার বিয়োগ করা হলে রাশিটি কী হবে?",
+        "type": "MCQ",
+        "options": ["$a^2 + 4ab + 5b^2$", "$a^2 + 4ab + 3b^2$", "$a^2 + 4ab + 7b^2$", "$a^2 + 4ab + 4b^2$"],
+        "answer": [3],
+        "explain": "<b>গাণিতিক যুক্তি:</b><br>কোনো রাশিতে একই রাশি $b^2$ একবার যোগ ও একবার বিয়োগ করলে মানের কোনো পরিবর্তন হয় না।<br>সুতরাং নতুন রাশি $= (a^2 + 4ab + 4b^2) + b^2 - b^2 = a^2 + 4ab + 4b^2$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "রাশিটির উৎপাদকে বিশ্লেষণ নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$(a + 2b)^2$", "$(a - 2b)^2$", "$(a + 2b)^3$", "$2(a + 2b)$"],
+        "answer": [0],
+        "explain": "<b>বর্গের সূত্র প্রয়োগ:</b><br>$a^2 + 4ab + 4b^2$<br>$= a^2 + 2 \\cdot a \\cdot (2b) + (2b)^2$<br>$= (a + 2b)^2$",
+        "marks": 1
+      },
+      {
+        "subId": "sq3",
+        "order": 3,
+        "q": "$a = 3, b = 2$ হলে রাশিটির মান কত হবে?",
+        "type": "MCQ",
+        "options": ["$64$", "$49$", "$36$", "$81$"],
+        "answer": [1],
+        "explain": "<b>মান নির্ণয়:</b><br>আমরা পেয়েছি, রাশিটি $= (a + 2b)^2$<br>$a = 3$ এবং $b = 2$ বসিয়ে পাই,<br>$= \\{3 + 2(2)\\}^2 = (3 + 4)^2 = 7^2 = 49$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p3_q0024",
+    "group": true,
+    "stimulant": "$x^2 + (a + b)x + ab$",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "রাশিটিতে $x$ এর সহগ কত?",
+        "type": "MCQ",
+        "options": ["$1$", "$a - b$", "$a + b$", "$ab$"],
+        "answer": [2],
+        "explain": "<b>সহগ নির্ণয়:</b><br>প্রদত্ত রাশি $x^2 + (a + b)x + ab$ এ $x$ এর সাথে গুণ আকারে আছে $(a + b)$।<br>সুতরাং $x$ এর সহগ হলো $a + b$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "রাশিটির একটি উৎপাদক কোনটি?",
+        "type": "MCQ",
+        "options": ["$x^2$", "$x$", "$x + a$", "$x - b$"],
+        "answer": [2],
+        "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$x^2 + (a + b)x + ab$<br>$= x^2 + ax + bx + ab$<br>$= x(x + a) + b(x + a)$<br>$= (x + a)(x + b)$<br><br>সুতরাং $(x + a)$ রাশিটির একটি উৎপাদক।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p3_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - x - 42$ এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x - 6)(x - 7)$", "$(x - 6)(x + 7)$", "$(x + 6)(x + 7)$", "$(x - 7)(x + 6)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 - x - 42$<br>এখানে $-42$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-42$ এবং যোগফল $-1$; সংখ্যা দুটি হলো $-7$ ও $+6$।<br>সুতরাং,<br>$x^2 - 7x + 6x - 42$<br>$= x(x - 7) + 6(x - 7)$<br>$= (x - 7)(x + 6)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - x - 6$ এর উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x + 3)(x - 2)$", "$(x - 6)(x + 1)$", "$(x + 6)(x - 1)$", "$(x - 3)(x + 2)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 - x - 6$<br>$= x^2 - 3x + 2x - 6$<br>$= x(x - 3) + 2(x - 3)$<br>$= (x - 3)(x + 2)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 2x - 143$ রাশির উৎপাদকে বিশ্লেষিত রূপ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x + 11)(x - 13)$", "$(x - 11)(x - 13)$", "$(x + 11)(x + 13)$", "$(x - 11)(x + 13)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 + 2x - 143$<br>এখানে $-143$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-143$ এবং যোগফল $+2$; সংখ্যা দুটি হলো $+13$ ও $-11$।<br>সুতরাং,<br>$x^2 + 13x - 11x - 143$<br>$= x(x + 13) - 11(x + 13)$<br>$= (x + 13)(x - 11)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^4 - 2x^2 + 1$ এর একটি উৎপাদক হলো—",
+    "type": "MCQ",
+    "options": ["$2x + 1$", "$x^2 + 1$", "$(x + 1)$", "$2x - 1$"],
+    "answer": [2],
+    "explain": "<b>উৎপাদকে বিশ্লেষণ:</b><br>$x^4 - 2x^2 + 1$<br>$= (x^2)^2 - 2 \\cdot x^2 \\cdot 1 + 1^2$<br>$= (x^2 - 1)^2$<br>$= \\{(x + 1)(x - 1)\\}^2 = (x + 1)^2(x - 1)^2$<br><br>সুতরাং $(x + 1)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 5x - 6$ এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x - 6)(x + 1)$", "$(x + 6)(x + 1)$", "$(x - 2)(x - 3)$", "$(x - 1)(x + 6)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 + 5x - 6$<br>$= x^2 + 6x - x - 6$<br>$= x(x + 6) - 1(x + 6)$<br>$= (x + 6)(x - 1)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0031",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 5x + 6$ এর উৎপাদক নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$x - 3$", "$x + 2$", "$x + 3$", "$x - 6$"],
+    "answer": [0],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 - 5x + 6$<br>$= x^2 - 3x - 2x + 6$<br>$= x(x - 3) - 2(x - 3)$<br>$= (x - 3)(x - 2)$<br><br>সুতরাং $(x - 3)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "$m^2 + 4m + 4$ রাশিটিতে $m$ বর্জিত পদ কোনটি?",
+    "type": "MCQ",
+    "options": ["$1$", "$3$", "$2$", "$4$"],
+    "answer": [3],
+    "explain": "<b>বর্জিত পদ নির্ণয়:</b><br>প্রদত্ত রাশি $m^2 + 4m + 4$ এ $m$ চলকবিহীন বা $m$ বর্জিত ধ্রুবক পদটি হলো $4$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0033",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 7x + 10$ রাশিটির একটি উৎপাদক?",
+    "type": "MCQ",
+    "options": ["$(x + 3)$", "$(x + 4)$", "$(x + 5)$", "$(x + 6)$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 + 7x + 10$<br>$= x^2 + 5x + 2x + 10$<br>$= x(x + 5) + 2(x + 5)$<br>$= (x + 5)(x + 2)$<br><br>সুতরাং $(x + 5)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0034",
+    "group": false,
+    "stimulant": "",
+    "q": "$5 - 4x - x^2$ এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x + 5)(x + 2)$", "$(x - 5)(x - 1)$", "$(5 - x)(1 + x)$", "$(5 + x)(1 - x)$"],
+    "answer": [3],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$5 - 4x - x^2$<br>$= 5 - 5x + x - x^2$<br>$= 5(1 - x) + x(1 - x)$<br>$= (5 + x)(1 - x)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0035",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 9x + 20$ রাশিটির উৎপাদক নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x + 5)(x + 3)$", "$(x + 5)(x - 4)$", "$(x + 5)(x + 4)$", "$(x + 5)(x + 2)$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$x^2 + 9x + 20$<br>$= x^2 + 5x + 4x + 20$<br>$= x(x + 5) + 4(x + 5)$<br>$= (x + 5)(x + 4)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0036",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 + 3a - 4$ এর উৎপাদকে বিশ্লেষণ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(a - 1)(a + 4)$", "$(a - 1)(a - 4)$", "$(a + 1)(a - 4)$", "$(a + 1)(a + 4)$"],
+    "answer": [0],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$a^2 + 3a - 4$<br>$= a^2 - a + 4a - 4$<br>$= a(a - 1) + 4(a - 1)$<br>$= (a - 1)(a + 4)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0037",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 7x + 12$ রাশিটির—<ol type='i'><li>$x$ এর সহগ $7$</li><li>ধ্রুব পদ $12$</li><li>একটি উৎপাদক $x + 3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং যাচাই:</b> রাশিতে $x$ এর সহগ $7$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> রাশির ধ্রুব পদ $12$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> $x^2 + 7x + 12 = x^2 + 4x + 3x + 12 = x(x + 4) + 3(x + 4) = (x + 4)(x + 3)$, তাই $(x + 3)$ একটি উৎপাদক (<b>iii সঠিক</b>)।<br><br>সুতরাং i, ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0038",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 + 5x + 6$ রাশিটির—<ol type='i'><li>$x$ এর সহগ $5$</li><li>$x$ বর্জিত পদ $6$</li><li>একটি উৎপাদক $x + 3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং যাচাই:</b> রাশিতে $x$ এর সহগ $5$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> রাশিতে $x$ বর্জিত পদ $6$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> $x^2 + 5x + 6 = (x + 3)(x + 2)$, তাই $(x + 3)$ একটি উৎপাদক (<b>iii সঠিক</b>)।<br><br>সুতরাং i, ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0039",
+    "group": false,
+    "stimulant": "",
+    "q": "$m^2 - 3m + 2$ রাশিটি—<ol type='i'><li>একটি উৎপাদক $m - 2$</li><li>অপর উৎপাদকটি $m - 1$</li><li>$(m - 2)^2$ রূপে প্রকাশ করা যায়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>$m^2 - 3m + 2 = m^2 - 2m - m + 2 = m(m - 2) - 1(m - 2) = (m - 2)(m - 1)$<br><br><b>i নং যাচাই:</b> $(m - 2)$ একটি উৎপাদক (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> অপর উৎপাদক $(m - 1)$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> $(m - 2)^2 = m^2 - 4m + 4$, যা প্রদত্ত রাশির সমান নয় (<b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "$2y^2 + y - 10$ এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(2y - 5)(y + 2)$", "$(2y + 5)(y - 1)$", "$(2y + 5)(y - 2)$", "$(y + 5)(2y - 1)$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$2y^2 + y - 10$<br>এখানে $2 \\times (-10) = -20$। $-20$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-20$ এবং যোগফল $+1$; সংখ্যা দুটি হলো $+5$ ও $-4$।<br>সুতরাং,<br>$2y^2 + 5y - 4y - 10$<br>$= y(2y + 5) - 2(2y + 5)$<br>$= (2y + 5)(y - 2)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "$2x^2 + 7x - 4$ এর উৎপাদকে বিশ্লেষিত রূপ কোনটি?",
+    "type": "MCQ",
+    "options": ["$(2x - 1)(x - 4)$", "$(2x + 1)(x - 4)$", "$(2x - 1)(x + 4)$", "$(2x + 1)(x + 4)$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$2x^2 + 7x - 4$<br>এখানে $2 \\times (-4) = -8$। $-8$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-8$ এবং যোগফল $+7$; সংখ্যা দুটি হলো $+8$ ও $-1$।<br>সুতরাং,<br>$2x^2 + 8x - x - 4$<br>$= 2x(x + 4) - 1(x + 4)$<br>$= (x + 4)(2x - 1) = (2x - 1)(x + 4)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0042",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি $3x^2 + 11x - 4$ এর একটি উৎপাদক?",
+    "type": "MCQ",
+    "options": ["$x - 4$", "$3x + 1$", "$3x - 1$", "$x - 1$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$3x^2 + 11x - 4$<br>$= 3x^2 + 12x - x - 4$<br>$= 3x(x + 4) - 1(x + 4)$<br>$= (x + 4)(3x - 1)$<br><br>সুতরাং $(3x - 1)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "$3x^2 + x - 10$ এর উৎপাদক কোনটি?",
+    "type": "MCQ",
+    "options": ["$x - 2$", "$x + 2$", "$3x + 5$", "$2x + 5$"],
+    "answer": [1],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$3x^2 + x - 10$<br>এখানে $3 \\times (-10) = -30$। $-30$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-30$ এবং যোগফল $+1$; সংখ্যা দুটি হলো $+6$ ও $-5$।<br>সুতরাং,<br>$3x^2 + 6x - 5x - 10$<br>$= 3x(x + 2) - 5(x + 2)$<br>$= (x + 2)(3x - 5)$<br><br>সুতরাং $(x + 2)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0044",
+    "group": false,
+    "stimulant": "",
+    "q": "$9x^2 - 9x - 4$ এর উৎপাদকে বিশ্লেষণ নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(3x + 1)(3x + 4)$", "$(3x - 1)(3x - 4)$", "$(3x + 1)(3x - 4)$", "$(3x - 1)(3x + 4)$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$9x^2 - 9x - 4$<br>এখানে $9 \\times (-4) = -36$। $-36$ কে এমন দুটি সংখ্যায় বিশ্লেষণ করি যাদের গুণফল $-36$ এবং যোগফল $-9$; সংখ্যা দুটি হলো $-12$ ও $+3$।<br>সুতরাং,<br>$9x^2 - 12x + 3x - 4$<br>$= 3x(3x - 4) + 1(3x - 4)$<br>$= (3x + 1)(3x - 4)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p3_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি $3x^2 + 11x - 4$ এর একটি উৎপাদক?",
+    "type": "MCQ",
+    "options": ["$x - 4$", "$3x + 1$", "$3x - 1$", "$x - 1$"],
+    "answer": [2],
+    "explain": "<b>মধ্যপদ বিভক্তকরণ:</b><br>$3x^2 + 11x - 4$<br>$= 3x^2 + 12x - x - 4$<br>$= 3x(x + 4) - 1(x + 4)$<br>$= (x + 4)(3x - 1)$<br><br>সুতরাং $(3x - 1)$ রাশিটির একটি উৎপাদক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0001",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন রাশিগুলোর সাধারণ গুণনীয়ক $a$?",
+    "type": "MCQ",
+    "options": ["$a^2b, b^2$", "$ab, b$", "$b, ab^2$", "$a^2b, 2a$"],
+    "answer": [3],
+    "explain": "<b>সাধারণ গুণনীয়ক নির্ণয়:</b><br>$a^2b$ এর উৎপাদকগুলো হলো $a, a, b$ এবং $2a$ এর উৎপাদকগুলো হলো $2, a$।<br>দেখা যাচ্ছে, $a^2b$ ও $2a$ উভয় রাশিতেই $a$ একটি সাধারণ গুণনীয়ক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0002",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোনটি $12$ এর গুণনীয়ক?",
+    "type": "MCQ",
+    "options": ["$4$", "$24$", "$16$", "$5$"],
+    "answer": [0],
+    "explain": "<b>গুণনীয়ক যাচাই:</b><br>$12$ কে যেসব সংখ্যা দ্বারা নিঃশেষে ভাগ করা যায়, সেগুলোই $12$ এর গুণনীয়ক।<br>$12$ এর গুণনীয়কগুলো হলো $1, 2, 3, 4, 6, 12$।<br>সুতরাং, প্রদত্ত অপশনগুলোর মধ্যে $4$ হলো $12$ এর একটি গুণনীয়ক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0003",
+    "group": false,
+    "stimulant": "",
+    "q": "নিচের কোন রাশিগুলোর সাধারণ গুণনীয়ক $1$?",
+    "type": "MCQ",
+    "options": ["$a^2b, ab^2$", "$ab, b^2$", "$2ab, c$", "$a^2b^2, a^2c^2$"],
+    "answer": [2],
+    "explain": "<b>সাধারণ গুণনীয়ক নির্ণয়:</b><br>$2ab$ এবং $c$ রাশি দুটির মধ্যে কোনো সাধারণ বীজগণিতীয় বা সাংখ্যিক উৎপাদক নেই।<br>যেহেতু যেকোনো রাশিরই $1$ একটি সাধারণ গুণনীয়ক, তাই $2ab$ ও $c$ এর সাধারণ গুণনীয়ক $1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0004",
+    "group": false,
+    "stimulant": "",
+    "q": "$12$ ও $18$ এর মৌলিক সাধারণ গুণনীয়কগুলোর গুণফল কত?",
+    "type": "MCQ",
+    "options": ["$6$", "$12$", "$18$", "$3$"],
+    "answer": [0],
+    "explain": "<b>মৌলিক সাধারণ গুণনীয়কের গুণফল:</b><br>$12$ এর মৌলিক গুণনীয়কগুলো হলো $2, 2, 3$।<br>$18$ এর মৌলিক গুণনীয়কগুলো হলো $2, 3, 3$।<br>উভয় সংখ্যার মৌলিক সাধারণ গুণনীয়কগুলো হলো $2$ ও $3$।<br>সুতরাং এদের গুণফল $= 2 \\times 3 = 6$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0005",
+    "group": false,
+    "stimulant": "",
+    "q": "$3x^3y^2z, 6xy^3z^2$ এবং $12x^2yz^3$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$xyz$", "$3xyz$", "$3x^3y^3z^3$", "$12x^3y^3z^3$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $3, 6$ এবং $12$ এর গ.সা.গু. $= 3$।<br>বীজগণিতীয় চলকগুলোর ক্ষুদ্রতম ঘাতসমূহ:<br>$x$ এর ক্ষুদ্রতম ঘাত $x^1 = x$<br>$y$ এর ক্ষুদ্রতম ঘাত $y^1 = y$<br>$z$ এর ক্ষুদ্রতম ঘাত $z^1 = z$<br>সুতরাং নির্ণেয় গ.সা.গু. $= 3xyz$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0006",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 2$ এবং $x^2 - 4$ এর গ.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$1$", "$x + 2$", "$x - 2$", "$x^2 - 2$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 2$ (যা আর উৎপাদকে বিশ্লেষিত হয় না)।<br>দ্বিতীয় রাশি $= x^2 - 4 = x^2 - 2^2 = (x + 2)(x - 2)$।<br>রাশি দুটির মধ্যে $1$ ছাড়া আর কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0007",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 - 2x^2, x^2 - 4$ এবং $xy - 2y$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$x - 2$", "$x^2y(x - 2)$", "$x^2y(x^2 - 4)$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^3 - 2x^2 = x^2(x - 2)$<br>দ্বিতীয় রাশি $= x^2 - 4 = x^2 - 2^2 = (x + 2)(x - 2)$<br>তৃতীয় রাশি $= xy - 2y = y(x - 2)$<br><br>তিনটি রাশিরই সাধারণ উৎপাদক হলো $(x - 2)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0008",
+    "group": false,
+    "stimulant": "",
+    "q": "$18x^3y^2, 27x^2y, 45xy^3$ এর গ.সা.গু. কোনটি?",
+    "type": "MCQ",
+    "options": ["$9x^2y^2$", "$9xy^2$", "$9x^2y$", "$9xy$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $18, 27$ এবং $45$ এর গ.সা.গু. $= 9$।<br>বীজগণিতীয় প্রতীকগুলোর ক্ষুদ্রতম ঘাত:<br>$x$ এর ক্ষুদ্রতম ঘাত $x^1 = x$<br>$y$ এর ক্ষুদ্রতম ঘাত $y^1 = y$<br>সুতরাং নির্ণেয় গ.সা.গু. $= 9xy$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0009",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 + y^3, x^3 - y^3$ এবং $x^6 - y^6$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$x - y$", "$x + y$", "$x^6 - y^6$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^3 + y^3 = (x + y)(x^2 - xy + y^2)$<br>দ্বিতীয় রাশি $= x^3 - y^3 = (x - y)(x^2 + xy + y^2)$<br>তৃতীয় রাশি $= x^6 - y^6 = (x^3)^2 - (y^3)^2 = (x^3 + y^3)(x^3 - y^3) = (x + y)(x^2 - xy + y^2)(x - y)(x^2 + xy + y^2)$<br><br>তিনটি রাশির মধ্যে $1$ ছাড়া অন্য কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0010",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 5x, x^2 - 25$ এবং $x^2 - 7x + 10$ এর গ.সা.গু. কোনটি?",
+    "type": "MCQ",
+    "options": ["$x$", "$x - 5$", "$x - 2$", "$x + 5$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 5x = x(x - 5)$<br>দ্বিতীয় রাশি $= x^2 - 25 = x^2 - 5^2 = (x + 5)(x - 5)$<br>তৃতীয় রাশি $= x^2 - 7x + 10 = x^2 - 5x - 2x + 10 = x(x - 5) - 2(x - 5) = (x - 5)(x - 2)$<br><br>তিনটি রাশিরই সাধারণ উৎপাদক $(x - 5)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 5$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0011",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 3x, x^2 - 9$ রাশি দুইটির গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$x(x^2 - 9)$", "$x^2 - 9$", "$x + 3$", "$x - 3$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 3x = x(x - 3)$<br>দ্বিতীয় রাশি $= x^2 - 9 = x^2 - 3^2 = (x + 3)(x - 3)$<br><br>উভয় রাশির সাধারণ উৎপাদক $(x - 3)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 3$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0012",
+    "group": false,
+    "stimulant": "",
+    "q": "$2x^3y^2z^2, 12x^2yz, 20xy^3z^3$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$60x^3y^3z^3$", "$2x^3y^3z^3$", "$2xyz$", "$xyz$"],
+    "answer": [2],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $2, 12$ এবং $20$ এর গ.সা.গু. $= 2$।<br>চলকগুলোর ক্ষুদ্রতম ঘাত হলো $x^1 = x, y^1 = y, z^1 = z$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 2xyz$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0013",
+    "group": false,
+    "stimulant": "",
+    "q": "$3(a + b), 9(a^2 - b^2)$ ও $18(a^3 + b^3)$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$a + b$", "$3(a + b)$", "$(a - b)(a^3 + b^3)$", "$18(a - b)(a^3 + b^3)$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= 3(a + b)$<br>দ্বিতীয় রাশি $= 9(a^2 - b^2) = 3 \\times 3(a + b)(a - b)$<br>তৃতীয় রাশি $= 18(a^3 + b^3) = 2 \\times 3 \\times 3(a + b)(a^2 - ab + b^2)$<br><br>তিনটি রাশির সাধারণ উৎপাদক হলো $3(a + b)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 3(a + b)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0014",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - b^3$ এবং $a^3 + b^3$ এর গ. সা. গু. কত?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$a - b$", "$a + b$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$<br>$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$<br><br>রাশি দুটির মধ্যে $1$ ছাড়া কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0015",
+    "group": false,
+    "stimulant": "",
+    "q": "$a + 1, a^2 - 1$ এবং $a^4 - 1$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$a + 1$", "$a - 1$", "$a^2 - 1$", "$a^4 - 1$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= a + 1$<br>দ্বিতীয় রাশি $= a^2 - 1 = (a + 1)(a - 1)$<br>তৃতীয় রাশি $= a^4 - 1 = (a^2)^2 - 1^2 = (a^2 + 1)(a^2 - 1) = (a^2 + 1)(a + 1)(a - 1)$<br><br>তিনটি রাশিরই সাধারণ উৎপাদক $(a + 1)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= a + 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0016",
+    "group": false,
+    "stimulant": "",
+    "q": "$2x(x^3 - 1), 4x^2(x^2 - 1)$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$2x$", "$2x(x + 1)$", "$2x(x - 1)$", "$4x^2(x^2 - 1)$"],
+    "answer": [2],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= 2x(x^3 - 1) = 2x(x - 1)(x^2 + x + 1)$<br>দ্বিতীয় রাশি $= 4x^2(x^2 - 1) = 2 \\cdot 2x \\cdot x(x + 1)(x - 1)$<br><br>উভয় রাশির সাধারণ উৎপাদক হলো $2x(x - 1)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 2x(x - 1)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0017",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 - 3x^2, x^2 - 9$ রাশি দুইটির গ. সা. গু. কত?",
+    "type": "MCQ",
+    "options": ["$x + 3$", "$x^2 + 9$", "$x^2$", "$x - 3$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^3 - 3x^2 = x^2(x - 3)$<br>দ্বিতীয় রাশি $= x^2 - 9 = (x + 3)(x - 3)$<br><br>উভয় রাশির সাধারণ উৎপাদক $(x - 3)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 3$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0018",
+    "group": false,
+    "stimulant": "",
+    "q": "$(x - 2)^2, x^2 + 2x$ রাশিগুলোর গ. সা. গু. কত?",
+    "type": "MCQ",
+    "options": ["$x + 2$", "$x - 2$", "$2x$", "$1$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= (x - 2)^2 = (x - 2)(x - 2)$<br>দ্বিতীয় রাশি $= x^2 + 2x = x(x + 2)$<br><br>রাশি দুটির মধ্যে $1$ ছাড়া আর কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0019",
+    "group": false,
+    "stimulant": "",
+    "q": "$x$ ও $y$ এর গ. সা. গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$xy$", "$x$", "$y$", "$1$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>$x$ এবং $y$ দুটি ভিন্ন চলক। এদের মধ্যে $1$ ছাড়া অন্য কোনো সাধারণ গুণনীয়ক নেই।<br>সুতরাং $x$ ও $y$ এর গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0020",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 4x, x^2 - 16$ এবং $(x - 4)^2$ এর গ.সা.গু নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$(x - 4)$", "$x(x - 4)$", "$(x - 4)^2$", "$x^2 - 16$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 4x = x(x - 4)$<br>দ্বিতীয় রাশি $= x^2 - 16 = (x + 4)(x - 4)$<br>তৃতীয় রাশি $= (x - 4)^2 = (x - 4)(x - 4)$<br><br>তিনটি রাশিরই সাধারণ উৎপাদক $(x - 4)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 4$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0021",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 4, x^2(x - 2), x^2y - 2xy$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$x - 2$", "$x + 2$", "$x(x - 2)$", "$(x - 2)(x + 2)$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 4 = (x + 2)(x - 2)$<br>দ্বিতীয় রাশি $= x^2(x - 2)$<br>তৃতীয় রাশি $= x^2y - 2xy = xy(x - 2)$<br><br>তিনটি রাশিরই সাধারণ উৎপাদক $(x - 2)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 2$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0022",
+    "group": false,
+    "stimulant": "",
+    "q": "$1 - x^2$ এবং $x^3 - 1$ এর গ. সা. গু কত?",
+    "type": "MCQ",
+    "options": ["$1$", "$x - 1$", "$x + 1$", "$(x + 1)(x^3 - 1)$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= 1 - x^2 = (1 + x)(1 - x) = -(x + 1)(x - 1)$<br>দ্বিতীয় রাশি $= x^3 - 1 = (x - 1)(x^2 + x + 1)$<br>প্রদত্ত রাশিগুলোর সাধারণ উৎপাদক $(x - 1)$<br>সুতরাং গ.সা.গু. $x - 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0023",
+    "group": false,
+    "stimulant": "",
+    "q": "$9a^3b^2c^2, 12a^2bc, 15ab^3c^3$ এর গ.সা.গু. কোনটি?",
+    "type": "MCQ",
+    "options": ["$3abc$", "$9abc$", "$12a^2b^2c^2$", "$180a^3b^3c^3$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $9, 12$ এবং $15$ এর গ.সা.গু. $= 3$।<br>চলকগুলোর ক্ষুদ্রতম ঘাত হলো $a^1 = a, b^1 = b, c^1 = c$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 3abc$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0024",
+    "group": false,
+    "stimulant": "",
+    "q": "$4a^3b, 6abc^2, 8ab^2c$ এর গ. সা. গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$24a^3b^2c^2$", "$2abc$", "$2ab$", "$24ab^3c^3$"],
+    "answer": [2],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $4, 6$ এবং $8$ এর গ.সা.গু. $= 2$।<br>বীজগণিতীয় চলকগুলোর মধ্যে সাধারণ চলক $a$ ও $b$ এর ক্ষুদ্রতম ঘাত যথাক্রমে $a$ ও $b$ ($c$ প্রথম রাশিতে নেই)।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 2ab$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0025",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - b^3$ এবং $a^3 + b^3$ এর গ.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$a + b$", "$a - b$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= a^3 - b^3 = (a - b)(a^2 + ab + b^2)$<br>দ্বিতীয় রাশি $= a^3 + b^3 = (a + b)(a^2 - ab + b^2)$<br>রাশি দুটির মধ্যে $1$ ছাড়া কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0026",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^4, x$ এবং $1$ এর গ.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$x^3$", "$x^2$", "$x$", "$1$"],
+    "answer": [3],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>$x^4, x$ এবং $1$ এর মধ্যে $1$ ছাড়া অন্য কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0027",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - y^2, (x + y)^2$ এর সাধারণ গুণনীয়ক কোনটি?",
+    "type": "MCQ",
+    "options": ["$x + y$", "$(x - y)(x + y)$", "$(x + y)^3$", "$(x - y)(x + y)^2$"],
+    "answer": [0],
+    "explain": "<b>সাধারণ গুণনীয়ক নির্ণয়:</b><br>প্রথম রাশি $= x^2 - y^2 = (x + y)(x - y)$<br>দ্বিতীয় রাশি $= (x + y)^2 = (x + y)(x + y)$<br>উভয় রাশির সাধারণ গুণনীয়ক হলো $(x + y)$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0028",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 + a^2b$ এবং $a^2 - b^2$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$a + b$", "$a(a + b)$", "$a^2(a + b)$", "$a^3(a + b)$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= a^3 + a^2b = a^2(a + b)$<br>দ্বিতীয় রাশি $= a^2 - b^2 = (a + b)(a - b)$<br>উভয় রাশির সাধারণ উৎপাদক হলো $(a + b)$।<br>সুতরাং গ.সা.গু. $= a + b$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0029",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^3 - b^3, a^3 + b^3$ এর গ.সা.গু কোনটি?",
+    "type": "MCQ",
+    "options": ["$0$", "$1$", "$a - b$", "$a^3 + b^3$"],
+    "answer": [1],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= a^3 - b^3 = (a - b)(a^2 + ab + b^2)$<br>দ্বিতীয় রাশি $= a^3 + b^3 = (a + b)(a^2 - ab + b^2)$<br>রাশি দুটির মধ্যে $1$ ছাড়া কোনো সাধারণ উৎপাদক নেই।<br>সুতরাং গ.সা.গু. $= 1$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0030",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 + x^2y, x^2y + xy^2$ এবং $x^3 + y^3$ এর গ.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$x + y$", "$x(x + y)$", "$x^2(x + y)$", "$xy(x + y)$"],
+    "answer": [0],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^3 + x^2y = x^2(x + y)$<br>দ্বিতীয় রাশি $= x^2y + xy^2 = xy(x + y)$<br>তৃতীয় রাশি $= x^3 + y^3 = (x + y)(x^2 - xy + y^2)$<br>রাশিগুলোর সাধারণ উৎপাদক $(x + y)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= x + y$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0031",
+    "group": false,
+    "stimulant": "",
+    "q": "$a^2 - ab, a^2 - b^2$ রাশি দুইটির—<ol type='i'><li>প্রথমটির একটি উৎপাদক $a - b$</li><li>দ্বিতীয়টির একটি উৎপাদক $a + b$</li><li>গ. সা. গু. $a - b$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= a^2 - ab = a(a - b)$ (অর্থাৎ, <b>i সঠিক</b>)<br>দ্বিতীয় রাশি $= a^2 - b^2 = (a + b)(a - b)$ (অর্থাৎ, <b>ii সঠিক</b>)<br>উভয় রাশির সাধারণ উৎপাদক $(a - b)$, তাই গ.সা.গু. $= a - b$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং i, ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0032",
+    "group": false,
+    "stimulant": "",
+    "q": "গরিষ্ঠ সাধারণ গুণনীয়ক—<ol type='i'><li>সংক্ষিপ্ত রূপ গ. সা. গু.</li><li>দুই বা ততোধিক রাশির মৌলিক সাধারণ গুণনীয়কের গুণফল</li><li>নির্ণয় করতে প্রথমে রাশিগুলোর গুণিতক বের করতে হয়</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং:</b> গরিষ্ঠ সাধারণ গুণনীয়কের সংক্ষিপ্ত রূপ গ.সা.গু. (<b>i সঠিক</b>)।<br><b>ii নং:</b> দুই বা ততোধিক রাশির মৌলিক সাধারণ গুণনীয়কের গুণফলই হলো গ.সা.গু. (<b>ii সঠিক</b>)।<br><b>iii নং:</b> গ.সা.গু. নির্ণয় করতে রাশিগুলোর গুণনীয়ক বা উৎপাদক বের করতে হয়, গুণিতক নয় (<b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0033",
+    "group": false,
+    "stimulant": "",
+    "q": "$(a + b)^2, (a^3 + b^3)$ রাশি দুইটির—<ol type='i'><li>প্রথমটির একটি গুণনীয়ক $(a + b)$</li><li>দ্বিতীয়টির একটি গুণনীয়ক $(a - b)$</li><li>সাধারণ গুণনীয়ক $(a + b)$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= (a + b)^2 = (a + b)(a + b)$ (অর্থাৎ, <b>i সঠিক</b>)<br>দ্বিতীয় রাশি $= a^3 + b^3 = (a + b)(a^2 - ab + b^2)$, এখানে $(a - b)$ কোনো গুণনীয়ক নয় (অর্থাৎ, <b>ii ভুল</b>)<br>উভয় রাশির সাধারণ গুণনীয়ক $(a + b)$ (অর্থাৎ, <b>iii সঠিক</b>)<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0034",
+    "group": false,
+    "stimulant": "",
+    "q": "$a - 1, a^2 - 1, a^3 - 1$ তিনটি বীজগাণিতিক রাশির—<ol type='i'><li>গ.সা.গু. $= a - 1$</li><li>ল.সা.গু. $= (a - 1)(a^2 + a + 1)$</li><li>যোগফল $= a^3 + a^2 + a - 3$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [1],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= a - 1$<br>দ্বিতীয় রাশি $= a^2 - 1 = (a + 1)(a - 1)$<br>তৃতীয় রাশি $= a^3 - 1 = (a - 1)(a^2 + a + 1)$<br><br><b>i নং যাচাই:</b> গ.সা.গু. $= a - 1$ (<b>i সঠিক</b>)<br><b>ii নং যাচাই:</b> ল.সা.গু. $= (a + 1)(a - 1)(a^2 + a + 1)$ (<b>ii ভুল</b>)<br><b>iii নং যাচাই:</b> যোগফল $= (a - 1) + (a^2 - 1) + (a^3 - 1) = a^3 + a^2 + a - 3$ (<b>iii সঠিক</b>)<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0035",
+    "group": true,
+    "stimulant": "$3x^3yz, 4xyz^3, 5xy^3z$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "নিচের কোনটি রাশিগুলোর সাংখ্যিক সহগের গ. সা. গু.?",
+        "type": "MCQ",
+        "options": ["$12$", "$4$", "$2$", "$1$"],
+        "answer": [3],
+        "explain": "<b>সাংখ্যিক সহগের গ.সা.গু.:</b><br>রাশিগুলোর সাংখ্যিক সহগ হলো $3, 4$ এবং $5$<br>যেহেতু $3, 4$ ও $5$ পরস্পর সহমৌলিক, তাই এদের গ.সা.গু. $= 1$",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "রাশিগুলোর গ. সা. গু. কত?",
+        "type": "MCQ",
+        "options": ["$60$", "$1$", "$xyz$", "$x^3y^3z^3$"],
+        "answer": [2],
+        "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $3, 4, 5$ এর গ.সা.গু. $= 1$<br>চলকগুলোর ক্ষুদ্রতম ঘাত $x, y$ ও $z$<br>সুতরাং রাশিগুলোর গ.সা.গু. $= 1 \\cdot xyz = xyz$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p4_q0037",
+    "group": false,
+    "stimulant": "",
+    "q": "$4ab^2x^3, 9a^3c$ এবং $12a^3bc^4x$ রাশি তিনটির ল.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$36a^3b^2c^4x^3$", "$36a^3b^3c^4$", "$36ab^3c^4x$", "$a^3b^2c^4x$"],
+    "answer": [0],
+    "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $4, 9$ এবং $12$ এর ল.সা.গু. $= 36$<br>বীজগণিতীয় চলকগুলোর সর্বোচ্চ ঘাতসমূহ:<br>$a$ এর সর্বোচ্চ ঘাত $a^3$, $b$ এর সর্বোচ্চ ঘাত $b^2$, $c$ এর সর্বোচ্চ ঘাত $c^4$ এবং $x$ এর সর্বোচ্চ ঘাত $x^3$<br>সুতরাং নির্ণেয় ল.সা.গু. $= 36a^3b^2c^4x^3$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0038",
+    "group": false,
+    "stimulant": "",
+    "q": "$m + 1, m + 1$ এর ল. সা. গু. কত?",
+    "type": "MCQ",
+    "options": ["$2(m + 1)$", "$(m - 1)^2$", "$(m + 1)^2$", "$m + 1$"],
+    "answer": [3],
+    "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>দুটি অভিন্ন রাশির ল.সা.গু. রাশিটির নিজের সমান হয়।<br>তাই $(m + 1)$ ও $(m + 1)$ এর ল.সা.গু. $= m + 1$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0039",
+    "group": false,
+    "stimulant": "",
+    "q": "$xy, x + y, x^2 - y^2$ এর ল.সা.গু. কত?",
+    "type": "MCQ",
+    "options": ["$xy(x^2 - y^2)$", "$2x(x + 1)$", "$2x(x - 1)$", "$4x^2(x^2 - 1)$"],
+    "answer": [0],
+    "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= xy$<br>দ্বিতীয় রাশি $= x + y$<br>তৃতীয় রাশি $= x^2 - y^2 = (x + y)(x - y)$<br><br>রাশিগুলোর সর্বোচ্চ ঘাতের সাধারণ ও অসাধারণ উৎপাদকগুলোর গুণফল:<br>$= xy(x + y)(x - y) = xy(x^2 - y^2)$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0040",
+    "group": false,
+    "stimulant": "",
+    "q": "$4(x^2 + ax)^2$ এবং $6(x^3 - a^2x)$ ল.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$12x(x - a)(x + a)$", "$12x^2(x - a)(x + a)$", "$12x^2(x - a)(x + a)^2$", "$12x(x - a)(x + a)^2$"],
+    "answer": [2],
+    "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= 4(x^2 + ax)^2 = 2 \\cdot 2 \\{x(x + a)\\}^2 = 2^2 x^2(x + a)^2$<br>দ্বিতীয় রাশি $= 6(x^3 - a^2x) = 2 \\cdot 3 \\cdot x(x^2 - a^2) = 2 \\cdot 3 \\cdot x(x + a)(x - a)$<br><br>নির্ণেয় ল.সা.গু. $= 2^2 \\cdot 3 \\cdot x^2(x - a)(x + a)^2 = 12x^2(x - a)(x + a)^2$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0041",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^2 - 9, x^2 - x - 6, x^3 - 27$ এর গ.সা.গু. নিচের কোনটি?",
+    "type": "MCQ",
+    "options": ["$1$", "$x + 3$", "$x - 3$", "$(x + 3)(x - 3)$"],
+    "answer": [2],
+    "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= x^2 - 9 = x^2 - 3^2 = (x + 3)(x - 3)$<br>দ্বিতীয় রাশি $= x^2 - x - 6 = x^2 - 3x + 2x - 6 = x(x - 3) + 2(x - 3) = (x - 3)(x + 2)$<br>তৃতীয় রাশি $= x^3 - 27 = x^3 - 3^3 = (x - 3)(x^2 + 3x + 9)$<br><br>তিনটি রাশির সাধারণ উৎপাদক হলো $(x - 3)$<br>সুতরাং নির্ণেয় গ.সা.গু. $= x - 3$",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0042",
+    "group": false,
+    "stimulant": "",
+    "q": "$8$ এর গুণিতক—",
+    "type": "MCQ",
+    "options": ["$1$", "$2$", "$4$", "$16$"],
+    "answer": [3],
+    "explain": "<b>গুণিতক নির্ণয়:</b><br>কোনো সংখ্যাকে পূর্ণসংখ্যা দিয়ে গুণ করলে যে সংখ্যাগুলো পাওয়া যায়, সেগুলো ঐ সংখ্যার গুণিতক।<br>$8$ এর গুণিতকগুলো হলো $8, 16, 24, 32, \\dots$<br>সুতরাং প্রদত্ত অপশনগুলোর মধ্যে $16$ হলো $8$ এর একটি গুণিতক ($8 \\times 2 = 16$)।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0043",
+    "group": false,
+    "stimulant": "",
+    "q": "$9x^2, 27x^3y, 81x^5y$ এর ল.সা.গু কত?",
+    "type": "MCQ",
+    "options": ["$9x^2$", "$27x^3y$", "$81x^5y$", "$9x^2y$"],
+    "answer": [2],
+    "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $9, 27$ এবং $81$ এর ল.সা.গু. $= 81$।<br>চলক $x$ ও $y$ এর সর্বোচ্চ ঘাত যথাক্রমে $x^5$ এবং $y$।<br>সুতরাং নির্ণেয় ল.সা.গু. $= 81x^5y$।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0044",
+    "group": false,
+    "stimulant": "",
+    "q": "$5x^3yz^2, 15xy^3z$ এবং $20x^4y^2z^3$ তিনটি বীজগাণিতিক রাশির—<ol type='i'><li>গ. সা. গু. $= 10xyz$</li><li>ল. সা. গু. $= 60x^4y^3z^3$</li><li>গুণফল $= 1,500x^8y^6z^6$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং যাচাই:</b> সাংখ্যিক সহগ $5, 15, 20$ এর গ.সা.গু. $= 5$। তাই গ.সা.গু. $= 5xyz \\neq 10xyz$ (<b>i ভুল</b>)।<br><br><b>ii নং যাচাই:</b> সাংখ্যিক সহগ $5, 15, 20$ এর ল.সা.গু. $= 60$ এবং চলকগুলোর সর্বোচ্চ ঘাত $x^4y^3z^3$। তাই ল.সা.গু. $= 60x^4y^3z^3$ (<b>ii সঠিক</b>)।<br><br><b>iii নং যাচাই:</b> রাশি তিনটির গুণফল $= (5 \\times 15 \\times 20) \\cdot x^{3+1+4} y^{1+3+2} z^{2+1+3} = 1500x^8y^6z^6$ (<b>iii সঠিক</b>)।<br><br>সুতরাং ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0045",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 - 8$ এবং $x^2 + 2x + 4$ রাশি দুইটির—<ol type='i'><li>গ. সা. গু. $x^2 + 2x + 4$</li><li>ল. সা. গু. $x^3 - 8$</li><li>গুণফল $(x - 2)(x^2 + 2x + 4)^2$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= x^3 - 8 = x^3 - 2^3 = (x - 2)(x^2 + 2x + 4)$<br>দ্বিতীয় রাশি $= x^2 + 2x + 4$<br><br><b>i নং যাচাই:</b> সাধারণ উৎপাদক $(x^2 + 2x + 4)$, তাই গ.সা.গু. $= x^2 + 2x + 4$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> ল.সা.গু. $= (x - 2)(x^2 + 2x + 4) = x^3 - 8$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> গুণফল $= (x - 2)(x^2 + 2x + 4) \\times (x^2 + 2x + 4) = (x - 2)(x^2 + 2x + 4)^2$ (<b>iii সঠিক</b>)।<br><br>সুতরাং i, ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0046",
+    "group": false,
+    "stimulant": "",
+    "q": "$p^2 - 4p + 3$ এবং $p^2 - 9$ দুইটি বীজগাণিতিক রাশি হলে—<ol type='i'><li>রাশি দুইটির গ.সা.গু. $p - 3$</li><li>রাশি দুইটির ল.সা.গু. $p(p + 3)(p - 3)(p - 1)$</li><li>১ম রাশিতে $p^2$ এর সহগ $1$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+    "answer": [2],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= p^2 - 4p + 3 = p^2 - 3p - p + 3 = p(p - 3) - 1(p - 3) = (p - 3)(p - 1)$<br>দ্বিতীয় রাশি $= p^2 - 9 = p^2 - 3^2 = (p + 3)(p - 3)$<br><br><b>i নং যাচাই:</b> সাধারণ উৎপাদক $(p - 3)$, তাই গ.সা.গু. $= p - 3$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> ল.সা.গু. $= (p + 3)(p - 3)(p - 1)$, এখানে অতিরিক্ত $p$ গুণ আকারে নেই (<b>ii ভুল</b>)।<br><b>iii নং যাচাই:</b> প্রথম রাশি $p^2 - 4p + 3$ এ $p^2$ এর সহগ $1$ (<b>iii সঠিক</b>)।<br><br>সুতরাং i ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0047",
+    "group": false,
+    "stimulant": "",
+    "q": "$x + 1, x^2 - 1, x^3 + 1$ তিনটি বীজগাণিতিক রাশি, যাদের—<ol type='i'><li>ল.সা.গু. $= (x^2 - 1)(x^2 - x + 1)$</li><li>যোগফল $= x^3 + x^2 + x + 1$</li><li>গ.সা.গু. $= x + 1$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= x + 1$<br>দ্বিতীয় রাশি $= x^2 - 1 = (x + 1)(x - 1)$<br>তৃতীয় রাশি $= x^3 + 1 = (x + 1)(x^2 - x + 1)$<br><br><b>i নং যাচাই:</b> ল.সা.গু. $= (x + 1)(x - 1)(x^2 - x + 1) = (x^2 - 1)(x^2 - x + 1)$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> যোগফল $= (x + 1) + (x^2 - 1) + (x^3 + 1) = x^3 + x^2 + x + 1$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> তিনটি রাশির সাধারণ উৎপাদক $(x + 1)$, তাই গ.সা.গু. $= x + 1$ (<b>iii সঠিক</b>)।<br><br>সুতরাং i, ii ও iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0048",
+    "group": false,
+    "stimulant": "",
+    "q": "$x^3 - 2x^2, x^2 - 4, xy - 2y$ রাশি তিনটির—<ol type='i'><li>গ.সা.গু. $= x - 2$</li><li>ল.সা.গু. $= x^2y(x^2 - 4)$</li><li>তৃতীয় রাশির উৎপাদকে বিশ্লেষণ $= x(y - 2)$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+    "answer": [0],
+    "explain": "<b>তথ্য যাচাই:</b><br>প্রথম রাশি $= x^3 - 2x^2 = x^2(x - 2)$<br>দ্বিতীয় রাশি $= x^2 - 4 = (x + 2)(x - 2)$<br>তৃতীয় রাশি $= xy - 2y = y(x - 2)$<br><br><b>i নং যাচাই:</b> সাধারণ উৎপাদক $(x - 2)$, তাই গ.সা.গু. $= x - 2$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> ল.সা.গু. $= x^2y(x + 2)(x - 2) = x^2y(x^2 - 4)$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> তৃতীয় রাশি $xy - 2y = y(x - 2)$, যা $x(y - 2)$ এর সমান নয় (<b>iii ভুল</b>)।<br><br>সুতরাং i ও ii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0049",
+    "group": false,
+    "stimulant": "",
+    "q": "$x - 1, x^2 - 1$ ও $x^3 - 1$ তিনটি বীজগাণিতিক রাশি যাদের—<ol type='i'><li>যোগফল $x^3 + x^2 + x - 3$</li><li>গ.সা.গু. $= x - 1$</li><li>ল.সা.গু. $= (x^2 - 1)(x^2 + x + 1)$</li></ol><br>নিচের কোনটি সঠিক?",
+    "type": "MCQ",
+    "options": ["i, ii", "i, iii", "ii, iii", "i, ii, iii"],
+    "answer": [3],
+    "explain": "<b>তথ্য যাচাই:</b><br><b>i নং যাচাই:</b> যোগফল $= (x - 1) + (x^2 - 1) + (x^3 - 1) = x^3 + x^2 + x - 3$ (<b>i সঠিক</b>)।<br><b>ii নং যাচাই:</b> প্রথম রাশি $(x - 1)$, দ্বিতীয় রাশি $(x + 1)(x - 1)$ এবং তৃতীয় রাশি $(x - 1)(x^2 + x + 1)$। সাধারণ উৎপাদক $(x - 1)$, তাই গ.সা.গু. $= x - 1$ (<b>ii সঠিক</b>)।<br><b>iii নং যাচাই:</b> ল.সা.গু. $= (x + 1)(x - 1)(x^2 + x + 1) = (x^2 - 1)(x^2 + x + 1)$ (<b>iii সঠিক</b>)।<br><br>সুতরাং i, ii, iii সঠিক।",
+    "marks": 1
+  },
+  {
+    "id": "class8_math_ch4p4_q0050",
+    "group": true,
+    "stimulant": "$2(a + b), 4(a^2 - b^2)$ এবং $12(a^2b + ab^2)$ তিনটি বীজগাণিতিক রাশি।",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "রাশি তিনটির গ. সা. গু. নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$a + b$", "$2(a + b)$", "$4(a + b)$", "$12(a + b)$"],
+        "answer": [1],
+        "explain": "<b>গ.সা.গু. নির্ণয়:</b><br>প্রথম রাশি $= 2(a + b)$<br>দ্বিতীয় রাশি $= 4(a^2 - b^2) = 2 \\times 2(a + b)(a - b)$<br>তৃতীয় রাশি $= 12(a^2b + ab^2) = 2 \\times 2 \\times 3ab(a + b)$<br><br>তিনটি রাশির সাধারণ উৎপাদক হলো $2(a + b)$।<br>সুতরাং নির্ণেয় গ.সা.গু. $= 2(a + b)$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "রাশি তিনটির ল. সা. গু. নিচের কোনটি?",
+        "type": "MCQ",
+        "options": ["$12(a + b)$", "$12(a^2 - b^2)$", "$12ab(a^2 - b^2)$", "$2ab(a^2 - b^2)$"],
+        "answer": [2],
+        "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>সাংখ্যিক সহগ $2, 4$ ও $12$ এর ল.সা.গু. $= 12$।<br>বীজগণিতীয় উৎপাদকগুলোর মধ্যে $ab$, $(a + b)$ এবং $(a - b)$ রয়েছে।<br>সুতরাং নির্ণেয় ল.সা.গু. $= 12ab(a + b)(a - b) = 12ab(a^2 - b^2)$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "class8_math_ch4p4_q0052",
+    "group": true,
+    "stimulant": "$6m^2n, 8mn^2$.",
+    "questions": [
+      {
+        "subId": "sq1",
+        "order": 1,
+        "q": "রাশি দুইটির সর্বোচ্চ সাধারণ ঘাতের উৎপাদক কত?",
+        "type": "MCQ",
+        "options": ["$m, n^2$", "$m^2, n^2$", "$m^2, n$", "$m, n$"],
+        "answer": [1],
+        "explain": "<b>সর্বোচ্চ সাধারণ ঘাত নির্ণয়:</b><br>প্রদত্ত রাশিদ্বয়ে চলক $m$ এর সর্বোচ্চ ঘাত $m^2$ এবং চলক $n$ এর সর্বোচ্চ ঘাত $n^2$।<br>সুতরাং সর্বোচ্চ সাধারণ ঘাতের উৎপাদক হলো $m^2, n^2$।",
+        "marks": 1
+      },
+      {
+        "subId": "sq2",
+        "order": 2,
+        "q": "$6$ ও $8$ এর ল. সা. গু. কত?",
+        "type": "MCQ",
+        "options": ["$12$", "$16$", "$2$", "$24$"],
+        "answer": [3],
+        "explain": "<b>ল.সা.গু. নির্ণয়:</b><br>$6$ এর গুণিতক: $6, 12, 18, 24, 30, \\dots$<br>$8$ এর গুণিতক: $8, 16, 24, 32, \\dots$<br><br>উভয় সংখ্যার ক্ষুদ্রতম সাধারণ গুণিতক হলো $24$।<br>সুতরাং $6$ ও $8$ এর ল.সা.গু. $= 24$।",
+        "marks": 1
+      }
+    ]
+  },
+  {
     "id": "class8_math_ch7_q0001",
     "group": false,
     "stimulant": "",
