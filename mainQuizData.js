@@ -100221,7 +100221,7 @@ const MAIN_QUIZ_DATA_MAP = [
     "marks": 1
   },
   {
-    "id": "hsc_civics_ch1_q0171",
+    "id": "hsc_civics_ch1_q0172",
     "group": false,
     "stimulant": "",
     "q": "পৌরনীতি ও সুশাসন পাঠ করলে বৃদ্ধি পায়—<ol type='i'><li>উদার মানসিক দৃষ্টিভঙ্গি</li><li>গণতান্ত্রিক চেতনা</li><li>দেশপ্রেম</li></ol><br>নিচের কোনটি সঠিক?",
